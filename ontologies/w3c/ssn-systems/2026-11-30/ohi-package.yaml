@@ -17,7 +17,7 @@ publishers:
     link: "https://www.ogc.org/"
 description: "This ontology describes system capabilities, operating ranges, and survival ranges."
 keywords: []
-domains: [sensors-and-devices, science-and-research]
+domains: [sensors-and-devices, units-and-measurement]
 originalSources: ["http://www.w3.org/ns/ssn/systems/"]
 sources:
   - url: https://www.w3.org/ns/ssn/systems/

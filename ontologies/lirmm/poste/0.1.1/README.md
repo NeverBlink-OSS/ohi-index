@@ -19,7 +19,7 @@ Licensed under CC BY-SA 3.0: https://creativecommons.org/licenses/by-sa/3.0/ and
 
 # Changes
 
-`base: http://data.lirmm.fr/ontologies/poste` in `ohi-package.yaml` adds `@base <http://data.lirmm.fr/ontologies/poste> .` as the first line when the package is published. The file names the two contributors `<_:arcd7dab1>` and `<_:arcd7dab2>`, blank node labels written as IRIs, so they are relative IRIs and need a base. With the base they read `http://data.lirmm.fr/ontologies/_:arcd7dab1` and `…/_:arcd7dab2`. The file as downloaded is published too, as `poste.original.ttl`. Nothing else changed.
+`base: http://data.lirmm.fr/ontologies/poste` in `ohi-package.yaml` adds `@base <http://data.lirmm.fr/ontologies/poste> .` as the first line when the package is published. The file names the two contributors `<_:arcd7dab1>` and `<_:arcd7dab2>`, blank node labels written as IRIs, so they are relative IRIs and need a base. With the base they read `http://data.lirmm.fr/ontologies/_:arcd7dab1` and `…/_:arcd7dab2`. Nothing else changed.
 
 # License file
 

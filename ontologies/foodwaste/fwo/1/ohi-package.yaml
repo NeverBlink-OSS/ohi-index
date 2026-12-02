@@ -14,7 +14,7 @@ publishers:
   - name: "Shivam Ganguly"
 description: "An ontology to model food donation logistics."
 keywords: ["Food", "Industry"]
-domains: [agriculture-and-food, public-safety-and-emergencies]
+domains: [agriculture-and-food, mobility-and-transport]
 originalSources: ["https://agroportal.eu/ontologies/FWO"]
 sources:
   - url: https://data.agroportal.eu/ontologies/FWO/submissions/1/download

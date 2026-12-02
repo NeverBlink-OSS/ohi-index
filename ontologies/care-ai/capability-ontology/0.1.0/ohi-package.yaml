@@ -14,7 +14,7 @@ publishers:
   - name: "Sharare Taheri Moghadam"
 description: "A preliminary research ontology prototype for representing organisational capabilities, capability configurations, capability evolution and implementation-related outcomes in trustworthy AI adoption in healthcare."
 keywords: ["Trustworthy AI", "Healthcare AI", "Organisational capability", "Socio-technical systems"]
-domains: [artificial-intelligence, sensors-and-devices]
+domains: [artificial-intelligence, health-and-medicine]
 originalSources: ["https://bioportal.bioontology.org/ontologies/CARE-AI-CO-VI0-1"]
 sources:
   - url: https://data.bioontology.org/ontologies/CARE-AI-CO-VI0-1/submissions/1/download

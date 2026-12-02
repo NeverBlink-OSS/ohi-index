@@ -20,6 +20,7 @@ publishers:
     link: "https://github.com/Fraunhofer-SCAI-Applied-Semantics"
 description: "Alzheimer's Disease Ontology is a knowledge-based ontology that encompasses varieties of concepts related to Alzheimer'S Disease, structured by upper level Basic Formal Ontology(BFO)."
 keywords: ["health", "OBO"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/Fraunhofer-SCAI-Applied-Semantics/ADO"]
 sources:
   - url: https://github.com/Fraunhofer-SCAI-Applied-Semantics/ADO/blob/v2022-06-11/ado.owl

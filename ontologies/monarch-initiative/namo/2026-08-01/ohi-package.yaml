@@ -16,7 +16,7 @@ publishers:
     link: "https://monarchinitiative.org/"
 description: "The New Approach Methodology Ontology and Schema (NAMO) is a comprehensive data framework designed to standardize and integrate information about alternative methods to animal testing in biomedical research."
 keywords: []
-domains: [health-and-medicine, science-and-research]
+domains: [molecular-and-cell-biology, health-and-medicine]
 originalSources: ["https://github.com/monarch-initiative/namo", "https://bioportal.bioontology.org/ontologies/NAMO"]
 sources:
   - url: https://raw.githubusercontent.com/monarch-initiative/namo/631bc3acaac447c9f711bfb6f0a13947373220aa/project/owl/namo.owl.ttl

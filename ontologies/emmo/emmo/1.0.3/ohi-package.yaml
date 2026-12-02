@@ -34,6 +34,7 @@ contributors:
     link: "https://orcid.org/0009-0008-8009-5009"
 description: "Elementary Multiperspective Material Ontology (EMMO) EMMO is a multidisciplinary effort to develop a standard representational framework (the ontology) based on current materials modelling knowledge, including physical sciences, analytical philosophy and information and communication technologies."
 keywords: ["Industry"]
+domains: [materials, foundational-ontologies, physics-and-astronomy]
 originalSources: ["https://github.com/emmo-repo/EMMO"]
 sources:
   - url: https://emmo-repo.github.io/emmo.ttl

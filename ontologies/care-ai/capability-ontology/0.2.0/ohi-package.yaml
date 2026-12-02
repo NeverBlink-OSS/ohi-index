@@ -14,7 +14,7 @@ publishers:
   - name: "Sharare Taheri Moghadam"
 description: "CARE-AI Capability Ontology v0.2 is a research-transition release extending the v0.1 feasibility prototype."
 keywords: ["Trustworthy AI", "Healthcare AI", "Organisational capability", "Dynamic capabilities", "Socio-technical systems", "AI implementation", "Ontology engineering"]
-domains: [artificial-intelligence, sensors-and-devices]
+domains: [artificial-intelligence, health-and-medicine]
 originalSources: ["https://bioportal.bioontology.org/ontologies/CARE-AI-CO-VI0-1"]
 sources:
   - url: https://data.bioontology.org/ontologies/CARE-AI-CO-VI0-1/submissions/2/download

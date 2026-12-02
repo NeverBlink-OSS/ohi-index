@@ -16,7 +16,7 @@ publishers:
     link: "https://github.com/grp-schmidt"
 description: "microntology encompasses (in v1.0) a controlled vocabulary of 148 crosslinked terms that fall into five broad habitat categories (terrestrial, aquatic, aerial, host-associated and anthropogenic environments) and additional categories that describe broad physicochemical properties, morphology, human…"
 keywords: []
-domains: [organisms-and-anatomy, molecular-and-cell-biology]
+domains: [ecology-and-biodiversity, organisms-and-anatomy]
 originalSources: ["https://github.com/grp-schmidt/microntology", "https://bioportal.bioontology.org/ontologies/MICRONT"]
 sources:
   - url: https://raw.githubusercontent.com/grp-schmidt/microntology/initial/micront.owl

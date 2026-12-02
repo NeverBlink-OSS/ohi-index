@@ -52,7 +52,7 @@ contributors:
   - name: "Yongqun (Oliver) He"
 description: "Annotation properties and classes for the metadata of ontologies and their terms, such as definition, editor note and term replaced by."
 keywords: []
-domains: [data-and-metadata, knowledge-representation]
+domains: [data-and-metadata]
 originalSources: ["https://github.com/information-artifact-ontology/ontology-metadata", "http://purl.obolibrary.org/obo/iao/ontology-metadata.owl"]
 sources:
   - url: https://raw.githubusercontent.com/information-artifact-ontology/ontology-metadata/v2019-08-26/ontology-metadata.owl

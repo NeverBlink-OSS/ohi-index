@@ -52,7 +52,7 @@ contributors:
   - name: "Lawrence Hunter"
 description: "An information artifact is, loosely, a dependent continuant or its bearer that is created as the result of one or more intentional processes."
 keywords: []
-domains: [data-and-metadata, knowledge-representation]
+domains: [data-and-metadata]
 originalSources: ["https://github.com/information-artifact-ontology/IAO", "http://purl.obolibrary.org/obo/iao/2017-01-06/iao.owl"]
 sources:
   - url: https://raw.githubusercontent.com/information-artifact-ontology/IAO/v2019-06-07/releases/2017-01-06/iao-merged.owl

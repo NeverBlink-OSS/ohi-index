@@ -18,7 +18,7 @@ contributors:
   - name: "Elisa Kendall, Thematix Partners LLC"
 description: "The IOF Annotation Vocabularyprovides a set of OWL annotation properties for annotating IOF or other content with metadata to facilitate user and ontology developer understanding."
 keywords: []
-domains: [manufacturing-and-engineering, data-and-metadata]
+domains: [knowledge-representation]
 originalSources: ["https://github.com/iofoundry/ontology", "https://spec.industrialontologies.org/ontology/202401/core/meta/AnnotationVocabulary/"]
 sources:
   - url: https://raw.githubusercontent.com/iofoundry/ontology/Release_202401/core/meta/AnnotationVocabulary.rdf

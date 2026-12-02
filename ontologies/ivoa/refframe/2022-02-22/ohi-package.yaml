@@ -16,7 +16,7 @@ publishers:
   - name: "International Virtual Observatory Alliance"
 description: "A collection of reference frames in common use in astronomy, organised by top-level categories (equatorial, galactic, etc)."
 keywords: []
-domains: [physics-and-astronomy, geography-and-places]
+domains: [physics-and-astronomy]
 originalSources: ["http://www.ivoa.net/rdf/refframe", "https://github.com/ivoa-std/Vocabularies/tree/master/refframe", "https://ontoportal-astro.eu/ontologies/REFFRAME"]
 sources:
   - url: https://data.ontoportal-astro.eu/ontologies/REFFRAME/submissions/1/download

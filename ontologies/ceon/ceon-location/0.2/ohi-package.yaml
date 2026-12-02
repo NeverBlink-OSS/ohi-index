@@ -16,7 +16,7 @@ contributors:
   - name: "Eva Blomqvist"
 description: "A module the CEON ontology network, defining aspects of the location concept."
 keywords: []
-domains: [economy-and-finance, manufacturing-and-engineering, earth-and-environment]
+domains: [geography-and-places, manufacturing-and-engineering, earth-and-environment]
 originalSources: ["https://github.com/liusemweb/CEON", "http://w3id.org/CEON/ontology/location/0.2/"]
 sources:
   - url: https://raw.githubusercontent.com/liusemweb/CEON/8d9962987a5b9030568b05378dbf2d2bd338c62b/docs/ontology/location/0.2/location.owl

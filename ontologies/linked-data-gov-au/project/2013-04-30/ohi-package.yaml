@@ -16,7 +16,7 @@ contributors:
   - name: "Peter Brenton, CSIRO"
 description: "The PROJECT ontology is designed to enable publication of information describing projects, including research projects."
 keywords: []
-domains: [data-and-metadata, government-and-public-sector]
+domains: [science-and-research]
 originalSources: ["http://linked.data.gov.au/def/project", "https://bioportal.bioontology.org/ontologies/PROJ"]
 sources:
   - url: https://data.bioontology.org/ontologies/PROJ/submissions/2/download

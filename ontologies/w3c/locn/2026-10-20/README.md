@@ -17,7 +17,7 @@ Copyright © European Union, 2012-2015. Licensed under the ISA Open Metadata Lic
 
 # Changes
 
-`base: http://www.w3.org/ns/locn` in `ohi-package.yaml` adds `@base <http://www.w3.org/ns/locn> .` as the first line when the package is published, so that its relative IRIs resolve to the IRIs the file means. The file as downloaded is published too, as `locn.original.ttl`. Nothing else changed.
+`base: http://www.w3.org/ns/locn` in `ohi-package.yaml` adds `@base <http://www.w3.org/ns/locn> .` as the first line when the package is published, so that its relative IRIs resolve to the IRIs the file means. Nothing else changed.
 
 # License file
 

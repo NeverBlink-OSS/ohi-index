@@ -30,7 +30,7 @@ contributors:
     link: "https://orcid.org/0000-0003-4177-1322"
   - name: "Kelly Rosa Braghetto"
     link: "https://orcid.org/0000-0001-6218-6849"
-description: "In this version, hash URIs have been replaced with slash URIs."
+description: "The Agriculture and Livestock Metadata Elements Set (Almes Core) is a structured metadata schema designed to enhance the FAIRness (Findability, Accessibility, Interoperability, and Reusability) of agricultural price index datasets."
 keywords: ["Agricultural products", "Commodity", "Price index", "Time series"]
 domains: [agriculture-and-food, data-and-metadata]
 originalSources: ["https://almescore.github.io/Almes-Core", "https://github.com/AlmesCore/Almes-Core", "https://agroportal.eu/ontologies/ALM"]

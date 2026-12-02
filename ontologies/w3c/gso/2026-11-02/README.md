@@ -19,7 +19,7 @@ Licensed under the W3C Software and Document License: https://www.w3.org/copyrig
 
 # Changes
 
-`base: http://www.w3.org/2006/gen/ont` in `ohi-package.yaml` adds `xml:base="http://www.w3.org/2006/gen/ont"` to `rdf:RDF` when the package is published, so that its relative IRIs resolve to the IRIs the file means. The file as downloaded is published too, as `gso.original.rdf`. Nothing else changed.
+`base: http://www.w3.org/2006/gen/ont` in `ohi-package.yaml` adds `xml:base="http://www.w3.org/2006/gen/ont"` to `rdf:RDF` when the package is published, so that its relative IRIs resolve to the IRIs the file means. Nothing else changed.
 
 # License file
 

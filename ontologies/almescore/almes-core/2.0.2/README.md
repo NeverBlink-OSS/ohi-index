@@ -1,4 +1,4 @@
-Agriculture and Livestock Metadata Elements Set (Almes Core), by Almes Core Management Group. In this version, hash URIs have been replaced with slash URIs. Ontology IRI: https://w3id.org/AlmesCore/
+Agriculture and Livestock Metadata Elements Set (Almes Core), by Almes Core Management Group. The Agriculture and Livestock Metadata Elements Set (Almes Core) is a structured metadata schema designed to enhance the FAIRness (Findability, Accessibility, Interoperability, and Reusability) of agricultural price index datasets. Ontology IRI: https://w3id.org/AlmesCore/
 
 Depends on no other package.
 
@@ -12,6 +12,7 @@ Notes:
 
 - 1 class, 10 properties in its own namespace, https://w3id.org/AlmesCore/.
 - The version is the one the file states.
+- The file's description, "In this version, hash URIs have been replaced with slash URIs", is a change note, not a description. The description is the one AgroPortal gives, https://agroportal.eu/ontologies/ALM.
 - AgroPortal acronym `ALM`.
 
 # Copyright

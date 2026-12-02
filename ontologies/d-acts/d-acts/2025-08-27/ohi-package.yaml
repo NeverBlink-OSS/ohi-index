@@ -25,7 +25,7 @@ contributors:
   - name: "William R. Hogan"
 description: "The ontology is based on a theory of document acts proposed by Barry Smith and Reinach's theory of social acts and legal entities: Reinach, A."
 keywords: []
-domains: [social-sciences, health-and-medicine]
+domains: [social-sciences, law-and-regulation]
 originalSources: ["https://github.com/d-acts/d-acts", "http://purl.obolibrary.org/obo/iao/d-acts.owl"]
 sources:
   - url: https://raw.githubusercontent.com/d-acts/d-acts/2025-08-27/d-acts.owl

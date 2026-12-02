@@ -16,7 +16,7 @@ contributors:
   - name: "Eva Blomqvist"
 description: "This module defines base properties to describe quantitites with standardized units."
 keywords: []
-domains: [economy-and-finance, manufacturing-and-engineering, earth-and-environment]
+domains: [units-and-measurement, manufacturing-and-engineering, earth-and-environment]
 originalSources: ["https://github.com/liusemweb/CEON", "http://w3id.org/CEON/ontology/quantity/0.2/"]
 sources:
   - url: https://raw.githubusercontent.com/liusemweb/CEON/8d9962987a5b9030568b05378dbf2d2bd338c62b/docs/ontology/quantity/0.2/quantity.owl

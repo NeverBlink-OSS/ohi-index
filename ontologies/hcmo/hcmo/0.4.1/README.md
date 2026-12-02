@@ -1,4 +1,4 @@
-HCMO end-user upper-level presentation, by Cyril Gilbert. A checksummed, flattened presentation of five canonical BFO/IAO anchors for HCMO end users. Ontology IRI: https://w3id.org/hcmo/ontology/external/upper-presentation
+Home-Cage Monitoring Ontology, by Damien Huzard. Ontology for home-cage monitoring of laboratory animals. Ontology IRI: https://w3id.org/hcmo/ontology/hcm
 
 Depends on no other package.
 
@@ -11,12 +11,14 @@ The file is a remote source.
 Notes:
 
 - 31 classes, 73 properties in its own namespace, https://w3id.org/hcmo/ontology/hcm#; 101 of the terms deprecated.
+- Version IRI: https://w3id.org/hcmo/ontology/hcm/0.4.1.
 - The version is the one the file states.
+- The file also holds a second ontology header, https://w3id.org/hcmo/ontology/external/upper-presentation, "HCMO end-user upper-level presentation" (version 2026-07-31): a flattened view of five BFO and IAO classes for HCMO users. The title, description and version are those of the HCMO header.
 - BioPortal acronym `HCMO`.
 
 # Copyright
 
-Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (as stated in the LICENSE of the repository at the same ref as the ontology file, not in the file).
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (as stated in the file itself).
 
 # Changes
 

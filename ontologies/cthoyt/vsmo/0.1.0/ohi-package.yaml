@@ -16,6 +16,7 @@ publishers:
     link: "https://cthoyt.com"
 description: "an ontology for vector surveillance and management, focusing on arthropod vectors and vector-borne pathogens with relevance to humans or domestic animals, and with special emphasis on content to support operational activities through inclusion in databases, data management systems, or decision…"
 keywords: ["ontology"]
+domains: [health-and-medicine, ecology-and-biodiversity]
 originalSources: ["https://github.com/cthoyt/vsmo", "https://code.google.com/archive/p/vector-surveillance-and-management-ontology"]
 publications:
   - title: "Ontology for vector surveillance and management"

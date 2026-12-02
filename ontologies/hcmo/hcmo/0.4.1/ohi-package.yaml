@@ -1,13 +1,13 @@
 namespace: hcmo
-name: upper-presentation
-version: "2026-07-31"
+name: hcmo
+version: "0.4.1"
 language: owl
 syntax: rdfxml
-roots: [upper-presentation.owl]
+roots: [hcmo.owl]
 licenses: ["CC-BY-4.0"]
 licenseFiles: [LICENSE]
 dependencies: []
-title: "HCMO end-user upper-level presentation"
+title: "Home-Cage Monitoring Ontology"
 authors:
   - name: "Cyril Gilbert"
     link: "https://orcid.org/0009-0008-2489-8106"
@@ -28,31 +28,15 @@ authors:
   - name: "Damien Huzard"
     link: "https://orcid.org/0000-0003-4820-7951"
 publishers:
-  - name: "Cyril Gilbert"
-    link: "https://orcid.org/0009-0008-2489-8106"
-  - name: "Gaoussou Sanou"
-    link: "https://orcid.org/0000-0003-2204-2466"
-  - name: "Serge Sonfack Sounchio"
-    link: "https://orcid.org/0000-0002-6085-6818"
-  - name: "Antoine Toffano"
-    link: "https://orcid.org/0009-0008-0575-8490"
-  - name: "Pierre Larmande"
-    link: "https://orcid.org/0000-0002-2923-9790"
-  - name: "Benoit Girard"
-    link: "https://orcid.org/0000-0002-3914-6483"
-  - name: "Philippe Rocca-Serra"
-    link: "https://orcid.org/0000-0001-9853-5668"
-  - name: "Konstantin Todorov"
-    link: "https://orcid.org/0000-0002-9116-6692"
   - name: "Damien Huzard"
     link: "https://orcid.org/0000-0003-4820-7951"
-description: "A checksummed, flattened presentation of five canonical BFO/IAO anchors for HCMO end users."
+description: "Ontology for home-cage monitoring of laboratory animals."
 keywords: []
-domains: [organisms-and-anatomy, sensors-and-devices]
+domains: [organisms-and-anatomy, sensors-and-devices, science-and-research]
 originalSources: ["https://github.com/dhuzard/HCMO", "https://bioportal.bioontology.org/ontologies/HCMO"]
 sources:
   - url: https://raw.githubusercontent.com/dhuzard/HCMO/v0.4.1/dist/hcmo.owl
-    name: upper-presentation.owl
+    name: hcmo.owl
     sha256: "a65ce9a2262f157496d47849339eb0c68e82523920d382df09d1b9c3b00d3775"
     size: 165695
   - url: https://github.com/dhuzard/HCMO/blob/v0.4.1/LICENSE
