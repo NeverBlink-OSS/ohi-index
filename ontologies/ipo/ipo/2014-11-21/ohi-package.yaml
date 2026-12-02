@@ -1,0 +1,28 @@
+namespace: ipo
+name: ipo
+version: "2014-11-21"
+language: owl
+syntax: turtle
+roots: [ipo.ttl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "IPO - Issue Procedure Ontology"
+authors:
+  - name: "Mark Douglas de Azevedo Jacyntho"
+  - name: "Matheus Dimas de Morais"
+publishers:
+  - name: "Mark Douglas de Azevedo Jacyntho"
+  - name: "Matheus Dimas de Morais"
+description: "Vocabulary for describing issues (or problems) and corresponding symptoms and solutions to a broad variety of contexts."
+keywords: ["Methods"]
+originalSources: ["https://ipocore.sourceforge.io/"]
+domains: [manufacturing-and-engineering]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/ipo/versions/2014-11-21.n3
+    name: ipo.ttl
+    sha256: "232a28376f66c935b1e873b0bba0366ba212d951fb439182cb83311b3e93b551"
+    size: 31592
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

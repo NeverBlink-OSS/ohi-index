@@ -1,0 +1,28 @@
+namespace: berkeleybop
+name: aio
+version: "2024-08-02"
+language: owl
+syntax: rdfxml
+roots: [aio.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Artificial Intelligence Ontology"
+authors:
+  - name: "Berkeley BOP"
+    link: "https://berkeleybop.org"
+publishers:
+  - name: "Berkeley BOP"
+    link: "https://berkeleybop.org"
+description: "This ontology models classes and relationships describing deep learning networks, their component layers and activation functions, as well as potential biases."
+keywords: []
+domains: [artificial-intelligence, software-and-computing]
+originalSources: ["https://github.com/berkeleybop/artificial-intelligence-ontology", "https://bioportal.bioontology.org/ontologies/AIO"]
+sources:
+  - url: https://raw.githubusercontent.com/berkeleybop/artificial-intelligence-ontology/cd7a66e631610d9f81fe28d6498c8f1fbb96a211/aio-full.owl
+    name: aio.owl
+    sha256: "cf47b7c17a55f3a5f39506990a76e3df4183269d3d8dab9128b3ed125cb90024"
+    size: 1272478
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,37 @@
+namespace: ica
+name: rico
+version: "2019-12-12"
+language: owl
+syntax: ntriples
+roots: [rico.nt]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "International Council on Archives Records in Contexts Ontology (ICA RiC-O)"
+authors:
+  - name: "International Council on Archives Expert Group on Archival Description"
+    link: "https://www.ica.org/"
+  - name: "Florence Clavaud"
+    link: "https://orcid.org/0000-0002-5681-4850"
+publishers:
+  - name: "International Council on Archives"
+    link: "https://www.ica.org/"
+contributors:
+  - name: "Miia Herrala"
+  - name: "Daniel V. Pitti"
+    link: "https://orcid.org/0000-0001-9938-6502"
+  - name: "Aaron Rubinstein"
+  - name: "Tobias Wildi"
+    link: "https://orcid.org/0000-0001-6743-9622"
+description: "RiC-O (Records in Contexts-Ontology) is an OWL ontology for describing archival record resources."
+keywords: ["Catalogs", "Multimedia"]
+originalSources: ["https://www.ica.org/standards/RiC/RiC-O_v0-2.html"]
+domains: [cultural-heritage]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/rico/versions/2019-12-12.n3
+    name: rico.nt
+    sha256: "931fd836ded2d4d7108882dd033e401444df6a36697fda712194bc52928248c2"
+    size: 944779
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

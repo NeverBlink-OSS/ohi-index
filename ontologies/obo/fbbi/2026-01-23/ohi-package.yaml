@@ -1,0 +1,28 @@
+namespace: obo
+name: fbbi
+version: "2026-01-23"
+language: owl
+syntax: rdfxml
+roots: [fbbi.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Biological Imaging Methods Ontology"
+authors:
+  - name: "foundingGIDE"
+    link: "https://founding-gide.eurobioimaging.eu/"
+publishers:
+  - name: "foundingGIDE"
+    link: "https://founding-gide.eurobioimaging.eu/"
+description: "This CV covers sample preparation, visualization and imaging methods."
+keywords: []
+domains: [science-and-research, molecular-and-cell-biology]
+originalSources: ["http://cellimagelibrary.org/", "https://bioportal.bioontology.org/ontologies/FBbi"]
+sources:
+  - url: https://data.bioontology.org/ontologies/FBbi/submissions/105/download
+    name: fbbi.owl
+    sha256: "07cc5e341647a6d57f13580dfeb2351d2f3112d6344a8f02c64b9f030d174c8e"
+    size: 630985
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

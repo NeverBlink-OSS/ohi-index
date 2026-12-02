@@ -1,0 +1,28 @@
+namespace: humanatlas
+name: ccf
+version: "1.0.0"
+language: owl
+syntax: rdfxml
+roots: [ccf.owl]
+licenses: ["MIT"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Human Reference Atlas Common Coordinate Framework Ontology"
+authors:
+  - name: "Katy Borner"
+  - name: "Bruce Herr"
+publishers:
+  - name: "Katy Borner"
+  - name: "Bruce Herr"
+description: "The ultimate goal of the HIVE Mapping effort is to develop a common coordinate framework (CCF) for the healthy human body."
+keywords: []
+domains: [organisms-and-anatomy, molecular-and-cell-biology]
+originalSources: ["https://hubmapconsortium.github.io/ccf/", "https://bioportal.bioontology.org/ontologies/CCF"]
+sources:
+  - url: https://data.bioontology.org/ontologies/CCF/submissions/1/download
+    name: ccf.owl
+    sha256: "0ac27f2ce64a2632a57b2a04fb76798818b863c33aa7f75d3a234c04197cff04"
+    size: 142567
+  - url: https://github.com/hubmapconsortium/ccf/blob/f54d823ccbdde59350793e4994b615e0b12e697a/LICENSE
+    sha256: "1d27089e02f59d5753f8a16e9732950cea7bb7e20c5d834cdc0e9590423504b5"
+    size: 1074

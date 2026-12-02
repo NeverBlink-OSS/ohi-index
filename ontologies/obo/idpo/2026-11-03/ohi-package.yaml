@@ -1,0 +1,28 @@
+namespace: obo
+name: idpo
+version: "2026-11-03"
+language: owl
+syntax: rdfxml
+roots: [idpo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Intrinsically Disordered Proteins Ontology"
+authors:
+  - name: "Ximena Aixa Castro"
+  - name: "IDPO management"
+publishers:
+  - name: "Ximena Aixa Castro"
+  - name: "IDPO management"
+description: "It describes structural aspects of an IDP/IDR, self-functions and functions directly associated with their disordered state."
+keywords: []
+domains: [molecular-and-cell-biology]
+originalSources: ["https://bioportal.bioontology.org/ontologies/IDPO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/IDPO/submissions/1/download
+    name: idpo.owl
+    sha256: "da5b95e5bb55fbc7566ba61eb45094da405ccd3c4f4adb570d86f70a04ea2d44"
+    size: 398406
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

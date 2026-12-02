@@ -1,0 +1,28 @@
+namespace: cropontology
+name: co-348
+version: "2017-11-27"
+language: owl
+syntax: rdfxml
+roots: [co-348.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Brassica napus ontology"
+authors:
+  - name: "Wiktor Jurkowski"
+    link: "https://orcid.org/0000-0002-7820-1991"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+description: "Brassica Trait Ontology (BRaTO) hosts trait information to describe brassica crop data."
+keywords: ["brassica Traits"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Brassica-Trait-Ontology/brato", "https://agroportal.eu/ontologies/CO_348"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_348/submissions/58/download
+    name: co-348.rdf
+    sha256: "b3cbf01f437d5797eed34ab1bb114707c68c1ef439b30bc243f6509ffd299758"
+    size: 427040
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

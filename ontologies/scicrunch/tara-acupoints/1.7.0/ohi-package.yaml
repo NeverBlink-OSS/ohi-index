@@ -1,0 +1,32 @@
+namespace: scicrunch
+name: tara-acupoints
+version: "1.7.0"
+language: owl
+syntax: turtle
+roots: [tara-acupoints.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "TARA Acupoints Ontology"
+authors:
+  - name: "Fahim T. Imam, PhD - https://orcid.org/0000-0003-4752-543X"
+publishers:
+  - name: "FDI Laboratory"
+    link: "https://www.fdilab.org"
+contributors:
+  - name: "Fahim T. Imam, PhD - https://orcid.org/0000-0003-4752-543X"
+  - name: "Ilias Ziogas, PhD - https://orcid.org/0000-0002-9210-2455"
+  - name: "Maryann E. Martone, PhD - https://orcid.org/0000-0002-8406-3871"
+  - name: "Richard Harris, PhD - https://orcid.org/0000-0002-2067-8447"
+description: "The TARA Acupoints Ontology is an ontology developed as part of the Topological Atlas and Repository for Acupoint Research (TARA) project funded by the National Institute of Health (NIH)."
+keywords: ["Traditional Chinese Medicine", "acupuncture points", "TCM", "acupoints"]
+domains: [health-and-medicine, organisms-and-anatomy]
+originalSources: ["https://purl.org/tara/ontology/repo", "https://github.com/SciCrunch/TARA-Ontology-Repository", "https://bioportal.bioontology.org/ontologies/TARA"]
+sources:
+  - url: https://raw.githubusercontent.com/SciCrunch/TARA-Ontology-Repository/f00642d933e95296e9994be1c32b257d2bcf8a48/ontology-files/generated/distribution/tara-ontology/tara-acupoints-inferred.ttl
+    name: tara-acupoints.ttl
+    sha256: "73173a796c464a1c9d12aadbbf927899f3a67b7a23a060f6eb487c49a50c1587"
+    size: 2470258
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,28 @@
+FlyBase Controlled Vocabulary (FBcv), by FlyBase. A miscellaneous ontology of terms used for curation in FlyBase, including the DPO. Ontology IRI: http://purl.obolibrary.org/obo/fbcv.owl
+
+Depends on no other package.
+
+Package created (its files downloaded or sources' hashes created) on 2026-11-30.
+The ontology file is from https://data.bioontology.org/ontologies/FB-CV/submissions/53/download.
+That is the file BioPortal keeps as submission 53 of FB-CV, https://bioportal.bioontology.org/ontologies/FB-CV, of 2024-12-05.
+BioPortal took it from http://purl.obolibrary.org/obo/fbcv.owl, which serves another file now or answers only with a redirect, so the portal's copy is used.
+BioPortal serves its files only with an API key.
+The file is a remote source.
+
+Notes:
+
+- 1,391 classes, 1 property in its own namespace, http://purl.obolibrary.org/obo/FBcv_; 197 of the terms deprecated.
+- The version is the one the file states.
+- BioPortal acronym `FB-CV`.
+
+# Copyright
+
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (as stated in the file itself).
+
+# Changes
+
+None. The file is kept as published.
+
+# License file
+
+`legalcode.txt`: The plain-text legal code of the license, https://creativecommons.org/licenses/by/4.0/legalcode.txt. A source of the package, not kept in the folder.

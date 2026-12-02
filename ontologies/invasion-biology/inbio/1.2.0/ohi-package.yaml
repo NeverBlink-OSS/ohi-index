@@ -1,0 +1,43 @@
+namespace: invasion-biology
+name: inbio
+version: "1.2.0"
+language: owl
+syntax: rdfxml
+roots: [inbio.rdf]
+licenses: ["CC-BY-NC-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Invasion Biology Ontology"
+authors:
+  - name: "Hrishikesh Jadhav"
+  - name: "jadhav02@ads.uni-passau.de"
+  - name: "Alsayed Algergawy"
+  - name: "alsayed.algergawy@uni-jena.de"
+  - name: "Merle Gänßinger"
+  - name: "merle.gaenssinger@uni-jena.de"
+  - name: "Tina Heger"
+  - name: "t.heger@tum.de"
+publishers:
+  - name: "Hrishikesh Jadhav"
+  - name: "jadhav02@ads.uni-passau.de"
+  - name: "Alsayed Algergawy"
+  - name: "alsayed.algergawy@uni-jena.de"
+  - name: "Merle Gänßinger"
+  - name: "merle.gaenssinger@uni-jena.de"
+  - name: "Tina Heger"
+  - name: "t.heger@tum.de"
+contributors:
+  - name: "Birgitta König-Riese"
+    link: "https://orcid.org/0000-0002-2382-9722"
+description: "The Invasion Biology Ontology (INBIO) contains terms and concepts relevant in the field of invasion biology, which is a research area dealing with the translocation, establishment, spread, impact and management of species outside of their native ranges, where they are called non-native or alien…"
+keywords: []
+domains: [ecology-and-biodiversity, science-and-research]
+originalSources: ["https://ecoportal.lifewatch.eu/ontologies/INBIO"]
+sources:
+  - url: https://data.ecoportal.lifewatch.eu/ontologies/INBIO/submissions/2/download
+    name: inbio.rdf
+    sha256: "d114683beb01a8a173bb2b4ccd937db25fdca20ce769a7d6660b0db3f24674cd"
+    size: 737192
+  - url: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
+    sha256: "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd"
+    size: 20850

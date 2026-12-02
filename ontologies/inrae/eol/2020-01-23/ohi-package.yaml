@@ -1,0 +1,36 @@
+namespace: inrae
+name: eol
+version: "2020-01-23"
+language: owl
+syntax: rdfxml
+roots: [eol.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Environment Ontology for Livestock"
+authors:
+  - name: "Pierre-Yves Le Bail"
+  - name: "Isabelle Hue"
+  - name: "Léa Joret"
+  - name: "Marie-Christine Meunier-Salaün"
+  - name: "Jérôme Bugeon"
+  - name: "Olivier Dameron"
+  - name: "Alice Fatet"
+  - name: "Catherine Hurtaud"
+  - name: "Claire Nédellec"
+  - name: "Matthieu Reichstadt"
+  - name: "Jean Vernet"
+publishers:
+  - name: "INRA"
+description: "The EOL ontology describes environmental conditions of livestock breeding."
+keywords: ["http://www.eionet.europa.eu/gemet/concept/994", "http://aims.fao.org/aos/agrovoc/c_423"]
+domains: [agriculture-and-food, earth-and-environment]
+originalSources: ["http://www.atol-ontology.com/", "https://agroportal.eu/ontologies/EOL"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/EOL/submissions/247/download
+    name: eol.owl
+    sha256: "76bc2f37c6091a6039c7374418f1d382e976a50793ba6ef62ef392d87df109aa"
+    size: 657213
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,58 @@
+namespace: bfo
+name: bfo-temporalized-relations
+version: "2024-01-29"
+language: owl
+syntax: rdfxml
+roots: [bfo-temporalized-relations.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "BFO 2020"
+authors:
+  - name: "Basic Formal Ontology (BFO)"
+    link: "http://basic-formal-ontology.org/"
+publishers:
+  - name: "Basic Formal Ontology (BFO)"
+    link: "http://basic-formal-ontology.org/"
+contributors:
+  - name: "Mathias Brochhausen"
+  - name: "Ron Rudnicki"
+  - name: "Janna Hastings"
+  - name: "Leonard Jacuzzo"
+  - name: "Randall Dipert"
+  - name: "Barry Smith"
+  - name: "Larry Hunter"
+  - name: "Stefan Schulz"
+  - name: "Werner Ceusters"
+  - name: "Jonathan Bona"
+  - name: "Robert Rovetto"
+  - name: "Albert Goldfain"
+  - name: "Yongqun \"Oliver\" He"
+  - name: "Bjoern Peters"
+  - name: "Melanie Courtot"
+  - name: "Alan Ruttenberg"
+  - name: "Bill Duncan"
+  - name: "Ludger Jansen"
+  - name: "Thomas Bittner"
+  - name: "Chris Mungall"
+  - name: "Jie Zheng"
+  - name: "John Beverley"
+  - name: "Mauricio Almeida"
+  - name: "Mark Ressler"
+  - name: "Mark Jensen"
+  - name: "Neil Otte"
+  - name: "David Osumi-Sutherland"
+  - name: "Pierre Grenon"
+  - name: "James A. Overton"
+  - name: "Fabian Neuhaus"
+description: "A temporal extension of Basic Formal Ontology implemented in the Web Ontology Language (OWL 2) with direct semantics."
+keywords: []
+domains: [foundational-ontologies]
+originalSources: ["https://github.com/BFO-ontology/BFO-2020", "http://purl.obolibrary.org/obo/bfo/2020/bfo.owl"]
+sources:
+  - url: https://raw.githubusercontent.com/BFO-ontology/BFO-2020/release-2024-01-29/src/owl/profiles/temporal%20extensions/temporalized%20relations/owl/bfo-temporalized-relations.owl
+    sha256: "9a22d4668110a9b87c97bbcff28fb8dd6aa398fdbf869004f53e71694908deee"
+    size: 125362
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

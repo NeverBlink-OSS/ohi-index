@@ -1,0 +1,33 @@
+namespace: obo
+name: psdo
+version: "2020-02-25"
+language: owl
+syntax: rdfxml
+roots: [psdo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["obo/iao-merged@2017-03-24", "obo/ro-core@2026-09-04", "obo/stato@2026-04-20"]
+title: "Performance Summary Display Ontology"
+authors:
+  - name: "John Rincon"
+  - name: "Cooper Stansbury"
+  - name: "Zach Landis-Lewis"
+  - name: "Colin Gross"
+publishers:
+  - name: "DISPLAY-Lab"
+    link: "https://medicine.umich.edu/dept/lhs/zach-landis-lewis-phd-mlis"
+contributors:
+  - name: "Dahee Lee"
+  - name: "Shelbi Lisecki"
+  - name: "Veena Panicker"
+description: "Performance Summary Display Ontology (PSDO) (pronounced \"pseudo\" or \"sudo\") is an application ontology about charts, tables, and graphs that are used to communicate performance information to employees and teams in organizations."
+keywords: []
+domains: [health-and-medicine, data-and-metadata]
+originalSources: ["https://github.com/Display-Lab/psdo", "https://bioportal.bioontology.org/ontologies/PSDO"]
+sources:
+  - url: https://raw.githubusercontent.com/Display-Lab/psdo/b8bd474e6652e11d471fa1f88619a8863c4324de/psdo.owl
+    sha256: "3ddc3c2c9b07b81e860eef422ce0d828f256d7585c8474d3d31b1a14b5873220"
+    size: 48108
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

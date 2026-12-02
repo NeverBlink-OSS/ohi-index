@@ -1,0 +1,29 @@
+namespace: obo
+name: eupath
+version: "2023-05-30"
+language: owl
+syntax: rdfxml
+roots: [eupath.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "VEuPathDB Ontology"
+authors:
+  - name: "Chris Stoeckert"
+  - name: "Cristian Cocos"
+  - name: "Jie Zheng"
+  - name: "John Judkins"
+publishers:
+  - name: "VEuPathDB-ontology"
+    link: "https://github.com/VEuPathDB-ontology"
+description: "The VEuPathDB ontology is an application ontology developed to encode our understanding of what data is about in the public resources developed and maintained by the Eukaryotic Pathogen, Host and Vector Genomics Resource (VEuPathDB; https://veupathdb.org)."
+keywords: []
+domains: [health-and-medicine, molecular-and-cell-biology]
+originalSources: ["https://github.com/EuPath-ontology/EuPath-ontology", "https://bioportal.bioontology.org/ontologies/EUPATH"]
+sources:
+  - url: https://raw.githubusercontent.com/EuPath-ontology/EuPath-ontology/2023-05-30/eupath.owl
+    sha256: "97fefef3d0594df7b8b148aa35730c02749d22321aa052d3c73db39b8df1ba03"
+    size: 5496422
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

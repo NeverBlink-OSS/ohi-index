@@ -1,0 +1,64 @@
+namespace: obo
+name: iao-ontology-metadata
+version: "2019-08-26"
+language: owl
+syntax: rdfxml
+roots: [iao-ontology-metadata.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "IAO Ontology Metadata"
+authors:
+  - name: "IAO"
+    link: "https://github.com/information-artifact-ontology"
+publishers:
+  - name: "IAO"
+    link: "https://github.com/information-artifact-ontology"
+contributors:
+  - name: "Adam Goldstein"
+  - name: "Alan Ruttenberg"
+  - name: "Albert Goldfain"
+  - name: "Barry Smith"
+  - name: "Bjoern Peters"
+  - name: "Carlo Torniai"
+  - name: "Chris Mungall"
+  - name: "Chris Stoeckert"
+  - name: "Christian A. Boelling"
+  - name: "Darren Natale"
+  - name: "David Osumi-Sutherland"
+  - name: "Gwen Frishkoff"
+  - name: "Holger Stenzhorn"
+  - name: "James A. Overton"
+  - name: "James Malone"
+  - name: "Jennifer Fostel"
+  - name: "Jie Zheng"
+  - name: "Jonathan Rees"
+  - name: "Larisa Soldatova"
+  - name: "Lawrence Hunter"
+  - name: "Mathias Brochhausen"
+  - name: "Matt Brush"
+  - name: "Melanie Courtot"
+  - name: "Michel Dumontier"
+  - name: "Paolo Ciccarese"
+  - name: "Pat Hayes"
+  - name: "Philippe Rocca-Serra"
+  - name: "Randy Dipert"
+  - name: "Ron Rudnicki"
+  - name: "Satya Sahoo"
+  - name: "Sivaram Arabandi"
+  - name: "Werner Ceusters"
+  - name: "William Duncan"
+  - name: "William Hogan"
+  - name: "Yongqun (Oliver) He"
+description: "Annotation properties and classes for the metadata of ontologies and their terms, such as definition, editor note and term replaced by."
+keywords: []
+domains: [data-and-metadata, knowledge-representation]
+originalSources: ["https://github.com/information-artifact-ontology/ontology-metadata", "http://purl.obolibrary.org/obo/iao/ontology-metadata.owl"]
+sources:
+  - url: https://raw.githubusercontent.com/information-artifact-ontology/ontology-metadata/v2019-08-26/ontology-metadata.owl
+    name: iao-ontology-metadata.owl
+    sha256: "63c6d8ee767d16a3cddec52fc94beb47836ee682c54ce409652a9f9cfe3c55af"
+    size: 74339
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

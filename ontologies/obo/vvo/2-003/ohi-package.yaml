@@ -1,0 +1,29 @@
+namespace: obo
+name: vvo
+version: "2-003"
+language: owl
+syntax: rdfxml
+roots: [vvo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["bfo/bfo@2019-08-26", "obo/iao@2026-03-30"]
+title: "VVO -- Vitis Vinifera Ontology"
+authors:
+  - name: "Dr Christopher Johann Muller rer. nat. (data modeler, IT architect, programmer)"
+  - name: "Dr Edit Hlaszny PhD (domain expert, editor)"
+publishers:
+  - name: "Dr Hlaszny Biosystems Engineering: In Vivo Integration of Neural Parenchyma"
+contributors:
+  - name: "The authors' approach has been shaped by careful study of the scholarly work of Dr Henriette Harmse (European Bioinformatics Institute) and Dr Marie Keet (University of Cape Town)."
+description: "The VVO (Vitis Vinifera Ontology) is a controlled vocabulary that formally describes the morphological structures, phenological growth and developmental stages, quality parameters, dispositions, roles, and information entities of Vitis vinifera L., the common grapevine."
+keywords: ["UDC 634.8 Viticulture. Grape vines. Vineyards", "Vitis vinifera"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["https://www.edithlaszny.eu/", "https://bioportal.bioontology.org/ontologies/VVO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/VVO/submissions/2/download
+    name: vvo.owl
+    sha256: "3a5ed5daca4ce21f2cef47354deffd231d220822a155c284705859479f65ad91"
+    size: 19318189
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

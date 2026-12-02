@@ -1,0 +1,33 @@
+namespace: inria
+name: wekg
+version: "1.1.0"
+language: owl
+syntax: turtle
+roots: [wekg.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["w3c/sosa@2017", "w3c/ssn@2017", "w3c/time@2016"]
+title: "WeKG Ontology and Vocabulary"
+authors:
+  - name: "Catherine Faron"
+  - name: "Franck Michel"
+  - name: "Nadia Yacoubi"
+publishers:
+  - name: "Catherine Faron"
+  - name: "Franck Michel"
+  - name: "Nadia Yacoubi"
+contributors:
+  - name: "Catherine Faron Zucker"
+    link: "https://orcid.org/0000-0001-5959-5561"
+description: "The WeKG ontology is a modular ontology that re-uses and extends standard ontologies, such as GeoSPARQL ontology for spatial features, the Time ontology for temporal entities, the Sensor, Observation, Sample, and Actuator (SOSA) and Semantic Sensor Network (SSN) ontologies for sensors and…"
+keywords: []
+domains: [earth-and-environment, agriculture-and-food]
+originalSources: ["https://github.com/cfigmart/coffeeWKG", "https://github.com/cfigmart/coffeeWKG/blob/main/meteo/CoffeeWKG/result_fnc_stations.ttl", "https://agroportal.eu/ontologies/COFFEEWKG"]
+sources:
+  - url: https://raw.githubusercontent.com/cfigmart/coffeeWKG/8eca9a9375aad5f68a4cebdfe50eebe444e08c55/meteo/WeKG-modular-ontology/ontology.ttl
+    name: wekg.ttl
+    sha256: "040f218f04a67ebdb6bea925c0cd658a65d21bfd7825bbc43a23732e7ef42684"
+    size: 150417
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,27 @@
+namespace: codo
+name: codo
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [codo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "CODO: COviD-19 Ontology for Cases and Patient information"
+authors:
+  - name: "Biswanath Dutta (Indian Statistical Institute, India)"
+  - name: "Michael DeBellis (Semantic Web Consultant, USA)"
+publishers:
+  - name: "Indian Statistical Institute"
+description: "This COVID-19 Ontology is a data model for publishing COVID-19 data on the Web as a Graph."
+keywords: []
+domains: [health-and-medicine, data-and-metadata]
+originalSources: ["https://github.com/biswanathdutta/CODO", "https://bioportal.bioontology.org/ontologies/CODO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/CODO/submissions/1/download
+    name: codo.owl
+    sha256: "937fb3130dc9154a2da12a883dafb4500ed606263f2b55ef4bf7b428b19df1b5"
+    size: 152017
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

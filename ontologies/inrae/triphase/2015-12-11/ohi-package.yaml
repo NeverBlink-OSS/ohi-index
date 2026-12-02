@@ -1,0 +1,34 @@
+namespace: inrae
+name: triphase
+version: "2015-12-11"
+language: owl
+syntax: rdfxml
+roots: [triphase.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Thesaurus for Animal Physiology and Livestock Systems"
+authors:
+  - name: "Wiktoria Golik"
+  - name: "Robert Bossy"
+  - name: "Pascale Avril"
+  - name: "Emilie Bernard"
+  - name: "Maryse Corvaisier"
+  - name: "Nathaële Wacrenier"
+  - name: "Agnès Girard"
+  - name: "Claire Nédellec"
+publishers:
+  - name: "INRAE"
+    link: "http://www.inrae.fr/"
+description: "TriPhase is a large thesaurus in the domain of animal physiology and livestock designed by INRA."
+keywords: ["Animal Science", "Animal Products", "http://aims.fao.org/aos/agrovoc/c_441", "http://aims.fao.org/aos/agrovoc/c_438"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["https://agroportal.eu/ontologies/TRIPHASE"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/TRIPHASE/submissions/2/download
+    name: triphase.rdf
+    sha256: "0f4eb7a53538a659c7451dc87f9fc59776d12744756fb487437587d2901fb582"
+    size: 4717609
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

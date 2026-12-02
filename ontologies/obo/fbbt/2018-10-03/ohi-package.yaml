@@ -1,0 +1,34 @@
+namespace: obo
+name: fbbt
+version: "2018-10-03"
+language: owl
+syntax: rdfxml
+roots: [fbbt.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Drosophila Gross Anatomy Ontology"
+authors:
+  - name: "FlyBase"
+    link: "https://flybase.org"
+publishers:
+  - name: "FlyBase"
+    link: "https://flybase.org"
+contributors:
+  - name: "Gary Grumbling"
+  - name: "Kei Ito"
+  - name: "Liria Masuda-Nakagawa"
+  - name: "Michael Ashburner"
+  - name: "Simon Reeve"
+  - name: "Volker Hartenstein"
+description: "An ontology representing the gross anatomy of Drosophila melanogaster."
+keywords: []
+domains: [organisms-and-anatomy]
+originalSources: ["http://purl.obolibrary.org/obo/fbbt", "https://github.com/FlyBase/drosophila-anatomy-developmental-ontology", "https://bioportal.bioontology.org/ontologies/FB-BT"]
+sources:
+  - url: https://raw.githubusercontent.com/FlyBase/drosophila-anatomy-developmental-ontology/2018-10-03/fbbt/releases/fbbt.owl
+    sha256: "6313392662e6c7544b0c872f051de106f258ab05987ea28b243684b687acc17a"
+    size: 33770961
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

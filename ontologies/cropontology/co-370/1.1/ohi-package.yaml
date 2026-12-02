@@ -1,0 +1,37 @@
+namespace: cropontology
+name: co-370
+version: "1.1"
+language: owl
+syntax: rdfxml
+roots: [co-370.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Apple (Malus domestica) ontology"
+authors:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+  - name: "European Academy of Bozen-Bolzano"
+    link: "https://www.eurac.edu/en"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+  - name: "European Academy of Bozen-Bolzano"
+    link: "https://www.eurac.edu/en"
+contributors:
+  - name: "Walter Guerra"
+    link: "https://orcid.org/0000-0002-8662-4978"
+  - name: "Laimburg Research Centre"
+    link: "https://www.laimburg.it/en/home"
+description: "Apple (Malus domestica) defines crop traits and variables to support the standardisation of apple breeding databases providing description of agronomic, morphological, physiological, quality traits, its methods and scales."
+keywords: ["agri-food"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/echuprikova/AppleCropOntology", "https://agroportal.eu/ontologies/CO_370"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_370/submissions/1/download
+    name: co-370.rdf
+    sha256: "6cd547c8de7b403493aec8613d9ecb56fb6df941a873a3b4eeaeb244a30b8d33"
+    size: 155101
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

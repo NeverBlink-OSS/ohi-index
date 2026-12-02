@@ -1,0 +1,28 @@
+namespace: obo
+name: eupath
+version: "2017-10-04"
+language: owl
+syntax: rdfxml
+roots: [eupath.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "VEuPathDB Ontology"
+authors:
+  - name: "VEuPathDB-ontology"
+    link: "https://github.com/VEuPathDB-ontology"
+publishers:
+  - name: "VEuPathDB-ontology"
+    link: "https://github.com/VEuPathDB-ontology"
+description: "The EuPathDB ontology is an application ontology developed to encode our understanding of what data is about in the public resources developed and maintained by the Eukaryotic Pathogen Database Bioinformatics Resource Center (EuPathDB; http://eupathdb.org)."
+keywords: []
+domains: [health-and-medicine, molecular-and-cell-biology]
+originalSources: ["https://github.com/EuPath-ontology/EuPath-ontology", "https://bioportal.bioontology.org/ontologies/EUPATH"]
+sources:
+  - url: https://data.bioontology.org/ontologies/EUPATH/submissions/1/download
+    name: eupath.owl
+    sha256: "ea1f2f02de1ee83a9e67b9809f47768d1937421a3099611962ff0c59e22ad8fe"
+    size: 1106981
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

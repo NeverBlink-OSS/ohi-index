@@ -1,0 +1,29 @@
+namespace: ctgo
+name: ctgo
+version: "1.0"
+language: owl
+syntax: turtle
+roots: [ctgo.ttl]
+licenses: ["MIT"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Clinical Trials Gov Ontology"
+authors:
+  - name: "Scott Josephson"
+publishers:
+  - name: "Scott Josephson"
+contributors:
+  - name: "Scott Josephson"
+description: "The Clinical Trials Gov Ontology (CTGO) is based on the AACT database schema for Aggregate Analysis of ClinicalTrials.gov."
+keywords: []
+domains: [health-and-medicine, science-and-research]
+originalSources: ["http://mraas.ai/ontologies/ctgo.ttl", "https://bioportal.bioontology.org/ontologies/CTGO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/CTGO/submissions/1/download
+    name: ctgo.ttl
+    sha256: "7c78744c37ca7e4a267ac0fc1a968ad3fc19e9b1ba39d40b37b1636ce05166eb"
+    size: 108266
+  - url: https://raw.githubusercontent.com/spdx/license-list-data/v3.29.0/text/MIT.txt
+    name: LICENSE
+    sha256: "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5"
+    size: 1078

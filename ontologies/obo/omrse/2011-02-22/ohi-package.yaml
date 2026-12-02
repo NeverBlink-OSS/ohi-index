@@ -1,0 +1,28 @@
+namespace: obo
+name: omrse
+version: "2011-02-22"
+language: owl
+syntax: rdfxml
+roots: [omrse.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["bfo/bfo@1.1.1", "obo/iao-ontology-metadata@2019-08-26"]
+title: "The Ontology of Medically Related Social Entities"
+authors:
+  - name: "Shariq Tariq"
+  - name: "Swetha Garimalla"
+  - name: "William Hogan"
+publishers:
+  - name: "Medical College of Wisconsin Data Science Institute"
+    link: "https://www.mcw.edu/departments/data-science-institute"
+description: "This ontology grew out of efforts to represent the reality underlying the demographic information required by the US federal government's \"meaningful use\" criteria for electronic medical records and a presentation by Dr."
+keywords: []
+domains: [social-sciences, people-and-organizations]
+originalSources: ["http://code.google.com/p/omrse/", "https://github.com/mcwdsi/OMRSE", "https://bioportal.bioontology.org/ontologies/OMRSE"]
+sources:
+  - url: https://raw.githubusercontent.com/mcwdsi/OMRSE/f4d5aedd7ec08e400fb12a2e61e7f6dcb86ca8d3/omrse/omrse.owl
+    sha256: "b75b131d5176da2a9d85e6828b67641e98ade93ff4ed65af26c13b831cd868d5"
+    size: 13442
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

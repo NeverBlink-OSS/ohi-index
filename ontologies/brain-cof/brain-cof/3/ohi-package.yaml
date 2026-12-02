@@ -1,0 +1,32 @@
+namespace: brain-cof
+name: brain-cof
+version: "3"
+language: owl
+syntax: rdfxml
+roots: [brain-cof.rdf]
+licenses: ["MIT"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "A Computational Ontology Framework for the Synthesis of Multi-Level Volumetric Reports for Brain MRI scans"
+authors:
+  - name: "Devesh Singh"
+  - name: "Achim Reiz"
+  - name: "Jaya Chandra Terli"
+  - name: "Martin Dyrba"
+publishers:
+  - name: "Devesh Singh"
+  - name: "Achim Reiz"
+  - name: "Jaya Chandra Terli"
+  - name: "Martin Dyrba"
+description: "An ontology for representing neuroanatomical concepts alligned with the Desikan–Killiany–Tourville (DKT) atlas."
+keywords: []
+domains: [organisms-and-anatomy, health-and-medicine]
+originalSources: ["https://explaination.net/", "https://github.com/martindyrba/CompOntoVisFramework", "https://bioportal.bioontology.org/ontologies/BRAIN-COF"]
+sources:
+  - url: https://raw.githubusercontent.com/martindyrba/CompOntoVisFramework/661dc47181cfca29ffd677dc68a4538c8670f03d/Data/tree-structure-brain-anatomy-FastSurfer-v3.rdf
+    name: brain-cof.rdf
+    sha256: "998a4378797ba142979602c63140f61df95d4631bb051805b7869a1f723569a8"
+    size: 122499
+  - url: https://github.com/martindyrba/CompOntoVisFramework/blob/661dc47181cfca29ffd677dc68a4538c8670f03d/LICENSE
+    sha256: "1e0c938c727b07c945a9587bbcfb623d5aef7d80facbcb8555f7afdd683cb864"
+    size: 1200

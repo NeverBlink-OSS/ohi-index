@@ -1,0 +1,63 @@
+namespace: obo
+name: iao-merged
+version: "2017-03-24"
+language: owl
+syntax: rdfxml
+roots: [iao-merged.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Information Artifact Ontology, merged"
+authors:
+  - name: "IAO"
+    link: "https://github.com/information-artifact-ontology"
+publishers:
+  - name: "IAO"
+    link: "https://github.com/information-artifact-ontology"
+contributors:
+  - name: "Albert Goldfain"
+  - name: "Philippe Rocca-Serra"
+  - name: "James A. Overton"
+  - name: "Satya Sahoo"
+  - name: "David Osumi-Sutherland"
+  - name: "Sivaram Arabandi"
+  - name: "Ron Rudnicki"
+  - name: "Darren Natale"
+  - name: "Melanie Courtot"
+  - name: "Jennifer Fostel"
+  - name: "Adam Goldstein"
+  - name: "Carlo Torniai"
+  - name: "Christian A. Boelling"
+  - name: "William Hogan"
+  - name: "Barry Smith"
+  - name: "Holger Stenzhorn"
+  - name: "Larisa Soldatova"
+  - name: "Alan Ruttenberg"
+  - name: "Mathias Brochhausen"
+  - name: "Pat Hayes"
+  - name: "Jie Zheng"
+  - name: "William Duncan"
+  - name: "Gwen Frishkoff"
+  - name: "Matt Brush"
+  - name: "Jonathan Rees"
+  - name: "Paolo Ciccarese"
+  - name: "Bjoern Peters"
+  - name: "Chris Stoeckert"
+  - name: "Michel Dumontier"
+  - name: "James Malone"
+  - name: "Chris Mungall"
+  - name: "Yongqun (Oliver) He"
+  - name: "Werner Ceusters"
+  - name: "Randy Dipert"
+  - name: "Lawrence Hunter"
+description: "An information artifact is, loosely, a dependent continuant or its bearer that is created as the result of one or more intentional processes."
+keywords: []
+domains: [data-and-metadata, knowledge-representation]
+originalSources: ["https://github.com/information-artifact-ontology/IAO", "http://purl.obolibrary.org/obo/iao/2017-03-24/iao.owl"]
+sources:
+  - url: https://raw.githubusercontent.com/information-artifact-ontology/IAO/v2019-06-07/releases/2017-03-24/iao-merged.owl
+    sha256: "31485caf026dcca07ff23b8c9f93b2f81342da659642189b4552da707fc50830"
+    size: 517602
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

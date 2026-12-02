@@ -1,0 +1,27 @@
+namespace: obo
+name: micront
+version: "1.0.1"
+language: owl
+syntax: rdfxml
+roots: [micront.owl]
+licenses: ["GPL-3.0-only"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "microntology"
+authors:
+  - name: "grp-schmidt"
+    link: "https://github.com/grp-schmidt"
+publishers:
+  - name: "grp-schmidt"
+    link: "https://github.com/grp-schmidt"
+description: "microntology encompasses (in v1.0) a controlled vocabulary of 148 crosslinked terms that fall into five broad habitat categories (terrestrial, aquatic, aerial, host-associated and anthropogenic environments) and additional categories that describe broad physicochemical properties, morphology, human…"
+keywords: []
+domains: [organisms-and-anatomy, molecular-and-cell-biology]
+originalSources: ["https://github.com/grp-schmidt/microntology", "https://bioportal.bioontology.org/ontologies/MICRONT"]
+sources:
+  - url: https://raw.githubusercontent.com/grp-schmidt/microntology/initial/micront.owl
+    sha256: "d5ba3ec5eba954c89dafec8ff5120f97f5b3f13e31d10c715ca29302f0f4c8f4"
+    size: 117639
+  - url: https://github.com/grp-schmidt/microntology/blob/initial/LICENSE
+    sha256: "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    size: 35149

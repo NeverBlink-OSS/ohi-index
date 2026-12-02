@@ -1,0 +1,25 @@
+namespace: sap218
+name: coid
+version: "1.0.0"
+language: owl
+syntax: rdfxml
+roots: [coid.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Combined Ontology for Inflammatory Diseases"
+authors:
+  - name: "Samantha Pendleton"
+publishers:
+  - name: "Samantha Pendleton"
+description: "A domain ontology for inflammatory diseases, with ICD-10 used as a foundation."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://github.com/sap218/coid", "https://bioportal.bioontology.org/ontologies/COID"]
+sources:
+  - url: https://raw.githubusercontent.com/sap218/coid/v1.0.0/coid.owl
+    sha256: "d7855af25b2f297c8383241be39f20ec7e11d68642827e12380ff3a0dcb5ad22"
+    size: 923924
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

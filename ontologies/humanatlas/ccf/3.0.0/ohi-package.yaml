@@ -1,0 +1,26 @@
+namespace: humanatlas
+name: ccf
+version: "3.0.0"
+language: owl
+syntax: turtle
+roots: [ccf.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "ccf (v3.0.0) graph data"
+authors:
+  - name: "HuBMAP"
+publishers:
+  - name: "HuBMAP"
+description: "The graph representation of the Common Coordinate Framework Base Vocabulary dataset."
+keywords: []
+domains: [organisms-and-anatomy, molecular-and-cell-biology]
+originalSources: ["https://purl.humanatlas.io/vocab/ccf", "https://bioportal.bioontology.org/ontologies/CCF"]
+sources:
+  - url: https://data.bioontology.org/ontologies/CCF/submissions/16/download
+    name: ccf.ttl
+    sha256: "d6643e9d1e38bb9d770a6c5827d7572204d697ed7676afade6b546cef5ead5b4"
+    size: 32607
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

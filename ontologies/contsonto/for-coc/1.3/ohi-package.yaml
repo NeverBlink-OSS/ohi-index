@@ -1,0 +1,28 @@
+namespace: contsonto
+name: for-coc
+version: "1.3"
+language: owl
+syntax: rdfxml
+roots: [for-coc.owl]
+licenses: ["CC-BY-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Continuity of care"
+authors:
+  - name: "Subhashis Das"
+publishers:
+  - name: "Subhashis Das"
+contributors:
+  - name: "Pamela Hussey"
+description: "A formal ontology of concepts for care process modelling (Contsys)."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["http://purl.org/net/for-coc", "https://bioportal.bioontology.org/ontologies/CONTSONTO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/CONTSONTO/submissions/3/download
+    name: for-coc.owl
+    sha256: "7c6aa936f00e1ddfb7d196c91257eb81830cfe4876ca852fa99cf1f57a379506"
+    size: 202862
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

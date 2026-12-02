@@ -1,0 +1,28 @@
+namespace: obo
+name: pdumdv
+version: "2018-01-08"
+language: owl
+syntax: rdfxml
+roots: [pdumdv.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Platynereis Developmental Stages"
+authors:
+  - name: "obophenotype"
+    link: "https://github.com/obophenotype"
+publishers:
+  - name: "obophenotype"
+    link: "https://github.com/obophenotype"
+description: "Life cycle stages for Platynereis dumerilii."
+keywords: []
+domains: [organisms-and-anatomy]
+originalSources: ["https://github.com/obophenotype/developmental-stage-ontologies", "https://bioportal.bioontology.org/ontologies/PDUMDV"]
+sources:
+  - url: https://data.bioontology.org/ontologies/PDUMDV/submissions/5/download
+    name: pdumdv.owl
+    sha256: "2711e893c7ef486df1827a68c64ad2bff4b09cbdf5a68fac02de993f096a1939"
+    size: 73234
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

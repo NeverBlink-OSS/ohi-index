@@ -1,0 +1,80 @@
+namespace: cropontology
+name: co-371
+version: "2023-11-16"
+language: owl
+syntax: rdfxml
+roots: [co-371.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Blueberry ontology"
+authors:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+  - name: "Agricultural Research Service, USDA"
+    link: "http://www.ars.usda.gov/"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+  - name: "Agricultural Research Service, USDA"
+    link: "http://www.ars.usda.gov/"
+contributors:
+  - name: "Nahla Bassil"
+    link: "https://orcid.org/0000-0001-8625-2740"
+  - name: "Amanda Hulse-Kemp"
+    link: "https://orcid.org/0000-0001-9670-9433"
+  - name: "Jodi Humann"
+    link: "https://orcid.org/0000-0002-9575-6710"
+  - name: "Lillian M. Hislop"
+    link: "https://orcid.org/0000-0002-0043-5325"
+  - name: "Daniella Echeverria"
+    link: "https://orcid.org/0009-0006-3873-7886"
+  - name: "Patricio R Muñoz"
+  - name: "Dongyan Zhao"
+    link: "https://orcid.org/0000-0002-2080-8416"
+  - name: "Lisa J. Rowland"
+    link: "https://orcid.org/0000-0003-4778-065X"
+  - name: "Jessica Spencer"
+    link: "https://orcid.org/0000-0002-4123-081X"
+  - name: "Adam Wagner"
+  - name: "Claire H. Luby"
+    link: "https://orcid.org/0000-0002-4954-0468"
+  - name: "Kim Hummer"
+    link: "https://orcid.org/0000-0003-4110-7501"
+  - name: "Hamid Ashrafi"
+  - name: "Patrick Edger"
+    link: "https://orcid.org/0000-0001-6836-3041"
+  - name: "Jim Hancock"
+  - name: "Chad Finn"
+    link: "https://orcid.org/0000-0001-7243-2249"
+  - name: "Jenyne Loarca"
+    link: "https://orcid.org/0000-0002-3661-3795"
+  - name: "Moira Sheehan"
+    link: "https://orcid.org/0000-0002-3400-2165"
+  - name: "Alexandra M. Casa"
+    link: "https://orcid.org/0000-0003-0327-6451"
+  - name: "Grant T. Billings"
+  - name: "Mark K Ehlenfeldt"
+    link: "https://orcid.org/0000-0002-7984-469X"
+  - name: "James Olmstead"
+    link: "https://orcid.org/0000-0003-3649-0833"
+  - name: "Paul Sandefur"
+  - name: "Stephen Stringer"
+  - name: "Nicholi Vorsa"
+    link: "https://orcid.org/0000-0002-7976-3486"
+  - name: "Ebrahiem Babiker"
+    link: "https://orcid.org/0000-0001-6464-2529"
+  - name: "Massimo Iorizzo"
+  - name: "Ted Mackey"
+description: "Blueberry (Vaccinium) ontology defines crop traits and variables to support the standardization of phenotypic data collection for blueberry breeding programs in the USA."
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_371-blueberry-traits", "https://agroportal.eu/ontologies/CO_371"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_371/submissions/4/download
+    name: co-371.rdf
+    sha256: "6d20b2744fbebce3d9671b0fa912085a62053b976cd878bc5b7a39eed35bf78c"
+    size: 563591
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

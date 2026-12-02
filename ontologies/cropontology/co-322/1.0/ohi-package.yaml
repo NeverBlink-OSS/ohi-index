@@ -1,0 +1,30 @@
+namespace: cropontology
+name: co-322
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [co-322.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Maize Ontology"
+authors:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Rosemary Shrestha, Kate Dreher, Julian Pietragalla"
+description: "The Maize Ontology is part of the Crop Ontology (CO) project."
+keywords: ["maize trait"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://agroportal.eu/ontologies/CO_322"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_322/submissions/3/download
+    name: co-322.rdf
+    sha256: "0a39e8db40f4de51a4cda7e2b95a6edba97250933c5b8b05aca800a7020eeeb5"
+    size: 1521818
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

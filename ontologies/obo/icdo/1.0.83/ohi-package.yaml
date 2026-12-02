@@ -1,0 +1,29 @@
+namespace: obo
+name: icdo
+version: "1.0.83"
+language: owl
+syntax: rdfxml
+roots: [icdo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "International Classification of Diseases Ontology"
+authors:
+  - name: "icdo"
+    link: "https://github.com/icdo"
+publishers:
+  - name: "icdo"
+    link: "https://github.com/icdo"
+contributors:
+  - name: "Edison Ong"
+description: "A biomedical ontology for logical representation of the terms and relations related to the International Classification of Diseases (ICD)."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://github.com/icdo/ICDO", "https://bioportal.bioontology.org/ontologies/ICDO"]
+sources:
+  - url: https://raw.githubusercontent.com/icdo/ICDO/2cb97e804fe376695efa692fc7c4c40aed9d262f/src/ontology/icdo.owl
+    sha256: "1e20c40d97bbeae1531a063632f948c4c2617eb72e097904a5a861e8bf67bae4"
+    size: 1994009
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

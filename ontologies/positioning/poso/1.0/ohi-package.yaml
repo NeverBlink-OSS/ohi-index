@@ -1,0 +1,30 @@
+namespace: positioning
+name: poso
+version: "1.0"
+language: owl
+syntax: turtle
+roots: [poso.ttl]
+licenses: ["MIT"]
+licenseFiles: [LICENSE]
+dependencies: ["w3c/ssn-systems@2026-11-30", "w3c/ssn@2017"]
+title: "Positioning System Ontology"
+authors:
+  - name: "Maxim Van de Wynckel"
+publishers:
+  - name: "Maxim Van de Wynckel"
+contributors:
+  - name: "Beat Signer"
+    link: "https://orcid.org/0000-0001-9916-0837"
+description: "This ontology provides the terminologies used for positioning systems."
+keywords: ["Geography", "Geometry"]
+domains: [geography-and-places, sensors-and-devices]
+originalSources: ["https://earthportal.eu/ontologies/POSO"]
+sources:
+  - url: https://data.earthportal.eu/ontologies/POSO/submissions/1/download
+    name: poso.ttl
+    sha256: "6555126f47218b18bcec205c238d81ee6ca06593c5a7cdf4fa07ec590dc79358"
+    size: 36999
+  - url: https://raw.githubusercontent.com/spdx/license-list-data/v3.29.0/text/MIT.txt
+    name: LICENSE
+    sha256: "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5"
+    size: 1078

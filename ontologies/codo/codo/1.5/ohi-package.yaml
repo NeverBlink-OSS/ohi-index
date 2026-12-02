@@ -1,0 +1,27 @@
+namespace: codo
+name: codo
+version: "1.5"
+language: owl
+syntax: rdfxml
+roots: [codo.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "CODO: an Ontology for collection and analysis of COviD-19 data"
+authors:
+  - name: "Biswanath Dutta"
+  - name: "Debanjali Bain"
+publishers:
+  - name: "Indian Statistical Institute"
+description: "The initial version, CODO ontology v1.0 to v1.3, encompasses pivotal features such as classes like patients, clinical findings, symptoms, and properties like relationships between patients, travel history, and test results."
+keywords: []
+domains: [health-and-medicine, data-and-metadata]
+originalSources: ["https://github.com/biswanathdutta/CODO", "https://bioportal.bioontology.org/ontologies/CODO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/CODO/submissions/6/download
+    name: codo.rdf
+    sha256: "69cae634ce23a6a4b74ab60fd31c9fe10a7d936cd1a33563fe531e525d140a80"
+    size: 1034788
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,28 @@
+namespace: dataone
+name: mosaic
+version: "1.0.1"
+language: owl
+syntax: rdfxml
+roots: [mosaic.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "MOSAiC Ontology"
+authors:
+  - name: "DataONE"
+    link: "https://dataone.org"
+publishers:
+  - name: "DataONE"
+    link: "https://dataone.org"
+description: "Ontology to support Semantic Annotation of MOSAiC datasets housed in the Arctic Data Center (https://arcticdata.io)."
+keywords: []
+domains: [earth-and-environment, science-and-research]
+originalSources: ["https://github.com/DataONEorg/sem-prov-ontologies", "https://bioportal.bioontology.org/ontologies/MOSAIC"]
+sources:
+  - url: https://raw.githubusercontent.com/DataONEorg/sem-prov-ontologies/mosaic-1.0.1/MOSAiC/MOSAiC.owl
+    name: mosaic.owl
+    sha256: "8841572b3b6d7defd012f5644a355b0b3d85413e3a9f7548beae60eb42654279"
+    size: 8713575
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,28 @@
+namespace: ivoa
+name: refframe
+version: "2022-02-22"
+language: owl
+syntax: turtle
+roots: [refframe.ttl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Reference Frames"
+authors:
+  - name: "Rots, A."
+  - name: "Cresitello-Dittmar, M."
+  - name: "Demleitner, M."
+publishers:
+  - name: "International Virtual Observatory Alliance"
+description: "A collection of reference frames in common use in astronomy, organised by top-level categories (equatorial, galactic, etc)."
+keywords: []
+domains: [physics-and-astronomy, geography-and-places]
+originalSources: ["http://www.ivoa.net/rdf/refframe", "https://github.com/ivoa-std/Vocabularies/tree/master/refframe", "https://ontoportal-astro.eu/ontologies/REFFRAME"]
+sources:
+  - url: https://data.ontoportal-astro.eu/ontologies/REFFRAME/submissions/1/download
+    name: refframe.ttl
+    sha256: "ae1e71d332397cbd7361cf0bbcb60aef2f6b526c5afe0de31658223d20c34c58"
+    size: 5725
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

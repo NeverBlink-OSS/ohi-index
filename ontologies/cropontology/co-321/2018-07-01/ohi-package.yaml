@@ -1,0 +1,52 @@
+namespace: cropontology
+name: co-321
+version: "2018-07-01"
+language: owl
+syntax: rdfxml
+roots: [co-321.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Wheat ontology"
+authors:
+  - name: "Carlos Guzmán"
+  - name: "Hector González"
+  - name: "Enrique Autrique"
+  - name: "Javier Pena"
+  - name: "Pawan Singh"
+  - name: "Matthew Reynolds"
+  - name: "Tom Payne"
+  - name: "Velu Govindan"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Carlos Guzmán"
+  - name: "Hector González"
+  - name: "Enrique Autrique"
+  - name: "Javier Pena"
+  - name: "Pawan Singh"
+  - name: "Matthew Reynolds"
+  - name: "Tom Payne"
+  - name: "Velu Govindan"
+  - name: "Julian Pietragalla"
+    link: "https://orcid.org/0000-0001-9911-0960"
+  - name: "Cyril Pommier"
+    link: "https://orcid.org/0000-0002-9040-8733"
+  - name: "Rosemary Shrestha"
+    link: "https://orcid.org/0000-0002-9399-8003"
+  - name: "David Waring"
+    link: "https://orcid.org/0000-0001-9971-9776"
+  - name: "Luzie Winge"
+description: "Wheat Trait Dictionary in template v5."
+keywords: ["wheat trait"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_321-wheat-traits", "https://agroportal.eu/ontologies/CO_321"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_321/submissions/63/download
+    name: co-321.rdf
+    sha256: "60456ac965e748128b9c7bfd6633a1002bd422a77d57996f965308929c813d12"
+    size: 1397748
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

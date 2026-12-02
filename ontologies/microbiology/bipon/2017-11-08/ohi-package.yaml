@@ -1,0 +1,26 @@
+namespace: microbiology
+name: bipon
+version: "2017-11-08"
+language: owl
+syntax: rdfxml
+roots: [bipon.owl]
+licenses: ["CC-BY-NC-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Bacterial interlocked Process ONtology"
+authors:
+  - name: "Anne Goelzer"
+publishers:
+  - name: "Anne Goelzer"
+description: "BiPON is an ontology permitting a multi-scale systemic representation of bacterial cellular processes and the coupling to their mathematical models."
+keywords: []
+domains: [molecular-and-cell-biology, organisms-and-anatomy]
+originalSources: ["https://bioportal.bioontology.org/ontologies/BIPON"]
+sources:
+  - url: https://data.bioontology.org/ontologies/BIPON/submissions/2/download
+    name: bipon.owl
+    sha256: "1b2d651c4db96e000b63efd85d378d18951408103f021cd31281d427c73031ee"
+    size: 3707496
+  - url: https://creativecommons.org/licenses/by-nc/4.0/legalcode.txt
+    sha256: "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0"
+    size: 19347

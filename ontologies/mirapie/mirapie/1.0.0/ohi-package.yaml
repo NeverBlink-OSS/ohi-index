@@ -1,0 +1,41 @@
+namespace: mirapie
+name: mirapie
+version: "1.0.0"
+language: owl
+syntax: rdfxml
+roots: [mirapie.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "MIRAPIE - MInimal Requirements for Automated Provenance Information Enrichment"
+authors:
+  - name: "Frank Krüger"
+  - name: "Judith Wodke"
+  - name: "Kerstin Gierend"
+  - name: "Lea Michaelis"
+  - name: "Marco Johns"
+  - name: "Sascha Genehr"
+  - name: "Sumaiya Suravee"
+publishers:
+  - name: "Frank Krüger"
+  - name: "Judith Wodke"
+  - name: "Kerstin Gierend"
+  - name: "Lea Michaelis"
+  - name: "Marco Johns"
+  - name: "Sascha Genehr"
+  - name: "Sumaiya Suravee"
+contributors:
+  - name: "Alexander J Kellmann"
+  - name: "Leyla J Castro"
+description: "A description of the ontology and the undelying model, as well as exemplary usage scenarios, can be found in the related publication and supplement, respectively."
+keywords: []
+domains: [data-and-metadata, science-and-research]
+originalSources: ["https://bioportal.bioontology.org/ontologies/MIRAPIE"]
+sources:
+  - url: https://data.bioontology.org/ontologies/MIRAPIE/submissions/1/download
+    name: mirapie.owl
+    sha256: "e8d06a0ff67f439f763342f1f7000554eae12fbc23c5dcd0dcf35349597c3f83"
+    size: 139071
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

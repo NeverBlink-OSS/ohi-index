@@ -1,0 +1,27 @@
+namespace: ivoa
+name: timescale
+version: "2019-03-15"
+language: owl
+syntax: turtle
+roots: [timescale.ttl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Time Scales"
+authors:
+  - name: "Rots, A."
+  - name: "Demleitner, M."
+publishers:
+  - name: "International Virtual Observatory Alliance"
+description: "Names of time scales as used, e.g., in VOTable 1.4 TIMESYS/@timescale."
+keywords: []
+domains: [physics-and-astronomy, time-and-events]
+originalSources: ["https://www.ivoa.net/rdf/timescale", "https://github.com/ivoa-std/Vocabularies/tree/master/timescale", "https://ontoportal-astro.eu/ontologies/TIMESCALE"]
+sources:
+  - url: https://data.ontoportal-astro.eu/ontologies/TIMESCALE/submissions/8/download
+    name: timescale.ttl
+    sha256: "a31e3f60aa977626fbcc0cfd9f5af755eea8d273047d8911e900d7f8ec7b6de0"
+    size: 4971
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

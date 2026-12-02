@@ -1,0 +1,27 @@
+namespace: zcu
+name: nihss
+version: "2015"
+language: owl
+syntax: rdfxml
+roots: [nihss.owl]
+licenses: ["unknown (copyright notice)"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "National Institutes of Health Stroke Scale Ontology"
+authors:
+  - name: "Petr Vcelak"
+publishers:
+  - name: "Department of Computer Science and Engineering"
+  - name: "University of West Bohemia"
+  - name: "Univerzitni 8"
+  - name: "306 14 Plzen"
+  - name: "Czech Republic"
+description: "Domain ontology for National Institutes of Health Stroke Scale (NIHSS)."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://bioportal.bioontology.org/ontologies/NIHSS"]
+sources:
+  - url: https://data.bioontology.org/ontologies/NIHSS/submissions/10/download
+    name: nihss.owl
+    sha256: "3657d68bb4b6c9175288831d7391852810871ede369903c9756c21851e95f75f"
+    size: 98401

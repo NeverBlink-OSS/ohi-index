@@ -1,0 +1,29 @@
+namespace: cthoyt
+name: vsmo
+version: "0.1.0"
+language: owl
+syntax: rdfxml
+roots: [vsmo.owl]
+licenses: ["BSD-3-Clause"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Ontology for vector surveillance and management"
+authors:
+  - name: "Charles Tapley Hoyt"
+    link: "https://cthoyt.com"
+publishers:
+  - name: "Charles Tapley Hoyt"
+    link: "https://cthoyt.com"
+description: "an ontology for vector surveillance and management, focusing on arthropod vectors and vector-borne pathogens with relevance to humans or domestic animals, and with special emphasis on content to support operational activities through inclusion in databases, data management systems, or decision…"
+keywords: ["ontology"]
+originalSources: ["https://github.com/cthoyt/vsmo", "https://code.google.com/archive/p/vector-surveillance-and-management-ontology"]
+publications:
+  - title: "Ontology for vector surveillance and management"
+    link: "https://doi.org/10.1603/me12169"
+sources:
+  - url: https://github.com/cthoyt/vsmo/blob/v0.1.0/vsmo.owl
+    sha256: "844e4e89a195fa2639bf465cebf3a42818f39418b6b4e164279ac50cabb78af5"
+    size: 5195664
+  - url: https://github.com/cthoyt/vsmo/blob/v0.1.0/LICENSE
+    sha256: "6217d2fb1622f2c5c9024f76df555a57660cf49319906ef6c8110416c3f78f46"
+    size: 1600

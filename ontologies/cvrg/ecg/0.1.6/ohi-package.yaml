@@ -1,0 +1,26 @@
+namespace: cvrg
+name: ecg
+version: "0.1.6"
+language: owl
+syntax: rdfxml
+roots: [ecg.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Electrocardiography Ontology"
+authors:
+  - name: "Raimond L. Winslow, PhD & Stephen Granite"
+publishers:
+  - name: "Raimond L. Winslow, PhD & Stephen Granite"
+description: "The Electrocardiography (ECG) Ontology is a Driving Biological Project of the NCBO."
+keywords: []
+domains: [health-and-medicine, sensors-and-devices]
+originalSources: ["http://www.cvrgrid.org", "https://bioportal.bioontology.org/ontologies/ECG"]
+sources:
+  - url: https://data.bioontology.org/ontologies/ECG/submissions/8/download
+    name: ecg.owl
+    sha256: "4c9bbd7c41560543fa2a5f025fa49476f456292ca9245ca0373908d9e56acde7"
+    size: 560969
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

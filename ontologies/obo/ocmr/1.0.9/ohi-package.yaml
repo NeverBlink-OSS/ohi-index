@@ -1,0 +1,33 @@
+namespace: obo
+name: ocmr
+version: "1.0.9"
+language: owl
+syntax: rdfxml
+roots: [ocmr.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "OCMR: Ontology of Chinese Medicine for Rheumatism"
+authors:
+  - name: "Eric Joseph"
+  - name: "Jiahao Wang"
+  - name: "Mathias Brochhausen"
+  - name: "Qingping Liu"
+  - name: "William Hogan"
+  - name: "Josh Hanna"
+  - name: "Yongqun Oliver He"
+publishers:
+  - name: "biomedontology"
+    link: "https://github.com/biomedontology"
+description: "The Ontology of Chinese Medicine for Rheumatism (OCMR) is a biomedical ontology that represents traditional Chinese medications for treating various rheumatism diseases, their ingredients, and adverse events, and other related information."
+keywords: ["An ontology of adverse events associated with Chinese medicines."]
+domains: [health-and-medicine]
+originalSources: ["https://github.com/biomedontology/ocmr", "https://bioportal.bioontology.org/ontologies/OCMR"]
+sources:
+  - url: https://raw.githubusercontent.com/biomedontology/ocmr/29169e5ac52f03e1bd4591fa86a8b8d41375f6ef/src/ontology/ocmr-merged.owl
+    name: ocmr.owl
+    sha256: "f048fd8a1d148f33bdc38b41e5af43fa571e42a4bc33e20998714781950fe9e3"
+    size: 7364576
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

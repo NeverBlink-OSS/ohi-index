@@ -1,0 +1,28 @@
+namespace: evora
+name: evorao
+version: "1.0.9841"
+language: owl
+syntax: turtle
+roots: [evorao.ttl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "European Viral Outbreak Response Alliance Ontology"
+authors:
+  - name: "EVORA project"
+    link: "https://evora-project.eu/"
+publishers:
+  - name: "EVORA project"
+    link: "https://evora-project.eu/"
+description: "EVORAO is an ontology for standardized metadata supporting the sharing of pathogens as biological materials, their derived products, and associated services, organized into collections."
+keywords: ["biobank", "biological collections", "biological materials", "biosample", "diagnostic material", "infectious diseases", "interoperability", "pandemic preparedness", "pathogen", "pathogen collections", "reference material", "viral resources", "virology", "virus"]
+domains: [health-and-medicine, data-and-metadata]
+originalSources: ["https://w3id.org/evorao", "https://github.com/EVORA-project/evora-ontology", "https://bioportal.bioontology.org/ontologies/EVORAO"]
+sources:
+  - url: https://raw.githubusercontent.com/EVORA-project/evora-ontology/b46c9fc177f2419883165ac49cdfc13e132d36e1/models/owl/evora_ontology.owl.ttl
+    name: evorao.ttl
+    sha256: "c16023482200e2078951dd0903dc436392496ee345359340cdc5a526bda01c40"
+    size: 192089
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

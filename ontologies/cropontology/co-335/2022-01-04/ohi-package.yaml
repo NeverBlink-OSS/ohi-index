@@ -1,0 +1,65 @@
+namespace: cropontology
+name: co-335
+version: "2022-01-04"
+language: owl
+syntax: rdfxml
+roots: [co-335.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Common Bean ontology"
+authors:
+  - name: "Steve Beebe"
+  - name: "Rowland Chirwa"
+    link: "https://orcid.org/0000-0003-2977-9786"
+  - name: "Cesar Cajiao"
+  - name: "Jose A. Polania"
+  - name: "Idupulapati M. Rao"
+  - name: "Hector Fabio Buendia"
+  - name: "César Jara"
+  - name: "Juan Miguel Bueno"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Idupulapati M. Rao"
+  - name: "Juan Miguel Bueno"
+  - name: "Guerrero Alberto Fabio"
+  - name: "Stephen Beebe"
+    link: "https://orcid.org/0000-0002-3742-9930"
+  - name: "Gloria Mosquera"
+    link: "https://orcid.org/0000-0001-6622-7265"
+  - name: "Daniel Debouck"
+    link: "https://orcid.org/0000-0002-7618-9570"
+  - name: "Abel Moges"
+    link: "https://orcid.org/0009-0000-7248-185X"
+  - name: "Stanley Nkalubo"
+  - name: "Wilber Ssekandi"
+    link: "https://orcid.org/0000-0002-8193-0570"
+  - name: "Fadhili Kasubiri"
+  - name: "Jean Claude Rubyogo"
+    link: "https://orcid.org/0000-0002-6966-0790"
+  - name: "Edith Kadege"
+    link: "https://orcid.org/0000-0003-3325-6400"
+  - name: "Kidane Tumsa"
+  - name: "Julius Mbiu"
+  - name: "Michael Kilango"
+  - name: "Nestory Shida"
+  - name: "Sylvia Kalemera"
+    link: "https://orcid.org/0009-0007-7709-8113"
+  - name: "Teshale Mamo"
+    link: "https://orcid.org/0000-0003-4574-7186"
+  - name: "Clare Mukankusi"
+    link: "https://orcid.org/0000-0001-7837-4545"
+description: "This ontology is a part of the the Crop Ontology project, as an essential source of traits and variables to support the standardization of the breeding databases."
+keywords: ["Common bean traits"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_335-common-bean-traits", "https://agroportal.eu/ontologies/CO_335"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_335/submissions/57/download
+    name: co-335.rdf
+    sha256: "18d463f297fba8fb24d3a4dea9a8dfca5647c3f16a717e6df4e08f23527eef72"
+    size: 586071
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

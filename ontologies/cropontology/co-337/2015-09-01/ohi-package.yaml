@@ -1,0 +1,49 @@
+namespace: cropontology
+name: co-337
+version: "2015-09-01"
+language: owl
+syntax: rdfxml
+roots: [co-337.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Groundnut ontology"
+authors:
+  - name: "Trushar Shah"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Prasad Peteti"
+    link: "https://orcid.org/0000-0002-6013-8947"
+  - name: "Steven Cannon"
+  - name: "Moumouni Konaté"
+    link: "https://orcid.org/0000-0002-2400-4263"
+  - name: "Happy Daudi"
+    link: "https://orcid.org/0000-0001-5107-6564"
+  - name: "Ignatius Angarawai"
+    link: "https://orcid.org/0000-0002-6119-6452"
+  - name: "Dramane Sako"
+  - name: "Hauwa Ahmed"
+  - name: "Ethy Cannon"
+  - name: "Traore Syappolinaire"
+  - name: "Richard Oteng-Frimpong"
+    link: "https://orcid.org/0000-0001-6083-1461"
+  - name: "Doris Kanvenaa Puozaa"
+    link: "https://orcid.org/0000-0001-8781-8208"
+  - name: "Sanusi Gaya"
+  - name: "Haile Desmae"
+    link: "https://orcid.org/0000-0003-2612-9315"
+  - name: "Candidus Echekwu"
+description: "This ontology is a part of the the Crop Ontology project, as an essential source of traits and variables to support the standardization of the breeding databases."
+keywords: ["groundnut traits"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_337-groundnut-traits", "https://agroportal.eu/ontologies/CO_337"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_337/submissions/64/download
+    name: co-337.owl
+    sha256: "f73ac1e0b62dbc8828dddcbd4e3920b7f43e77924d3782fdf3987e423751724e"
+    size: 562776
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

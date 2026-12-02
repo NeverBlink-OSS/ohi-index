@@ -1,0 +1,27 @@
+namespace: obo
+name: lpt
+version: "2026-09-23"
+language: owl
+syntax: rdfxml
+roots: [lpt.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "The Livestock Product Trait Ontology"
+authors:
+  - name: "AnimalGenome"
+    link: "https://www.animalgenome.org"
+publishers:
+  - name: "AnimalGenome"
+    link: "https://www.animalgenome.org"
+description: "The Livestock Product Trait Ontology is a controlled vocabulary for the description of traits (measurable or observable characteristics) pertaining to products produced by or obtained from the body of an agricultural animal or bird maintained for use and profit."
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["https://github.com/AnimalGenome/livestock-product-trait-ontology", "https://biodivportal.gfbio.org/ontologies/LPT"]
+sources:
+  - url: https://raw.githubusercontent.com/AnimalGenome/livestock-product-trait-ontology/936c5fae58dee30acdbf2ee02547bc36689e8159/releases/2026-09-23/lpt.owl
+    sha256: "f4914b9c13777cf3370795270aff34355f7b37960655c2c977cf949f60648262"
+    size: 1112272
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,30 @@
+namespace: cropontology
+name: co-367
+version: "2021-05-23"
+language: owl
+syntax: rdfxml
+roots: [co-367.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Quinoa ontology"
+authors:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Salt Lab and the Quinoa Phenotyping Consortium"
+description: "Quinoa Ontology database of the Crop Ontology (CO_367) of the Generation Challenge Program (GCP) describe traits variables of Quinoa Germinate Database http://germinate.quinoadb.org."
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_367-quinoa-traits", "https://agroportal.eu/ontologies/CO_367"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_367/submissions/3/download
+    name: co-367.rdf
+    sha256: "470fda559f1becf00f86d9699f396d94ab56d84bb15fabf061488a075c506535"
+    size: 121772
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

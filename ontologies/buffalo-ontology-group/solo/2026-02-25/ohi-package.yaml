@@ -1,0 +1,37 @@
+namespace: buffalo-ontology-group
+name: solo
+version: "2026-02-25"
+language: owl
+syntax: rdfxml
+roots: [solo.owl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Solitude Ontology"
+authors:
+  - name: "Buffalo-Ontology-Group"
+    link: "https://github.com/Buffalo-Ontology-Group"
+publishers:
+  - name: "Buffalo-Ontology-Group"
+    link: "https://github.com/Buffalo-Ontology-Group"
+contributors:
+  - name: "Damayanthi Jesudas"
+  - name: "Julie C. Bowker"
+  - name: "Oliver He"
+  - name: "Bill Duncan"
+  - name: "John Beverley"
+  - name: "Jie Zheng"
+  - name: "Hollen N. Reischer"
+  - name: "Leo Yeh"
+  - name: "Sam Smith"
+description: "The Solitude Ontology contains terms for defining and classifying concepts related to solitude, including its dimensions, experiences, and outcomes."
+keywords: []
+domains: [psychology-and-cognitive-science, health-and-medicine]
+originalSources: ["https://github.com/Buffalo-Ontology-Group/phases", "https://bioportal.bioontology.org/ontologies/SOLO"]
+sources:
+  - url: https://raw.githubusercontent.com/Buffalo-Ontology-Group/phases/v2026-02-25/src/ontology/subsets/solo.owl
+    sha256: "f48069937f1edc65239d7471b382a1922d71d67317d1c2594d6e82685f82dd42"
+    size: 174388
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

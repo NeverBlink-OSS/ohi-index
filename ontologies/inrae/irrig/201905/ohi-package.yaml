@@ -1,0 +1,37 @@
+namespace: inrae
+name: irrig
+version: "201905"
+language: owl
+syntax: rdfxml
+roots: [irrig.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["caso/caso@201912"]
+title: "Irrigation ontology for experimentation in TSCF"
+authors:
+  - name: "María Poveda-Villalon"
+    link: "https://orcid.org/0000-0003-3587-0367"
+  - name: "Quang-Duy Nguyen"
+    link: "https://orcid.org/0000-0002-3517-0945"
+  - name: "Catherine Roussey"
+    link: "https://orcid.org/0000-0002-3076-5499"
+publishers:
+  - name: "Unité de recherche Technologies et systèmes d'information pour les agro-systèmes"
+    link: "https://www6.clermont.inrae.fr/tscf/"
+contributors:
+  - name: "Jean-Pierre Chanet"
+    link: "https://orcid.org/0000-0002-7011-4535"
+  - name: "Raúl García Castro"
+    link: "https://orcid.org/0000-0002-0421-452X"
+description: "IRRIG is an Irrigation Ontology for experimentation in TSCF, Irstea Clermont-Fd."
+keywords: []
+domains: [agriculture-and-food, sensors-and-devices]
+originalSources: ["https://w3id.org/def/irrig", "https://github.com/Irstea/irrig", "https://agroportal.eu/ontologies/IRRIG"]
+sources:
+  - url: https://raw.githubusercontent.com/Irstea/irrig/v1.0/OnToology/ontology/irrig.owl/documentation/ontology.owl
+    name: irrig.owl
+    sha256: "2dd353efb81e3340b17b9caa9a437b99e93a99801030f5c39a4287a40176cf31"
+    size: 58541
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,28 @@
+namespace: cropontology
+name: co-346
+version: "2016-10-01"
+language: owl
+syntax: rdfxml
+roots: [co-346.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Mungbean ontology"
+authors:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+description: "This ontology is a part of the the Crop Ontology project, as an essential source of traits and variables to support the standardization of the breeding databases."
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://agroportal.eu/ontologies/CO_346"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_346/submissions/59/download
+    name: co-346.rdf
+    sha256: "ac23da68157ff02147b7ef6832ababaa59399e9eed8e2d744750fa795524ba2d"
+    size: 277986
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,34 @@
+namespace: eu-farmbook
+name: eu-farmbook
+version: "2.0.0"
+language: owl
+syntax: rdfxml
+roots: [eu-farmbook.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "EU-FarmBook ontology v 2.0"
+authors:
+  - name: "Anastasios Sarris"
+    link: "https://orcid.org/0009-0001-3461-8664"
+  - name: "Athanasios Tsintzis"
+publishers:
+  - name: "Anastasios Sarris"
+    link: "https://orcid.org/0009-0001-3461-8664"
+  - name: "Athanasios Tsintzis"
+contributors:
+  - name: "Anastasios Sarris"
+    link: "https://orcid.org/0009-0001-3461-8664"
+  - name: "Athanasios Tsintzis"
+description: "This is version 2.0 of the EU-FarmBook ontology."
+keywords: []
+domains: [agriculture-and-food, data-and-metadata]
+originalSources: ["https://agroportal.eu/ontologies/EU-FARMBOOK"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/EU-FARMBOOK/submissions/1/download
+    name: eu-farmbook.owl
+    sha256: "13a9eceb5405636f575a7db6ac310b3ce7bae142050e1472633f143f48a3ec8c"
+    size: 2175849
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

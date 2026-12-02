@@ -1,0 +1,29 @@
+namespace: inrae
+name: agronomic-taxon
+version: "20171115"
+language: owl
+syntax: rdfxml
+roots: [agronomic-taxon.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Agronomic Taxon Core"
+authors:
+  - name: "Catherine Roussey"
+publishers:
+  - name: "Unité de recherche Technologies et systèmes d'information pour les agro-systèmes"
+    link: "https://www6.clermont.inrae.fr/tscf/"
+  - name: "National Research Institute for Agriculture, Food and the Environment"
+    link: "https://www.inrae.fr/"
+description: "This ontology is a module that is based on skos vocabulary, linnean taxonomy ODP and classification ODP."
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://ontology.irstea.fr/pmwiki.php/Site/AgronomicTaxon", "https://agroportal.eu/ontologies/ATC"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/ATC/submissions/1/download
+    name: agronomic-taxon.rdf
+    sha256: "246c350c636473bac00532b940d29990555817fe1c713c3318e44d04ad0e1b14"
+    size: 34743
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

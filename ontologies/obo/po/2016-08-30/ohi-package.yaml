@@ -1,0 +1,27 @@
+namespace: obo
+name: po
+version: "2016-08-30"
+language: owl
+syntax: rdfxml
+roots: [po.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Plant Ontology"
+authors:
+  - name: "The Planteome Project"
+    link: "http://www.planteome.org/"
+publishers:
+  - name: "The Planteome Project"
+    link: "http://www.planteome.org/"
+description: "The Plant Ontology is a structured vocabulary and database resource that links plant anatomy, morphology and growth and development to plant genomics data."
+keywords: []
+domains: [organisms-and-anatomy, agriculture-and-food]
+originalSources: ["http://planteome.org", "https://github.com/Planteome/plant-ontology", "https://bioportal.bioontology.org/ontologies/PO"]
+sources:
+  - url: https://raw.githubusercontent.com/Planteome/plant-ontology/v2016-08-30/po.owl
+    sha256: "5b29314b00fdce48782896c2be08504a9cbaafebe0005e16e44b192e8deb3e4c"
+    size: 6704893
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

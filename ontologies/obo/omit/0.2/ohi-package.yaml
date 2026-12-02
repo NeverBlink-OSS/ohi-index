@@ -1,0 +1,26 @@
+namespace: obo
+name: omit
+version: "0.2"
+language: owl
+syntax: rdfxml
+roots: [omit.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Ontology for MicroRNA Target"
+authors:
+  - name: "Jingshan Huang"
+publishers:
+  - name: "Jingshan Huang"
+description: "The purpose of the OMIT ontology is to facilitate the identification and characterization of important roles microRNAs (miRNAs) played in human cancer."
+keywords: []
+domains: [molecular-and-cell-biology]
+originalSources: ["http://omit.cis.usouthal.edu/", "https://bioportal.bioontology.org/ontologies/OMIT"]
+sources:
+  - url: https://data.bioontology.org/ontologies/OMIT/submissions/2/download
+    name: omit.owl
+    sha256: "cfa857655d9b4c4d18e770d7e6dea2d3190c7b34c687736fc915750e0faa4e3c"
+    size: 114241
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

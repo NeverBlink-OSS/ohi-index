@@ -1,0 +1,29 @@
+namespace: cropontology
+name: co-334
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [co-334.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Cassava Ontology"
+authors:
+  - name: "Peter Kulakow"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Bakare Moshood, Afolabi Agbona, Chiedozie Egesi, Robert Kawuki, Naama Menda"
+description: "CGIAR Cassava Ontology."
+keywords: ["cassava trait"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://agroportal.eu/ontologies/CO_334"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_334/submissions/3/download
+    name: co-334.rdf
+    sha256: "61703b7040e4cb6901e1b6ee6fe768fe40f80b49c779eb9fef91bef945ae567a"
+    size: 1690441
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

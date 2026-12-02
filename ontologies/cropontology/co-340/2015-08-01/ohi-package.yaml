@@ -1,0 +1,41 @@
+namespace: cropontology
+name: co-340
+version: "2015-08-01"
+language: owl
+syntax: rdfxml
+roots: [co-340.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Cowpea ontology"
+authors:
+  - name: "Ousmane Boukar"
+  - name: "Jeff D. Ehlers"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Ousmane Boukar"
+  - name: "Jeff D. Ehlers"
+  - name: "Sam Ofodile"
+    link: "https://orcid.org/0000-0002-9576-2440"
+  - name: "Tunde Agbaje"
+  - name: "Eveline Compaore"
+    link: "https://orcid.org/0000-0003-4661-1790"
+  - name: "Barry Silamana"
+  - name: "Sory Diallo"
+  - name: "Muhammad Lawan Umar"
+  - name: "Theophilus Tengey"
+    link: "https://orcid.org/0000-0003-2822-878X"
+description: "This ontology is a part of the the Crop Ontology project (http://www.cropontology.org), created in 2008 by the CGIAR, as an essential source of traits and variables to support the standardization of the breeding databases."
+keywords: ["cowpea traits"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_340-cowpea-traits", "https://agroportal.eu/ontologies/CO_340"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_340/submissions/61/download
+    name: co-340.owl
+    sha256: "ffc8ef8cf9c3d4a78a036897b8d523fabb69b2f3e9bf159102afc725ae118946"
+    size: 655792
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

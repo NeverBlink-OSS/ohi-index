@@ -1,0 +1,27 @@
+namespace: obo
+name: caro
+version: "2023-03-15"
+language: owl
+syntax: rdfxml
+roots: [caro.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Common Anatomy Reference Ontology"
+authors:
+  - name: "obophenotype"
+    link: "https://github.com/obophenotype"
+publishers:
+  - name: "obophenotype"
+    link: "https://github.com/obophenotype"
+description: "The Common Anatomy Reference Ontology (CARO) is being developed to facilitate interoperability between existing anatomy ontologies for different species, and will provide a template for building new anatomy ontologies."
+keywords: []
+domains: [organisms-and-anatomy]
+originalSources: ["https://github.com/obophenotype/caro", "https://biodivportal.gfbio.org/ontologies/CARO"]
+sources:
+  - url: https://raw.githubusercontent.com/obophenotype/caro/v2023-03-15/caro.owl
+    sha256: "e8dea6df338d1ba10022bccb092db0b8d2b1b5e128cc741a2eef059b72818a6d"
+    size: 9696885
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

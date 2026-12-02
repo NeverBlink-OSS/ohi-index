@@ -1,0 +1,28 @@
+namespace: ditect
+name: fso
+version: "2022-11-20"
+language: owl
+syntax: rdfxml
+roots: [fso.owl]
+licenses: ["MIT"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Food Safety Monitoring Ontology"
+authors:
+  - name: "Arif Yilmaz"
+  - name: "Christopher Brewster"
+publishers:
+  - name: "Arif Yilmaz"
+  - name: "Christopher Brewster"
+description: "DiTECT Food Safety Ontology (FSO) is designed to meet the data management needs of the application of data science to the food safety sector."
+keywords: []
+domains: [agriculture-and-food, public-safety-and-emergencies]
+originalSources: ["https://github.com/ditect-eu/ontology", "https://agroportal.eu/ontologies/FSO"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/FSO/submissions/1/download
+    name: fso.owl
+    sha256: "d1506726dad2738ba15ccc8692434533abf062fc7ba33d06ba7029eb2e5b5533"
+    size: 98281
+  - url: https://github.com/ditect-eu/ontology/blob/29b79b74379a192ac22e8dbd6eb02c8b038152aa/LICENSE
+    sha256: "cb4b3232cd476793223c2c77ff021f7b1d165c63b503ee37a29a4fce68702e4c"
+    size: 1082

@@ -1,0 +1,27 @@
+namespace: obo
+name: lbo
+version: "2025-10-08"
+language: owl
+syntax: rdfxml
+roots: [lbo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "The Livestock Breed Ontology"
+authors:
+  - name: "AnimalGenome"
+    link: "https://www.animalgenome.org"
+publishers:
+  - name: "AnimalGenome"
+    link: "https://www.animalgenome.org"
+description: "The Livestock Breed Ontology is a controlled vocabulary for buffalo, cattle, chicken, goat, horse, pig, and sheep breeds."
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["https://github.com/AnimalGenome/livestock-breed-ontology", "https://agroportal.eu/ontologies/LBO"]
+sources:
+  - url: https://raw.githubusercontent.com/AnimalGenome/livestock-breed-ontology/705515cf24b3d9bd65e39c2b631f32588cc65374/releases/2025-10-08/lbo.owl
+    sha256: "009ed498efe3ed2788968a7b455d78371501646ec6ba4a93c2bc263dd6da7e38"
+    size: 662666
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

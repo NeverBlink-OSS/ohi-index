@@ -1,0 +1,28 @@
+namespace: tibonto
+name: dfgfo
+version: "2024"
+language: owl
+syntax: turtle
+roots: [dfgfo.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "DFG Fachsystematik - Ontologie - 2024-2028"
+authors:
+  - name: "André Castro"
+  - name: "Deutsche Forschungsgemeinschaft (DFG)"
+  - name: "Susanne Arndt"
+publishers:
+  - name: "TIB Onto"
+    link: "https://projects.tib.eu/datamanager/ontologies/"
+description: "DFG Fachsystematik Ontology / DFG Classification of Subject Areas Ontology (DFGFO) encodes the DFG Classification of Subject Areas into an ontology, where each subject number are is enconded into a Class with subclass statements following the DFG Classification of Subject Areas hierarchy."
+keywords: []
+domains: [science-and-research, government-and-public-sector]
+originalSources: ["https://github.com/tibonto/DFG-Fachsystematik-Ontology", "https://biodivportal.gfbio.org/ontologies/DFGFO"]
+sources:
+  - url: https://raw.githubusercontent.com/tibonto/DFG-Fachsystematik-Ontology/2024-2024-08-31/dfgfo.ttl
+    sha256: "b20c8d3d529b8e90da58a7effaa885c0c7c6597fa523fe604990894abc324ae4"
+    size: 73073
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

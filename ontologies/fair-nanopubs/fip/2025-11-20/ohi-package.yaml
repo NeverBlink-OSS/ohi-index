@@ -1,0 +1,31 @@
+namespace: fair-nanopubs
+name: fip
+version: "2025-11-20"
+language: owl
+syntax: turtle
+roots: [fip.ttl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "FAIR Implementation Profile (FIP) Ontology"
+authors:
+  - name: "Tobias Kuhn"
+    link: "https://orcid.org/0000-0002-1267-0234"
+  - name: "Barbara Magagna"
+    link: "https://orcid.org/0000-0003-2195-3997"
+  - name: "Erik Schultes"
+    link: "https://orcid.org/0000-0001-8888-635X"
+publishers:
+  - name: "peta pico web"
+    link: "https://github.com/peta-pico"
+description: "This is an ontology of the FAIR Implementation Profiles (FIP) for the FAIR principles."
+keywords: []
+domains: [data-and-metadata, science-and-research]
+originalSources: ["https://peta-pico.github.io/FAIR-nanopubs/fip/index-en.html", "https://github.com/peta-pico/FAIR-nanopubs", "https://ecoportal.lifewatch.eu/ontologies/FIP_ONTOLOGY"]
+sources:
+  - url: https://raw.githubusercontent.com/peta-pico/FAIR-nanopubs/ad9eabb1c41f9920d165725ad9a7198d11751105/fip.ttl
+    sha256: "7927511149da2437e67bbbbbfc09c1c4cbd0db2af2cc47f4cc251d79c4f2d895"
+    size: 64108
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

@@ -1,0 +1,26 @@
+namespace: inrae
+name: ciqual
+version: "2020-12-03"
+language: owl
+syntax: rdfxml
+roots: [ciqual.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "CIQUAL Food Terms"
+authors:
+  - name: "Buche"
+publishers:
+  - name: "Buche"
+description: "This ontology contains a OWL representation of Ciqual food terms using Langual thesaurus."
+keywords: []
+domains: [agriculture-and-food, health-and-medicine]
+originalSources: ["https://agroportal.eu/ontologies/CIQUAL"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CIQUAL/submissions/1/download
+    name: ciqual.owl
+    sha256: "fdfbda7655153184af701f16097a5f72b9a1ac7b57e1c8f3b8e62a7b2efe77c6"
+    size: 8637813
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

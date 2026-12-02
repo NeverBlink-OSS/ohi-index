@@ -1,0 +1,33 @@
+namespace: scicrunch
+name: atom
+version: "2023-04-27"
+language: owl
+syntax: turtle
+roots: [atom.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Atlas Ontology Model"
+authors:
+  - name: "Heidi Kleven - https://orcid.org/0000-0002-3710-321X"
+  - name: "Tom Gillespie - https://orcid.org/0000-0002-7509-4801"
+  - name: "Trygve B. Leergaard - https://orcid.org/0000-0001-5965-8470"
+publishers:
+  - name: "FDI Laboratory"
+    link: "https://www.fdilab.org"
+contributors:
+  - name: "Jan G. Bjaalie - https://orcid.org/0000-0001-7899-906X"
+  - name: "Lyuba Zehl - https://orcid.org/0000-0002-5947-9939"
+  - name: "Maryann Martone - https://orcid.org/0000-0002-8406-3871"
+  - name: "Timo Dickscheid - https://orcid.org/0000-0002-9051-3701"
+description: "An ontology model for anatomical atlases."
+keywords: []
+domains: [organisms-and-anatomy, health-and-medicine]
+originalSources: ["https://github.com/SciCrunch/NIF-Ontology", "https://bioportal.bioontology.org/ontologies/ATOM"]
+sources:
+  - url: https://raw.githubusercontent.com/SciCrunch/NIF-Ontology/atom-1.0/ttl/atom.ttl
+    sha256: "4d9ad263bbcb0a83989b2136ff7061aeaceb2270e3943d671c26ef8fa967450f"
+    size: 36201
+  - url: https://github.com/SciCrunch/NIF-Ontology/blob/atom-1.0/LICENSE
+    sha256: "7e7170e3cebf88a9f60c7b8421418323c09304da1af4d5e90f4da1dc1c8a2661"
+    size: 18650

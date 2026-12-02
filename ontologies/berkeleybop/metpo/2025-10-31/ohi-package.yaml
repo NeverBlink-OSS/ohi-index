@@ -1,0 +1,26 @@
+namespace: berkeleybop
+name: metpo
+version: "2025-10-31"
+language: owl
+syntax: rdfxml
+roots: [metpo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "METPO"
+authors:
+  - name: "METPO Development Team"
+publishers:
+  - name: "Berkeley BOP"
+    link: "https://berkeleybop.org"
+description: "Microbial ecophysiological trait and phenotype ontology."
+keywords: []
+domains: [organisms-and-anatomy, ecology-and-biodiversity]
+originalSources: ["https://github.com/berkeleybop/metpo", "https://bioportal.bioontology.org/ontologies/METPO"]
+sources:
+  - url: https://raw.githubusercontent.com/berkeleybop/metpo/2025-10-31/metpo.owl
+    sha256: "49004242ef0c174c52995b3da489ad557e80f6077de858bcfa8af6df39d042fd"
+    size: 370810
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

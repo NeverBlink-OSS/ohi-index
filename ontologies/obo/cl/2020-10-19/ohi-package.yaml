@@ -1,0 +1,37 @@
+namespace: obo
+name: cl
+version: "2020-10-19"
+language: owl
+syntax: rdfxml
+roots: [cl.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Cell Ontology"
+authors:
+  - name: "obophenotype"
+    link: "https://github.com/obophenotype"
+publishers:
+  - name: "obophenotype"
+    link: "https://github.com/obophenotype"
+contributors:
+  - name: "Alexander Diehl"
+  - name: "Ceri van Slyke"
+  - name: "Chris Mungall"
+  - name: "David Osumi-Sutherland"
+  - name: "Jim Balhoff"
+  - name: "Melissa Haendel"
+  - name: "Nicole Vasilevsky"
+  - name: "Terry Meehan"
+  - name: "Yvonne Bradford"
+description: "An ontology of cell types."
+keywords: []
+domains: [organisms-and-anatomy, molecular-and-cell-biology]
+originalSources: ["http://cellontology.org", "https://github.com/obophenotype/cell-ontology", "https://bioportal.bioontology.org/ontologies/CL"]
+sources:
+  - url: https://raw.githubusercontent.com/obophenotype/cell-ontology/v2020-10-19/cl.owl
+    sha256: "650d3d1278187f6074730121fb71e8e8e0bfe8c7e18a934f7dfbdfab10b33b3f"
+    size: 4401163
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

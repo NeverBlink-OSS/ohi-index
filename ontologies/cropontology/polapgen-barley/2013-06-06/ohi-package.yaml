@@ -1,0 +1,30 @@
+namespace: cropontology
+name: polapgen-barley
+version: "2013-06-06"
+language: owl
+syntax: ntriples
+roots: [polapgen-barley.nt]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Barley Trait POLAPGEN Ontology"
+authors:
+  - name: "Hanna Ćwiek-Kupczyńska"
+    link: "https://orcid.org/0000-0001-9113-567X"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Anetta Kuczyńska"
+description: "Barley Trait Ontology template v 4, 6 June 2013 submitted by the Institute of Plant Genetics Poznan on behalf of Polapgen Consortium Poland."
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://agroportal.eu/ontologies/POLAPGEN_BARLEY"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/POLAPGEN_BARLEY/submissions/1/download
+    name: polapgen-barley.nt
+    sha256: "2e73cf42943c1eaa9b60b0b989dfa4f4d371c6205bc8720f46ddbcea5e9fc9cc"
+    size: 676668
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,26 @@
+namespace: obo
+name: mfmo
+version: "2013-11-16"
+language: owl
+syntax: rdfxml
+roots: [mfmo.owl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["obo/ro@2026-09-04"]
+title: "Mammalian Feeding Muscle Ontology"
+authors:
+  - name: "Robert Druzinsky"
+publishers:
+  - name: "Robert Druzinsky"
+description: "An antomy ontology for the muscles of the head and neck that participate in feeding, swallowing, and other oral-pharyngeal behaviors., The OBO Relations Ontology (RO) is a collection of OWL relations (ObjectProperties) intended for use across a wide variety of biological ontologies."
+keywords: []
+domains: [organisms-and-anatomy]
+originalSources: ["http://feedexp.org/", "https://github.com/RDruzinsky/feedontology", "https://bioportal.bioontology.org/ontologies/MFMO"]
+sources:
+  - url: https://raw.githubusercontent.com/RDruzinsky/feedontology/9a3c9cea4bc356c21aea04c7b0bf77986e8bd6a9/feed.owl
+    name: mfmo.owl
+    sha256: "730e4e358c9dccd365943a8bbff6aee596c04a078a96071d5ddf2078983b2c83"
+    size: 199737
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

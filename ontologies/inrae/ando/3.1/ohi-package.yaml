@@ -1,0 +1,30 @@
+namespace: inrae
+name: ando
+version: "3.1"
+language: owl
+syntax: rdfxml
+roots: [ando.rdf]
+licenses: ["CC-BY-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Animal Diseases Ontology"
+authors:
+  - name: "Jérémy Yon"
+  - name: "Sophie Aubin"
+  - name: "Marie-Colette Fauré"
+  - name: "Etienne Zundel"
+publishers:
+  - name: "INRA"
+    link: "http://www.inra.fr/"
+description: "The Animal Diseases Ontology includes information on diseases of production animals and their related pathogenic agents in French and English."
+keywords: ["http://aims.fao.org/aos/agrovoc/c_426"]
+domains: [agriculture-and-food, health-and-medicine]
+originalSources: ["https://agroportal.eu/ontologies/ANDO"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/ANDO/submissions/4/download
+    name: ando.rdf
+    sha256: "8ab17d1ec407803db7d68535bcc5a7ce2f96f8d5084003a3a7d5e31f82ad3980"
+    size: 1916270
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

@@ -1,0 +1,40 @@
+namespace: inrae
+name: atol
+version: "6.0"
+language: owl
+syntax: rdfxml
+roots: [atol.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Animal Trait Ontology for Livestock"
+authors:
+  - name: "Matthieu Reichstadt"
+  - name: "Jean Vernet"
+  - name: "Léa Joret"
+  - name: "Catherine Hurtaud"
+  - name: "Alice Fatet"
+  - name: "Marie-Christine Meunier-Salaün"
+  - name: "Jérôme Bugeon"
+  - name: "Claire Nédellec"
+  - name: "Isabelle Hue"
+  - name: "Olivier Dameron"
+  - name: "Pierre-Yves Le Bail"
+publishers:
+  - name: "INRA"
+contributors:
+  - name: "Bertrand Bed'Hom"
+    link: "https://orcid.org/0000-0002-0825-0886"
+  - name: "Edwige Quillet"
+description: "ATOL (Animal Trait Ontology for Livestock) is an ontology of characteristics defining phenotypes of livestock in their environment (EOL)."
+keywords: ["http://aims.fao.org/aos/agrovoc/c_423", "http://www.eionet.europa.eu/gemet/concept/994"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.atol-ontology.com/", "https://agroportal.eu/ontologies/ATOL"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/ATOL/submissions/156/download
+    name: atol.owl
+    sha256: "d3728191c0466d6dceb42b86e9c2fb0ea3e6fece206c502fb942934b14535af4"
+    size: 8676478
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

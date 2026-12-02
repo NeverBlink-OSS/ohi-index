@@ -1,0 +1,28 @@
+namespace: cropontology
+name: co-356
+version: "2019-11-29"
+language: owl
+syntax: rdfxml
+roots: [co-356.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "VITIS ontology"
+authors:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+description: "Grape Ontology including OIV and bioversity descriptors."
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://forgemia.inra.fr/urgi-is/ontologies/-/tree/develop/Vitis", "https://agroportal.eu/ontologies/CO_356"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_356/submissions/41/download
+    name: co-356.rdf
+    sha256: "79e8ad9c9b6ab80df57a59ed2598c16445631235a7125f10a2315856bc6195ea"
+    size: 430850
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

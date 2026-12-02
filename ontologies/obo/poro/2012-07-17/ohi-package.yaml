@@ -1,0 +1,27 @@
+namespace: obo
+name: poro
+version: "2012-07-17"
+language: owl
+syntax: rdfxml
+roots: [poro.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Porifera (sponge) ontology"
+authors:
+  - name: "Bob Thacker"
+  - name: "Chris Mungall"
+publishers:
+  - name: "obophenotype"
+    link: "https://github.com/obophenotype"
+description: "An ontology describing the anatomical structures and characteristics of Porifera (sponges)."
+keywords: []
+domains: [organisms-and-anatomy]
+originalSources: ["https://github.com/obophenotype/porifera-ontology", "https://bioportal.bioontology.org/ontologies/PORO"]
+sources:
+  - url: https://raw.githubusercontent.com/obophenotype/porifera-ontology/d916a690312ddc89603a6b54dd12ab0a7d797e43/src/ontology/poro.owl
+    sha256: "47fc2d7cd8b49c0b8e5bdbfcb01ff8e2a0c9e31f0a25b7f042a26c6ee9fc2cce"
+    size: 982737
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

@@ -1,0 +1,28 @@
+namespace: obo
+name: flopo
+version: "0.4"
+language: owl
+syntax: rdfxml
+roots: [flopo.owl]
+licenses: ["BSD-3-Clause"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Flora Phenotype Ontology"
+authors:
+  - name: "flora-phenotype-ontology"
+    link: "https://github.com/flora-phenotype-ontology"
+publishers:
+  - name: "flora-phenotype-ontology"
+    link: "https://github.com/flora-phenotype-ontology"
+description: "This is a draft of the Flora Phenotype Ontology."
+keywords: []
+domains: [organisms-and-anatomy, ecology-and-biodiversity]
+originalSources: ["http://wiki.pro-ibiosphere.eu/wiki/Traits_Task_Group", "https://github.com/flora-phenotype-ontology/flopoontology", "https://bioportal.bioontology.org/ontologies/FLOPO"]
+sources:
+  - url: https://raw.githubusercontent.com/flora-phenotype-ontology/flopoontology/0da9a685a373046bba111d9224bdc6990573c43e/ontology/flopo-inferred.owl
+    name: flopo.owl
+    sha256: "80d93a43ff6af39f7e5c93595aa0423f156ac6f2adc326a2bcb3fe1ffb810b3a"
+    size: 33729679
+  - url: https://github.com/flora-phenotype-ontology/flopoontology/blob/0da9a685a373046bba111d9224bdc6990573c43e/LICENSE
+    sha256: "71ab5d3ab3c7944b28fffb8d16ab426d12dcf36cf5b00fb82dc59f6dbce27354"
+    size: 1486

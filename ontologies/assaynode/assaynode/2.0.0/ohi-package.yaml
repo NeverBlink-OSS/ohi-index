@@ -1,0 +1,28 @@
+namespace: assaynode
+name: assaynode
+version: "2.0.0"
+language: owl
+syntax: rdfxml
+roots: [assaynode.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Assay node"
+authors:
+  - name: "Aliya Aktau"
+publishers:
+  - name: "Aliya Aktau"
+contributors:
+  - name: "Aliya Aktau"
+description: "An ontology about assay nodes."
+keywords: []
+domains: [molecular-and-cell-biology, science-and-research]
+originalSources: ["https://bioportal.bioontology.org/ontologies/ASSAYNODE"]
+sources:
+  - url: https://data.bioontology.org/ontologies/ASSAYNODE/submissions/2/download
+    name: assaynode.owl
+    sha256: "d8121c8cb06b7f779b6ab0394969b370b01886cba38a047d8ff4b8e5ab8659b1"
+    size: 35700
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

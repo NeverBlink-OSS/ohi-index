@@ -1,0 +1,27 @@
+namespace: hbcp
+name: bcio
+version: "2025-06-13"
+language: owl
+syntax: rdfxml
+roots: [bcio.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Behaviour Change Intervention Ontology"
+authors:
+  - name: "HumanBehaviourChangeProject"
+    link: "https://github.com/HumanBehaviourChangeProject"
+publishers:
+  - name: "HumanBehaviourChangeProject"
+    link: "https://github.com/HumanBehaviourChangeProject"
+description: "The Behaviour Change Intervention Ontology (BCIO) is an ontology for all aspects of human behaviour change interventions and their evaluation."
+keywords: ["human"]
+domains: [psychology-and-cognitive-science, health-and-medicine]
+originalSources: ["https://www.humanbehaviourchange.org/", "https://github.com/HumanBehaviourChangeProject/ontologies", "https://bioportal.bioontology.org/ontologies/BCIO"]
+sources:
+  - url: https://raw.githubusercontent.com/HumanBehaviourChangeProject/ontologies/v2025-06-13/bcio.owl
+    sha256: "92d680403b290ad09866ced344e19d48bf7693f7c3e9c978a7ec490cf611bf50"
+    size: 2030103
+  - url: https://github.com/HumanBehaviourChangeProject/ontologies/blob/v2025-06-13/LICENSE
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

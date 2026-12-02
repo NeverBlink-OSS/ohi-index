@@ -1,0 +1,31 @@
+namespace: elzeard
+name: c3po
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [c3po.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [LICENCE]
+dependencies: []
+title: "Crop Planning and Production Process Ontology"
+authors:
+  - name: "Elzeard"
+publishers:
+  - name: "Elzeard"
+contributors:
+  - name: "Clement Jonquet"
+    link: "https://orcid.org/0000-0002-2404-1582"
+  - name: "Catherine Roussey"
+    link: "https://orcid.org/0000-0002-3076-5499"
+description: "Crop Planning and Production Process Ontology aims at representing vegetable farming crop management knowledge."
+keywords: ["Diversified vegetable planning", "agricultural knowledge", "plant knowledge"]
+domains: [agriculture-and-food]
+originalSources: ["https://www.elzeard.co/ontologies/c3po/", "https://gitlab.com/serre-des-savoirs/c3po", "https://agroportal.eu/ontologies/C3PO"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/C3PO/submissions/2/download
+    name: c3po.rdf
+    sha256: "5e6a24035acf30206ec294d60379558e28a86cf04b3da96001c2742b0cac5841"
+    size: 676372
+  - url: https://gitlab.com/serre-des-savoirs/c3po/-/raw/8c911f4ae83af27f3d6295040480f327bfac30c0/LICENCE
+    sha256: "95df2e9564862e51d69683a899b6dcc8218d577057bdf67322880769ff85f29e"
+    size: 18649

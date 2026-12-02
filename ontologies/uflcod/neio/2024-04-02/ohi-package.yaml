@@ -1,0 +1,36 @@
+namespace: uflcod
+name: neio
+version: "2024-04-02"
+language: owl
+syntax: rdfxml
+roots: [neio.owl]
+licenses: ["CC0-1.0"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Neural Electronic Interface Ontology"
+authors:
+  - name: "University of Florida College of Dentistry"
+    link: "https://github.com/uflcod"
+publishers:
+  - name: "University of Florida College of Dentistry"
+    link: "https://github.com/uflcod"
+contributors:
+  - name: "Daniel Rathbun"
+  - name: "Bill Duncan"
+  - name: "Alex Diehl"
+  - name: "John Beverley"
+  - name: "Patrick Ray"
+  - name: "Gopikrishnan M Chandrasekharan"
+  - name: "Jisoo Seo"
+  - name: "Sam Smith"
+description: "The Neural Electronic Interface Ontology represents the types of devices used to interface with the central nervous system to enhance (or augment) stimuli from a subject's external environment, the conditions under which these devices should be employed, the assessment of a subject's sensory…"
+keywords: []
+domains: [health-and-medicine, sensors-and-devices]
+originalSources: ["https://github.com/uflcod/neural-electronic-interface-ontology/", "https://github.com/uflcod/neural-electronic-interface-ontology", "https://bioportal.bioontology.org/ontologies/NEIO"]
+sources:
+  - url: https://raw.githubusercontent.com/uflcod/neural-electronic-interface-ontology/v2024-04-02/neio.owl
+    sha256: "3c35880dc847d32c01c22f92f4ac8794a5d4c0c6e44dd15dc3a7f107936e72c4"
+    size: 488897
+  - url: https://github.com/uflcod/neural-electronic-interface-ontology/blob/v2024-04-02/LICENSE
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

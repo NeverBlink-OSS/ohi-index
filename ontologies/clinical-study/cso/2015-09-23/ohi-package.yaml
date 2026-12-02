@@ -1,0 +1,26 @@
+namespace: clinical-study
+name: cso
+version: "2015-09-23"
+language: owl
+syntax: rdfxml
+roots: [cso.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Clinical Study Ontology"
+authors:
+  - name: "Cameron Coffran"
+publishers:
+  - name: "Cameron Coffran"
+description: "Ontology to describe general clinical studies."
+keywords: []
+domains: [health-and-medicine, science-and-research]
+originalSources: ["https://bioportal.bioontology.org/ontologies/CSO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/CSO/submissions/1/download
+    name: cso.owl
+    sha256: "90bfe97fff2bc4abc04adec3fa7457255c54bce5f984884c195dfc2a80eb6364"
+    size: 12627
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

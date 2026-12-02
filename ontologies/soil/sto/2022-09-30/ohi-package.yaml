@@ -1,0 +1,27 @@
+namespace: soil
+name: sto
+version: "2022-09-30"
+language: owl
+syntax: turtle
+roots: [sto.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Soil Texture Ontology"
+authors:
+  - name: "d.martini@ktbl.de"
+publishers:
+  - name: "Kuratorium für Technik und Bauwesen in der Landwirtschaft"
+    link: "https://www.ktbl.de/"
+description: "This ontology contains a description of soil texture classes determined by sand, clay and silt fractions."
+keywords: []
+domains: [earth-and-environment, agriculture-and-food]
+originalSources: ["https://github.com/fairagro/SoilTextureOntology", "https://agroportal.eu/ontologies/STO"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/STO/submissions/1/download
+    name: sto.ttl
+    sha256: "2c8fa6553bb0cea443d535b9ac48b7ae450c548939425a09d131ebf8ff1ea8d7"
+    size: 60039
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

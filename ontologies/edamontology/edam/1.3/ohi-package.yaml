@@ -1,0 +1,28 @@
+namespace: edamontology
+name: edam
+version: "1.3"
+language: owl
+syntax: rdfxml
+roots: [edam.owl]
+licenses: ["CC-BY-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "EDAM: An ontology of bioinformatics operations, types of data and identifiers, data formats, and topics"
+authors:
+  - name: "Matúš Kalaš"
+  - name: "Jon Ison"
+publishers:
+  - name: "Matúš Kalaš"
+  - name: "Jon Ison"
+description: "EDAM (EMBRACE Data And Methods) is an ontology of bioinformatics operations (tool, application, or workflow functions), types of data, topics (application domains), and data formats."
+keywords: []
+domains: [software-and-computing, data-and-metadata, molecular-and-cell-biology]
+originalSources: ["http://edamontology.org", "https://bioportal.bioontology.org/ontologies/EDAM"]
+sources:
+  - url: https://data.bioontology.org/ontologies/EDAM/submissions/19/download
+    name: edam.owl
+    sha256: "cb86cad110e068f562c621e57b8dc7df4a2655049e7be404c853727307b798d8"
+    size: 2646230
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

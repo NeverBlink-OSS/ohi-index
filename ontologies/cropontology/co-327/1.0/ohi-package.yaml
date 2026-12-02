@@ -1,0 +1,29 @@
+namespace: cropontology
+name: co-327
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [co-327.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Pearl Millet Ontology"
+authors:
+  - name: "Tom Hash, Drabo Inoussa"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Praveen Reddy"
+description: "CGIAR Pearl Millet Ontology."
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://agroportal.eu/ontologies/CO_327"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_327/submissions/3/download
+    name: co-327.rdf
+    sha256: "3d020e6ce79d870131e1bdf7b1ef5de36e2815b04bcb7a864b1f372d02ef1942"
+    size: 289627
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

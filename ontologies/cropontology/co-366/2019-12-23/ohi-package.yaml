@@ -1,0 +1,37 @@
+namespace: cropontology
+name: co-366
+version: "2019-12-23"
+language: owl
+syntax: rdfxml
+roots: [co-366.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Bambara groundnut ontology"
+authors:
+  - name: "Liliana Andres Hernandez"
+    link: "https://orcid.org/0000-0002-7696-731X"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Wai Kuan Ho"
+    link: "https://orcid.org/0000-0003-4622-1696"
+  - name: "Michael Abberton"
+    link: "https://orcid.org/0000-0003-2555-9591"
+  - name: "Sean Mayes"
+    link: "https://orcid.org/0000-0003-4770-3662"
+  - name: "Razlin Azman"
+    link: "https://orcid.org/0000-0003-3962-0736"
+description: "This ontology is a part of the the Crop Ontology project, as an essential source of traits and variables to support the standardization of the breeding databases."
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_366-bambara-goundnut-traits", "https://agroportal.eu/ontologies/CO_366"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_366/submissions/23/download
+    name: co-366.rdf
+    sha256: "2946295e628f652d45420765f1f97fd808c884e1aa5d9aea3b029476c923f18a"
+    size: 470263
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

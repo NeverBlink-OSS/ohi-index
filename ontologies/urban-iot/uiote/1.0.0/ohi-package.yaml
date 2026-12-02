@@ -1,0 +1,32 @@
+namespace: urban-iot
+name: uiote
+version: "1.0.0"
+language: owl
+syntax: ntriples
+roots: [uiote.nt]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["urban-iot/uiot@1.0.0"]
+title: "Urban IoT Ontologies - Electric Mobility Module"
+authors:
+  - name: "Ilaria Baroni"
+  - name: "Irene Celino"
+  - name: "Mario Scrocca"
+publishers:
+  - name: "Comune di Milano"
+    link: "https://www.comune.milano.it/"
+contributors:
+  - name: "Area Pianificazione e Monitoraggio"
+  - name: "Direzione Mobilità e Trasporti - Area Pianificazione e Programmazione Mobilità"
+  - name: "Direzione Sistemi Informativi ed Agenda Digitale - Area Gestione ed Integrazione Dati"
+description: "Electric Mobility module of the suite of ontologies for urban IoT devices."
+keywords: ["IoT", "Transport"]
+originalSources: ["https://github.com/Comune-Milano/ontologie-iot-urbani", "https://comune-milano.github.io/ontologie-iot-urbani/docs/electric/index-en.html"]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/uiote/versions/2020-01-01.n3
+    name: uiote.nt
+    sha256: "03940646e037c9cd799d0889a16c19b0b0aad974103de606f34b541eda4321c6"
+    size: 83544
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,30 @@
+namespace: dataone
+name: sasap
+version: "0.3"
+language: owl
+syntax: turtle
+roots: [sasap.ttl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "The State of Alaska's Salmon and People Ontology"
+authors:
+  - name: "https://orcid.org/0000-0002-5300-3075"
+  - name: "https://orcid.org/0000-0002-0381-3766"
+  - name: "https://orcid.org/0000-0003-0632-7576"
+  - name: "https://orcid.org/0000-0003-0077-4738"
+publishers:
+  - name: "DataONE"
+    link: "https://dataone.org"
+description: "An ontology which represents information about the State of Alaska's Salmon and People (SASAP) project, as well as knowledge about salmon, features of their habitats, salmon stakeholders, and related entities."
+keywords: []
+domains: [ecology-and-biodiversity, social-sciences]
+originalSources: ["https://github.com/DataONEorg/sem-prov-ontologies", "https://bioportal.bioontology.org/ontologies/SASAP"]
+sources:
+  - url: https://raw.githubusercontent.com/DataONEorg/sem-prov-ontologies/8a5ad588ece0fbb45f9ac7b8f32dcf1ce449db40/salmon/SASAP.owl
+    name: sasap.ttl
+    sha256: "b9cf0ca8a60da3825581210a8873ea047be42741fa2bea71990d1d6d36dee767"
+    size: 332088
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

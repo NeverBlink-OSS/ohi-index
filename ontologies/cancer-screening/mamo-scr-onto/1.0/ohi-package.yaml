@@ -1,0 +1,28 @@
+namespace: cancer-screening
+name: mamo-scr-onto
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [mamo-scr-onto.owl]
+licenses: ["CC-BY-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Mammography screening recommendation"
+authors:
+  - name: "Cindy Acuña"
+  - name: "Yasmine Anchén"
+publishers:
+  - name: "Cindy Acuña"
+  - name: "Yasmine Anchén"
+description: "This is an ontology that represents a variety of entities and classifications that share the knowledge of the recommendations provided by the guideline from the American Cancer Society on Breast Cancer Screening for Women at Average Risk."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://bioportal.bioontology.org/ontologies/MAMO-SCR-ONTO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/MAMO-SCR-ONTO/submissions/1/download
+    name: mamo-scr-onto.owl
+    sha256: "581f31cc7eaea7d0201605fbe4deb429c00f53992d17d0b06168122f32a33105"
+    size: 71649
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

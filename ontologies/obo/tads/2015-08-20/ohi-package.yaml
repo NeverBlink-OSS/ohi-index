@@ -1,0 +1,27 @@
+namespace: obo
+name: tads
+version: "2015-08-20"
+language: owl
+syntax: rdfxml
+roots: [tads.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Tick Gross Anatomy Ontology"
+authors:
+  - name: "VEuPathDB-ontology"
+    link: "https://github.com/VEuPathDB-ontology"
+publishers:
+  - name: "VEuPathDB-ontology"
+    link: "https://github.com/VEuPathDB-ontology"
+description: "The anatomy of the Tick, <i>Families: Ixodidae, Argassidae</i>."
+keywords: []
+domains: [organisms-and-anatomy]
+originalSources: ["http://www.anobase.org", "https://github.com/VEuPathDB-ontology/TADS", "https://bioportal.bioontology.org/ontologies/TADS"]
+sources:
+  - url: https://raw.githubusercontent.com/VEuPathDB-ontology/TADS/v2015-08-20/tads.owl
+    sha256: "fe4e03b0010905e1518a0a29c505d49c7a5b3619fd9d5af3a59b7096d998db3c"
+    size: 1387166
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

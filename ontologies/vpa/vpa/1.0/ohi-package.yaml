@@ -1,0 +1,30 @@
+namespace: vpa
+name: vpa
+version: "1.0"
+language: owl
+syntax: ntriples
+roots: [vpa.nt]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "ERA ontology for verified permissions"
+authors:
+  - name: "Ghislain Auguste Atemezing"
+  - name: "Maarten Duhoux"
+publishers:
+  - name: "European Union Agency for Railways"
+    link: "https://www.era.europa.eu/"
+contributors:
+  - name: "OPD Unit"
+    link: "https://www.era.europa.eu/"
+description: "ERA ontology for verified permissions, as applied in vehicle(type) authorisations, registrations and approvals."
+keywords: ["Methods", "Transport"]
+originalSources: ["https://gitlab.com/era-europa-eu/public/interoperable-data-programme/era-ontology/vpa-ontology"]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/vpa/versions/2025-05-23.n3
+    name: vpa.nt
+    sha256: "e3feaa8f83822e1a02626fc1ed9458208672e8a438fb908f6e0455427e6826d0"
+    size: 64514
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

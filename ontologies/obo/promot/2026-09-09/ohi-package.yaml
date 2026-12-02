@@ -1,0 +1,70 @@
+namespace: obo
+name: promot
+version: "2026-09-09"
+language: owl
+syntax: rdfxml
+roots: [promot.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "PROMOT ontology"
+authors:
+  - name: "Cynthia Gagnon OT, PhD"
+  - name: "CIUSSS Saguenay-Lac-Saint-Jean, University of Sherbrooke"
+  - name: "https://orcid.org/0000-0003-2829-8470"
+  - name: "Juliette Potier MSc"
+  - name: "Imagine Institute"
+  - name: "https://orcid.org/0009-0000-5160-7927"
+  - name: "Paul Fabry MD, PhD student"
+  - name: "University of Sherbrooke"
+  - name: "https://orcid.org/0000-0002-3336-2476"
+publishers:
+  - name: "Cynthia Gagnon OT, PhD"
+  - name: "CIUSSS Saguenay-Lac-Saint-Jean, University of Sherbrooke"
+  - name: "https://orcid.org/0000-0003-2829-8470"
+  - name: "Juliette Potier MSc"
+  - name: "Imagine Institute"
+  - name: "https://orcid.org/0009-0000-5160-7927"
+  - name: "Paul Fabry MD, PhD student"
+  - name: "University of Sherbrooke"
+  - name: "https://orcid.org/0000-0002-3336-2476"
+contributors:
+  - name: "Alexandre Girard"
+  - name: "University of Sherbrooke"
+  - name: "Anita Burgun MD, PhD"
+  - name: "Assistance publique - Hôpitaux de Paris, Imagine Institute, Université Paris Cité"
+  - name: "https://orcid.org/0000-0001-6855-4366"
+  - name: "Carole Faviez PhD"
+  - name: "Imagine Institute"
+  - name: "https://orcid.org/0000-0002-1500-0236"
+  - name: "Claudia Côté RD, PhD"
+  - name: "https://orcid.org/0000-0003-2508-2500"
+  - name: "Daniel Natera-De Benito MD, PhD"
+  - name: "Hospital Sant Joan de Déu"
+  - name: "https://orcid.org/0000-0001-7764-2085"
+  - name: "Elizabeth Angelevski DC"
+  - name: "https://orcid.org/0009-0008-3096-582X"
+  - name: "European Joint Programme on Rare Diseases (EJP RD)"
+  - name: "Website: https://www.ejprarediseases.org/"
+  - name: "Hanns Lochmüller MD"
+  - name: "University of Ottawa, Children's Hospital of Eastern Ontario"
+  - name: "https://orcid.org/0000-0003-2324-8001"
+  - name: "Mansoore Gholizade MD"
+  - name: "Rachel Thompson PhD"
+  - name: "Children's Hospital of Eastern Ontario"
+  - name: "https://orcid.org/0000-0002-6889-0121"
+  - name: "Silvia Cerezo Corredera MD"
+  - name: "https://orcid.org/0000-0002-3391-9772"
+  - name: "Xuanning Yang, medical student"
+description: "The PROMOT ontology was built in the context of the \"Performing a Rare Disease-Oriented Master Observational Trial\" initiative (PROMOT initiative)."
+keywords: ["Congenital Myasthenic Syndrom", "Oculopharyngeal Muscular Dystrophy", "Functionning", "Participation", "Congenital Myopathy", "Activity", "Disability", "Phenotype"]
+domains: [health-and-medicine]
+originalSources: ["https://github.com/JuPoIm/promot", "https://github.com/JuPoIm/promot/", "https://bioportal.bioontology.org/ontologies/PROMOT"]
+sources:
+  - url: https://raw.githubusercontent.com/JuPoIm/promot/9a60094a79553964debaa7d7a751f37ea9cd01c0/promot-int.owl
+    name: promot.owl
+    sha256: "036904f89043d7ce82ba93a2f1ac2a9da30033916047d169620e3a2e87089956"
+    size: 3671293
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,28 @@
+namespace: obo
+name: gno
+version: "2019-09-23"
+language: owl
+syntax: rdfxml
+roots: [gno.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Glycan Naming Ontology"
+authors:
+  - name: "glygen-glycan-data"
+    link: "https://github.com/glygen-glycan-data"
+publishers:
+  - name: "glygen-glycan-data"
+    link: "https://github.com/glygen-glycan-data"
+description: "An ontology for glycans based on GlyTouCan, but organized by subsumption."
+keywords: []
+domains: [chemistry, molecular-and-cell-biology]
+originalSources: ["https://github.com/glygen-glycan-data/GNOme", "https://bioportal.bioontology.org/ontologies/GNO"]
+sources:
+  - url: https://raw.githubusercontent.com/glygen-glycan-data/GNOme/V1.2.0/GNOme.owl
+    name: gno.owl
+    sha256: "b817532ad13d92801b4f1c3c6c7ee9800f7b091c7511a0085b866fca1f67d99b"
+    size: 39677389
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

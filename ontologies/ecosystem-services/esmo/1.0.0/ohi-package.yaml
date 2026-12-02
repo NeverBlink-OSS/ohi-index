@@ -1,0 +1,28 @@
+namespace: ecosystem-services
+name: esmo
+version: "1.0.0"
+language: owl
+syntax: rdfxml
+roots: [esmo.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "ESMO 2024"
+authors:
+  - name: "Flavio Affinito"
+publishers:
+  - name: "Flavio Affinito"
+contributors:
+  - name: "Flavio Affinito"
+description: "The Ecosystem Services Monitoring Ontology systematises the language of ecosystem services across major conceptual frameworks advancing conceptual clarity and operationalisation of ecosystem services."
+keywords: []
+domains: [ecology-and-biodiversity, earth-and-environment]
+originalSources: ["https://github.com/FlavAff/ESMOntology/tree/main", "https://github.com/FlavAff/ESMOntology", "https://ecoportal.lifewatch.eu/ontologies/ESMO"]
+sources:
+  - url: https://raw.githubusercontent.com/FlavAff/ESMOntology/9c2451328ab9beacc92843044a2d6be82c364fe1/Code/ESMOdata.rdf
+    name: esmo.rdf
+    sha256: "0d0c7eddaaae3035f5e4924906c9528d8b98df41dfef7e80c3f3c2038b165dec"
+    size: 268682
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

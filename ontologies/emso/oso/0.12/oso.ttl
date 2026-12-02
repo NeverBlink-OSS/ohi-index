@@ -1,0 +1,2441 @@
+@prefix : <https://w3id.org/earthsemantics/OSO#> .
+@prefix OSO: <https://w3id.org/earthsemantics/OSO#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix void: <http://rdfs.org/ns/void#> .
+@prefix terms: <http://purl.org/dc/terms/> .
+@prefix schema: <http://schema.org/> .
+@prefix metadata: <http://data.bioontology.org/metadata/> .
+@prefix ontology: <http://example.org/ontology#> .
+@prefix geosparql: <http://www.opengis.net/ont/geosparql#> .
+@prefix wgs84_pos: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@base <https://w3id.org/earthsemantics/OSO#> .
+
+<https://w3id.org/earthsemantics/OSO> rdf:type owl:Ontology ;
+                                       terms:contributor <mailto:emso.dmsg@emso-eu.org> ;
+                                       terms:created "\"2025-04-04\"" ;
+                                       terms:creator "<https://orcid.org/0009-0008-1759-5254>"@en ;
+                                       terms:description "Descriptive ontology for open seas observatories (including all EMSO observatories for European Multidisciplinary Seafloor and water column Observatories)"@en ;
+                                       terms:licence "<https://creativecommons.org/licenses/by/4.0/>"^^xsd:anyURI ;
+                                       terms:modified "\"2025-04-15\"" ;
+                                       terms:publisher "<https://github.com/emso-eric/oso-ontology>" ;
+                                       terms:source "<https://github.com/emso-eric/oso-ontology>"^^xsd:anyURI ;
+                                       terms:title "Open Seas Observatory Ontology"@en ;
+                                       vann:preferredNamespacePrefix "OSO" ;
+                                       vann:preferredNamespaceUri "https://earthportal.eu/ontologies/OSO#"^^xsd:anyURI ;
+                                       void:uriSpace "\"https://earthportal.eu/ontologies/OSO#\""^^xsd:anyURI ;
+                                       rdfs:comment "Ontology describing the relationships between Regional Facilities, Sites, Platforms, Research Infrastructures, Organizations, Cruises, and the persons in charge of each levels."@en ;
+                                       rdfs:label "Open Seas Observatories"@en ;
+                                       rdfs:seeAlso "<https://github.com/emso-eric/oso-ontology>" ;
+                                       owl:versionInfo 0.12 ;
+                                       skos:definition "This ontology aims to describe underwater observatories, in particular those associated with the European Multidisciplinary Seafloor and water column Observatories (EMSO), which is an European Research Infrastructure Consortium (ERIC) since 2016."@en ;
+                                       skos:prefLabel "Open Sea Observatories"@en .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://data.bioontology.org/metadata/prefixIRI
+metadata:prefixIRI rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/contributor
+terms:contributor rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/created
+terms:created rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/creator
+terms:creator rdf:type owl:AnnotationProperty ;
+              rdfs:range schema:Person .
+
+
+###  http://purl.org/dc/terms/description
+terms:description rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/licence
+terms:licence rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/modified
+terms:modified rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/publisher
+terms:publisher rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/source
+terms:source rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/title
+terms:title rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespacePrefix
+vann:preferredNamespacePrefix rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespaceUri
+vann:preferredNamespaceUri rdf:type owl:AnnotationProperty .
+
+
+###  http://rdfs.org/ns/void#uriSpace
+void:uriSpace rdf:type owl:AnnotationProperty .
+
+
+###  http://www.opengis.net/ont/geosparql#asWKT
+geosparql:asWKT rdf:type owl:AnnotationProperty ;
+                rdfs:subPropertyOf foaf:title .
+
+
+###  http://www.w3.org/2002/07/owl#sameAs
+owl:sameAs rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2004/02/skos/core#altLabel
+skos:altLabel rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2004/02/skos/core#definition
+skos:definition rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2004/02/skos/core#note
+skos:note rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2004/02/skos/core#prefLabel
+skos:prefLabel rdf:type owl:AnnotationProperty .
+
+
+###  http://xmlns.com/foaf/0.1/name
+foaf:name rdf:type owl:AnnotationProperty .
+
+
+###  http://xmlns.com/foaf/0.1/title
+foaf:title rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Datatypes
+#################################################################
+
+###  http://www.w3.org/2001/XMLSchema#date
+xsd:date rdf:type rdfs:Datatype .
+
+
+###  http://www.w3.org/2001/XMLSchema#gYearMonth
+xsd:gYearMonth rdf:type rdfs:Datatype .
+
+
+###  http://www.w3.org/2003/01/geo/wgs84_pos#wktLiteral
+wgs84_pos:wktLiteral rdf:type rdfs:Datatype .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://example.org/ontology#associatedWithRI
+ontology:associatedWithRI rdf:type owl:ObjectProperty ;
+                          rdfs:domain ontology:RF ;
+                          rdfs:range ontology:RI ;
+                          rdfs:comment "A Regional Facility is associated with one or more Research Infrastructures."@en ;
+                          rdfs:label "Regional Facility is associated with a Research Infrastructure"@en .
+
+
+###  http://example.org/ontology#containsPlatform
+ontology:containsPlatform rdf:type owl:ObjectProperty ;
+                          rdfs:domain ontology:SI ;
+                          rdfs:range <http://www.w3.org/ns/sosa/Platform> ;
+                          rdfs:comment "A site contains one or more platforms."@en ;
+                          rdfs:label "Site contains a Platform"@en .
+
+
+###  http://example.org/ontology#containsSite
+ontology:containsSite rdf:type owl:ObjectProperty ;
+                      rdfs:domain ontology:RF ;
+                      rdfs:range ontology:SI ;
+                      rdfs:comment "A Regional Facility contains one or more Sites."@en ;
+                      rdfs:label "Regional Facility contains a Site"@en .
+
+
+###  http://example.org/ontology#hasPrincipalInvestigator
+ontology:hasPrincipalInvestigator rdf:type owl:ObjectProperty ;
+                                  rdfs:domain <http://www.w3.org/ns/sosa/Platform> ;
+                                  rdfs:range schema:Person ;
+                                  rdfs:comment "A Platform may have zero or more Principal Investigators."@en ;
+                                  rdfs:label "Platform has a Principal Investigator"@en .
+
+
+###  http://example.org/ontology#hasRegionalTeamLeader
+ontology:hasRegionalTeamLeader rdf:type owl:ObjectProperty ;
+                               rdfs:domain ontology:RF ;
+                               rdfs:range schema:Person ;
+                               rdfs:comment "A Regional Facility is managed by one Regional Team Leader."@en ;
+                               rdfs:label "Regional Faciliy has a Regional Team Leader"@en .
+
+
+###  http://example.org/ontology#hasSiteResponsible
+ontology:hasSiteResponsible rdf:type owl:ObjectProperty ;
+                            rdfs:domain ontology:SI ;
+                            rdfs:range schema:Person ;
+                            rdfs:comment "A Site is managed by one Site Responsible."@en ;
+                            rdfs:label "Site has a Site Responsible"@en .
+
+
+###  http://example.org/ontology#ledByOrganization
+ontology:ledByOrganization rdf:type owl:ObjectProperty ;
+                           rdfs:domain ontology:RF ;
+                           rdfs:range foaf:Organization ;
+                           rdfs:comment "A Regional Facility is managed by one or more Organizations."@en ;
+                           rdfs:label "Regional Facility is managed by an Organization"@en .
+
+
+###  http://example.org/ontology#linkedToCampaigns
+ontology:linkedToCampaigns rdf:type owl:ObjectProperty ;
+                           rdfs:domain ontology:RF ;
+                           rdfs:range ontology:OceanographicCampaign ;
+                           rdfs:comment "A Regional Facility is linked to zero or more Oceanographic Campaigns."@en ;
+                           rdfs:label "Regional Facility is linked to Cruise"@en .
+
+
+###  http://example.org/ontology#linkedToSeries
+ontology:linkedToSeries rdf:type owl:ObjectProperty ;
+                        rdfs:domain ontology:RF ;
+                        rdfs:range ontology:SeriesOfOceanographicCampaigns ;
+                        rdfs:comment "A Regional Facility is linked to zero or more of series of Oceanographic Campaigns."@en ;
+                        rdfs:label "Regional Facility is linked to a Series of Cruises"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#ERIC_has_a_Director_General
+OSO:ERIC_has_a_Director_General rdf:type owl:ObjectProperty ;
+                                rdfs:domain OSO:ERIC ;
+                                rdfs:range schema:Person .
+
+
+###  https://w3id.org/earthsemantics/OSO#ERICfederate
+OSO:ERICfederate rdf:type owl:ObjectProperty ;
+                 rdfs:domain OSO:ERIC ;
+                 rdfs:range ontology:RI ;
+                 skos:prefLabel "ERIC federated a Research Infrastructure"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Platform_contains_Subplatforms
+OSO:Platform_contains_Subplatforms rdf:type owl:ObjectProperty ;
+                                   rdfs:domain <http://www.w3.org/ns/sosa/Platform> ;
+                                   rdfs:range OSO:Subplatform ;
+                                   skos:prefLabel "Plaform can contain several sub-platforms"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Project_is_led_by_an_Organization
+OSO:Project_is_led_by_an_Organization rdf:type owl:ObjectProperty ;
+                                      rdfs:domain OSO:Project ;
+                                      rdfs:range foaf:Organization ;
+                                      skos:prefLabel "Project is led by an organization"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#RFisRelatedTo
+OSO:RFisRelatedTo rdf:type owl:ObjectProperty ;
+                  rdfs:domain ontology:RF ;
+                  rdfs:range ontology:RI ;
+                  rdfs:comment "A Regional Facility is related to zero or more Research Infrastructure" ;
+                  skos:prefLabel "Regional Facility is related to a Research Infrastructure"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#RFisledby
+OSO:RFisledby rdf:type owl:ObjectProperty ;
+              rdfs:domain ontology:RI ;
+              rdfs:range schema:Person ;
+              skos:prefLabel "Research Infrastructure is led by"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#RFispartofRI
+OSO:RFispartofRI rdf:type owl:ObjectProperty ;
+                 rdfs:domain ontology:RF ;
+                 rdfs:range ontology:RI ;
+                 skos:prefLabel "Regional Facility is part of a Research Infrastructure"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#RegionalFacility_is_linked_to_a_project
+OSO:RegionalFacility_is_linked_to_a_project rdf:type owl:ObjectProperty ;
+                                            rdfs:domain ontology:RF ;
+                                            rdfs:range OSO:Project ;
+                                            skos:prefLabel "Regional Facility is linked to a project"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Regional_Facility_is_part_of_EMSO_ERIC
+OSO:Regional_Facility_is_part_of_EMSO_ERIC rdf:type owl:ObjectProperty ;
+                                           rdfs:domain ontology:RF ;
+                                           rdfs:range OSO:ERIC ;
+                                           skos:prefLabel "Regional Facility is part an ERIC"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Site_has_Latitude
+OSO:Site_has_Latitude rdf:type owl:ObjectProperty ,
+                               owl:FunctionalProperty ;
+                      rdfs:domain ontology:SI ,
+                                  OSO:Subsite ;
+                      rdfs:range [ rdf:type owl:Restriction ;
+                                   owl:onProperty OSO:Site_has_Latitude ;
+                                   owl:someValuesFrom wgs84_pos:Latitude
+                                 ] ;
+                      rdfs:label "Site has Latitude"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Site_has_Longitude
+OSO:Site_has_Longitude rdf:type owl:ObjectProperty ,
+                                owl:FunctionalProperty ;
+                       rdfs:domain ontology:SI ,
+                                   OSO:Subsite ;
+                       rdfs:range [ rdf:type owl:Restriction ;
+                                    owl:onProperty OSO:Site_has_Latitude ;
+                                    owl:someValuesFrom wgs84_pos:Longitude
+                                  ] ;
+                       rdfs:label "Site has Longitude"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Site_has_a_Subsite
+OSO:Site_has_a_Subsite rdf:type owl:ObjectProperty ;
+                       rdfs:domain ontology:SI ;
+                       rdfs:range OSO:Subsite ;
+                       rdfs:comment "A site can be associated to one or more subsites"@en ;
+                       skos:prefLabel "Site has a subsite"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Subsite_contains_a_Platform
+OSO:Subsite_contains_a_Platform rdf:type owl:ObjectProperty ;
+                                rdfs:domain OSO:Subsite ;
+                                rdfs:range <http://www.w3.org/ns/sosa/Platform> ;
+                                rdfs:comment "a subsite contains one or more platforms"@en ;
+                                skos:prefLabel "Subsite contains a platform"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#hasBoundingBox
+OSO:hasBoundingBox rdf:type owl:ObjectProperty ;
+                   rdfs:domain ontology:RF ;
+                   rdfs:range wgs84_pos:BoundingBox ;
+                   rdfs:comment "Links a regional facility to its spatial extent, aligned with EX_Extent/EX_GeographicBoundingBox in ISO 19115-3."@en ;
+                   rdfs:label "has Bounding Box"@en ;
+                   skos:prefLabel "Regional Facility has a bouding box"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#hasCountry
+OSO:hasCountry rdf:type owl:ObjectProperty ;
+               rdfs:domain ontology:RF ,
+                           ontology:RI ,
+                           foaf:Organization ;
+               rdfs:range <http://dbpedia.org/ontology/Country> ;
+               rdfs:label "has a country"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#hasGeometry
+OSO:hasGeometry rdf:type owl:ObjectProperty ,
+                         owl:FunctionalProperty ;
+                rdfs:domain ontology:SI ,
+                            OSO:Subsite ;
+                rdfs:range geosparql:Geometry .
+
+
+###  https://w3id.org/earthsemantics/OSO#hasLocation
+OSO:hasLocation rdf:type owl:ObjectProperty ;
+                rdfs:domain ontology:RF ;
+                rdfs:range OSO:Location ;
+                skos:prefLabel "has location"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#hasMaxDepth
+OSO:hasMaxDepth rdf:type owl:ObjectProperty ;
+                rdfs:domain ontology:SI ,
+                            OSO:Subsite ;
+                rdfs:range [ rdf:type owl:Restriction ;
+                             owl:onProperty OSO:maxWaterDepth ;
+                             owl:someValuesFrom xsd:integer
+                           ] ;
+                rdfs:label "Site has maximum depth"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#hasMinDepth
+OSO:hasMinDepth rdf:type owl:ObjectProperty ;
+                rdfs:domain ontology:SI ,
+                            OSO:Subsite ;
+                rdfs:range [ rdf:type owl:Restriction ;
+                             owl:onProperty OSO:minWaterDepth ;
+                             owl:someValuesFrom xsd:integer
+                           ] ;
+                rdfs:label "Site has minimum depth"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#isMemberof
+OSO:isMemberof rdf:type owl:ObjectProperty ;
+               rdfs:domain foaf:Organization ;
+               rdfs:range OSO:ERIC ;
+               skos:prefLabel "Organization is member of an ERIC"@en .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://schema.org/endDate
+schema:endDate rdf:type owl:DatatypeProperty ;
+               rdfs:domain OSO:Project ;
+               rdfs:range xsd:date .
+
+
+###  http://schema.org/startDate
+schema:startDate rdf:type owl:DatatypeProperty ;
+                 rdfs:domain OSO:Project ;
+                 rdfs:range xsd:date .
+
+
+###  http://www.w3.org/2003/01/geo/wgs84_pos#Latitude
+wgs84_pos:Latitude rdf:type owl:DatatypeProperty ;
+                   rdfs:domain geosparql:Geometry ;
+                   rdfs:range xsd:double .
+
+
+###  http://www.w3.org/2003/01/geo/wgs84_pos#Longitude
+wgs84_pos:Longitude rdf:type owl:DatatypeProperty ;
+                    rdfs:domain geosparql:Geometry ;
+                    rdfs:range xsd:double .
+
+
+###  http://xmlns.com/foaf/0.1/homepage
+foaf:homepage rdf:type owl:DatatypeProperty ;
+              rdfs:domain ontology:RF ,
+                          ontology:RI ,
+                          ontology:SI ,
+                          foaf:Organization ,
+                          OSO:ERIC ;
+              rdfs:range xsd:anyURI .
+
+
+###  https://w3id.org/earthsemantics/OSO#DistanceFromLand
+OSO:DistanceFromLand rdf:type owl:DatatypeProperty ;
+                     rdfs:domain ontology:RF ,
+                                 ontology:SI ;
+                     rdfs:range xsd:integer ;
+                     rdfs:comment "value expressed in nautical miles (NM)"@en ;
+                     skos:prefLabel "Distance from land"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#dateFirstDeployment
+OSO:dateFirstDeployment rdf:type owl:DatatypeProperty ;
+                        rdfs:domain ontology:RF ,
+                                    ontology:SI ,
+                                    <http://www.w3.org/ns/sosa/Platform> ,
+                                    OSO:Subplatform ,
+                                    OSO:Subsite ;
+                        rdfs:range xsd:date ;
+                        skos:prefLabel "Date of first deployment"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#hasDOI
+OSO:hasDOI rdf:type owl:DatatypeProperty ;
+           rdfs:domain ontology:OceanographicCampaign ,
+                       ontology:SeriesOfOceanographicCampaigns ;
+           rdfs:range xsd:string .
+
+
+###  https://w3id.org/earthsemantics/OSO#hasEastLongitude
+OSO:hasEastLongitude rdf:type owl:DatatypeProperty ;
+                     rdfs:domain wgs84_pos:BoundingBox ;
+                     rdfs:range xsd:float ;
+                     rdfs:comment "Corresponds to eastBoundLongitude in ISO 19115-3"@en ;
+                     rdfs:label "East Longitude"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#hasNorthLatitude
+OSO:hasNorthLatitude rdf:type owl:DatatypeProperty ;
+                     rdfs:domain wgs84_pos:BoundingBox ;
+                     rdfs:range xsd:float ;
+                     rdfs:comment "Corresponds to northBoundLatitude in ISO 19115-3"@en ;
+                     rdfs:label "North Latitude"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#hasORCID
+OSO:hasORCID rdf:type owl:DatatypeProperty ;
+             rdfs:domain schema:Person ;
+             rdfs:range xsd:anyURI .
+
+
+###  https://w3id.org/earthsemantics/OSO#hasSouthLatitude
+OSO:hasSouthLatitude rdf:type owl:DatatypeProperty ;
+                     rdfs:domain wgs84_pos:BoundingBox ;
+                     rdfs:range xsd:float ;
+                     rdfs:comment "Corresponds to southBoundLatitude in ISO 19115-3"@en ;
+                     rdfs:label "South Latitude"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#hasWestLongitude
+OSO:hasWestLongitude rdf:type owl:DatatypeProperty ;
+                     rdfs:domain wgs84_pos:BoundingBox ;
+                     rdfs:range xsd:float ;
+                     rdfs:comment "Corresponds to westBoundLongitude in ISO 19115-3"@en ;
+                     rdfs:label "West Longitude"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#maxWaterDepth
+OSO:maxWaterDepth rdf:type owl:DatatypeProperty ;
+                  rdfs:domain ontology:RF ,
+                              ontology:SI ,
+                              <http://www.w3.org/ns/sosa/Platform> ,
+                              OSO:Subplatform ,
+                              OSO:Subsite ;
+                  rdfs:range xsd:integer ;
+                  rdfs:comment "value expressed in meter (m)"@en ;
+                  skos:prefLabel "has max depth"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#minWaterDepth
+OSO:minWaterDepth rdf:type owl:DatatypeProperty ;
+                  rdfs:domain ontology:RF ,
+                              ontology:SI ,
+                              <http://www.w3.org/ns/sosa/Platform> ,
+                              OSO:Subplatform ,
+                              OSO:Subsite ;
+                  rdfs:range xsd:integer ;
+                  rdfs:comment "value expressed in meter (m)" ;
+                  skos:prefLabel "has min depth"@en .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://dbpedia.org/ontology/Country
+<http://dbpedia.org/ontology/Country> rdf:type owl:Class ;
+                                      rdfs:subClassOf owl:Thing .
+
+
+###  http://example.org/ontology#OceanographicCampaign
+ontology:OceanographicCampaign rdf:type owl:Class ;
+                               rdfs:subClassOf ontology:SeriesOfOceanographicCampaigns ;
+                               rdfs:comment "An oceanographic campaign linked to a Regional Facility."@en ;
+                               rdfs:label "Cruise"@en .
+
+
+###  http://example.org/ontology#RF
+ontology:RF rdf:type owl:Class ;
+            rdfs:subClassOf owl:Thing ;
+            rdfs:comment "A regional facility containing sites, associated with research infrastructures, oceanographic campaigns, organizations, and a Regional Team Leader."@en ;
+            skos:prefLabel "Regional Facility"@en .
+
+
+###  http://example.org/ontology#RI
+ontology:RI rdf:type owl:Class ;
+            rdfs:subClassOf owl:Thing ;
+            rdfs:comment "A research infrastructure may bring together one or more Regional Facilities"@en ;
+            rdfs:label "Research Infrastructure"@en ;
+            skos:definition "The following definition for RI from Article 2 (6) of the Regulation (EU) No 1291/2013 of 11 December 2013: `Establishing Horizon 2020 - the Framework Programme for Research and Innovation (2014- 2020)` applies: “RI are facilities, resources and services that are used by the research communities to conduct research and foster innovation in their fields. They include: major scientific equipment (or sets of instruments), knowledge-based resources such as collections, archives and scientific data, einfrastructures, such as data and computing systems and communication networks and any other tools that are essential to achieve excellence in research and innovation.” Accordingly, RI are implemented along different organisational models, including central sources and laboratories for experiments and measurement sessions, coordination and management of geographically distributed observatories or laboratories, remotely accessible resources for computing, data banks, physical sample repositories, surveys and longitudinal studies."@en ;
+            skos:note "RI"@en ,
+                      "RI"@fr .
+
+
+###  http://example.org/ontology#SI
+ontology:SI rdf:type owl:Class ;
+            rdfs:subClassOf ontology:RF ;
+            rdfs:comment "A site belonging to a regional facility and managed by a Site Responsible."@en ;
+            skos:prefLabel "Site"@en .
+
+
+###  http://example.org/ontology#SeriesOfOceanographicCampaigns
+ontology:SeriesOfOceanographicCampaigns rdf:type owl:Class ;
+                                        rdfs:subClassOf owl:Thing ;
+                                        rdfs:comment "A serie of cruises linked to a Regional Facility."@en ;
+                                        rdfs:label "Serie of Cruise"@en .
+
+
+###  http://schema.org/Person
+schema:Person rdf:type owl:Class ;
+              rdfs:subClassOf owl:Thing .
+
+
+###  http://www.opengis.net/ont/geosparql#Geometry
+geosparql:Geometry rdf:type owl:Class ;
+                   rdfs:subClassOf owl:Thing ;
+                   metadata:prefixIRI "geo:Geometry" .
+
+
+###  http://www.w3.org/2003/01/geo/wgs84_pos#BoundingBox
+wgs84_pos:BoundingBox rdf:type owl:Class ;
+                      rdfs:subClassOf geosparql:Geometry ;
+                      rdfs:comment "Equivalent to EX_GeographicBoundingBox in ISO 19115-3"@en ;
+                      rdfs:label "Bounding Box"@en .
+
+
+###  http://www.w3.org/2003/01/geo/wgs84_pos#Latitude
+wgs84_pos:Latitude rdf:type owl:Class ;
+                   rdfs:subClassOf geosparql:Geometry .
+
+
+###  http://www.w3.org/2003/01/geo/wgs84_pos#Longitude
+wgs84_pos:Longitude rdf:type owl:Class ;
+                    rdfs:subClassOf geosparql:Geometry .
+
+
+###  http://www.w3.org/ns/sosa/Platform
+<http://www.w3.org/ns/sosa/Platform> rdf:type owl:Class ;
+                                     rdfs:subClassOf OSO:Subsite ,
+                                                     [ rdf:type owl:Restriction ;
+                                                       owl:onProperty ontology:containsPlatform ;
+                                                       owl:someValuesFrom ontology:SI
+                                                     ] ,
+                                                     [ rdf:type owl:Restriction ;
+                                                       owl:onProperty OSO:Subsite_contains_a_Platform ;
+                                                       owl:someValuesFrom OSO:Subsite
+                                                     ] ;
+                                     skos:prefLabel "Platform"@en .
+
+
+###  http://xmlns.com/foaf/0.1/Organization
+foaf:Organization rdf:type owl:Class ;
+                  rdfs:subClassOf owl:Thing ;
+                  metadata:prefixIRI "foaf:Organization" .
+
+
+###  https://w3id.org/earthsemantics/OSO#Discipline
+OSO:Discipline rdf:type owl:Class ;
+               rdfs:subClassOf owl:Thing ;
+               metadata:prefixIRI "Discipline" ;
+               rdfs:comment "List of EMSO scientific disciplines associated to a Regional Facility"@en ;
+               skos:prefLabel "Discipline"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#ERIC
+OSO:ERIC rdf:type owl:Class ;
+         rdfs:subClassOf owl:Thing ;
+         metadata:prefixIRI "ERIC" ;
+         skos:altLabel "European Research Infrastructure Consortium"@en ;
+         skos:prefLabel "ERIC"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Location
+OSO:Location rdf:type owl:Class ;
+             rdfs:subClassOf owl:Thing ;
+             metadata:prefixIRI "Location" .
+
+
+###  https://w3id.org/earthsemantics/OSO#Project
+OSO:Project rdf:type owl:Class ;
+            rdfs:subClassOf owl:Thing ;
+            metadata:prefixIRI "Project" .
+
+
+###  https://w3id.org/earthsemantics/OSO#Subplatform
+OSO:Subplatform rdf:type owl:Class ;
+                rdfs:subClassOf <http://www.w3.org/ns/sosa/Platform> ;
+                metadata:prefixIRI "Subplatform" .
+
+
+###  https://w3id.org/earthsemantics/OSO#Subsite
+OSO:Subsite rdf:type owl:Class ;
+            rdfs:subClassOf ontology:SI ;
+            metadata:prefixIRI "Subsite" ;
+            skos:prefLabel "Subsite"@en .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://example.org/ontology#Antigonia
+ontology:Antigonia rdf:type owl:NamedIndividual ,
+                            ontology:SI .
+
+
+###  http://example.org/ontology#AutonomousDevices
+ontology:AutonomousDevices rdf:type owl:NamedIndividual ;
+                           ontology:hasPrincipalInvestigator ontology:PI_AutonomousDevices ;
+                           rdfs:label "Autonomous Devices"@en .
+
+
+###  http://example.org/ontology#Azores
+ontology:Azores rdf:type owl:NamedIndividual ,
+                         ontology:RF ;
+                ontology:containsSite ontology:Lucky_Strike ;
+                ontology:hasRegionalTeamLeader OSO:Marjolaine_MATABOS ;
+                ontology:linkedToCampaigns OSO:LUCKYDIVMIC ;
+                ontology:linkedToSeries OSO:HYDROMOMAR ,
+                                        OSO:MOMARSAT ;
+                OSO:RFispartofRI ontology:EMSO-France ;
+                OSO:Regional_Facility_is_part_of_EMSO_ERIC OSO:EMSO ;
+                OSO:hasBoundingBox OSO:Azoresbbox ;
+                OSO:hasCountry OSO:Portugal ;
+                OSO:hasLocation OSO:Azores_location ;
+                foaf:homepage "https://www.emso-fr.org/Azores"@fr ;
+                skos:prefLabel "Azores"@en ,
+                               "Açores"@pt .
+
+
+###  http://example.org/ontology#BB
+ontology:BB rdf:type owl:NamedIndividual ,
+                     ontology:SI .
+
+
+###  http://example.org/ontology#Balearic_Sea
+ontology:Balearic_Sea rdf:type owl:NamedIndividual ,
+                               ontology:RF ;
+                      ontology:containsSite ontology:OBSEA ;
+                      ontology:hasRegionalTeamLeader OSO:Joaquin_DEL_RIO ;
+                      ontology:ledByOrganization OSO:UPC ;
+                      OSO:Regional_Facility_is_part_of_EMSO_ERIC OSO:EMSO ;
+                      OSO:hasLocation <https://dbpedia.org/page/Vilanova_i_la_Geltru> ,
+                                      OSO:Balearic_Sea ;
+                      foaf:homepage "https://www.obsea.es/"@en ;
+                      OSO:DistanceFromLand 2 ;
+                      OSO:dateFirstDeployment "2009-03-14" ;
+                      OSO:hasEastLongitude 1.7518 ;
+                      OSO:hasNorthLatitude 41.1814 ;
+                      OSO:maxWaterDepth 20 ;
+                      skos:prefLabel "Balearic Sea"@en .
+
+
+###  http://example.org/ontology#Bay_of_Biscay_Slope
+ontology:Bay_of_Biscay_Slope rdf:type owl:NamedIndividual ,
+                                      ontology:RF ;
+                             ontology:containsSite ontology:Lampaul_Canyon ;
+                             ontology:ledByOrganization OSO:Ifremer ;
+                             ontology:linkedToSeries OSO:CHEREEF-OBS ;
+                             OSO:RFisRelatedTo ontology:EMSO-France ;
+                             OSO:hasLocation OSO:Bay_of_Biscay ;
+                             skos:prefLabel "Bay of Biscay slope"@en .
+
+
+###  http://example.org/ontology#Black_Sea
+ontology:Black_Sea rdf:type owl:NamedIndividual ,
+                            ontology:RF ;
+                   ontology:containsSite ontology:EuxRo01 ,
+                                         ontology:EuxRo02 ,
+                                         ontology:EuxRo03 ;
+                   ontology:hasRegionalTeamLeader OSO:Vlad_Rădulescu ;
+                   ontology:ledByOrganization OSO:GeoEcoMar ;
+                   OSO:RegionalFacility_is_linked_to_a_project OSO:EUXINUS ;
+                   OSO:Regional_Facility_is_part_of_EMSO_ERIC OSO:EMSO ;
+                   OSO:hasBoundingBox OSO:Black_Sea_RF_bbox ;
+                   OSO:hasLocation OSO:Black_Sea ;
+                   OSO:DistanceFromLand 97 ;
+                   OSO:dateFirstDeployment "2013-06-01"^^xsd:date ;
+                   OSO:maxWaterDepth 95 ;
+                   OSO:minWaterDepth 15 ;
+                   rdfs:comment "The Black Sea is one of the largest regional seas of the Eurasian continent and unique in many of its geographical, geological, biological, hydrographical and socio-political characteristics. With anoxic conditions in the deep, problems with invasive species and high sediment loads delivered to the system, this area has unique problems requiring long-term stations. The Black Sea is located in a geological complex area, where three major tectonic plates (Eurasian, Anatolian, Arabian) interact. Geo hazards, such as earthquarkes, submarine landslide, displacement along active faults, are present and are possible triggers of tsunami, together with extreme meteorological events."@en ;
+                   skos:prefLabel "Black Sea"@en .
+
+
+###  http://example.org/ontology#CONDOR
+ontology:CONDOR rdf:type owl:NamedIndividual ,
+                         ontology:SI .
+
+
+###  http://example.org/ontology#Canarias
+ontology:Canarias rdf:type owl:NamedIndividual ,
+                           ontology:RF ;
+                  ontology:containsSite ontology:ESTOC ;
+                  ontology:hasRegionalTeamLeader OSO:Eric_DELORY ;
+                  ontology:ledByOrganization OSO:CSIC ,
+                                             OSO:PLOCAN ,
+                                             OSO:ULPGC ;
+                  OSO:RegionalFacility_is_linked_to_a_project OSO:Atlantic_Whale_Deal ;
+                  OSO:Regional_Facility_is_part_of_EMSO_ERIC OSO:EMSO ;
+                  OSO:hasLocation OSO:Canary_islands ;
+                  foaf:homepage "https://plocan.eu/en/installations/ocean-observatory"@en ;
+                  OSO:DistanceFromLand 60 ;
+                  OSO:dateFirstDeployment "1994-01" ;
+                  OSO:maxWaterDepth 3630 ;
+                  terms:description "EMSO Canarias, a.k.a. ESTOC (29º10’ N, 15º30’ W) is a monitoring time-series program. The station is located within the weak southward return flows on the Eastern side of the North Atlantic subtropical gyre. ESTOC is an open ocean site, located well outside of the highly variable Eastern boundary with its strong coastal upwelling regime (although interaction with this regime exists). The site is sufficiently deep to encompass the Eastern subtropical North Atlantic’s major water masses including the North Atlantic Deep Water (except the AABW). ESTOC is windward of the Canary Islands to avoid wake effects of both the major currents and winds (Canary Current and Northeast Trade Winds), and is far enough from coasts and islands to serve as reference for satellite images and altimetry."@en ;
+                  rdfs:comment "Canarias Regional Facility is linked to the Atlantic Whale Deal project (issue concerning collision with marine mammals)"@en ;
+                  skos:prefLabel "Canarias"@en .
+
+
+###  http://example.org/ontology#Cretan_Sea
+ontology:Cretan_Sea rdf:type owl:NamedIndividual ,
+                             ontology:RF ;
+                    ontology:containsSite ontology:E1M3A ;
+                    ontology:hasRegionalTeamLeader OSO:George_PETIHAKIS ;
+                    ontology:ledByOrganization OSO:HCMR ;
+                    OSO:Regional_Facility_is_part_of_EMSO_ERIC OSO:EMSO ;
+                    OSO:hasLocation OSO:Aegean_Sea_Plate ;
+                    foaf:homepage "https://poseidon.hcmr.gr/"^^xsd:anyURI ;
+                    OSO:DistanceFromLand 24 ;
+                    OSO:dateFirstDeployment "2000-01" ;
+                    OSO:maxWaterDepth 1400 ;
+                    skos:prefLabel "Cretan Sea"@en .
+
+
+###  http://example.org/ontology#DYFAMED
+ontology:DYFAMED rdf:type owl:NamedIndividual ,
+                          ontology:SI ;
+                 ontology:containsPlatform OSO:Buoy_ODAS ,
+                                           OSO:Dyfamed_mooring ,
+                                           OSO:Mugobs ;
+                 ontology:hasSiteResponsible OSO:Laurent_COPPOLA ;
+                 OSO:hasCountry OSO:France ;
+                 OSO:hasLocation OSO:French_riviera ;
+                 foaf:homepage "https://www.emso-fr.org/fr/DYFAMED"^^xsd:anyURI ;
+                 OSO:DistanceFromLand 27 ;
+                 OSO:dateFirstDeployment "1988-02" ;
+                 OSO:maxWaterDepth 2300 ;
+                 rdfs:comment "DYFAMED : DYnamique des Flux Atmosphériques en MEDiterranée"@fr ;
+                 skos:prefLabel "DYFAMED"@en .
+
+
+###  http://example.org/ontology#E1M3A
+ontology:E1M3A rdf:type owl:NamedIndividual ,
+                        ontology:SI ;
+               ontology:hasSiteResponsible OSO:Leonidas_PERIVOLIOTIS ;
+               terms:description "The E1-M3A marine observatory is a pioneer station, the first open-ocean buoy in the Mediterranean deployed in January 2000 and currently part of the POSEIDON network since 2007. The Poseidon system operates a network of fixed measuring floats, which are moored at various locations in the Aegean and Ionian seas delivering near-real-time observations on important marine and atmospheric parameters. The oceanographic buoys constitute the backbone of the POSEIDON system and they are linked to both global and regional networks such as the OceanSITES and M3A’s respectively. In particular the POSEIDON E1 M3A buoy (WMO 61277) is the founder component of the Cretan Sea observatory complemented with several other platforms such as glider, FerryBox and a coastal buoy and is currently the most heavily equipped physical–biogeochemical observing site of the POSEIDON system."@en ;
+               skos:prefLabel "E1-M3A"@en .
+
+
+###  http://example.org/ontology#E2M3A
+ontology:E2M3A rdf:type owl:NamedIndividual ,
+                        ontology:SI .
+
+
+###  http://example.org/ontology#EMSO-France
+ontology:EMSO-France rdf:type owl:NamedIndividual ,
+                              ontology:RI ;
+                     owl:sameAs <https://vocab.ifremer.fr/scheme/SXT/IR/afae62c5-9962-4850-b174-f4edd6caf3c3#EMSO-France_Sextant> ;
+                     OSO:RFisledby OSO:Dominique_LEFEVRE ,
+                                   OSO:Nadine_LANTERI ;
+                     OSO:hasCountry OSO:France ;
+                     foaf:homepage "https://www.emso-fr.org/"@en ,
+                                   "https://www.emso-fr.org/fr"@fr ;
+                     terms:description "EMSO-France est la contribution française au projet européen EMSO"@fr ,
+                                       "EMSO-France is the French contribution to the European EMSO project"@en ;
+                     skos:prefLabel "EMSO-France"@en .
+
+
+###  https://vocab.ifremer.fr/scheme/SXT/IR/afae62c5-9962-4850-b174-f4edd6caf3c3#EMSO-France_Sextant
+
+###  http://example.org/ontology#EMSO-PT
+ontology:EMSO-PT rdf:type owl:NamedIndividual ,
+                          ontology:RI ;
+                 OSO:hasCountry OSO:Portugal ;
+                 foaf:homepage "https://emso-pt.pt/"@pt ;
+                 skos:note "EMSO-PT"@en ;
+                 skos:prefLabel "EMSO Portugal"@en .
+
+
+###  http://example.org/ontology#ESTOC
+ontology:ESTOC rdf:type owl:NamedIndividual ,
+                        ontology:SI ;
+               ontology:hasSiteResponsible OSO:Eric_DELORY ;
+               skos:prefLabel "ESTOC"@en .
+
+
+###  http://example.org/ontology#EuxRo01
+ontology:EuxRo01 rdf:type owl:NamedIndividual ,
+                          ontology:SI ;
+                 ontology:hasSiteResponsible OSO:Vlad_Rădulescu ;
+                 OSO:hasGeometry OSO:EuxRo01_geom ;
+                 OSO:dateFirstDeployment "2013-06-01" ;
+                 terms:description "Moored surface buoy, acoustic linked with seabed system and linked via satellite with the shore."@en ;
+                 skos:prefLabel "EuxRo01"@en .
+
+
+###  http://example.org/ontology#EuxRo02
+ontology:EuxRo02 rdf:type owl:NamedIndividual ,
+                          ontology:SI ;
+                 ontology:hasSiteResponsible OSO:Vlad_Rădulescu ;
+                 skos:prefLabel "EuxRo02"@en .
+
+
+###  http://example.org/ontology#EuxRo03
+ontology:EuxRo03 rdf:type owl:NamedIndividual ,
+                          ontology:SI ;
+                 ontology:hasSiteResponsible OSO:Vlad_Rădulescu ;
+                 skos:prefLabel "EuxRo03"@en .
+
+
+###  http://example.org/ontology#FF
+ontology:FF rdf:type owl:NamedIndividual ,
+                     ontology:SI .
+
+
+###  http://example.org/ontology#Fram_Strait
+ontology:Fram_Strait rdf:type owl:NamedIndividual ,
+                              ontology:SI ;
+                     ontology:containsPlatform OSO:mooring2 ;
+                     ontology:hasSiteResponsible OSO:Laura_DE_STEUR ;
+                     skos:prefLabel "Fram Strait"@en .
+
+
+###  http://example.org/ontology#Hellenic_Arc
+ontology:Hellenic_Arc rdf:type owl:NamedIndividual ,
+                               ontology:RF ;
+                      ontology:containsSite ontology:PYLOS ;
+                      ontology:hasRegionalTeamLeader OSO:George_PETIHAKIS ;
+                      ontology:ledByOrganization OSO:HCMR ;
+                      OSO:Regional_Facility_is_part_of_EMSO_ERIC OSO:EMSO ;
+                      OSO:hasLocation OSO:Aegean_Sea_Plate ;
+                      foaf:homepage "https://poseidon.hcmr.gr/"^^xsd:anyURI ;
+                      OSO:DistanceFromLand 12 ;
+                      OSO:dateFirstDeployment "2017-05" ;
+                      OSO:maxWaterDepth 1670 ;
+                      skos:prefLabel "Hellenic Arc"@en .
+
+
+###  http://example.org/ontology#IbMa-CSV
+ontology:IbMa-CSV rdf:type owl:NamedIndividual ,
+                           ontology:SI ;
+                  OSO:hasCountry OSO:Portugal ;
+                  OSO:hasLocation OSO:Gulf_of_Cadiz ;
+                  rdfs:comment "IbMa-CSV: Iberian Margin Cap St. Vincent"@en ;
+                  skos:prefLabel "IbMa-CSV"@en .
+
+
+###  http://example.org/ontology#Iberian_Margin
+ontology:Iberian_Margin rdf:type owl:NamedIndividual ,
+                                 ontology:RF ;
+                        ontology:containsSite ontology:IbMa-CSV ;
+                        ontology:hasRegionalTeamLeader OSO:Carlos_SOUSA ;
+                        ontology:ledByOrganization OSO:IPMA ;
+                        OSO:RFispartofRI ontology:EMSO-PT ;
+                        OSO:Regional_Facility_is_part_of_EMSO_ERIC OSO:EMSO ;
+                        OSO:hasLocation OSO:Gulf_of_Cadiz ;
+                        foaf:homepage "https://emso.eu/observatories-node/iberian-margin/"@en ,
+                                      "https://emso-pt.pt/"^^xsd:anyURI ;
+                        OSO:DistanceFromLand 11 ;
+                        OSO:dateFirstDeployment "2021-05" ;
+                        OSO:maxWaterDepth 1200 ;
+                        terms:description "The area of Gulf of Cadiz  is very important for geo-hazards. It was the site where one of the worst earthquakes that hit Europe occurred in 1755, coupled with a destructive tsunami. Here African and European tectonic plates converge. It is a seismic volcanic region. The Iberian Margin is also a pivotal ocean region where Atlantic and Mediterranean exchange waters, with the later spreading at intermediate levels playing a key role in the salt and heat budget and AMOC (Atlantic Meridional Overturning Circulation). The Iberian Margin is the northernmost region of the productive CCUS (Canary Current Upwelling System), one of the four EBUS (Eastern Boundary Upwelling Systems) of the global ocean, where a highly variable upwelling regime dominates along with a strong mesoscale activity. The geologic and oceanographic features of this region favour the presence of highly diverse benthic communities and have also a central role in the distribution of several marine mammals and fish species."@en ;
+                        skos:note "IbMa"@en ;
+                        skos:prefLabel "Iberian Margin"@en .
+
+
+###  http://example.org/ontology#Iroise
+ontology:Iroise rdf:type owl:NamedIndividual ,
+                         ontology:RF ;
+                ontology:containsSite ontology:Molène ,
+                                      ontology:Poulmic ;
+                ontology:hasRegionalTeamLeader OSO:Nadine_LANTERI ;
+                ontology:ledByOrganization OSO:CNRS ,
+                                           OSO:Ifremer ;
+                OSO:RFispartofRI ontology:EMSO-France ;
+                OSO:Regional_Facility_is_part_of_EMSO_ERIC OSO:EMSO ;
+                OSO:hasBoundingBox OSO:Iroise_RF_bbox ;
+                skos:prefLabel "Iroise"@en .
+
+
+###  http://example.org/ontology#LION
+ontology:LION rdf:type owl:NamedIndividual ,
+                       ontology:SI ;
+              ontology:containsPlatform OSO:BILLION ,
+                                        OSO:Lion_mooring ;
+              ontology:hasSiteResponsible OSO:Patrice_BRETEL ;
+              OSO:hasCountry OSO:France ;
+              OSO:hasLocation OSO:Gulf_of_Lion ;
+              rdfs:comment "LION"@en .
+
+
+###  http://example.org/ontology#LO
+ontology:LO rdf:type owl:NamedIndividual ,
+                     ontology:SI ;
+            ontology:containsPlatform OSO:ALBATROSS ,
+                                      OSO:BJS ,
+                                      OSO:MII ;
+            ontology:hasSiteResponsible OSO:Dominique_LEFEVRE ,
+                                        OSO:Séverine_MARTINI ;
+            OSO:Site_has_a_Subsite OSO:ANTARES ;
+            OSO:hasCountry OSO:France ;
+            OSO:hasLocation OSO:French_riviera ;
+            foaf:homepage "https://www.emso-fr.org/fr/LO"^^xsd:anyURI ;
+            OSO:DistanceFromLand 23 ;
+            OSO:dateFirstDeployment "2019-01" ;
+            OSO:maxWaterDepth 2475 ;
+            rdfs:comment "LO: Ligure Ouest"@fr ;
+            skos:altLabel "Western Ligurian"@en ;
+            skos:prefLabel "LO"@en .
+
+
+###  http://example.org/ontology#Lampaul_Canyon
+ontology:Lampaul_Canyon rdf:type owl:NamedIndividual ,
+                                 ontology:SI .
+
+
+###  http://example.org/ontology#Ligurian_Sea
+ontology:Ligurian_Sea rdf:type owl:NamedIndividual ,
+                               ontology:RF ;
+                      ontology:containsSite ontology:DYFAMED ,
+                                            ontology:LION ,
+                                            ontology:LO ,
+                                            ontology:Nice ;
+                      ontology:hasRegionalTeamLeader OSO:Laurent_COPPOLA ;
+                      ontology:ledByOrganization OSO:CNRS ,
+                                                 OSO:Ifremer ;
+                      ontology:linkedToSeries OSO:EMSO_LIGURE_OUEST ,
+                                              OSO:MOOSE-GE ,
+                                              OSO:MUG-OBS ;
+                      OSO:RFispartofRI ontology:EMSO-France ;
+                      OSO:Regional_Facility_is_part_of_EMSO_ERIC OSO:EMSO ;
+                      OSO:hasBoundingBox OSO:Ligurian_Sea_RF_bbox ;
+                      OSO:hasLocation OSO:French_riviera ,
+                                      OSO:Gulf_of_Lion ;
+                      foaf:homepage "https://www.emso-fr.org/"^^xsd:anyURI ;
+                      rdfs:comment "The Ligurian Sea is an active seismic region surrounded by a narrow and steep continental slope and alpine reliefs. Ligurian seismic events are not rare for seismic hazard evaluation in the Nice area and a similar event could be occurred along the margin at the level of the French-Italian border. Such event will produce destruction in a zone which is presently much more densely populated and could also be associated with a tsunami along the coast. The region is also characterized by the presence of rivers becoming streams after heavy rainfall. This promotes slope instability and the formation of submarine canyons. The Ligurian Sea is also strongly influenced by atmospheric inputs triggering changes in biomass production."@en ;
+                      skos:prefLabel "Ligurian Sea"@en .
+
+
+###  http://example.org/ontology#Lucky_Strike
+ontology:Lucky_Strike rdf:type owl:NamedIndividual ,
+                               ontology:SI .
+
+
+###  http://example.org/ontology#Marmara
+ontology:Marmara rdf:type owl:NamedIndividual ,
+                          ontology:SI .
+
+
+###  http://example.org/ontology#Marmara_Sea
+ontology:Marmara_Sea rdf:type owl:NamedIndividual ,
+                              ontology:RF ;
+                     ontology:containsSite ontology:Marmara ,
+                                           ontology:SN-4 ;
+                     ontology:ledByOrganization OSO:CNRS ,
+                                                OSO:INGV ,
+                                                OSO:Ifremer ;
+                     ontology:linkedToCampaigns OSO:MARMESONET ,
+                                                OSO:MARNAUT ,
+                                                OSO:MARSITECRUISE ;
+                     OSO:RFispartofRI ontology:EMSO-France ;
+                     OSO:hasBoundingBox OSO:Marmara_Sea_RF_bbox ;
+                     skos:prefLabel "Marmara Sea"@en .
+
+
+###  http://example.org/ontology#Mayotte
+ontology:Mayotte rdf:type owl:NamedIndividual ,
+                          ontology:RF ;
+                 ontology:containsSite ontology:MayotteSite ;
+                 ontology:ledByOrganization OSO:BRGM ,
+                                            OSO:CNRS ,
+                                            OSO:IPGP ,
+                                            OSO:Ifremer ;
+                 ontology:linkedToCampaigns OSO:MAYOBS ;
+                 OSO:RFisRelatedTo ontology:EMSO-France ;
+                 skos:prefLabel "Mayotte"@en .
+
+
+###  http://example.org/ontology#MayotteSite
+ontology:MayotteSite rdf:type owl:NamedIndividual ,
+                              ontology:SI .
+
+
+###  http://example.org/ontology#Mohn
+ontology:Mohn rdf:type owl:NamedIndividual ,
+                       ontology:OceanographicCampaign ;
+              rdfs:label "Cruise"@en .
+
+
+###  http://example.org/ontology#Molène
+ontology:Molène rdf:type owl:NamedIndividual ,
+                         ontology:SI ;
+                ontology:containsPlatform ontology:AutonomousDevices ,
+                                          ontology:SubmarinePlatform ;
+                ontology:hasSiteResponsible ontology:SiteResponsibleMolène ;
+                rdfs:label "Molène"@en .
+
+[ rdf:type owl:Axiom ;
+   owl:annotatedSource ontology:Molène ;
+   owl:annotatedProperty rdf:type ;
+   owl:annotatedTarget ontology:SI ;
+   owl:deprecated "true"^^xsd:boolean
+ ] .
+
+
+###  http://example.org/ontology#Munida
+ontology:Munida rdf:type owl:NamedIndividual ,
+                         ontology:SI .
+
+
+###  http://example.org/ontology#NEMO-01
+ontology:NEMO-01 rdf:type owl:NamedIndividual ,
+                          ontology:SI .
+
+
+###  http://example.org/ontology#NEMO-02
+ontology:NEMO-02 rdf:type owl:NamedIndividual ,
+                          ontology:SI .
+
+
+###  http://example.org/ontology#NEMO-SN1
+ontology:NEMO-SN1 rdf:type owl:NamedIndividual ,
+                           ontology:SI .
+
+
+###  http://example.org/ontology#NewHebridesSite
+ontology:NewHebridesSite rdf:type owl:NamedIndividual ,
+                                  ontology:SI .
+
+
+###  http://example.org/ontology#New_Caledonia
+ontology:New_Caledonia rdf:type owl:NamedIndividual ,
+                                ontology:RF ;
+                       ontology:containsSite ontology:Antigonia ,
+                                             ontology:Munida ,
+                                             ontology:Stylaster ;
+                       ontology:hasRegionalTeamLeader OSO:Karine_OLU ;
+                       ontology:ledByOrganization OSO:IRD ,
+                                                  OSO:Ifremer ,
+                                                  OSO:JAMSTEC ;
+                       ontology:linkedToCampaigns OSO:KANADEEP_2 ,
+                                                  OSO:KASEASPACE ;
+                       ontology:linkedToSeries OSO:KASEAOPE ;
+                       OSO:RFisRelatedTo ontology:EMSO-France ;
+                       skos:prefLabel "New Caledonia"@en .
+
+
+###  http://example.org/ontology#Nice
+ontology:Nice rdf:type owl:NamedIndividual ,
+                       ontology:SI ;
+              ontology:containsPlatform OSO:East_station ,
+                                        OSO:West_station ;
+              ontology:hasSiteResponsible OSO:Karin_SIGLOCH ,
+                                          OSO:Sébastien_GARZIGLIA ;
+              OSO:hasCountry OSO:France ;
+              OSO:hasLocation OSO:French_riviera ;
+              foaf:homepage "https://www.emso-fr.org/fr/Nice"^^xsd:anyURI ;
+              OSO:DistanceFromLand 1 ;
+              OSO:dateFirstDeployment "2015-10" ;
+              OSO:maxWaterDepth 35 ;
+              OSO:minWaterDepth 20 ;
+              skos:prefLabel "Nice"@en .
+
+
+###  http://example.org/ontology#NorEMSO
+ontology:NorEMSO rdf:type owl:NamedIndividual ,
+                          ontology:RI ;
+                 OSO:hasCountry OSO:Norway ;
+                 foaf:homepage "https://www.uib.no/en/noremso/"@en ;
+                 skos:prefLabel "NorEMSO"@en .
+
+
+###  http://example.org/ontology#Nordic_Seas
+ontology:Nordic_Seas rdf:type owl:NamedIndividual ,
+                              ontology:RF ;
+                     ontology:containsSite ontology:Fram_Strait ,
+                                           ontology:South_Cape ,
+                                           ontology:Station_M ,
+                                           ontology:Svinøy ,
+                                           OSO:Mohn ;
+                     ontology:hasRegionalTeamLeader OSO:Ilker_FER ;
+                     ontology:ledByOrganization OSO:UiB ;
+                     OSO:RFispartofRI ontology:NorEMSO ;
+                     OSO:Regional_Facility_is_part_of_EMSO_ERIC OSO:EMSO ;
+                     rdfs:comment """The Nordic Seas regional facility comprises 5 ocean glider sections, 4 mooring sites, and one multi array observatory. The facility is a mixture of existing monitoring components, which are expanded, and new establishments and the main aim is to contribute to increased understanding of the role of the Nordic Seas in the global climate system. Particularly, the multidisciplinary research conducted at Nordic Seas regional facility focuses on:
+
+Water transport, circulation and water mass properties of the Nordic Seas
+Sub-surface biogeochemistry • Methane release from seafloor
+Front variability between Polar and Atlantic Water
+Geophysical, oceanographic and ecological characterization of a hydrothermal vent
+The activity at the Nordic Seas regional facility is shown in the map, where the ocean glider transects are indicated with red lines and numbers, the mooring sites are indicated with white circles and named Svinøy, Station M, South Cape, and Fram Strait, and the multi array observatory is indicated with a white circle and named EMSO-Mohn.
+
+EMSO scientific disciplines: physical oceanography, biogeochemistry, marine ecology (planned)"""@en ;
+                     skos:prefLabel "Nordic Seas"@en .
+
+
+###  http://example.org/ontology#OBSEA
+ontology:OBSEA rdf:type owl:NamedIndividual ,
+                        ontology:SI ;
+               ontology:containsPlatform OSO:OBSEA_buoy ,
+                                         OSO:OBSEA_seabed_station ;
+               ontology:hasSiteResponsible OSO:Joaquin_DEL_RIO ;
+               terms:description "OBSEA is a cabled seafloor observatory located 4 km off the Vilanova i la Geltru coast in a fishing protected area. It is connected to the coast by an energy and communications mixed cable (OceanOPS WMO number: 6103565)."@en ;
+               rdfs:comment "WMO ID 6103565"@en ;
+               skos:prefLabel "OBSEA"@en .
+
+
+###  http://example.org/ontology#PAP-SO
+ontology:PAP-SO rdf:type owl:NamedIndividual ,
+                         ontology:SI ;
+                foaf:homepage "https://projects.noc.ac.uk/pap/"@en ;
+                OSO:dateFirstDeployment 1985 ;
+                OSO:maxWaterDepth 4850 ;
+                skos:altLabel "The Porcupine Abyssal Plain Sustained Observatory"@en ;
+                skos:prefLabel "PAP-SO"@en .
+
+
+###  http://example.org/ontology#PI_AutonomousDevices
+ontology:PI_AutonomousDevices rdf:type owl:NamedIndividual ;
+                              foaf:name "Nadine LANTERI"@en ;
+                              foaf:title "Principal Investigator"@en .
+
+
+###  http://example.org/ontology#PI_PoulmicPlatform
+ontology:PI_PoulmicPlatform rdf:type owl:NamedIndividual ;
+                            foaf:name "Nadine LANTERI"@en ;
+                            foaf:title "Principal Investigator"@en .
+
+
+###  http://example.org/ontology#PI_SubmarinePlatform
+ontology:PI_SubmarinePlatform rdf:type owl:NamedIndividual ;
+                              foaf:name "Nadine LANTERI"@en ;
+                              foaf:title "Principal Investigator"@en .
+
+
+###  http://example.org/ontology#PYLOS
+ontology:PYLOS rdf:type owl:NamedIndividual ,
+                        ontology:SI ;
+               ontology:containsPlatform OSO:PYLOS_Platform ,
+                                         OSO:PYLOS_buoy ,
+                                         OSO:Poseidon_III_platform ;
+               ontology:hasSiteResponsible OSO:Leonidas_PERIVOLIOTIS ;
+               skos:prefLabel "PYLOS"@en .
+
+
+###  http://example.org/ontology#Porcupine_Abyssal_Plain
+ontology:Porcupine_Abyssal_Plain rdf:type owl:NamedIndividual ,
+                                          ontology:RF ;
+                                 ontology:containsSite ontology:PAP-SO ;
+                                 ontology:ledByOrganization OSO:NOC ;
+                                 OSO:RegionalFacility_is_linked_to_a_project OSO:CLASS ;
+                                 skos:note "PAP"@en ;
+                                 skos:prefLabel "Porcupine Abyssal Plain"@en .
+
+
+###  http://example.org/ontology#Poulmic
+ontology:Poulmic rdf:type owl:NamedIndividual ,
+                          ontology:SI ;
+                 ontology:containsPlatform ontology:PoulmicPlatform ;
+                 ontology:hasSiteResponsible ontology:SiteResponsiblePoulmic ;
+                 rdfs:label "Poulmic"@en .
+
+
+###  http://example.org/ontology#PoulmicPlatform
+ontology:PoulmicPlatform rdf:type owl:NamedIndividual ;
+                         ontology:hasPrincipalInvestigator ontology:PI_PoulmicPlatform ;
+                         rdfs:label "PoulmicPlatform"@en .
+
+
+###  http://example.org/ontology#RegionalTeamLeaderIroise
+ontology:RegionalTeamLeaderIroise rdf:type owl:NamedIndividual ;
+                                  foaf:name "Nadine LANTERI"@en ;
+                                  foaf:title "Regional Team Leader"@en .
+
+
+###  http://example.org/ontology#SN-4
+ontology:SN-4 rdf:type owl:NamedIndividual ,
+                       ontology:SI .
+
+
+###  http://example.org/ontology#SiteResponsibleMolène
+ontology:SiteResponsibleMolène rdf:type owl:NamedIndividual ;
+                               foaf:name "Nadine LANTERI"@en ;
+                               foaf:title "Site Responsible"@en .
+
+
+###  http://example.org/ontology#SiteResponsiblePoulmic
+ontology:SiteResponsiblePoulmic rdf:type owl:NamedIndividual ;
+                                foaf:name "Nadine LANTERI"@en ;
+                                foaf:title "Site Responsible"@en .
+
+
+###  http://example.org/ontology#Smartbay
+ontology:Smartbay rdf:type owl:NamedIndividual ,
+                           ontology:SI ;
+                  ontology:containsPlatform OSO:Smartbay_buoy ,
+                                            OSO:Smartbay_observatory ;
+                  ontology:hasSiteResponsible OSO:Alan_BERRY ;
+                  OSO:hasCountry OSO:Ireland ;
+                  foaf:homepage "https://data.marine.ie/geonetwork/srv/api/records/ie.marine.data:dataset.4825"@en ,
+                                "https://smartbay.marine.ie/"@en ;
+                  OSO:DistanceFromLand 1 ;
+                  OSO:dateFirstDeployment "2015-08" ;
+                  OSO:maxWaterDepth 25 ;
+                  skos:prefLabel "Smartbay"@en .
+
+
+###  http://example.org/ontology#South_Adriatic_Sea
+ontology:South_Adriatic_Sea rdf:type owl:NamedIndividual ,
+                                     ontology:RF ;
+                            ontology:containsSite ontology:BB ,
+                                                  ontology:E2M3A ,
+                                                  ontology:FF ;
+                            ontology:hasRegionalTeamLeader OSO:Vanessa_CARDIN ;
+                            ontology:ledByOrganization OSO:CNR ,
+                                                       OSO:OGS ;
+                            ontology:linkedToCampaigns OSO:EMSO_SA ;
+                            OSO:Regional_Facility_is_part_of_EMSO_ERIC OSO:EMSO ;
+                            skos:prefLabel "South Adriatic Sea"@en .
+
+
+###  http://example.org/ontology#South_Cape
+ontology:South_Cape rdf:type owl:NamedIndividual ,
+                             ontology:SI ;
+                    ontology:containsPlatform OSO:mooring3 ;
+                    ontology:hasSiteResponsible OSO:Bénédicte_FERRÉ ;
+                    skos:prefLabel "South Cape"@en .
+
+
+###  http://example.org/ontology#Station_M
+ontology:Station_M rdf:type owl:NamedIndividual ,
+                            ontology:SI ;
+                   ontology:containsPlatform OSO:mooring4 ;
+                   ontology:hasSiteResponsible OSO:Ingunn_SKJELVAN ;
+                   skos:prefLabel "Station M"@en .
+
+
+###  http://example.org/ontology#Stylaster
+ontology:Stylaster rdf:type owl:NamedIndividual ,
+                            ontology:SI .
+
+
+###  http://example.org/ontology#SubmarinePlatform
+ontology:SubmarinePlatform rdf:type owl:NamedIndividual ;
+                           ontology:hasPrincipalInvestigator ontology:PI_SubmarinePlatform ;
+                           rdfs:label "Molène Submarine Platform"@en .
+
+
+###  http://example.org/ontology#Svinøy
+ontology:Svinøy rdf:type owl:NamedIndividual ,
+                         ontology:SI ;
+                ontology:containsPlatform OSO:mooring1 ;
+                ontology:hasSiteResponsible OSO:Laura_DE_STEUR ;
+                skos:altLabel "Svinøy"@no ;
+                skos:prefLabel "Svinoy"@en .
+
+
+###  http://example.org/ontology#Vanuatu_Trench
+ontology:Vanuatu_Trench rdf:type owl:NamedIndividual ,
+                                 ontology:RF ;
+                        ontology:containsSite ontology:NewHebridesSite ;
+                        ontology:hasRegionalTeamLeader OSO:Martin_PATRIAT ;
+                        ontology:ledByOrganization OSO:Ifremer ;
+                        OSO:RFisRelatedTo ontology:EMSO-France ;
+                        skos:prefLabel "Vanuatu Trench"@en .
+
+
+###  http://example.org/ontology#W1M3A
+ontology:W1M3A rdf:type owl:NamedIndividual ,
+                        ontology:SI .
+
+
+###  http://example.org/ontology#Western_Ionian_Sea
+ontology:Western_Ionian_Sea rdf:type owl:NamedIndividual ,
+                                     ontology:RF ;
+                            ontology:containsSite ontology:NEMO-01 ,
+                                                  ontology:NEMO-02 ,
+                                                  ontology:NEMO-SN1 ;
+                            ontology:hasRegionalTeamLeader OSO:Davide_EMBRIACO ;
+                            ontology:ledByOrganization OSO:CNR ,
+                                                       OSO:INGV ;
+                            OSO:Regional_Facility_is_part_of_EMSO_ERIC OSO:EMSO ;
+                            skos:prefLabel "Western Ionian Sea"@en .
+
+
+###  http://example.org/ontology#Western_Mediterranean_Sea
+ontology:Western_Mediterranean_Sea rdf:type owl:NamedIndividual ,
+                                            ontology:RF ;
+                                   ontology:containsSite ontology:W1M3A ;
+                                   ontology:hasRegionalTeamLeader OSO:Roberto_BOZZANO ;
+                                   ontology:ledByOrganization OSO:CNR ;
+                                   OSO:Regional_Facility_is_part_of_EMSO_ERIC OSO:EMSO ;
+                                   skos:prefLabel "Western Mediterranean Sea"@en .
+
+
+###  http://www.opengis.net/def/function/geosparql/
+<http://www.opengis.net/def/function/geosparql/> rdf:type owl:NamedIndividual ;
+                                                 skos:definition "<p>All the GeoSPARQL Functions defined within the GeoSPARQL 1.1 specification</p>" ;
+                                                 skos:prefLabel "GeoSPARQL Functions	" .
+
+
+###  https://dbpedia.org/page/Vilanova_i_la_Geltru
+<https://dbpedia.org/page/Vilanova_i_la_Geltru> rdf:type owl:NamedIndividual ,
+                                                         OSO:Location ;
+                                                owl:sameAs "https://dbpedia.org/page/Vilanova_i_la_Geltr%C3%BA"@en .
+
+
+###  https://vocab.ifremer.fr/scheme/SXT/IR/afae62c5-9962-4850-b174-f4edd6caf3c3#EMSO-France_Sextant
+<https://vocab.ifremer.fr/scheme/SXT/IR/afae62c5-9962-4850-b174-f4edd6caf3c3#EMSO-France_Sextant> rdf:type owl:NamedIndividual .
+
+
+###  https://w3id.org/earthsemantics/OSO#ALBATROSS
+OSO:ALBATROSS rdf:type owl:NamedIndividual ,
+                       <http://www.w3.org/ns/sosa/Platform> .
+
+
+###  https://w3id.org/earthsemantics/OSO#ANTARES
+OSO:ANTARES rdf:type owl:NamedIndividual ,
+                     OSO:Subsite ;
+            OSO:Subsite_contains_a_Platform OSO:IL07 ;
+            skos:prefLabel "ANTARES"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#ARDITI
+OSO:ARDITI rdf:type owl:NamedIndividual ,
+                    foaf:Organization ;
+           OSO:hasCountry OSO:Portugal ;
+           foaf:homepage "https://www.arditi.pt/en/projetos-em-execucao/atlantic-whale-deal-project.html"@en ;
+           terms:title "ARDITI"@en ;
+           skos:altLabel "Agência Regional para o Desenvolvimento da Investigação, Tecnologia e Inovação"@pt ;
+           skos:prefLabel "ARDITI"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Aegean_Sea_Plate
+OSO:Aegean_Sea_Plate rdf:type owl:NamedIndividual ,
+                              OSO:Location ;
+                     owl:sameAs "https://dbpedia.org/page/Aegean_Sea_Plate" .
+
+
+###  https://w3id.org/earthsemantics/OSO#Alan_BERRY
+OSO:Alan_BERRY rdf:type owl:NamedIndividual ,
+                        schema:Person ;
+               OSO:hasORCID "orcid:0000-0002-4337-6556"^^xsd:anyURI ;
+               skos:prefLabel "Alan BERRY"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Atlantic_Whale_Deal
+OSO:Atlantic_Whale_Deal rdf:type owl:NamedIndividual ,
+                                 OSO:Project ;
+                        OSO:Project_is_led_by_an_Organization OSO:ARDITI ;
+                        OSO:hasCountry OSO:France ,
+                                       OSO:Ireland ,
+                                       OSO:Portugal ,
+                                       OSO:Spain ;
+                        schema:endDate "2026-11-30" ;
+                        schema:startDate "2023-12-01" ;
+                        foaf:homepage "https://www.atlanticarea.eu/discover-our-projects/approved-projects/atlantic-whale-deal"@en ;
+                        terms:title "Atlantic Whale Deal"@en ;
+                        skos:prefLabel "Atlantic Whale Deal"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Azores_location
+OSO:Azores_location rdf:type owl:NamedIndividual ,
+                             OSO:Location ;
+                    owl:sameAs "https://dbpedia.org/page/Azores"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Azoresbbox
+OSO:Azoresbbox rdf:type owl:NamedIndividual ,
+                        wgs84_pos:BoundingBox ;
+               OSO:hasEastLongitude -32.24135 ;
+               OSO:hasNorthLatitude 37.31913 ;
+               OSO:hasSouthLatitude 37.26039 ;
+               OSO:hasWestLongitude -32.32582 ;
+               skos:prefLabel "Azores RF bbox"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#BILLION
+OSO:BILLION rdf:type owl:NamedIndividual ,
+                     <http://www.w3.org/ns/sosa/Platform> ;
+            skos:prefLabel "BILLION"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#BJS
+OSO:BJS rdf:type owl:NamedIndividual ,
+                 <http://www.w3.org/ns/sosa/Platform> ;
+        OSO:Platform_contains_Subplatforms OSO:BJS_BathyBot ,
+                                           OSO:BJS_BathyDock .
+
+
+###  https://w3id.org/earthsemantics/OSO#BJS_BathyBot
+OSO:BJS_BathyBot rdf:type owl:NamedIndividual ,
+                          OSO:Subplatform .
+
+
+###  https://w3id.org/earthsemantics/OSO#BJS_BathyDock
+OSO:BJS_BathyDock rdf:type owl:NamedIndividual ,
+                           OSO:Subplatform .
+
+
+###  https://w3id.org/earthsemantics/OSO#BRGM
+OSO:BRGM rdf:type owl:NamedIndividual ,
+                  foaf:Organization ;
+         OSO:hasCountry OSO:France ;
+         skos:prefLabel "BRGM"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Balearic_Sea
+OSO:Balearic_Sea rdf:type owl:NamedIndividual ,
+                          OSO:Location ;
+                 owl:sameAs "https://dbpedia.org/page/Balearic_Sea"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Bay_of_Biscay
+OSO:Bay_of_Biscay rdf:type owl:NamedIndividual ,
+                           OSO:Location ;
+                  owl:sameAs "http://dbpedia.org/resource/Bay_of_Biscay" .
+
+
+###  https://w3id.org/earthsemantics/OSO#Black_Sea
+OSO:Black_Sea rdf:type owl:NamedIndividual ,
+                       OSO:Location ;
+              owl:sameAs "dbr:Black_Sea" .
+
+
+###  https://w3id.org/earthsemantics/OSO#Black_Sea_RF_bbox
+OSO:Black_Sea_RF_bbox rdf:type owl:NamedIndividual ,
+                               wgs84_pos:BoundingBox ;
+                      OSO:hasEastLongitude 30.777999999999999 ;
+                      OSO:hasNorthLatitude 44.706000000000003 ;
+                      OSO:hasSouthLatitude 43.975999999999999 ;
+                      OSO:hasWestLongitude 29.937999999999999 ;
+                      skos:prefLabel "Black Sea RF bbox"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Buoy_ODAS
+OSO:Buoy_ODAS rdf:type owl:NamedIndividual ,
+                       <http://www.w3.org/ns/sosa/Platform> .
+
+
+###  https://w3id.org/earthsemantics/OSO#Bénédicte_FERRÉ
+OSO:Bénédicte_FERRÉ rdf:type owl:NamedIndividual ,
+                             schema:Person ;
+                    OSO:hasORCID "orcid:0000-0003-1646-9287"^^xsd:anyURI ;
+                    skos:prefLabel "Bénédicte FERRÉ"@no .
+
+
+###  https://w3id.org/earthsemantics/OSO#CHEREEF-OBS
+OSO:CHEREEF-OBS rdf:type owl:NamedIndividual ,
+                         ontology:SeriesOfOceanographicCampaigns .
+
+
+###  https://w3id.org/earthsemantics/OSO#CLASS
+OSO:CLASS rdf:type owl:NamedIndividual ,
+                   OSO:Project ;
+          OSO:hasCountry OSO:United_Kingdom ;
+          schema:endDate "2024-04" ;
+          schema:startDate "2018-04" ;
+          foaf:homepage "https://projects.noc.ac.uk/class-project/"@en ;
+          terms:title "CLASS"@en ;
+          skos:altLabel "Climate Linked Atlantic Sector Science"@en ;
+          skos:definition """CLASS will deliver the knowledge and understanding of the Atlantic Ocean system that society needs to make evidence-based decisions regarding ocean management.
+
+We aim to address key knowledge gaps in our understanding of ocean variability, climate regulation and ocean services, and to assess how the ocean will evolve as a result of climate change and intensified human exploitation.
+
+CLASS will be delivered through an Atlantic focused science programme, building on sustained ocean observation, world class model development and state of the art technology, delivered through Marine National Capability underpinning activities."""@en ;
+          skos:note "CLASS"@en ;
+          skos:prefLabel "CLASS"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#CNR
+OSO:CNR rdf:type owl:NamedIndividual ,
+                 foaf:Organization ;
+        OSO:hasCountry OSO:Italy ;
+        OSO:isMemberof OSO:EMSO ;
+        foaf:homepage "https://www.cnr.it/it"@it ;
+        skos:altLabel "Consiglio Nazionale delle Ricerche"@it ,
+                      "National Research Council of Italy"@en ;
+        skos:prefLabel "CNR"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#CNRS
+OSO:CNRS rdf:type owl:NamedIndividual ,
+                  foaf:Organization ;
+         OSO:hasCountry OSO:France ;
+         skos:prefLabel "CNRS"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#CSIC
+OSO:CSIC rdf:type owl:NamedIndividual ,
+                  foaf:Organization ;
+         OSO:hasCountry OSO:Spain ;
+         foaf:homepage "https://delegacion.canarias.csic.es/"@es ;
+         skos:altLabel "Consejo Superior de Investigaciones Científicas"@es ;
+         skos:prefLabel "CSIC"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Canada
+OSO:Canada rdf:type owl:NamedIndividual ,
+                    <http://dbpedia.org/ontology/Country> ;
+           owl:sameAs "https://dbpedia.org/page/Canada"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Canary_islands
+OSO:Canary_islands rdf:type owl:NamedIndividual ,
+                            OSO:Location ;
+                   owl:sameAs "https://dbpedia.org/page/Canary_Islands"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Carlos_SOUSA
+OSO:Carlos_SOUSA rdf:type owl:NamedIndividual ,
+                          schema:Person ;
+                 OSO:hasORCID "orcid:0000-0003-4616-2278"^^xsd:anyURI ;
+                 skos:prefLabel "Carlos SOUSA"@pt .
+
+
+###  https://w3id.org/earthsemantics/OSO#Condor_seamount
+OSO:Condor_seamount rdf:type owl:NamedIndividual ,
+                             ontology:RF ;
+                    ontology:associatedWithRI ontology:EMSO-PT ;
+                    ontology:containsSite ontology:CONDOR ;
+                    ontology:ledByOrganization OSO:IPMA ;
+                    foaf:homepage "https://emso-pt.pt/en/observatorios/#acores"@en ;
+                    skos:prefLabel "Condor seamount"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Davide_EMBRIACO
+OSO:Davide_EMBRIACO rdf:type owl:NamedIndividual ,
+                             schema:Person ;
+                    OSO:hasORCID "orcid:0000-0001-7943-7341"^^xsd:anyURI ;
+                    skos:prefLabel "Davide EMBRIACO"@it .
+
+
+###  https://w3id.org/earthsemantics/OSO#Dominique_LEFEVRE
+OSO:Dominique_LEFEVRE rdf:type owl:NamedIndividual ,
+                               schema:Person ;
+                      OSO:hasORCID "orcid:0000-0003-1694-3807"^^xsd:anyURI ;
+                      skos:prefLabel "Dominique LEFEVRE"@fr .
+
+
+###  https://w3id.org/earthsemantics/OSO#Dyfamed_mooring
+OSO:Dyfamed_mooring rdf:type owl:NamedIndividual ,
+                             <http://www.w3.org/ns/sosa/Platform> .
+
+
+###  https://w3id.org/earthsemantics/OSO#EMSO
+OSO:EMSO rdf:type owl:NamedIndividual ,
+                  OSO:ERIC ;
+         OSO:ERIC_has_a_Director_General OSO:Ingrid_PUILLAT ;
+         OSO:ERICfederate ontology:EMSO-France ,
+                          ontology:EMSO-PT ,
+                          ontology:NorEMSO ;
+         foaf:homepage "https://data.emso.eu/home"@en ,
+                       "https://emso.eu/"@en ;
+         skos:altLabel "European Multidisciplinary Seafloor and water column Observatories"@en ;
+         skos:prefLabel "EMSO"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#EMSO_LIGURE_OUEST
+OSO:EMSO_LIGURE_OUEST rdf:type owl:NamedIndividual ,
+                               ontology:SeriesOfOceanographicCampaigns .
+
+
+###  https://w3id.org/earthsemantics/OSO#EMSO_SA
+OSO:EMSO_SA rdf:type owl:NamedIndividual ,
+                     ontology:OceanographicCampaign .
+
+
+###  https://w3id.org/earthsemantics/OSO#EUXINUS
+OSO:EUXINUS rdf:type owl:NamedIndividual ,
+                     OSO:Project ;
+            OSO:Project_is_led_by_an_Organization OSO:GeoEcoMar ;
+            OSO:hasCountry OSO:Romania ;
+            OSO:hasLocation OSO:Black_Sea ;
+            foaf:homepage "https://www.euxinus.eu/index_en.html"@en ;
+            skos:altLabel "IOSIN EMSO-EUXINUS network"@en ;
+            skos:definition "IOSIN EMSO-EUXINUS is a regional security system for the Western Black Sea with real-time alerting to marine geo-hazards (eg submarine landslides, active fault movements, submarine earthquakes, tsunami waves, etc.), which monitors characteristics and dynamics coastal water bodies, including a number of meteorological parameters. Romania is represented in the European multidisciplinary consortium for the observation and research of the ocean floor and water column - EMSO ERIC (full name-European Multidisciplinary Seafloor and Water Column Observatory - European Research Infrastructure Consortium), through the National Institute of Marine Geology and Geoecology - GeoEcoMar. It provides EMSO ERIC real-time data on the physico-chemical and biological parameters of the water column, at different depths, data on early warning in case of marine hazards, as well as the experience of personnel involved in the proper functioning of the entire system. . The source of the provided data is the EUXINUS network of marine and coastal observatories (3 offshore and one coastal observatories), part of the Black Sea Security System, and their storage is done in the database within the National Center for Monitoring - Alarming to Marine Natural Hazards. , which operates within the Constanta branch of INCD GeoEcoMar."@en ;
+            skos:prefLabel "EUXINUS"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#East_station
+OSO:East_station rdf:type owl:NamedIndividual ,
+                          <http://www.w3.org/ns/sosa/Platform> .
+
+
+###  https://w3id.org/earthsemantics/OSO#Eric_DELORY
+OSO:Eric_DELORY rdf:type owl:NamedIndividual ,
+                         schema:Person ;
+                OSO:hasORCID "orcid:0000-0002-3994-4389"^^xsd:anyURI ;
+                skos:prefLabel "Eric DELORY"@es .
+
+
+###  https://w3id.org/earthsemantics/OSO#European_Marine_Biological_Resource_Centre
+OSO:European_Marine_Biological_Resource_Centre rdf:type owl:NamedIndividual ,
+                                                        OSO:ERIC ;
+                                               skos:altLabel "European Marine Biological Resource Centre"@en ;
+                                               skos:prefLabel "EMBRC"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#EuxRo01_geom
+OSO:EuxRo01_geom rdf:type owl:NamedIndividual ,
+                          geosparql:Geometry ;
+                 wgs84_pos:Latitude 44.706 ;
+                 wgs84_pos:Longitude 30.778 ;
+                 skos:prefLabel "EuxRo01 geometry"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#FCT
+OSO:FCT rdf:type owl:NamedIndividual ,
+                 foaf:Organization ;
+        OSO:hasCountry OSO:Portugal ;
+        OSO:isMemberof OSO:EMSO ;
+        foaf:homepage "https://www.fct.pt/"@pt ,
+                      "https://www.fct.pt/en/"@en ;
+        rdfs:comment "The Fundação para a Ciência e a Tecnologia (FCT) represents Portugal in EMSO."@en ;
+        skos:altLabel "Foundation for Science and Technology"@en ,
+                      "Fundação para a Ciência e a Tecnologia"@pt ;
+        skos:prefLabel "FCT"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#France
+OSO:France rdf:type owl:NamedIndividual ,
+                    <http://dbpedia.org/ontology/Country> ;
+           owl:sameAs "https://dbpedia.org/page/France"^^xsd:anyURI .
+
+
+###  https://w3id.org/earthsemantics/OSO#French_riviera
+OSO:French_riviera rdf:type owl:NamedIndividual ,
+                            OSO:Location ;
+                   owl:sameAs "https://dbpedia.org/page/French_Riviera"^^xsd:anyURI .
+
+
+###  https://w3id.org/earthsemantics/OSO#GEOSTAR
+OSO:GEOSTAR rdf:type owl:NamedIndividual ,
+                     ontology:SI ;
+            foaf:homepage "http://www.moist.it/sites/iberian_margin/1/LIDO1#metadata"^^xsd:anyURI ;
+            OSO:hasNorthLatitude 36.352917 ;
+            OSO:hasWestLongitude 9.518245 ;
+            OSO:maxWaterDepth 3180 ;
+            skos:prefLabel "GEOSTAR"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#GeoEcoMar
+OSO:GeoEcoMar rdf:type owl:NamedIndividual ,
+                       foaf:Organization ;
+              OSO:hasCountry OSO:Romania ;
+              OSO:isMemberof OSO:EMSO ;
+              foaf:homepage "https://www.geoecomar.ro/website/en/index.html#"@en ,
+                            "https://www.geoecomar.ro/website/index.html"@ro ;
+              rdfs:comment "The Ministry of National Education (ANCS) appointed GeoEcoMar to represent Romania in EMSO."@en ;
+              skos:prefLabel "GeoEcoMar"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#George_PETIHAKIS
+OSO:George_PETIHAKIS rdf:type owl:NamedIndividual ,
+                              schema:Person ;
+                     OSO:hasORCID "0000-0002-4290-3588"^^xsd:anyURI ;
+                     skos:prefLabel "George PETIHAKIS"@el .
+
+
+###  https://w3id.org/earthsemantics/OSO#Greece
+OSO:Greece rdf:type owl:NamedIndividual ,
+                    <http://dbpedia.org/ontology/Country> ;
+           owl:sameAs "https://dbpedia.org/page/Greece"^^xsd:anyURI .
+
+
+###  https://w3id.org/earthsemantics/OSO#Gulf_of_Cadiz
+OSO:Gulf_of_Cadiz rdf:type owl:NamedIndividual ,
+                           OSO:Location ;
+                  owl:sameAs "https://dbpedia.org/page/Gulf_of_C%C3%A1diz"^^xsd:anyURI ,
+                             "https://fr.dbpedia.org/page/Cap_Saint-Vincent_(Portugal)"^^xsd:anyURI .
+
+
+###  https://w3id.org/earthsemantics/OSO#Gulf_of_Lion
+OSO:Gulf_of_Lion rdf:type owl:NamedIndividual ,
+                          OSO:Location ;
+                 owl:sameAs "https://dbpedia.org/page/Gulf_of_Lion"^^xsd:anyURI .
+
+
+###  https://w3id.org/earthsemantics/OSO#HCMR
+OSO:HCMR rdf:type owl:NamedIndividual ,
+                  foaf:Organization ;
+         OSO:hasCountry OSO:Greece ;
+         OSO:isMemberof OSO:EMSO ;
+         foaf:homepage "https://www.hcmr.gr/el/"@el ,
+                       "https://www.hcmr.gr/en/"@en ;
+         skos:altLabel "Hellenic Centre for Marine Research"@en ;
+         skos:prefLabel "HCMR"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#HYDROMOMAR
+OSO:HYDROMOMAR rdf:type owl:NamedIndividual ,
+                        ontology:SeriesOfOceanographicCampaigns .
+
+
+###  https://w3id.org/earthsemantics/OSO#Hellenic_Arc
+OSO:Hellenic_Arc rdf:type owl:NamedIndividual .
+
+
+###  https://w3id.org/earthsemantics/OSO#IL07
+OSO:IL07 rdf:type owl:NamedIndividual ,
+                  <http://www.w3.org/ns/sosa/Platform> .
+
+
+###  https://w3id.org/earthsemantics/OSO#INGV
+OSO:INGV rdf:type owl:NamedIndividual ,
+                  foaf:Organization ;
+         OSO:hasCountry OSO:Italy ;
+         OSO:isMemberof OSO:EMSO ;
+         foaf:homepage "https://www.ingv.it/"@en ,
+                       "https://www.ingv.it/index.php"@it ;
+         rdfs:comment "The Ministry of Education, University and Research (MIUR) appointed INGV to represent the Italian scientific community of marine science distributed over different Italian Research Institutions."@en ;
+         skos:altLabel "Istituto Nazionale di Geofisica e Vulcanologia"@it ;
+         skos:prefLabel "INGV"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#IPGP
+OSO:IPGP rdf:type owl:NamedIndividual ,
+                  foaf:Organization ;
+         OSO:hasCountry OSO:France ;
+         foaf:homepage "https://www.ipgp.fr/"@fr ;
+         skos:altLabel "Institut Physique du Globe de Paris"@fr ;
+         skos:prefLabel "IPGP"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#IPMA
+OSO:IPMA rdf:type owl:NamedIndividual ,
+                  foaf:Organization ;
+         OSO:hasCountry OSO:Portugal ;
+         OSO:isMemberof OSO:EMSO ;
+         foaf:homepage "https://www.ipma.pt/pt/index.html"@pt ;
+         skos:altLabel "Instituto Português do Mar e da Atmosfera"@pt ,
+                       "Portuguese Institute for Sea and Atmosphere"@en ;
+         skos:prefLabel "IPMA"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#IRD
+OSO:IRD rdf:type owl:NamedIndividual ,
+                 foaf:Organization ;
+        OSO:hasCountry OSO:France ;
+        skos:prefLabel "IRD"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Ifremer
+OSO:Ifremer rdf:type owl:NamedIndividual ,
+                     foaf:Organization ;
+            OSO:hasCountry OSO:France ;
+            OSO:isMemberof OSO:EMSO ;
+            foaf:homepage "https://en.ifremer.fr/"@en ,
+                          "https://www.ifremer.fr/fr"@fr ;
+            skos:altLabel "French national institute for ocean science and technology"@en ,
+                          "Institut français de recherche pour l'exploitation de la mer"@fr ;
+            skos:prefLabel "Ifremer"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Ilker_FER
+OSO:Ilker_FER rdf:type owl:NamedIndividual ,
+                       schema:Person ;
+              OSO:hasORCID "orcid:0000-0002-2427-2532"^^xsd:anyURI ;
+              skos:prefLabel "Ilker FER"@no .
+
+
+###  https://w3id.org/earthsemantics/OSO#Ingrid_PUILLAT
+OSO:Ingrid_PUILLAT rdf:type owl:NamedIndividual ,
+                            schema:Person ;
+                   OSO:hasORCID "0000-0002-0695-9840"^^xsd:anyURI ;
+                   skos:prefLabel "Ingrid PUILLAT"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Ingunn_SKJELVAN
+OSO:Ingunn_SKJELVAN rdf:type owl:NamedIndividual ,
+                             schema:Person ;
+                    OSO:hasORCID "orcid:0000-0001-6761-5016"^^xsd:anyURI ;
+                    skos:prefLabel "Ingunn SKJELVAN"@no .
+
+
+###  https://w3id.org/earthsemantics/OSO#Ireland
+OSO:Ireland rdf:type owl:NamedIndividual ,
+                     <http://dbpedia.org/ontology/Country> ;
+            owl:sameAs "https://dbpedia.org/page/Ireland" .
+
+
+###  https://w3id.org/earthsemantics/OSO#Irish_Seas
+OSO:Irish_Seas rdf:type owl:NamedIndividual ,
+                        ontology:RF ;
+               ontology:containsSite ontology:Smartbay ,
+                                     OSO:South_Rockall ;
+               ontology:ledByOrganization OSO:Marine_institute ;
+               OSO:Regional_Facility_is_part_of_EMSO_ERIC OSO:EMSO ;
+               skos:prefLabel "Irish Seas"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Iroise_RF_bbox
+OSO:Iroise_RF_bbox rdf:type owl:NamedIndividual ,
+                            wgs84_pos:BoundingBox ;
+                   OSO:hasEastLongitude -4377354 ;
+                   OSO:hasNorthLatitude 48.416666999999997 ;
+                   OSO:hasSouthLatitude 48.300000 ;
+                   OSO:hasWestLongitude -4.933333000000000 ;
+                   skos:prefLabel "Iroise RF bbox"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Italy
+OSO:Italy rdf:type owl:NamedIndividual ,
+                   <http://dbpedia.org/ontology/Country> ;
+          owl:sameAs "https://dbpedia.org/page/Italy"^^xsd:anyURI .
+
+
+###  https://w3id.org/earthsemantics/OSO#JAMSTEC
+OSO:JAMSTEC rdf:type owl:NamedIndividual ,
+                     foaf:Organization ;
+            OSO:hasCountry OSO:Japan ;
+            skos:altLabel "Japan Agency for Marine-Earth Science and Technology"@en ;
+            skos:prefLabel "JAMSTEC"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Japan
+OSO:Japan rdf:type owl:NamedIndividual ,
+                   <http://dbpedia.org/ontology/Country> ;
+          owl:sameAs "https://dbpedia.org/page/Japan"^^xsd:anyURI .
+
+
+###  https://w3id.org/earthsemantics/OSO#Joaquin_DEL_RIO
+OSO:Joaquin_DEL_RIO rdf:type owl:NamedIndividual ,
+                             schema:Person ;
+                    skos:prefLabel "Joaquin DEL RIO FERNANDEZ"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#KANADEEP_2
+OSO:KANADEEP_2 rdf:type owl:NamedIndividual ,
+                        ontology:OceanographicCampaign .
+
+
+###  https://w3id.org/earthsemantics/OSO#KASEAOPE
+OSO:KASEAOPE rdf:type owl:NamedIndividual ,
+                      ontology:SeriesOfOceanographicCampaigns .
+
+
+###  https://w3id.org/earthsemantics/OSO#KASEASPACE
+OSO:KASEASPACE rdf:type owl:NamedIndividual ,
+                        ontology:OceanographicCampaign .
+
+
+###  https://w3id.org/earthsemantics/OSO#Karin_SIGLOCH
+OSO:Karin_SIGLOCH rdf:type owl:NamedIndividual ,
+                           schema:Person ;
+                  OSO:hasORCID "orcid:0000-0002-9876-4628"^^xsd:anyURI ;
+                  skos:prefLabel "Karin SIGLOCH"@fr .
+
+
+###  https://w3id.org/earthsemantics/OSO#Karine_OLU
+OSO:Karine_OLU rdf:type owl:NamedIndividual ,
+                        schema:Person ;
+               OSO:hasORCID "orcid:0000-0002-4906-4131"^^xsd:anyURI ;
+               skos:prefLabel "Karine OLU"@fr .
+
+
+###  https://w3id.org/earthsemantics/OSO#LUCKYDIVMIC
+OSO:LUCKYDIVMIC rdf:type owl:NamedIndividual ,
+                         ontology:OceanographicCampaign ;
+                OSO:hasDOI "\"10.17600/18001345\""@fr .
+
+
+###  https://w3id.org/earthsemantics/OSO#Laura_DE_STEUR
+OSO:Laura_DE_STEUR rdf:type owl:NamedIndividual ,
+                            schema:Person ;
+                   OSO:hasORCID "orcid:0000-0002-6043-7920"^^xsd:anyURI ;
+                   skos:prefLabel "Laura DE STEUR"@no .
+
+
+###  https://w3id.org/earthsemantics/OSO#Laurent_COPPOLA
+OSO:Laurent_COPPOLA rdf:type owl:NamedIndividual ,
+                             schema:Person ;
+                    OSO:hasORCID "orcid:0000-0003-0473-1129"^^xsd:anyURI ;
+                    skos:prefLabel "Laurent COPPOLA"@fr .
+
+
+###  https://w3id.org/earthsemantics/OSO#Laurent_GAUTIER
+OSO:Laurent_GAUTIER rdf:type owl:NamedIndividual ,
+                             schema:Person ;
+                    OSO:hasORCID "orcid:0000-0002-1501-6609"^^xsd:anyURI ;
+                    skos:prefLabel "Laurent GAUTIER"@fr .
+
+
+###  https://w3id.org/earthsemantics/OSO#Leonidas_PERIVOLIOTIS
+OSO:Leonidas_PERIVOLIOTIS rdf:type owl:NamedIndividual ,
+                                   schema:Person ;
+                          OSO:hasORCID "orcid:0009-0004-0651-0041"^^xsd:anyURI ;
+                          skos:prefLabel "Leonidas PERIVOLIOTIS"@el .
+
+
+###  https://w3id.org/earthsemantics/OSO#Ligurian_Sea_RF_bbox
+OSO:Ligurian_Sea_RF_bbox rdf:type owl:NamedIndividual ,
+                                  wgs84_pos:BoundingBox ;
+                         OSO:hasEastLongitude 7.85399 ;
+                         OSO:hasNorthLatitude 43.371616 ;
+                         OSO:hasSouthLatitude 42.0143 ;
+                         OSO:hasWestLongitude 4.686156 ;
+                         skos:prefLabel "Ligurian Sea RF bbox"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Lion_mooring
+OSO:Lion_mooring rdf:type owl:NamedIndividual ,
+                          <http://www.w3.org/ns/sosa/Platform> ;
+                 skos:prefLabel "Lion mooring"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Louis_GELLI
+OSO:Louis_GELLI rdf:type owl:NamedIndividual ,
+                         schema:Person ;
+                OSO:hasORCID "orcid:0000-0001-7049-4577"^^xsd:anyURI ;
+                skos:prefLabel "Louis GELI"@fr .
+
+
+###  https://w3id.org/earthsemantics/OSO#MARMESONET
+OSO:MARMESONET rdf:type owl:NamedIndividual ,
+                        ontology:SeriesOfOceanographicCampaigns .
+
+
+###  https://w3id.org/earthsemantics/OSO#MARMOR
+OSO:MARMOR rdf:type owl:NamedIndividual ,
+                    OSO:Project ;
+           OSO:hasCountry OSO:France ;
+           OSO:hasLocation ontology:Mayotte ;
+           foaf:homepage "https://www.marmor-project.org/fr"@fr ;
+           skos:definition """MARMOR (Marine Advanced geophysical Research equipment and Mayotte multidisciplinary Observatory for research and Response) est un projet d'une durée de 8 ans financé par l'ANR
+
+Le projet MARMOR a un double objectif :
+
+Structurer la communauté scientifique française, en fournissant à l'Infrastructure de Recherche Epos-France (ex Résif) les équipements nécessaires pour conduire des recherches d’excellence utilisant les outils de la sismologie et de la géodésie sous-marines.
+
+Mettre en place une infrastructure d’observation sous-marine à Mayotte pour assurer les impératifs de surveillance sismologique continue, temps-réel et 24/7 et conduire des recherches multidisciplinaires sur les phénomènes associés à la crise sismo-volcanique en cours."""@fr ;
+           skos:note "MARMOR"@en ;
+           skos:prefLabel "Marine Advanced geophysical Research equipment and Mayotte multidisciplinary Observatory for research and Response"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#MARNAUT
+OSO:MARNAUT rdf:type owl:NamedIndividual ,
+                     ontology:OceanographicCampaign ;
+            OSO:hasDOI "\"10.17600/7010070\""@fr .
+
+
+###  https://w3id.org/earthsemantics/OSO#MARSITECRUISE
+OSO:MARSITECRUISE rdf:type owl:NamedIndividual ,
+                           ontology:SeriesOfOceanographicCampaigns .
+
+
+###  https://w3id.org/earthsemantics/OSO#MAYOBS
+OSO:MAYOBS rdf:type owl:NamedIndividual ,
+                    ontology:SeriesOfOceanographicCampaigns .
+
+
+###  https://w3id.org/earthsemantics/OSO#MII
+OSO:MII rdf:type owl:NamedIndividual ,
+                 <http://www.w3.org/ns/sosa/Platform> .
+
+
+###  https://w3id.org/earthsemantics/OSO#MOMARSAT
+OSO:MOMARSAT rdf:type owl:NamedIndividual ,
+                      ontology:SeriesOfOceanographicCampaigns ;
+             OSO:hasDOI "\"10.18142/130\""@en ;
+             rdfs:comment "MOMAR is the acronym for MOnitoring the Mid Atlantic Ridge"@en ;
+             rdfs:label "MOMARSAT"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#MOOSE-GE
+OSO:MOOSE-GE rdf:type owl:NamedIndividual ,
+                      ontology:SeriesOfOceanographicCampaigns .
+
+
+###  https://w3id.org/earthsemantics/OSO#MUG-OBS
+OSO:MUG-OBS rdf:type owl:NamedIndividual ,
+                     ontology:SeriesOfOceanographicCampaigns .
+
+
+###  https://w3id.org/earthsemantics/OSO#Marha
+OSO:Marha rdf:type owl:NamedIndividual ,
+                   OSO:Project ;
+          OSO:Project_is_led_by_an_Organization OSO:Office_français_de_la_biodiversité ;
+          OSO:hasCountry OSO:France ;
+          foaf:homepage "https://www.life-marha.fr/"@fr ;
+          terms:title "Life Marha"@en ;
+          skos:prefLabel "Life Marha"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Marine_institute
+OSO:Marine_institute rdf:type owl:NamedIndividual ,
+                              foaf:Organization ;
+                     OSO:hasCountry OSO:Ireland ;
+                     OSO:isMemberof OSO:EMSO ;
+                     foaf:homepage "https://www.marine.ie/home"@en ;
+                     rdfs:comment "The Marine Institute is the national agency responsible for Marine Research, Technology Development and Innovation (RTDI)."@en ;
+                     skos:altLabel "Marine Institute"@en ;
+                     skos:prefLabel "MI"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Marjolaine_MATABOS
+OSO:Marjolaine_MATABOS rdf:type owl:NamedIndividual ,
+                                schema:Person ;
+                       OSO:hasORCID "orcid:0000-0003-1983-9896"^^xsd:anyURI ;
+                       skos:prefLabel "Marjolaine MATABOS"@fr .
+
+
+###  https://w3id.org/earthsemantics/OSO#Marmara_Sea_RF_bbox
+OSO:Marmara_Sea_RF_bbox rdf:type owl:NamedIndividual ,
+                                 wgs84_pos:BoundingBox ;
+                        OSO:hasEastLongitude 29.91533 ;
+                        OSO:hasNorthLatitude 41.2000000 ;
+                        OSO:hasSouthLatitude 40.2300000 ;
+                        OSO:hasWestLongitude 26.92771 ;
+                        skos:prefLabel "Marmara Sea RF bbox"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Martin_PATRIAT
+OSO:Martin_PATRIAT rdf:type owl:NamedIndividual ,
+                            schema:Person ;
+                   OSO:hasORCID "orcid:0000-0002-3584-7952"^^xsd:anyURI ;
+                   skos:prefLabel "Martin PATRIAT"@fr .
+
+
+###  https://w3id.org/earthsemantics/OSO#Mohn
+OSO:Mohn rdf:type owl:NamedIndividual ,
+                  ontology:SI ;
+         ontology:containsPlatform OSO:multi-array_observatory ;
+         ontology:hasSiteResponsible OSO:Steffen_JORGENSEN ;
+         skos:prefLabel "Mohn"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Mugobs
+OSO:Mugobs rdf:type owl:NamedIndividual ,
+                    <http://www.w3.org/ns/sosa/Platform> .
+
+
+###  https://w3id.org/earthsemantics/OSO#NOC
+OSO:NOC rdf:type owl:NamedIndividual ,
+                 foaf:Organization ;
+        OSO:hasCountry OSO:United_Kingdom ;
+        foaf:homepage "https://noc.ac.uk/"@en ;
+        skos:altLabel "National Oceanography Centre"@en ;
+        skos:prefLabel "NOC"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Nadine_LANTERI
+OSO:Nadine_LANTERI rdf:type owl:NamedIndividual ,
+                            schema:Person ;
+                   OSO:hasORCID "orcid:0000-0002-3836-0437"^^xsd:anyURI ;
+                   skos:prefLabel "Nadine LANTERI"@fr .
+
+
+###  https://w3id.org/earthsemantics/OSO#Norway
+OSO:Norway rdf:type owl:NamedIndividual ,
+                    <http://dbpedia.org/ontology/Country> ;
+           owl:sameAs "https://dbpedia.org/page/Norway"^^xsd:anyURI .
+
+
+###  https://w3id.org/earthsemantics/OSO#OBSEA_buoy
+OSO:OBSEA_buoy rdf:type owl:NamedIndividual ,
+                        <http://www.w3.org/ns/sosa/Platform> ;
+               ontology:hasPrincipalInvestigator OSO:Joaquin_DEL_RIO ;
+               skos:prefLabel "OBSEA buoy"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#OBSEA_seabed_station
+OSO:OBSEA_seabed_station rdf:type owl:NamedIndividual ;
+                         ontology:hasPrincipalInvestigator OSO:Joaquin_DEL_RIO ;
+                         skos:prefLabel "OBSEA seabed station"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#OGS
+OSO:OGS rdf:type owl:NamedIndividual .
+
+
+###  https://w3id.org/earthsemantics/OSO#Ocean_Network_Canada
+OSO:Ocean_Network_Canada rdf:type owl:NamedIndividual ,
+                                  foaf:Organization ;
+                         OSO:hasCountry OSO:Canada ;
+                         foaf:homepage "https://www.oceannetworks.ca/"@en ;
+                         skos:altLabel "Ocean Network Canada"@en ;
+                         skos:prefLabel "ONC"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Office_français_de_la_biodiversité
+OSO:Office_français_de_la_biodiversité rdf:type owl:NamedIndividual ,
+                                                foaf:Organization ;
+                                       OSO:hasCountry OSO:France ;
+                                       foaf:homepage "https://www.ofb.gouv.fr/"@fr ;
+                                       skos:altLabel "Office français de la biodiversité"@fr ;
+                                       skos:prefLabel "OFB"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#PLOCAN
+OSO:PLOCAN rdf:type owl:NamedIndividual ,
+                    foaf:Organization ;
+           OSO:hasCountry OSO:Spain ;
+           OSO:isMemberof OSO:EMSO ;
+           foaf:homepage "https://plocan.eu/"@es ,
+                         "https://plocan.eu/en"@en ;
+           rdfs:comment "The Ministry of Economy & Competitiveness (MINECO) is represented by PLOCAN within EMSO."@en ;
+           skos:altLabel "Oceanic Platform of the Canary Islands"@en ,
+                         "Plataforma Oceánica de Canarias"@es ;
+           skos:note "PLOCAN"@en ;
+           skos:prefLabel "PLOCAN"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#PYLOS_Platform
+OSO:PYLOS_Platform rdf:type owl:NamedIndividual ,
+                            <http://www.w3.org/ns/sosa/Platform> .
+
+
+###  https://w3id.org/earthsemantics/OSO#PYLOS_buoy
+OSO:PYLOS_buoy rdf:type owl:NamedIndividual ,
+                        <http://www.w3.org/ns/sosa/Platform> .
+
+
+###  https://w3id.org/earthsemantics/OSO#Patrice_BRETEL
+OSO:Patrice_BRETEL rdf:type owl:NamedIndividual ,
+                            schema:Person ;
+                   OSO:hasORCID "orcid:0000-0002-9326-4923"^^xsd:anyURI ;
+                   skos:prefLabel "Patrice BRETEL"@fr .
+
+
+###  https://w3id.org/earthsemantics/OSO#Paulo_RELVAS
+OSO:Paulo_RELVAS rdf:type owl:NamedIndividual ,
+                          schema:Person ;
+                 OSO:hasORCID "orcid:0000-0002-6404-5895"^^xsd:anyURI ;
+                 skos:prefLabel "Paulo RELVAS"@pt .
+
+
+###  https://w3id.org/earthsemantics/OSO#Pierre_HENRY
+OSO:Pierre_HENRY rdf:type owl:NamedIndividual ,
+                          schema:Person ;
+                 OSO:hasORCID "orcid:0000-0002-2288-6805"^^xsd:anyURI ;
+                 skos:prefLabel "Pierre HENRY"@fr .
+
+
+###  https://w3id.org/earthsemantics/OSO#Portugal
+OSO:Portugal rdf:type owl:NamedIndividual ,
+                      <http://dbpedia.org/ontology/Country> ;
+             owl:sameAs "https://dbpedia.org/page/Portugal"^^xsd:anyURI .
+
+
+###  https://w3id.org/earthsemantics/OSO#Poseidon_III_platform
+OSO:Poseidon_III_platform rdf:type owl:NamedIndividual ,
+                                   <http://www.w3.org/ns/sosa/Platform> .
+
+
+###  https://w3id.org/earthsemantics/OSO#REVOSIMA
+OSO:REVOSIMA rdf:type owl:NamedIndividual ,
+                      OSO:Project ;
+             OSO:Project_is_led_by_an_Organization OSO:IPGP ;
+             foaf:homepage "https://www.ipgp.fr/observation/infrastructures-nationales-hebergees/revosima/"@fr ;
+             skos:note "REVOSIMA"@en ;
+             skos:prefLabel "Réseau de surveillance volcanologique et sismologique de Mayotte"@fr .
+
+
+###  https://w3id.org/earthsemantics/OSO#Research_Council_of_Norway
+OSO:Research_Council_of_Norway rdf:type owl:NamedIndividual ,
+                                        foaf:Organization ;
+                               OSO:hasCountry OSO:Norway ;
+                               OSO:isMemberof OSO:EMSO ;
+                               foaf:homepage "https://www.forskningsradet.no/"@no ,
+                                             "https://www.forskningsradet.no/en/"@en ;
+                               rdfs:comment "The Kingdom of Norway is represented by The Research Council of Norway in EMSO."@en ;
+                               skos:altLabel "The Research Council of Norway"@en ;
+                               skos:prefLabel "RCN"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Roberto_BOZZANO
+OSO:Roberto_BOZZANO rdf:type owl:NamedIndividual ,
+                             schema:Person ;
+                    OSO:hasORCID "orcid:0000-0002-5163-2396"^^xsd:anyURI ;
+                    skos:prefLabel "Roberto BOZZANO"@it .
+
+
+###  https://w3id.org/earthsemantics/OSO#Rockall
+OSO:Rockall rdf:type owl:NamedIndividual ,
+                     OSO:Location ;
+            owl:sameAs "https://dbpedia.org/page/Rockall"^^xsd:anyURI .
+
+
+###  https://w3id.org/earthsemantics/OSO#Romania
+OSO:Romania rdf:type owl:NamedIndividual ,
+                     <http://dbpedia.org/ontology/Country> ;
+            owl:sameAs "https://dbpedia.org/page/Romania"^^xsd:anyURI .
+
+
+###  https://w3id.org/earthsemantics/OSO#ScInObs
+OSO:ScInObs rdf:type owl:NamedIndividual ,
+                     OSO:Project ;
+            OSO:hasCountry OSO:France .
+
+
+###  https://w3id.org/earthsemantics/OSO#Smartbay_buoy
+OSO:Smartbay_buoy rdf:type owl:NamedIndividual ,
+                           <http://www.w3.org/ns/sosa/Platform> ;
+                  ontology:hasPrincipalInvestigator OSO:Alan_BERRY ;
+                  skos:prefLabel "Smartbay buoy"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Smartbay_observatory
+OSO:Smartbay_observatory rdf:type owl:NamedIndividual ,
+                                  <http://www.w3.org/ns/sosa/Platform> ;
+                         ontology:hasPrincipalInvestigator OSO:Alan_BERRY ;
+                         skos:altLabel "Galway Bay Cable Observatory"@en ;
+                         skos:definition """The SmartBay cabled observatory is connected to a shorestation via a 5km long subsea fibre optic power cable. This cable provides power to the observatory and facilitates high speed communication with the various instruments and sensors deployed. The observatory operates a core suite of sensors which measure several EOVs and other relevant environmental indicators. These instruments include CTD, Ph, dissolved oxygen, pco2, hydrophones, HD camera, flow cytometer and ADCP. These instruments are cabled to a central electronics node. This node also includes several additional ports and cables with multiple power and communications configurations which are available to host other novel sensors and instruments. The testing and demonstration of new and novel equipment is one of the main drivers behind the SmartBay facility, allowing researchers and industry the ability to trial their technology in the marine environment whilst also being in real time communication with their equipment at all times.
+
+Environmental data recorded by the various infrastructures at the SmartBay facility is streamed in real time to Marine Institute servers and subsequently to various online platforms and databases. The online data currently includes live video and audio, currents, wave data and feeds from the several instruments currently deployed."""@en ;
+                         skos:prefLabel "Smartbay observatory"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#South_Rockall
+OSO:South_Rockall rdf:type owl:NamedIndividual ,
+                           ontology:SI ;
+                  ontology:hasSiteResponsible OSO:Alan_BERRY ;
+                  OSO:hasCountry OSO:Ireland ;
+                  OSO:hasLocation OSO:Rockall ;
+                  skos:prefLabel "South Rockall"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Spain
+OSO:Spain rdf:type owl:NamedIndividual ,
+                   <http://dbpedia.org/ontology/Country> ;
+          owl:sameAs "https://dbpedia.org/page/Spain"^^xsd:anyURI .
+
+
+###  https://w3id.org/earthsemantics/OSO#Steffen_JORGENSEN
+OSO:Steffen_JORGENSEN rdf:type owl:NamedIndividual ,
+                               schema:Person ;
+                      OSO:hasORCID "orcid:0000-0003-0240-7907"^^xsd:anyURI ;
+                      skos:prefLabel "Steffen Leth Jørgensen"@no .
+
+
+###  https://w3id.org/earthsemantics/OSO#Sweden
+OSO:Sweden rdf:type owl:NamedIndividual ,
+                    <http://dbpedia.org/ontology/Country> ;
+           owl:sameAs "https://dbpedia.org/page/Sweden"^^xsd:anyURI .
+
+
+###  https://w3id.org/earthsemantics/OSO#Sébastien_GARZIGLIA
+OSO:Sébastien_GARZIGLIA rdf:type owl:NamedIndividual ,
+                                 schema:Person ;
+                        OSO:hasORCID "orcid:0000-0003-1136-243X"^^xsd:anyURI ;
+                        skos:prefLabel "Sébastien GARZIGLIA"@fr .
+
+
+###  https://w3id.org/earthsemantics/OSO#Séverine_MARTINI
+OSO:Séverine_MARTINI rdf:type owl:NamedIndividual ,
+                              schema:Person ;
+                     OSO:hasORCID "orcid:0000-0001-9471-1708"^^xsd:anyURI ;
+                     skos:prefLabel "Séverine MARTINI"@fr .
+
+
+###  https://w3id.org/earthsemantics/OSO#TamTam
+OSO:TamTam rdf:type owl:NamedIndividual ,
+                    OSO:Project ;
+           OSO:hasCountry OSO:France ,
+                          OSO:Vanuatu ;
+           skos:prefLabel "Tam Tam"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Thibault_BARREYRE
+OSO:Thibault_BARREYRE rdf:type owl:NamedIndividual ,
+                               schema:Person ;
+                      OSO:hasORCID "orcid:0000-0002-5109-2633"^^xsd:anyURI ;
+                      skos:prefLabel "Thibault BARREYRE"@fr .
+
+
+###  https://w3id.org/earthsemantics/OSO#Turquey
+OSO:Turquey rdf:type owl:NamedIndividual ,
+                     <http://dbpedia.org/ontology/Country> ;
+            owl:sameAs "https://dbpedia.org/page/Turkey"^^xsd:anyURI .
+
+
+###  https://w3id.org/earthsemantics/OSO#ULPGC
+OSO:ULPGC rdf:type owl:NamedIndividual ,
+                   foaf:Organization ;
+          OSO:hasCountry OSO:Spain ;
+          foaf:homepage "https://www.ulpgc.es/"@es ;
+          skos:altLabel "Universidad de Las Palmas de Gran Canarias"@es ;
+          skos:prefLabel "ULPGC"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#UPC
+OSO:UPC rdf:type owl:NamedIndividual ,
+                 foaf:Organization ;
+        OSO:hasCountry OSO:Spain ;
+        OSO:isMemberof OSO:EMSO ;
+        foaf:homepage "https://www.upc.edu/ca"@ca ;
+        skos:altLabel "Polytechnic University of Catalonia"@en ,
+                      "Universitat Politècnica de Catalunya"@ca ;
+        skos:prefLabel "UPC"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#UiB
+OSO:UiB rdf:type owl:NamedIndividual ,
+                 foaf:Organization ;
+        OSO:hasCountry OSO:Norway ;
+        OSO:isMemberof OSO:EMSO ;
+        foaf:homepage "https://www.uib.no/en"@en ;
+        skos:altLabel "Universitetet i Bergen"@no ,
+                      "University of Bergen"@en ;
+        skos:prefLabel "UiB"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#Ukraine
+OSO:Ukraine rdf:type owl:NamedIndividual ,
+                     <http://dbpedia.org/ontology/Country> ;
+            owl:sameAs "https://dbpedia.org/page/Ukraine"^^xsd:anyURI .
+
+
+###  https://w3id.org/earthsemantics/OSO#United_Kingdom
+OSO:United_Kingdom rdf:type owl:NamedIndividual ,
+                            <http://dbpedia.org/ontology/Country> ;
+                   owl:sameAs "https://dbpedia.org/page/United_Kingdom"^^xsd:anyURI .
+
+
+###  https://w3id.org/earthsemantics/OSO#Vanessa_CARDIN
+OSO:Vanessa_CARDIN rdf:type owl:NamedIndividual ,
+                            schema:Person ;
+                   OSO:hasORCID "orcid:0000-0002-4710-6844"^^xsd:anyURI ;
+                   skos:prefLabel "Vanessa CARDIN"@it .
+
+
+###  https://w3id.org/earthsemantics/OSO#Vanuatu
+OSO:Vanuatu rdf:type owl:NamedIndividual ,
+                     <http://dbpedia.org/ontology/Country> ;
+            owl:sameAs "https://dbpedia.org/page/Vanuatu"^^xsd:anyURI .
+
+
+###  https://w3id.org/earthsemantics/OSO#Vlad_Rădulescu
+OSO:Vlad_Rădulescu rdf:type owl:NamedIndividual ,
+                            schema:Person ;
+                   OSO:hasORCID "orcid:0000-0001-8091-0052"^^xsd:anyURI ;
+                   skos:prefLabel "Vlad Rădulescu"@ro .
+
+
+###  https://w3id.org/earthsemantics/OSO#West_station
+OSO:West_station rdf:type owl:NamedIndividual ,
+                          <http://www.w3.org/ns/sosa/Platform> .
+
+
+###  https://w3id.org/earthsemantics/OSO#geosciences
+OSO:geosciences rdf:type owl:NamedIndividual ,
+                         OSO:Discipline ;
+                skos:prefLabel "Geosciences"@en .
+
+
+###  https://w3id.org/earthsemantics/OSO#mooring1
+OSO:mooring1 rdf:type owl:NamedIndividual ,
+                      <http://www.w3.org/ns/sosa/Platform> .
+
+
+###  https://w3id.org/earthsemantics/OSO#mooring2
+OSO:mooring2 rdf:type owl:NamedIndividual ,
+                      ontology:SI .
+
+
+###  https://w3id.org/earthsemantics/OSO#mooring3
+OSO:mooring3 rdf:type owl:NamedIndividual ,
+                      <http://www.w3.org/ns/sosa/Platform> .
+
+
+###  https://w3id.org/earthsemantics/OSO#mooring4
+OSO:mooring4 rdf:type owl:NamedIndividual ,
+                      <http://www.w3.org/ns/sosa/Platform> .
+
+
+###  https://w3id.org/earthsemantics/OSO#multi-array_observatory
+OSO:multi-array_observatory rdf:type owl:NamedIndividual ,
+                                     <http://www.w3.org/ns/sosa/Platform> .
+
+
+###  https://w3id.org/earthsemantics/OSO#physical_oceanography
+OSO:physical_oceanography rdf:type owl:NamedIndividual ,
+                                   OSO:Discipline ;
+                          skos:prefLabel "Physical oceanography"@en .
+
+
+#################################################################
+#    Annotations
+#################################################################
+
+wgs84_pos:Latitude skos:prefLabel "Latitude"@en .
+
+
+wgs84_pos:Longitude skos:prefLabel "Longitude"@en .
+
+
+###  Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi

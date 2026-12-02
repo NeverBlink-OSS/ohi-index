@@ -1,0 +1,28 @@
+namespace: obo
+name: pnado
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [pnado.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["obo/ogms@2021-08-19"]
+title: "Pneumonia Diagnosis Ontology"
+authors:
+  - name: "Sabrina Azzi"
+  - name: "Michal Iglewski"
+publishers:
+  - name: "Sabrina Azzi"
+  - name: "Michal Iglewski"
+description: "Pneumonia Diagnosis Ontology (PNADO) provides the necessary knowledge to diagnose infective pneumonia."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://bioportal.bioontology.org/ontologies/PNADO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/PNADO/submissions/2/download
+    name: pnado.owl
+    sha256: "013be5dc591bb9f637615d0712073adcb70f8fd1dd2d77967e16986c1a3ac894"
+    size: 1216900
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

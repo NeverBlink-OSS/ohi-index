@@ -1,0 +1,27 @@
+namespace: berkeleybop
+name: aio
+version: "2022-05-25"
+language: owl
+syntax: rdfxml
+roots: [aio.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Artificial Intelligence Ontology"
+authors:
+  - name: "Berkeley BOP"
+    link: "https://berkeleybop.org"
+publishers:
+  - name: "Berkeley BOP"
+    link: "https://berkeleybop.org"
+description: "Taxonomy and partonomy of Deep Learning networks, layers, and functions."
+keywords: []
+domains: [artificial-intelligence, software-and-computing]
+originalSources: ["https://github.com/berkeleybop/artificial-intelligence-ontology", "https://bioportal.bioontology.org/ontologies/AIO"]
+sources:
+  - url: https://raw.githubusercontent.com/berkeleybop/artificial-intelligence-ontology/bd527cb57ae8cce148a5551dad769689e1cb3fb2/aio.owl
+    sha256: "ccac52017b84dda7dfd7bc50278f27d1b5e0c04bceecf764a037480a409899ca"
+    size: 89658
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

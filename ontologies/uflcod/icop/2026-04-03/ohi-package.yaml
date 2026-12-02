@@ -1,0 +1,38 @@
+namespace: uflcod
+name: icop
+version: "2026-04-03"
+language: owl
+syntax: rdfxml
+roots: [icop.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "International Classification of Orofacial Pain (ICOP)"
+authors:
+  - name: "oral-health-and-disease-ontologies"
+    link: "https://github.com/oral-health-and-disease-ontologies"
+publishers:
+  - name: "oral-health-and-disease-ontologies"
+    link: "https://github.com/oral-health-and-disease-ontologies"
+contributors:
+  - name: "Astha Singhal"
+  - name: "Bill Duncan"
+  - name: "Alexander D. Diehl"
+  - name: "Daniel W. McNeil"
+  - name: "Brenda Heaton"
+  - name: "Olga Ensz"
+  - name: "Finn Wilson"
+  - name: "Ava E. Cunningham"
+  - name: "Ram A. N. R. Challa"
+  - name: "Elena Milivinti"
+description: "The International Classification of Orofacial Pain Ontology (ICOP) contains terms for defining and classifying Orofacial Pain types."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://github.com/oral-health-and-disease-ontologies/ohd-ontology", "https://bioportal.bioontology.org/ontologies/ICOP"]
+sources:
+  - url: https://raw.githubusercontent.com/oral-health-and-disease-ontologies/ohd-ontology/v2026-10-01/src/ontology/subsets/icop.owl
+    sha256: "0a40320d218db6f49e6c7f7ea38c49aa715fb7e03b79a56409899ffb005c5b46"
+    size: 1106754
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

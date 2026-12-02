@@ -1,0 +1,28 @@
+namespace: ceon
+name: ceon-quantity
+version: "0.2"
+language: owl
+syntax: rdfxml
+roots: [ceon-quantity.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Circular Economy Ontology Network (CEON) - Quantity Module"
+authors:
+  - name: "Huanyu Li"
+publishers:
+  - name: "Onto-DESIDE"
+contributors:
+  - name: "Eva Blomqvist"
+description: "This module defines base properties to describe quantitites with standardized units."
+keywords: []
+domains: [economy-and-finance, manufacturing-and-engineering, earth-and-environment]
+originalSources: ["https://github.com/liusemweb/CEON", "http://w3id.org/CEON/ontology/quantity/0.2/"]
+sources:
+  - url: https://raw.githubusercontent.com/liusemweb/CEON/8d9962987a5b9030568b05378dbf2d2bd338c62b/docs/ontology/quantity/0.2/quantity.owl
+    name: ceon-quantity.rdf
+    sha256: "5cc779209e73b13f4ebc5c5a3880d94f15b45518cca68b6bf37c1d7954990b54"
+    size: 15529
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

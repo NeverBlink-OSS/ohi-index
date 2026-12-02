@@ -1,0 +1,35 @@
+namespace: fao
+name: agrontology
+version: "2023-12-01"
+language: owl
+syntax: rdfxml
+roots: [agrontology.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["dcmi/dcelements@2026-10-20", "dcmi/dcterms@2026-10-20", "w3c/skos-xl@2009"]
+title: "AgrOntology"
+authors:
+  - name: "Food and Agriculture Organization of the United Nations"
+  - name: "Organisation des Nations Unies pour l'alimentation et l'agriculture"
+  - name: "Organización de las Naciones Unidas para la Alimentación y la Agricultura"
+  - name: "Продовольственная и сельскохозяйственная организация Объединенных Наций"
+  - name: "منظمة الأغذية والزراعة للأمم المتحدة"
+  - name: "联合国粮食及农业组织"
+publishers:
+  - name: "Food and Agriculture Organization of the United Nations"
+  - name: "Organisation des Nations Unies pour l'alimentation et l'agriculture"
+  - name: "Organización de las Naciones Unidas para la Alimentación y la Agricultura"
+  - name: "Продовольственная и сельскохозяйственная организация Объединенных Наций"
+  - name: "منظمة الأغذية والزراعة للأمم المتحدة"
+  - name: "联合国粮食及农业组织"
+description: "Agrontology is the Web Ontology Language (OWL) vocabulary providing a set of domain properties to the AGROVOC thesaurus."
+keywords: []
+domains: [agriculture-and-food]
+originalSources: ["https://www.fao.org/agrovoc/agrontology", "https://agroportal.eu/ontologies/AGRONTOLOGY"]
+sources:
+  - url: https://agrovoc.fao.org/agrovocReleases/agrontology/agrontology.owl
+    sha256: "7d1f5b9d9bf68acf56b8a8304538c2b1bc0c788282c8ebf0164953ee5d23dca8"
+    size: 249958
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

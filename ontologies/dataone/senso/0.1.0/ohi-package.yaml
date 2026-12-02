@@ -1,0 +1,28 @@
+namespace: dataone
+name: senso
+version: "0.1.0"
+language: owl
+syntax: turtle
+roots: [senso.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Sensitive Data Ontology (SENSO)"
+authors:
+  - name: "DataONE"
+    link: "https://dataone.org"
+publishers:
+  - name: "DataONE"
+    link: "https://dataone.org"
+description: "Ontology to support sensitive data annotation of datasets housed at the Arctic Data Center (https://arcticdata.io)."
+keywords: []
+domains: [data-and-metadata, law-and-regulation]
+originalSources: ["https://github.com/DataONEorg/sem-prov-ontologies", "https://bioportal.bioontology.org/ontologies/SENSO"]
+sources:
+  - url: https://raw.githubusercontent.com/DataONEorg/sem-prov-ontologies/arcrc-0.10-senso-0.1.0/senso/SENSO.ttl
+    name: senso.ttl
+    sha256: "bb338c56e65475cb90ae9e9a2f35afe248b5d45ebbd835c6f4496e5754db0c90"
+    size: 7275
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

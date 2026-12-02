@@ -1,0 +1,28 @@
+namespace: obo
+name: hsapdv
+version: "2020-02-06"
+language: owl
+syntax: rdfxml
+roots: [hsapdv.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Human Developmental Stages Ontology"
+authors:
+  - name: "obophenotype"
+    link: "https://github.com/obophenotype"
+publishers:
+  - name: "obophenotype"
+    link: "https://github.com/obophenotype"
+description: "Life cycle stages for Human."
+keywords: []
+domains: [organisms-and-anatomy]
+originalSources: ["https://github.com/obophenotype/developmental-stage-ontologies/wiki/HsapDv", "https://bioportal.bioontology.org/ontologies/HSAPDV"]
+sources:
+  - url: https://data.bioontology.org/ontologies/HSAPDV/submissions/166/download
+    name: hsapdv.owl
+    sha256: "0ffdeb291237c9c4a9515e050460ff845c301a2d368dab99656ef5affdcc5aba"
+    size: 610323
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

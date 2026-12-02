@@ -1,0 +1,30 @@
+namespace: aro
+name: dcpo
+version: "2024-11-27"
+language: owl
+syntax: rdfxml
+roots: [dcpo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Dairy Cattle Performance Ontology"
+authors:
+  - name: "Victor Fuentes"
+publishers:
+  - name: "Victor Fuentes"
+contributors:
+  - name: "Abdoulaye Banire Diallo"
+  - name: "Petko Valtchev"
+    link: "https://orcid.org/0000-0001-5026-3915"
+description: "DCPO is an ontology for representing dairy farming processes, the cattle performance indicators used to improve them and the associated recording procedures."
+keywords: []
+domains: [agriculture-and-food]
+originalSources: ["https://agroportal.eu/ontologies/DCPO"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/DCPO/submissions/5/download
+    name: dcpo.owl
+    sha256: "0894cf3983a9bfef166b0c116488ed772fdb75b37d1b9d3d45e5304672f7c42b"
+    size: 135101
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

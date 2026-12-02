@@ -1,0 +1,32 @@
+namespace: obo
+name: omrse
+version: "2021-03-05"
+language: owl
+syntax: rdfxml
+roots: [omrse.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "The Ontology of Medically Related Social Entities"
+authors:
+  - name: "Amanda Hicks"
+  - name: "Mathias Brochhausen"
+  - name: "Shariq Tariq"
+  - name: "Swetha Garimalla"
+  - name: "William Hogan"
+publishers:
+  - name: "Medical College of Wisconsin Data Science Institute"
+    link: "https://www.mcw.edu/departments/data-science-institute"
+contributors:
+  - name: "Daniel Welch"
+description: "This ontology grew out of efforts to represent the reality underlying the demographic information required by the US federal government's \"meaningful use\" criteria for electronic medical records and a presentation by Dr."
+keywords: []
+domains: [social-sciences, people-and-organizations]
+originalSources: ["http://code.google.com/p/omrse/", "https://github.com/mcwdsi/OMRSE", "https://bioportal.bioontology.org/ontologies/OMRSE"]
+sources:
+  - url: https://raw.githubusercontent.com/mcwdsi/OMRSE/v2021-03-05/omrse.owl
+    sha256: "7b7130100db550d5d7cdff000849ad945809b84f04a46f294ff6d0cc2cd5bd09"
+    size: 1185387
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

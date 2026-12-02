@@ -1,0 +1,27 @@
+namespace: obo
+name: olatdv
+version: "2024-04-03"
+language: owl
+syntax: rdfxml
+roots: [olatdv.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Medaka Developmental Stages"
+authors:
+  - name: "obophenotype"
+    link: "https://github.com/obophenotype"
+publishers:
+  - name: "obophenotype"
+    link: "https://github.com/obophenotype"
+description: "Life cycle stages for Medaka."
+keywords: []
+domains: [organisms-and-anatomy]
+originalSources: ["https://github.com/obophenotype/developmental-stage-ontologies/wiki/OlatDv", "https://github.com/obophenotype/developmental-stage-ontologies", "https://bioportal.bioontology.org/ontologies/OLATDV"]
+sources:
+  - url: https://raw.githubusercontent.com/obophenotype/developmental-stage-ontologies/v2024-05-28/src/olatdv/olatdv.owl
+    sha256: "bd803b5180c30f52c43295e8d678e55b479872e3d75854a88a866cd29f12b65f"
+    size: 131668
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

@@ -1,0 +1,29 @@
+namespace: cropontology
+name: co-333
+version: "2018-01-30"
+language: owl
+syntax: ntriples
+roots: [co-333.nt]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Beet Ontology"
+authors:
+  - name: "Daphne Verdelet (Florimond Desprez)"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Charruaud, Dorothée ; Dürr, Carolyne ; Charrier, Aurélie ; Demilly, Didier ; Ducournau, Sylvie ; Wagner, Marie-Helene ; Belin, Etienne ; Chapeau-Blondeau, François ; Rousseau, David ; Maupas, Fabienne ; Henry, Nicolas"
+description: "This ontology was built as part of the AKER project."
+keywords: ["beet phenotyping"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://agroportal.eu/ontologies/CO_333"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_333/submissions/1/download
+    name: co-333.nt
+    sha256: "8e04d8af8a011af8950503b530fe7f6dba3b0e71e6114a4736da3dbb9b0d863f"
+    size: 1381449
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

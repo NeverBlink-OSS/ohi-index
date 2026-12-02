@@ -1,0 +1,27 @@
+namespace: obo
+name: idomal
+version: "2015-03-16"
+language: owl
+syntax: rdfxml
+roots: [idomal.owl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Malaria Ontology"
+authors:
+  - name: "VEuPathDB-ontology"
+    link: "https://github.com/VEuPathDB-ontology"
+publishers:
+  - name: "VEuPathDB-ontology"
+    link: "https://github.com/VEuPathDB-ontology"
+description: "An application ontology to cover all aspects of malaria as well as the intervention attempts to control it."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["http://anobase.vectorbase.org/idomal/IDOMAL.obo", "https://github.com/VEuPathDB-ontology/IDOMAL", "https://bioportal.bioontology.org/ontologies/IDOMAL"]
+sources:
+  - url: https://raw.githubusercontent.com/VEuPathDB-ontology/IDOMAL/v2015-03-16/idomal.owl
+    sha256: "7408e488a45aa2d00c898cfa7a08e0af82ce97a5047a2f5e3486c8561c55b535"
+    size: 5767677
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

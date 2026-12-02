@@ -1,0 +1,26 @@
+namespace: obo
+name: vario
+version: "2017-02-06"
+language: owl
+syntax: rdfxml
+roots: [vario.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Variation Ontology"
+authors:
+  - name: "Mauno Vihinen"
+publishers:
+  - name: "Mauno Vihinen"
+description: "Variation Ontology, VariO, is an ontology for standardized, systematic description of effects, consequences and mechanisms of variations."
+keywords: []
+domains: [molecular-and-cell-biology, health-and-medicine]
+originalSources: ["http://variationontology.org/", "https://agroportal.eu/ontologies/VARIO"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/VARIO/submissions/4/download
+    name: vario.owl
+    sha256: "bf5ceda53d7797497b62a0c4f7cfcba360ba9ee8f95fa56c680771696463ad42"
+    size: 630050
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

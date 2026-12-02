@@ -1,0 +1,31 @@
+namespace: decide-project
+name: lho
+version: "1.5"
+language: owl
+syntax: rdfxml
+roots: [lho.owl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Livestock Health Ontology"
+authors:
+  - name: "Saba Noor"
+    link: "https://orcid.org/0000-0003-0232-508X"
+publishers:
+  - name: "Saba Noor"
+    link: "https://orcid.org/0000-0003-0232-508X"
+contributors:
+  - name: "Ghent University"
+    link: "https://www.ugent.be/en"
+description: "LHO integrates domain knowledge and data for livestock health."
+keywords: ["Salmon Health", "Cattle health", "Diagnostic tests", "Disease emergence", "Livestock disease", "Pathogen identification", "Pig health", "Poultry health"]
+domains: [agriculture-and-food, health-and-medicine]
+originalSources: ["https://github.com/decide-project-eu/LivestockHealthOntologyIntegration-CattlePigPoultryUsecase-", "https://github.com/decide-project-eu/LivestockHealthOntology", "https://agroportal.eu/ontologies/LHO"]
+sources:
+  - url: https://raw.githubusercontent.com/decide-project-eu/LivestockHealthOntology/239f7641e5d9097c5972b87d7d0e6a684477bdef/Ontology/LiveStockHealthOntology.owl
+    name: lho.owl
+    sha256: "12224066d06b92687d1eca7248382e12734c16ecd393bbd136b66a17f3349e43"
+    size: 261941
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

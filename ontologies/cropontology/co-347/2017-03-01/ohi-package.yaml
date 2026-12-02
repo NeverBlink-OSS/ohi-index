@@ -1,0 +1,28 @@
+namespace: cropontology
+name: co-347
+version: "2017-03-01"
+language: owl
+syntax: rdfxml
+roots: [co-347.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Castorbean ontology"
+authors:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+description: "This ontology is a part of the the Crop Ontology project, as an essential source of traits and variables to support the standardization of the breeding databases."
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_347-castorbean-traits", "https://agroportal.eu/ontologies/CO_347"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_347/submissions/26/download
+    name: co-347.rdf
+    sha256: "0773d6e9d2388a0c87bc75a2aa4d2637b6927cf0586a6f906622e3e9ea83a9ff"
+    size: 229370
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

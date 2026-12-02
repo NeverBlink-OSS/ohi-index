@@ -1,0 +1,26 @@
+namespace: dataone
+name: mosaic
+version: "1.0.0"
+language: owl
+syntax: rdfxml
+roots: [mosaic.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "MOSAiC Ontology"
+authors:
+  - name: "Bryce Mecum"
+publishers:
+  - name: "Bryce Mecum"
+description: "Ontology to support Semantic Annotation of MOSAiC datasets housed in the Arctic Data Center (https://arcticdata.io)."
+keywords: []
+domains: [earth-and-environment, science-and-research]
+originalSources: ["https://bioportal.bioontology.org/ontologies/MOSAIC"]
+sources:
+  - url: https://data.bioontology.org/ontologies/MOSAIC/submissions/2/download
+    name: mosaic.owl
+    sha256: "8bb76f4db0cb27c6ce03cec322622d6e69b71b17f260c21b0de9e6d2be3dc540"
+    size: 8750408
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,27 @@
+namespace: obo
+name: xlmod
+version: "2025-11-07"
+language: owl
+syntax: rdfxml
+roots: [XLMOD.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "HUPO-PSI cross-linking and derivatization reagents controlled vocabulary"
+authors:
+  - name: "HUPO Proteomics Standards Initiative"
+    link: "http://www.psidev.info/"
+publishers:
+  - name: "HUPO Proteomics Standards Initiative"
+    link: "http://www.psidev.info/"
+description: "A structured controlled vocabulary for cross-linking reagents used with proteomics mass spectrometry."
+keywords: ["chemistry and biochemistry", "MS cross-linker reagents", "OBO"]
+originalSources: ["https://github.com/HUPO-PSI/xlmod-CV", "http://www.psidev.info/groups/controlled-vocabularies"]
+domains: [chemistry]
+sources:
+  - url: https://github.com/HUPO-PSI/xlmod-CV/blob/v1.5.0/XLMOD.owl
+    sha256: "ccbfbadce65bd2712ea3c11b67a9366b9e06ec25a1cff1a21fee817e20960ead"
+    size: 2370761
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

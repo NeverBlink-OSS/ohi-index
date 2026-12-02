@@ -1,0 +1,42 @@
+namespace: beniculturali
+name: arco-core
+version: "1.2"
+language: owl
+syntax: rdfxml
+roots: [arco-core.owl]
+licenses: ["CC-BY-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Core Ontology (ArCo network)"
+authors:
+  - name: "Aldo Gangemi (ISTC-CNR, STLab)"
+  - name: "Andrea Nuzzolese (ISTC-CNR, STLab)"
+  - name: "Chiara Veninata (MiBAC, ICCD)"
+  - name: "Ludovica Marinucci (ISTC-CNR, STLab)"
+  - name: "Luigi Asprino (ISTC-CNR, STLab)"
+  - name: "Margherita Porena (ISTC-CNR, STLab)"
+  - name: "Marialetizia Mancinelli (MiBAC, ICCD)"
+  - name: "Valentina Carriero (ISTC-CNR, STLab)"
+  - name: "Valentina Presutti (ISTC-CNR, STLab)"
+publishers:
+  - name: "Aldo Gangemi (ISTC-CNR, STLab)"
+  - name: "Andrea Nuzzolese (ISTC-CNR, STLab)"
+  - name: "Chiara Veninata (MiBAC, ICCD)"
+  - name: "Ludovica Marinucci (ISTC-CNR, STLab)"
+  - name: "Luigi Asprino (ISTC-CNR, STLab)"
+  - name: "Margherita Porena (ISTC-CNR, STLab)"
+  - name: "Marialetizia Mancinelli (MiBAC, ICCD)"
+  - name: "Valentina Carriero (ISTC-CNR, STLab)"
+  - name: "Valentina Presutti (ISTC-CNR, STLab)"
+description: "The Core module represents general-purpose concepts orthogonal to the whole network, which are imported by all other ontology modules (e.g. part-whole relation, classification)."
+keywords: []
+domains: [cultural-heritage]
+originalSources: ["https://github.com/ICCD-MiBACT/ArCo", "https://w3id.org/arco/ontology/core/1.2"]
+sources:
+  - url: https://raw.githubusercontent.com/ICCD-MiBACT/ArCo/v1.2.4/ArCo-release/ontologie/core/1.2/core.owl
+    name: arco-core.owl
+    sha256: "29de35123c0a87f9fa9f1f6ab750189736342ca9499287f33b61ffb40c8e8963"
+    size: 73318
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

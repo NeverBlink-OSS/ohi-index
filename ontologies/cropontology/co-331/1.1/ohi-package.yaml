@@ -1,0 +1,29 @@
+namespace: cropontology
+name: co-331
+version: "1.1"
+language: owl
+syntax: rdfxml
+roots: [co-331.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Sweet Potato Ontology"
+authors:
+  - name: "Vilma Hualla Mamani, Raúl Eyzaguirre, Raúl Cordova, Robert O. M. Mwanga, Genoveva Rossel, Wolfgang J. Gruneberg, Vilma Hualla Mamani, Jorge Espinoza, Maria Andrade, Dieudonne Harahagazwe, Harrison Dapaah, Sammy Agili, Felistus P. Ndingo-Chipungu, Sreekanth Attaluri, Regina Kapinga, Tinh Nguyen, Xie Kaiyung, Koko Tjintokohadi, Ted Carey, Jan Low"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Reinhard Simon"
+description: "CGIAR Sweet Potato Ontology."
+keywords: ["sweet potato trait"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://agroportal.eu/ontologies/CO_331"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_331/submissions/5/download
+    name: co-331.rdf
+    sha256: "419b235ca877041b27141bc7c4a3ab718f70fa52ec5a6e7157e10fc40d4a041b"
+    size: 1691453
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

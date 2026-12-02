@@ -1,0 +1,26 @@
+namespace: cathexis
+name: cxso
+version: "1.1.1"
+language: owl
+syntax: rdfxml
+roots: [cxso.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Cathexis Somatic Ontology"
+authors:
+  - name: "Justin DeGarbo"
+publishers:
+  - name: "Cathexis Health LLC"
+description: "A formal vocabulary and relational schema for encoding body-based therapeutic experience computationally."
+keywords: []
+domains: [health-and-medicine, psychology-and-cognitive-science]
+originalSources: ["https://bioportal.bioontology.org/ontologies/CXSO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/CXSO/submissions/3/download
+    name: cxso.owl
+    sha256: "25f9189fa3cfac07bcf73b3b8f460e2e907ecac004f5f2a1a8a53d048f67bbd1"
+    size: 84187
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

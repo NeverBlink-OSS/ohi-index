@@ -1,0 +1,46 @@
+namespace: soil
+name: sfwo
+version: "2023-09-22"
+language: owl
+syntax: rdfxml
+roots: [sfwo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Soil Food Web Ontology"
+authors:
+  - name: "Anton M. Potapov"
+  - name: "Mickaël Hedde"
+  - name: "Nicolas Le Guillarme"
+publishers:
+  - name: "Anton M. Potapov"
+  - name: "Mickaël Hedde"
+  - name: "Nicolas Le Guillarme"
+contributors:
+  - name: "Irene Calderón-Sanou"
+  - name: "Pey Benjamin"
+    link: "https://orcid.org/0000-0003-4138-8542"
+  - name: "Maria J.I. Briones"
+  - name: "Wilfried Thuiller"
+    link: "https://orcid.org/0000-0002-5388-5274"
+  - name: "Florine Degrune"
+    link: "https://orcid.org/0000-0002-3409-5859"
+  - name: "Carlos A. Martínez-Muñoz"
+  - name: "Camille Martinez Almoyna"
+    link: "https://orcid.org/0000-0002-3624-7932"
+  - name: "David J. Russell"
+    link: "https://orcid.org/0000-0002-0129-0375"
+  - name: "Karin Hohberg"
+    link: "https://orcid.org/0000-0001-9681-9157"
+  - name: "Matty P. Berg"
+description: "The Soil Food Web Ontology (SFWO) describes concepts related to the trophic ecology of soil organisms, including diets, food resources, trophic processes, and trophic groups, across taxonomic groups and trophic levels."
+keywords: []
+domains: [ecology-and-biodiversity, earth-and-environment]
+originalSources: ["https://github.com/soilfoodwebontology/sfwo", "https://agroportal.eu/ontologies/SFWO"]
+sources:
+  - url: https://raw.githubusercontent.com/soilfoodwebontology/sfwo/v2023-09-22/sfwo.owl
+    sha256: "39efef79d5bb3151a285e6ab20a23a1f1f84502047cae16f90902afd5675bacc"
+    size: 1886405
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

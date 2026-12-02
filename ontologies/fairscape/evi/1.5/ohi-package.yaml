@@ -1,0 +1,27 @@
+namespace: fairscape
+name: evi
+version: "1.5"
+language: owl
+syntax: rdfxml
+roots: [evi.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "EVI: Evidence Graph Ontology"
+authors:
+  - name: "fairscape"
+    link: "https://github.com/fairscape"
+publishers:
+  - name: "fairscape"
+    link: "https://github.com/fairscape"
+description: "The Evidence Graph ontology extends core concepts from the W3C Provenance Ontology PROV-O and Bioschemas' Profiles to describe evidence for correctness of findings in biomedical publications."
+keywords: []
+domains: [data-and-metadata, science-and-research]
+originalSources: ["https://fairscape.github.io/EVI/", "https://github.com/fairscape/EVI", "https://bioportal.bioontology.org/ontologies/EVI"]
+sources:
+  - url: https://raw.githubusercontent.com/fairscape/EVI/4afafc225a0bc0fbcfc1b928035a0588481a25bc/Ontology/versions/v1.4/evi.owl
+    sha256: "04675acfde16659e90c1423a80dd886e1df6e9878f11da7308a4ae58a17485df"
+    size: 63802
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,32 @@
+namespace: kupferdigital
+name: bto-bfo
+version: "2.2.3"
+language: owl
+syntax: turtle
+roots: [bto-bfo.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Brinell Test Ontology (BTO)"
+authors:
+  - name: "Beygi Nasrabadi, Hossein (www.orcid.org/0000-0002-3092-0532)"
+  - name: "Chen, Yue"
+  - name: "Hanke, Thomas"
+  - name: "Skrotzki, Birgit"
+publishers:
+  - name: "Beygi Nasrabadi, Hossein (www.orcid.org/0000-0002-3092-0532)"
+  - name: "Chen, Yue"
+  - name: "Hanke, Thomas"
+  - name: "Skrotzki, Birgit"
+description: "Brinell Test Ontology (BTO) has developed for representing the Brinell testing process, testing equipment requirements, test pieces charactristics, and related testing parameters and their measurement procedure according to DIN EN ISO 6506-1 standard."
+keywords: []
+domains: [materials, manufacturing-and-engineering]
+originalSources: ["https://gitlab.com/kupferdigital/process-graphs/brinell-hardness-test", "https://matportal.org/ontologies/BTO"]
+sources:
+  - url: https://gitlab.com/kupferdigital/process-graphs/brinell-hardness-test/-/raw/687a444a2f14a6b392092d654cd98a1de352b1b7/BTO2.2.3.ttl
+    name: bto-bfo.ttl
+    sha256: "44da384d2f2b46f124c8440f65827d697f087a503c3a3e3772250394186acc26"
+    size: 33433
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

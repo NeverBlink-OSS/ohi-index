@@ -1,0 +1,26 @@
+namespace: calendar-bench
+name: health
+version: "2026-05-19"
+language: owl
+syntax: turtle
+roots: [health.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Calendar-Bench Health Tasks ontology"
+authors:
+  - name: "Maani Beigy"
+publishers:
+  - name: "Maani Beigy"
+description: "Health task benchmark organised as Domain, Challenge, Difficulty, Task."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://github.com/MaaniBeigy/calendar-bench", "https://bioportal.bioontology.org/ontologies/CBHT"]
+sources:
+  - url: https://raw.githubusercontent.com/MaaniBeigy/calendar-bench/23fc01c9e3639a5fcd8e5a3fbf446454993ab0aa/src/assets/ontologies/HealthTasks_2026.05.19.ttl
+    name: health.ttl
+    sha256: "e2529b9bd376956945b236856e090ec75b12f0d8b28785175d268d58f618a4ae"
+    size: 801525
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

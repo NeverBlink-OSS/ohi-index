@@ -1,0 +1,26 @@
+namespace: nutritional-epidemiology
+name: one
+version: "1.2"
+language: owl
+syntax: rdfxml
+roots: [one.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Ontology for Nutritional Epidemiology"
+authors:
+  - name: "Chen Yang"
+publishers:
+  - name: "Chen Yang"
+description: "Nutritional epidemiology is a specific research area."
+keywords: []
+domains: [health-and-medicine, agriculture-and-food]
+originalSources: ["https://github.com/cyang0128/Nutritional-epidemiological-ontologies", "https://bioportal.bioontology.org/ontologies/ONE"]
+sources:
+  - url: https://raw.githubusercontent.com/cyang0128/Nutritional-epidemiological-ontologies/144023cb0c32cb57a5a095a245ab219c035db4ae/Ontology/Ontology%20for%20nutritional%20epidemiology.rdf
+    name: one.rdf
+    sha256: "f7fe793a6fb4887e6b0592d7d48c48bb2e7b11c06ee393ce0e8ed8c5bb6bfe34"
+    size: 269275
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

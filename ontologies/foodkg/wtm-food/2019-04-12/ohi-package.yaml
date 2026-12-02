@@ -1,0 +1,33 @@
+namespace: foodkg
+name: wtm-food
+version: "2019-04-12"
+language: owl
+syntax: rdfxml
+roots: [wtm-food.rdf]
+licenses: ["MIT"]
+licenseFiles: [LICENSE]
+dependencies: ["foodkg/wtm-foodon@2019-04-12", "omg/specification-metadata@20140801"]
+title: "What to Make Base Ontology"
+authors:
+  - name: "WhatToMake"
+publishers:
+  - name: "WhatToMake"
+contributors:
+  - name: "Kevin Blissett"
+  - name: "Miao Qi"
+  - name: "Yarden Ne'eman"
+    link: "https://orcid.org/0000-0002-3017-2722"
+  - name: "Forest Eckhardt"
+description: "The goal of this project is to create a system capable of recommending recipes to a user subject to the ingredients that user has on hand and the time they want to spend cooking."
+keywords: []
+domains: [agriculture-and-food, health-and-medicine]
+originalSources: ["https://github.com/foodkg/foodkg.github.io", "https://agroportal.eu/ontologies/WTM-BO"]
+sources:
+  - url: https://raw.githubusercontent.com/foodkg/foodkg.github.io/98418e46716968e380bf5e3d46b2b4879a121c25/ontologies/WhatToMake.rdf
+    name: wtm-food.rdf
+    sha256: "30186a929d9afd3b9927e820fe2ea2835f790af012955e832c88f8131f52f809"
+    size: 39984
+  - url: https://raw.githubusercontent.com/spdx/license-list-data/v3.29.0/text/MIT.txt
+    name: LICENSE
+    sha256: "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5"
+    size: 1078

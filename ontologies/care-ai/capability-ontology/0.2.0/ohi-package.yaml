@@ -1,0 +1,26 @@
+namespace: care-ai
+name: capability-ontology
+version: "0.2.0"
+language: owl
+syntax: turtle
+roots: [capability-ontology.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "CARE-AI Capability Ontology v0.2"
+authors:
+  - name: "Sharare Taheri Moghadam"
+publishers:
+  - name: "Sharare Taheri Moghadam"
+description: "CARE-AI Capability Ontology v0.2 is a research-transition release extending the v0.1 feasibility prototype."
+keywords: ["Trustworthy AI", "Healthcare AI", "Organisational capability", "Dynamic capabilities", "Socio-technical systems", "AI implementation", "Ontology engineering"]
+domains: [artificial-intelligence, sensors-and-devices]
+originalSources: ["https://bioportal.bioontology.org/ontologies/CARE-AI-CO-VI0-1"]
+sources:
+  - url: https://data.bioontology.org/ontologies/CARE-AI-CO-VI0-1/submissions/2/download
+    name: capability-ontology.ttl
+    sha256: "cb9b7688593129606cedd0ac60dff2c8a04e05faaf9cf5f949f9b1941666f3a0"
+    size: 67219
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

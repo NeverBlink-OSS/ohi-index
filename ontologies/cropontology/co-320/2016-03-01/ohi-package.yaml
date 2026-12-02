@@ -1,0 +1,45 @@
+namespace: cropontology
+name: co-320
+version: "2016-03-01"
+language: owl
+syntax: rdfxml
+roots: [co-320.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Rice ontology"
+authors:
+  - name: "Mauleon Ramil"
+  - name: "Nikki Frances Borja"
+    link: "https://orcid.org/0009-0003-2637-9768"
+  - name: "Julie Mae Pasuquin"
+  - name: "William Eusebio"
+  - name: "Ruaraidh Sackville Hamilton"
+  - name: "Cécile Grenier"
+    link: "https://orcid.org/0000-0001-5390-8344"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Mauleon Ramil"
+  - name: "Julie Mae Pasuquin"
+  - name: "William Eusebio"
+  - name: "Ruaraidh Sackville Hamilton"
+  - name: "Cécile Grenier"
+    link: "https://orcid.org/0000-0001-5390-8344"
+  - name: "Jeffrey Detras"
+    link: "https://orcid.org/0000-0002-6680-578X"
+  - name: "Kenneth McNally"
+    link: "https://orcid.org/0000-0002-9613-5537"
+description: "Rice Trait Dictionary in template v 5.0 - IRRI - March 2016 - Based on SES, RD, UPOV variables and on variables used by CIAT, FLAR and the GRISP Phenotyping Network variables."
+keywords: ["rice trait, phenotype"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_320-rice-traits", "https://agroportal.eu/ontologies/CO_320"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_320/submissions/63/download
+    name: co-320.rdf
+    sha256: "a36a13f6dc01d2ca03972aad597c363d8eb029da818d2601e6785beeebb79abb"
+    size: 1462054
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

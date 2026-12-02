@@ -1,0 +1,37 @@
+namespace: lifewatch
+name: spo
+version: "1.0.0"
+language: owl
+syntax: rdfxml
+roots: [spo.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "LifeWatch Italy Semantic Platform Ontology"
+authors:
+  - name: "Parham Ramezani"
+    link: "https://orcid.org/0009-0006-3432-6182"
+publishers:
+  - name: "Parham Ramezani"
+    link: "https://orcid.org/0009-0006-3432-6182"
+contributors:
+  - name: "Davide Raho"
+    link: "https://orcid.org/0000-0001-6800-951X"
+  - name: "Cristina Di Muri"
+    link: "https://orcid.org/0000-0003-4072-0662"
+  - name: "Alexandra Nicoleta Muresan"
+    link: "https://orcid.org/0000-0002-1958-9412"
+  - name: "Martina Pulieri"
+    link: "https://orcid.org/0009-0001-9691-1989"
+description: "The LifeWatch Italy Semantic Platform Ontology is a graph-based data model designed to integrate and represent datasets produced by biodiversity and ecosystem researchers in LifeWatch Italy, along with the associated metadata."
+keywords: ["Semantic Integration", "Biodiversity"]
+domains: [ecology-and-biodiversity, data-and-metadata]
+originalSources: ["https://ecoportal.lifewatch.eu/ontologies/SPO"]
+sources:
+  - url: https://data.ecoportal.lifewatch.eu/ontologies/SPO/submissions/1/download
+    name: spo.rdf
+    sha256: "9443f8b1d4fa84b793ecc83d784a73e71d6ad683e14e20c31d625576273e6ab5"
+    size: 158826
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

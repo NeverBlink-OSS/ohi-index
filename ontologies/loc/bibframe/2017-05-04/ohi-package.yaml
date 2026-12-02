@@ -1,0 +1,26 @@
+namespace: loc
+name: bibframe
+version: "2017-05-04"
+language: owl
+syntax: rdfxml
+roots: [bibframe.rdf]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "BIBFRAME vocabulary"
+authors:
+  - name: "John Graybeal"
+publishers:
+  - name: "John Graybeal"
+description: "Initiated by the Library of Congress, BIBFRAME provides a foundation for the future of bibliographic description, both on the web, and in the broader networked world."
+keywords: []
+domains: [publishing-and-scholarly-communication, data-and-metadata]
+originalSources: ["https://www.loc.gov/bibframe/", "https://bioportal.bioontology.org/ontologies/BIBFRAME"]
+sources:
+  - url: https://data.bioontology.org/ontologies/BIBFRAME/submissions/3/download
+    name: bibframe.rdf
+    sha256: "428562789ec0580e1817c5f6260479f436ed650d624c545262458031b775ab8f"
+    size: 182623
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

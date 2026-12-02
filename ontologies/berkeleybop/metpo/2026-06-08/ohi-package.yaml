@@ -1,0 +1,31 @@
+namespace: berkeleybop
+name: metpo
+version: "2026-06-08"
+language: owl
+syntax: rdfxml
+roots: [metpo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "METPO: Microbial Ecophysiological Trait and Phenotype Ontology"
+authors:
+  - name: "Mark Andrew Miller"
+    link: "https://orcid.org/0000-0001-9076-6066"
+  - name: "Marcin P. Joachimiak"
+    link: "https://orcid.org/0000-0001-8175-045X"
+  - name: "Christopher J. Mungall"
+    link: "https://orcid.org/0000-0002-6601-2165"
+publishers:
+  - name: "Berkeley BOP"
+    link: "https://berkeleybop.org"
+description: "METPO provides terms for microbial ecophysiological traits and phenotypes: growth preferences (temperature, pH, salinity, oxygen), metabolism, and cell morphology of bacteria and archaea."
+keywords: []
+domains: [organisms-and-anatomy, ecology-and-biodiversity]
+originalSources: ["https://github.com/berkeleybop/metpo", "https://bioportal.bioontology.org/ontologies/METPO"]
+sources:
+  - url: https://raw.githubusercontent.com/berkeleybop/metpo/c30481f1009ebfa3051ea1d5938cf00a97df060a/metpo.owl
+    sha256: "4eb6ecc5faae6fe1acb0d7b6a9497b4d7227ec20774557e965b25ca10ff675c6"
+    size: 1115532
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

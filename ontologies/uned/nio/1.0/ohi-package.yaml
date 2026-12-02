@@ -1,0 +1,29 @@
+namespace: uned
+name: nio
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [nio.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Neuropsychological Integrative Ontology"
+authors:
+  - name: "Alba Gómez-Valadés Batanero"
+publishers:
+  - name: "Alba Gómez-Valadés Batanero"
+contributors:
+  - name: "Mariano Rincón Zamorano"
+  - name: "Rafael Martínez Tomás"
+description: "An integrative ontology of the four main domains of neuropsychological diseases, brain areas, cognitive functions and neuropsychological tests."
+keywords: []
+domains: [psychology-and-cognitive-science, health-and-medicine]
+originalSources: ["https://bioportal.bioontology.org/ontologies/NIO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/NIO/submissions/1/download
+    name: nio.owl
+    sha256: "7efbfac288c798b5f0843f0c10ae1a83a1e7b38233fdfc7e30eb03a69b4f755a"
+    size: 3059509
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

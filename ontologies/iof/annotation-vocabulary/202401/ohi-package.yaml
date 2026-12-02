@@ -1,0 +1,31 @@
+namespace: iof
+name: annotation-vocabulary
+version: "202401"
+language: owl
+syntax: rdfxml
+roots: [annotation-vocabulary.rdf]
+licenses: ["MIT"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Industrial Ontology Foundry (IOF) Annotation Vocabulary"
+authors:
+  - name: "Evan Wallace, NIST"
+  - name: "IOF Technical Oversight Board (TOB)"
+  - name: "Todd Schneider, Engineering Semantics, LLC"
+publishers:
+  - name: "Industrial Ontology Foundry"
+contributors:
+  - name: "Elisa Kendall, Thematix Partners LLC"
+description: "The IOF Annotation Vocabularyprovides a set of OWL annotation properties for annotating IOF or other content with metadata to facilitate user and ontology developer understanding."
+keywords: []
+domains: [manufacturing-and-engineering, data-and-metadata]
+originalSources: ["https://github.com/iofoundry/ontology", "https://spec.industrialontologies.org/ontology/202401/core/meta/AnnotationVocabulary/"]
+sources:
+  - url: https://raw.githubusercontent.com/iofoundry/ontology/Release_202401/core/meta/AnnotationVocabulary.rdf
+    name: annotation-vocabulary.rdf
+    sha256: "0b1f6bc01643a3cc0e39c0c67d49f0a698df2c7c2c8172e9d2e9d7070eaf8ff3"
+    size: 35183
+  - url: https://raw.githubusercontent.com/spdx/license-list-data/v3.29.0/text/MIT.txt
+    name: LICENSE
+    sha256: "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5"
+    size: 1078

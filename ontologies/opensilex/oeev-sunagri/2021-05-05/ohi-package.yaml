@@ -1,0 +1,27 @@
+namespace: opensilex
+name: oeev-sunagri
+version: "2021-05-05"
+language: owl
+syntax: rdfxml
+roots: [oeev-sunagri.rdf]
+licenses: ["CC-BY-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "OpenSILEX - Ontology of Experimental Events (OEEv)"
+authors:
+  - name: "Arnaud Charleroy, Noe SalvaNoé Savalle-Gloire, Perrine Jullion, Angélique Christophe, Romain Boulord, Antje Meyer-Berge, Pascal Neveu (INRAE Montpellier)"
+publishers:
+  - name: "National Research Institute for Agriculture, Food and the Environment"
+    link: "https://www.inrae.fr/"
+description: "The OpenSILEX ontology of experimental events."
+keywords: []
+domains: [agriculture-and-food, science-and-research]
+originalSources: ["https://agroportal.eu/ontologies/OESO-SIXTINE-V"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/OESO-SIXTINE-V/submissions/6/download
+    name: oeev-sunagri.rdf
+    sha256: "5abe0f9f84134c5908aa786a94b100ef54c80bfb291b8ceeb02ae2ec6c45bf4b"
+    size: 3005
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

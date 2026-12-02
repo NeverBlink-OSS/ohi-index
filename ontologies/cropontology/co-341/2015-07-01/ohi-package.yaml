@@ -1,0 +1,31 @@
+namespace: cropontology
+name: co-341
+version: "2015-07-01"
+language: owl
+syntax: rdfxml
+roots: [co-341.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Pigeonpea ontology"
+authors:
+  - name: "C. V. Sameer Kumar"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "C. V. Sameer Kumar"
+  - name: "Suyah Patil"
+  - name: "P.V.N.S. Prasad"
+description: "Pigeonpea Trait Dictionary in template v5."
+keywords: ["pigeon pea traits"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_341-pigeonpea-traits", "https://agroportal.eu/ontologies/CO_341"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_341/submissions/62/download
+    name: co-341.rdf
+    sha256: "d10579e6eb4540df0ff1c2e6db0f3e8d1e52f51ecfda7203e025e258cfa59940"
+    size: 210692
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

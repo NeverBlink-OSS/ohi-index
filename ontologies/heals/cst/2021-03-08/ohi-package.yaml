@@ -1,0 +1,23 @@
+namespace: heals
+name: cst
+version: "2021-03-08"
+language: owl
+syntax: turtle
+roots: [cst.ttl]
+licenses: ["Apache-2.0"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Cancer Staging Terms"
+authors:
+  - name: "Oshani Seneviratne"
+publishers:
+  - name: "Oshani Seneviratne"
+description: "This ontology consists of cancer staging terms that specify higher-level terms that are useful in classifying cancer, specifically breast cancer, according to the AJCC 7th and 8th editions."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://bioportal.bioontology.org/ontologies/CST"]
+sources:
+  - url: https://raw.githubusercontent.com/spdx/license-list-data/v3.29.0/text/Apache-2.0.txt
+    name: LICENSE
+    sha256: "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+    size: 10280

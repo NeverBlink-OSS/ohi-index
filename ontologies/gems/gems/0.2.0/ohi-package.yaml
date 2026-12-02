@@ -1,0 +1,30 @@
+namespace: gems
+name: gems
+version: "0.2.0"
+language: owl
+syntax: turtle
+roots: [gems.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "GEMS GreenFeed Emissions Measurement System ontology"
+authors:
+  - name: "Puchun Niu"
+  - name: "Hanlu Zhang"
+  - name: "Miel Hostens"
+publishers:
+  - name: "Puchun Niu"
+  - name: "Hanlu Zhang"
+  - name: "Miel Hostens"
+description: "Classes, properties and links for the GEMS database of enteric methane measurements made with GreenFeed systems, with the animal, diet, intake and milk records collected alongside them."
+keywords: []
+domains: [agriculture-and-food, earth-and-environment]
+originalSources: ["https://bioportal.bioontology.org/ontologies/GEMS"]
+sources:
+  - url: https://data.bioontology.org/ontologies/GEMS/submissions/1/download
+    name: gems.ttl
+    sha256: "ffdf6b53ee5178398a8b341475078843d75efc5eaec2a5d1f2713f0c55c812c1"
+    size: 100150
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

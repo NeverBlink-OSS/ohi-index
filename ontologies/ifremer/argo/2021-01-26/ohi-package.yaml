@@ -1,0 +1,28 @@
+namespace: ifremer
+name: argo
+version: "2021-01-26"
+language: owl
+syntax: turtle
+roots: [argo.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["foaf/foaf@2014-01-14", "w3c/geo@2026-10-20", "w3c/ssn@2017"]
+title: "Argo floats vocabulary"
+authors:
+  - name: "Guillaume Alviset"
+    link: "https://orcid.org/0009-0004-4295-6593"
+publishers:
+  - name: "Ifremer"
+    link: "https://www.ifremer.fr/"
+description: "An ontology to describe Argo floats and their metadata to semantically fetch data."
+keywords: []
+domains: [earth-and-environment, sensors-and-devices]
+originalSources: ["http://www.argodatamgt.org/", "https://earthportal.eu/ontologies/ARG"]
+sources:
+  - url: https://co.ifremer.fr/co//argo-linked-data/doc/argo-floats.ttl
+    name: argo.ttl
+    sha256: "45cb0b448638b165e74d22042da4d69cccdfafd183edb3892177e15b583f0fdb"
+    size: 20093
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

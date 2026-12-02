@@ -1,0 +1,37 @@
+namespace: linkedearth
+name: paleo-units
+version: "2.0.0"
+language: owl
+syntax: turtle
+roots: [paleo-units.ttl]
+licenses: ["CC-BY-2.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "The Paleo Units Ontology"
+authors:
+  - name: "USCDornsife, Department of Earth Sciences"
+    link: "http://earth.usc.edu/~khider/"
+  - name: "Paleoclimate Dynamics Laboratory"
+    link: "http://www.cefns.nau.edu/~npm4/"
+  - name: "Julien Emile-Geay"
+    link: "https://orcid.org/0000-0001-5920-4751"
+publishers:
+  - name: "USCDornsife, Department of Earth Sciences"
+    link: "http://earth.usc.edu/~khider/"
+  - name: "Paleoclimate Dynamics Laboratory"
+    link: "http://www.cefns.nau.edu/~npm4/"
+  - name: "Julien Emile-Geay"
+    link: "https://orcid.org/0000-0001-5920-4751"
+contributors:
+  - name: "USCDornsife, Department of Earth Sciences"
+    link: "http://earth.usc.edu/~khider/"
+  - name: "http://w3id.org/people/varunr"
+description: "The Paleo Units Ontology defines different types of paleo units that we can find in a paleo climate dataset."
+keywords: []
+domains: [earth-and-environment, units-and-measurement]
+originalSources: ["http://linked.earth/ontology/#IntegrationTime", "https://ecoportal.lifewatch.eu/ontologies/PALEO_UNITS"]
+sources:
+  - url: https://data.ecoportal.lifewatch.eu/ontologies/PALEO_UNITS/submissions/1/download
+    name: paleo-units.ttl
+    sha256: "e15de30b4cce3717071a1e524d89de0c0846fdbff3cf22fa80476510a4179cc0"
+    size: 53144

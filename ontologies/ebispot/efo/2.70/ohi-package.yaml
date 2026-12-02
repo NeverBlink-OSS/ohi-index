@@ -1,0 +1,27 @@
+namespace: ebispot
+name: efo
+version: "2.70"
+language: owl
+syntax: rdfxml
+roots: [efo.owl]
+licenses: ["Apache-2.0"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Experimental Factor Ontology"
+authors:
+  - name: "EFO User List"
+publishers:
+  - name: "EFO User List"
+description: "The Experimental Factor Ontology (EFO) provides a systematic description of many experimental variables available in EBI databases."
+keywords: []
+domains: [health-and-medicine, molecular-and-cell-biology, science-and-research]
+originalSources: ["http://www.ebi.ac.uk/efo", "https://bioportal.bioontology.org/ontologies/EFO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/EFO/submissions/147/download
+    name: efo.owl
+    sha256: "2c83c4e02a3554abed4c44cec739ad6bd10337895cce722235018516db86ae32"
+    size: 28361655
+  - url: https://raw.githubusercontent.com/spdx/license-list-data/v3.29.0/text/Apache-2.0.txt
+    name: LICENSE
+    sha256: "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+    size: 10280

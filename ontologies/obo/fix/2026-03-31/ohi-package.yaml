@@ -1,0 +1,25 @@
+namespace: obo
+name: fix
+version: "2026-03-31"
+language: owl
+syntax: rdfxml
+roots: [fix.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Physico-Chemical Methods and Properties"
+authors:
+  - name: "Chebi Administrators"
+publishers:
+  - name: "Chebi Administrators"
+description: "An ontology of physico-chemical methods and properties."
+keywords: []
+domains: [chemistry]
+originalSources: ["https://github.com/cmungall/fix", "https://bioportal.bioontology.org/ontologies/FIX"]
+sources:
+  - url: https://raw.githubusercontent.com/cmungall/fix/70096ea4e70ee53ab8a7dd03d1144bff033a43ef/fix.owl
+    sha256: "5065289494b17055a81ceebf8deeeed52e34e1159b4a89205117e954e7d8bf3d"
+    size: 630483
+  - url: https://github.com/cmungall/fix/blob/70096ea4e70ee53ab8a7dd03d1144bff033a43ef/LICENSE
+    sha256: "f5b745ef98087f531e719ee8ca6a96809444573ecc7173c6fa68eaad39b3cc3f"
+    size: 18658

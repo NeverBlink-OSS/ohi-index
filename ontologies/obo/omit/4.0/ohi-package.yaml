@@ -1,0 +1,27 @@
+namespace: obo
+name: omit
+version: "4.0"
+language: owl
+syntax: rdfxml
+roots: [omit.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["obo/ncro@2015-12-10"]
+title: "Ontology for MicroRNA Target"
+authors:
+  - name: "OmniSearch Project in NIH NCI ITCR Initiative"
+    link: "https://github.com/OmniSearch"
+publishers:
+  - name: "OmniSearch Project in NIH NCI ITCR Initiative"
+    link: "https://github.com/OmniSearch"
+description: "The purpose of the OMIT ontology is to establish data exchange standards and common data elements in the microRNA (miR) domain."
+keywords: []
+domains: [molecular-and-cell-biology]
+originalSources: ["http://basic-formal-ontology.org/", "https://github.com/OmniSearch/omit", "https://bioportal.bioontology.org/ontologies/OMIT"]
+sources:
+  - url: https://raw.githubusercontent.com/OmniSearch/omit/eaad11c7bdc3914e26b0a78c5854a0e1f70ef0c5/src/ontology/omit.owl
+    sha256: "aebcc5503200b9c2605255142fb14d35d801c399972ac4b6d816e8921214af3a"
+    size: 34847272
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

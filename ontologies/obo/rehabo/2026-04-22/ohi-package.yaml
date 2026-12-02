@@ -1,0 +1,29 @@
+namespace: obo
+name: rehabo
+version: "2026-04-22"
+language: owl
+syntax: rdfxml
+roots: [rehabo.owl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "The Rehabilitation Ontology"
+authors:
+  - name: "William R. Hogan"
+publishers:
+  - name: "William R. Hogan"
+contributors:
+  - name: "Manoj Purohit"
+  - name: "Maxwell Pena"
+description: "An ontology of physical medicine & rehabilitation, physical therapy, occupational therapy, and speech therapy."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://bioportal.bioontology.org/ontologies/REHABO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/REHABO/submissions/1/download
+    name: rehabo.owl
+    sha256: "0b1688083ed9cbe9d4f089fcea81d876b508e6c37a0c23b0ebf2ee04a2ebf0be"
+    size: 373001
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

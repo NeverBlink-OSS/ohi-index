@@ -1,0 +1,25 @@
+namespace: reproduce-me
+name: reproduce-me
+version: "2018-03-14"
+language: owl
+syntax: rdfxml
+roots: [reproduce-me.owl]
+licenses: ["CC-BY-NC-SA-2.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["p-plan/p-plan@1.3", "w3c/prov-o@2013"]
+title: "REPRODUCE-ME Ontology"
+authors:
+  - name: "Sheeba Samuel"
+  - name: "Birgitta König-Ries"
+publishers:
+  - name: "Sheeba Samuel"
+  - name: "Birgitta König-Ries"
+description: "The REPRODUCE-ME ontology describes a scientific experiment taking into focus the use-case of microscopy."
+keywords: []
+domains: [science-and-research, data-and-metadata]
+originalSources: ["https://bioportal.bioontology.org/ontologies/REPRODUCE-ME"]
+sources:
+  - url: https://data.bioontology.org/ontologies/REPRODUCE-ME/submissions/1/download
+    name: reproduce-me.owl
+    sha256: "5acf6d0d845913beb6b92d3f81b756010de1769dc1551731584ee5dabea83450"
+    size: 224227

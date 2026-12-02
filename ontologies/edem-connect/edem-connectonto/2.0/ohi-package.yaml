@@ -1,0 +1,36 @@
+namespace: edem-connect
+name: edem-connectonto
+version: "2.0"
+language: owl
+syntax: rdfxml
+roots: [edem-connectonto.owl]
+licenses: ["CC-BY-NC-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "eDEM-Connect: Ontology of Dementia-related Agitation and Relationship between Informal Caregivers and Persons with Dementia"
+authors:
+  - name: "Christiane Pinkert"
+  - name: "Sumaiya Suravee"
+  - name: "Kristina Yordanova"
+  - name: "Margareta Halek"
+  - name: "Iris Hochgraeber"
+  - name: "Bernhard Holle"
+publishers:
+  - name: "Christiane Pinkert"
+  - name: "Sumaiya Suravee"
+  - name: "Kristina Yordanova"
+  - name: "Margareta Halek"
+  - name: "Iris Hochgraeber"
+  - name: "Bernhard Holle"
+description: "The EDEM-CONNECTONTO has been created to incorporate domain knowledge about the various types of agitation observed in people with dementia (PwD), as well as the dyadic relationship existing between PwD and their informal caregivers."
+keywords: []
+domains: [health-and-medicine, psychology-and-cognitive-science]
+originalSources: ["https://bioportal.bioontology.org/ontologies/EDEM-CONNECTONTO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/EDEM-CONNECTONTO/submissions/2/download
+    name: edem-connectonto.owl
+    sha256: "81a41757020c0097be8b51fda28e2dbc129bc1ab24f28f4431531602893a1eae"
+    size: 476609
+  - url: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
+    sha256: "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd"
+    size: 20850

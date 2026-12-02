@@ -1,0 +1,28 @@
+namespace: kupferdigital
+name: tsrto
+version: "1.0.2"
+language: owl
+syntax: turtle
+roots: [tsrto.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Tensile Stress Relaxation Test Ontology (TSRTO)"
+authors:
+  - name: "Beygi Nasrabadi, Hossein (www.orcid.org/0000-0002-3092-0532)"
+  - name: "Skrotzki, Birgit"
+publishers:
+  - name: "Beygi Nasrabadi, Hossein (www.orcid.org/0000-0002-3092-0532)"
+  - name: "Skrotzki, Birgit"
+description: "KupferDigital project (www.materialdigital.de/project/1)."
+keywords: []
+domains: [materials, manufacturing-and-engineering]
+originalSources: ["https://gitlab.com/kupferdigital/process-graphs/relaxation-test", "https://matportal.org/ontologies/TSRTO"]
+sources:
+  - url: https://rest.matportal.org/ontologies/TSRTO/submissions/1/download
+    name: tsrto.ttl
+    sha256: "ea7de71eb98ff1ae4324d901836e7109d04d7c63aca4e48266a781c0af533d70"
+    size: 23814
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

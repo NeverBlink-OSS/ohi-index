@@ -1,0 +1,29 @@
+namespace: dbcls
+name: meo
+version: "0.9"
+language: owl
+syntax: turtle
+roots: [meo.ttl]
+licenses: ["CC-BY-SA-2.1-JP"]
+licenseFiles: [legalcode.txt]
+dependencies: ["dbcls/msv@0.2"]
+title: "MEO: Metagenome/Microbes Environmental Ontology"
+authors:
+  - name: "Jun'ichi Takehara"
+  - name: "Shinya Suzuki"
+publishers:
+  - name: "Jun'ichi Takehara"
+  - name: "Shinya Suzuki"
+contributors:
+  - name: "Hiroshi Mori"
+  - name: "Ken Kurokawa"
+  - name: "Nozomi Yamamoto"
+description: "An ontology for describing organismal habitats (especially focused on microbes)."
+keywords: []
+domains: [ecology-and-biodiversity, earth-and-environment]
+originalSources: ["http://microbedb.jp", "https://bioportal.bioontology.org/ontologies/MEO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/MEO/submissions/8/download
+    name: meo.ttl
+    sha256: "fd2d336e302a4b3d1a83fc78835ae6577fec56d44429aea916931ff9c1fe1225"
+    size: 518878

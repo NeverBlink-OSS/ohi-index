@@ -1,0 +1,30 @@
+namespace: ontinvcuali
+name: ontinvcuali
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [ontinvcuali.rdf]
+licenses: ["CC-BY-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Ontología para las metodologías de investigación cualitativa"
+authors:
+  - name: "Juan Pablo Sandin"
+  - name: "Emilio Mendez"
+  - name: "Facundo Fleitas"
+publishers:
+  - name: "Juan Pablo Sandin"
+  - name: "Emilio Mendez"
+  - name: "Facundo Fleitas"
+description: "Esta ontología permita modelar el proceso de investigación cualitativa."
+keywords: []
+domains: [science-and-research, social-sciences]
+originalSources: ["https://technoportal.hevs.ch/ontologies/ONTINVCUALI"]
+sources:
+  - url: https://data.technoportal.hevs.ch/ontologies/ONTINVCUALI/submissions/1/download
+    name: ontinvcuali.rdf
+    sha256: "4b22f5f281d7b31468d86d8d285c9be137aa6cc459cb38ff7ff5fa353f72909f"
+    size: 64633
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

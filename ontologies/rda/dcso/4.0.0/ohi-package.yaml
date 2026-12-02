@@ -1,0 +1,37 @@
+namespace: rda
+name: dcso
+version: "4.0.0"
+language: owl
+syntax: turtle
+roots: [dcso.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "The DMP Common Standard Ontology."
+authors:
+  - name: "Fajar J. Ekaputra"
+  - name: "João Cardoso"
+  - name: "Leyla Garcia"
+  - name: "Marie Christine Jacquemot"
+publishers:
+  - name: "Fajar J. Ekaputra"
+  - name: "João Cardoso"
+  - name: "Leyla Garcia"
+  - name: "Marie Christine Jacquemot"
+contributors:
+  - name: "Daniel Faria"
+  - name: "Diogo Proença"
+  - name: "Suchánek Marek"
+  - name: "Tomasz Miksa"
+description: "This ontology aims to represent the DMP Common Standard model, through the usage of semantic web technology."
+keywords: []
+domains: [data-and-metadata, science-and-research]
+originalSources: ["https://semantics.id/ns/dcso/index-en.html", "https://ecoportal.lifewatch.eu/ontologies/DCSO"]
+sources:
+  - url: https://data.ecoportal.lifewatch.eu/ontologies/DCSO/submissions/3/download
+    name: dcso.ttl
+    sha256: "e97a4cdc2a3d9205c3fec842eaf156fa378ba2ac41a08e9ea0fe98e396295a09"
+    size: 30216
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

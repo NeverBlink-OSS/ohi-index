@@ -1,0 +1,39 @@
+namespace: biointerchange
+name: gfvo
+version: "0.9.49"
+language: owl
+syntax: rdfxml
+roots: [gfvo.rdf]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Genomic Feature and Variation Ontology (GFVO)"
+authors:
+  - name: "Joachim Baran"
+publishers:
+  - name: "BioInterchange"
+    link: "https://github.com/BioInterchange"
+contributors:
+  - name: "Begum Durgahee"
+  - name: "Chris Mungall"
+  - name: "Erick Antezana"
+  - name: "Francesco Strozzi"
+  - name: "Joachim Baran"
+  - name: "Karen Eilbeck"
+  - name: "Michel Dumontier"
+  - name: "Raoul Bonnal"
+  - name: "Robert Hoehndorf"
+  - name: "Takatomo Fujisawa"
+  - name: "Toshiaki Katayama"
+description: "The Genomic Feature and Variation Ontology (GFVO) is modeled to represent genomic data using the Resource Description Format (RDF)."
+keywords: []
+domains: [molecular-and-cell-biology, data-and-metadata]
+originalSources: ["http://www.biointerchange.org/ontologies.html", "https://github.com/BioInterchange/Ontologies", "https://bioportal.bioontology.org/ontologies/GFVO"]
+sources:
+  - url: https://raw.githubusercontent.com/BioInterchange/Ontologies/a02d69fa3de6f7fb5ce6e9e4453d79f2e47dcefd/gfvo_bioportal.xml
+    name: gfvo.rdf
+    sha256: "cff630235bc1f2decbf1500914d68166cbe916271d1e9818afad9598fd41fa0e"
+    size: 109854
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

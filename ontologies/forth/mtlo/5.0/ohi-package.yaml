@@ -1,0 +1,41 @@
+namespace: forth
+name: mtlo
+version: "5.0"
+language: owl
+syntax: rdfxml
+roots: [mtlo.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "MarineTLO Ontology"
+authors:
+  - name: "Chrysoula Bekiari"
+  - name: "Carlo Allocca"
+  - name: "Nikos Minadakis"
+  - name: "Martin Doerr"
+publishers:
+  - name: "FORTH ICS"
+    link: "http://www.ics.forth.gr/isl"
+contributors:
+  - name: "Yannis Marketakis"
+  - name: "Carlo Allocca"
+  - name: "Chrysoula Bekiari"
+  - name: "Martin Doerr"
+  - name: "Nikos Minadakis"
+  - name: "Pavlos Fafalios"
+    link: "https://orcid.org/0000-0003-2788-526X"
+  - name: "Yannis Tzitzikas"
+    link: "https://orcid.org/0000-0001-8847-2130"
+  - name: "Julien Barde"
+description: "MarineTLO is a top-level ontology for the marine domain (also applicable to the terrestrial domain)."
+keywords: []
+domains: [ecology-and-biodiversity, earth-and-environment]
+originalSources: ["https://projects.ics.forth.gr/isl/MarineTLO/", "https://ecoportal.lifewatch.eu/ontologies/MARINETLO"]
+sources:
+  - url: https://data.ecoportal.lifewatch.eu/ontologies/MARINETLO/submissions/1/download
+    name: mtlo.owl
+    sha256: "52af3901bf7bc4f7d679672fae12ae02e00f1e89f2bed52d27f37e684b4abbe9"
+    size: 162034
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

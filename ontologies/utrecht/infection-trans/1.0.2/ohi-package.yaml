@@ -1,0 +1,28 @@
+namespace: utrecht
+name: infection-trans
+version: "1.0.2"
+language: owl
+syntax: turtle
+roots: [infection-trans.ttl]
+licenses: ["MIT"]
+licenseFiles: [LICENSE.md]
+dependencies: []
+title: "Infection Transmission Ontology"
+authors:
+  - name: "Utrecht University"
+    link: "https://www.uu.nl"
+publishers:
+  - name: "Utrecht University"
+    link: "https://www.uu.nl"
+description: "The Infection Transmission Ontology is developed in order to make transmission data reusable and interoperable."
+keywords: []
+domains: [health-and-medicine, organisms-and-anatomy]
+originalSources: ["https://raw.githubusercontent.com/UtrechtUniversity/summer-fair/master/src/create_ontology/map_ontology/infection_trans.owl#", "https://github.com/UtrechtUniversity/summer-fair", "https://bioportal.bioontology.org/ontologies/INFECTION_TRANS"]
+sources:
+  - url: https://raw.githubusercontent.com/UtrechtUniversity/summer-fair/dfd66c7bba54763bfe1ac2d42061c2ac335aa51c/src/create_ontology/map_ontology/infection_trans.owl
+    name: infection-trans.ttl
+    sha256: "a242d2eb8f0ae56cae1bfc6391886282f735a68d3581fe787988254d0139116c"
+    size: 18991
+  - url: https://github.com/UtrechtUniversity/summer-fair/blob/dfd66c7bba54763bfe1ac2d42061c2ac335aa51c/LICENSE.md
+    sha256: "b459a3995eb6bf85b95d850b9aa1cc14f96b8d5df883ce0b8a45f422739556e4"
+    size: 1071

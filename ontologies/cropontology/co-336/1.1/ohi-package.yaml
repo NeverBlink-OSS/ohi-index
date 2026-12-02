@@ -1,0 +1,26 @@
+namespace: cropontology
+name: co-336
+version: "1.1"
+language: owl
+syntax: ntriples
+roots: [co-336.nt]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Soybean Ontology"
+authors:
+  - name: "Hesham Agrama, Dinesh K. Agarwal, Mohammed Ishaq, Rex T. Nelson, Randall L. Nelson, Brian W. Diers"
+publishers:
+  - name: "Hesham Agrama, Dinesh K. Agarwal, Mohammed Ishaq, Rex T. Nelson, Randall L. Nelson, Brian W. Diers"
+description: "CGIAR Soybean Ontology beta version."
+keywords: ["soybean trait"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://agroportal.eu/ontologies/CO_336"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_336/submissions/2/download
+    name: co-336.nt
+    sha256: "1878326deaac9b1256ca28e38c2193e69e5d3698e76f8db8ad7ca4e97698293c"
+    size: 553653
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

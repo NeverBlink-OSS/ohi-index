@@ -1,0 +1,32 @@
+namespace: inrae
+name: po2
+version: "1.4"
+language: owl
+syntax: rdfxml
+roots: [po2.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["bfo/bfo@2019-08-26", "w3c/time@2016"]
+title: "PO² - Process and Observation Ontology"
+authors:
+  - name: "Juliette Dibie, Stéphane Dervaux, Liliana Ibanescu, Joe Raad"
+publishers:
+  - name: "INRA"
+    link: "http://www.inra.fr/"
+contributors:
+  - name: "Joe Raad"
+  - name: "Juliette Dibie"
+  - name: "Stephane Dervaux"
+  - name: "Liliana Ibanescu"
+description: "A core ontology for modeling transformation processes and their observations."
+keywords: []
+domains: [agriculture-and-food, science-and-research]
+originalSources: ["http://lovinra.inra.fr/2016/08/03/process-and-observation-ontology/", "https://agroportal.eu/ontologies/PO2"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/PO2/submissions/2/download
+    name: po2.rdf
+    sha256: "d109bf82a19428fff275f9d7647c7a0eae432df7cbc23f138c4db13dd2820ac3"
+    size: 1828287
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

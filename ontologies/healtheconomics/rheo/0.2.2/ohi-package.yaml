@@ -1,0 +1,27 @@
+namespace: healtheconomics
+name: rheo
+version: "0.2.2"
+language: owl
+syntax: rdfxml
+roots: [rheo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["bfo/bfo-core@2024-01-29"]
+title: "Real-world Health Economics Ontology (RHEO)"
+authors:
+  - name: "Darrin Baines"
+  - name: "Michelle Ashley"
+publishers:
+  - name: "Intelligent Parameters Ltd"
+description: "An ontology of health economic reality and of the evidence built from it."
+keywords: []
+domains: [health-and-medicine, economy-and-finance]
+originalSources: ["https://bioportal.bioontology.org/ontologies/RHEO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/RHEO/submissions/4/download
+    name: rheo.owl
+    sha256: "b31a48b772c6dfcd54760fdc70fc04b68498f4bdd0faf64743726bd5b6a8e568"
+    size: 239389
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

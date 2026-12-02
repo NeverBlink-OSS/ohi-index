@@ -1,0 +1,42 @@
+namespace: obo
+name: rnao
+version: "r113"
+language: owl
+syntax: rdfxml
+roots: [rnao.owl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["bfo/bfo@1.1.1"]
+title: "The RNA Ontology (RNAO): An Ontology for Integrating RNA Sequence and Structure Data"
+authors:
+  - name: "BGSU RNA Bioinformatics"
+    link: "http://rna.bgsu.edu"
+publishers:
+  - name: "BGSU RNA Bioinformatics"
+    link: "http://rna.bgsu.edu"
+contributors:
+  - name: "Francois Major"
+  - name: "Eric Westhof"
+  - name: "Jesse Stombaugh"
+  - name: "Jane S. Richardson"
+  - name: "Neocles Leontis"
+  - name: "Colin Batchelor"
+  - name: "Robert Hoehndorf"
+  - name: "Michel Dumontier"
+  - name: "Craig L. Zirbel"
+  - name: "Jose Cruz-Toledo"
+  - name: "Rob Knight"
+  - name: "Thomas Bittner"
+  - name: "Chris J. Mungall"
+  - name: "Karen Eilbeck"
+description: "The central aim of the RNA Ontology Consortium (ROC) is to develop an ontology to capture all aspects of RNA - from primary sequence to alignments, secondary and tertiary structure from base pairing and base stacking to sophisticated motifs."
+keywords: []
+domains: [molecular-and-cell-biology]
+originalSources: ["http://code.google.com/p/rnao/", "https://github.com/BGSU-RNA/rnao", "https://bioportal.bioontology.org/ontologies/RNAO"]
+sources:
+  - url: https://raw.githubusercontent.com/BGSU-RNA/rnao/9be7989c1931aaa708f9e7716f1d7271a35586d0/rnao.owl
+    sha256: "0f12da84d4b429dc99ae8ac60704c2b6cf08e889e1f4ca74d19b9959102861b4"
+    size: 183696
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

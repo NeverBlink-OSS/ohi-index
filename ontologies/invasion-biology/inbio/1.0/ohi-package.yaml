@@ -1,0 +1,28 @@
+namespace: invasion-biology
+name: inbio
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [inbio.owl]
+licenses: ["CC-BY-NC-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "hierarchy of hypotheses"
+authors:
+  - name: "Alsayed Algergawy"
+  - name: "Tina Heger"
+publishers:
+  - name: "Alsayed Algergawy"
+  - name: "Tina Heger"
+description: "The Invasion Biology Ontology (INBIO) contains terms and concepts relevant in the field of invasion biology, which is a research area dealing with the translocation, establishment, spread, impact and management of species outside of their native ranges, where they are called non-native or alien…"
+keywords: []
+domains: [ecology-and-biodiversity, science-and-research]
+originalSources: ["https://bioportal.bioontology.org/ontologies/INBIO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/INBIO/submissions/1/download
+    name: inbio.owl
+    sha256: "66f7fd3cddaa23f3bb89ad9e3c2ed65bac761730649e01b7f8548b6c5e4e8dfe"
+    size: 872923
+  - url: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
+    sha256: "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd"
+    size: 20850

@@ -1,0 +1,28 @@
+namespace: assemblee-virtuelle
+name: pair
+version: "4.0"
+language: owl
+syntax: rdfxml
+roots: [pair.owl]
+licenses: ["CC-BY-SA-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["foaf/foaf@2014-01-14", "w3c/skos-owl1-dl@2009"]
+title: "Ontologie PAIR (Projet-Acteur-Idée-Ressource)"
+authors:
+  - name: "Assemblée Virtuelle"
+    link: "http://www.virtual-assembly.org/"
+publishers:
+  - name: "Assemblée Virtuelle"
+    link: "http://www.virtual-assembly.org/"
+description: "PAIR Ontology designed according to the Semantic Model of Concepts v3.04 available at : https://www.virtual-assembly.org/ontologie-pair/ Partial alignment with FOAF and SKOS."
+keywords: []
+domains: [people-and-organizations, social-sciences]
+originalSources: ["https://github.com/assemblee-virtuelle/pair", "https://chportal.culturalheritagecloud.eu/ontologies/PAIR"]
+sources:
+  - url: https://raw.githubusercontent.com/assemblee-virtuelle/pair/247b80c615ac373da0b1e2c11bacc747f8410ec5/9-archives/PAIR_v0.4.1.owl
+    name: pair.owl
+    sha256: "1f28292abbc0fe9aa3ac1ac37fcf8bb293b1fac8b862b629cc5aa475cfcb6401"
+    size: 86618
+  - url: https://creativecommons.org/licenses/by-sa/3.0/legalcode.txt
+    sha256: "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f"
+    size: 22240

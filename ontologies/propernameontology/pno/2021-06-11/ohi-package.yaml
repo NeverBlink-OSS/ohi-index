@@ -1,0 +1,27 @@
+namespace: propernameontology
+name: pno
+version: "2021-06-11"
+language: owl
+syntax: rdfxml
+roots: [pno.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["obo/iao@2026-03-30"]
+title: "proper name ontology"
+authors:
+  - name: "Mathias Brochhausen"
+publishers:
+  - name: "Mathias Brochhausen"
+contributors:
+  - name: "William R. Hogan"
+description: "An ontology of proper names and what they designate, built on the Information Artifact Ontology."
+keywords: []
+domains: [people-and-organizations, linguistics-and-language]
+originalSources: ["http://purl.obolibrary.org/obo/iao/pno.owl"]
+sources:
+  - url: https://raw.githubusercontent.com/ProperNameOntology/proper-name-ontology/master/pno.owl
+    sha256: "1674b01840918cf925b0fc9164a6483b14149f969fc9ff8bb357b318c40eae3b"
+    size: 38640
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

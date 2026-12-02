@@ -1,0 +1,32 @@
+namespace: obo
+name: mcro
+version: "2023-03-07"
+language: owl
+syntax: rdfxml
+roots: [mcro.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["obo/iao@2026-03-30", "obo/swo@2023-03-05", "w3c/prov-o@2013", "w3c/skos-owl1-dl@2009"]
+title: "Model Card Ontology"
+authors:
+  - name: "Tuan Amith and Cui Tao"
+publishers:
+  - name: "UTHealth-Ontology"
+    link: "https://github.com/UTHealth-Ontology"
+contributors:
+  - name: "Degui Zhi"
+  - name: "Kirk Roberts"
+  - name: "Licong Cui"
+  - name: "Xiaqian Jiang"
+description: "An ontology representing the model card structure."
+keywords: []
+domains: [artificial-intelligence, data-and-metadata]
+originalSources: ["https://github.com/UTHealth-Ontology/MCRO", "https://bioportal.bioontology.org/ontologies/MCRO"]
+sources:
+  - url: https://raw.githubusercontent.com/UTHealth-Ontology/MCRO/1f5c75663b8bf52f73a2aabf42c10148a569eea0/mcro-base.owl
+    name: mcro.owl
+    sha256: "27eae4075e1355e110a1a2a7a2718f952ca4d00223bc2259f9d8ee205dbc2ff6"
+    size: 63121
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

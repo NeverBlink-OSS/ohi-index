@@ -1,0 +1,26 @@
+namespace: dreamdnpto
+name: dreamdnpto
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [dreamdnpto.owl]
+licenses: ["CC-BY-NC-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Dementia-Related Emotional And Mood Disturbance Non-Pharmacological Treatment Ontology (DREAMDNPTO)"
+authors:
+  - name: "Zhenyu Zhang"
+publishers:
+  - name: "Zhenyu Zhang"
+description: "This ontology represents the domain knowledge specific to non-pharmacological treatment of emotional and mood disturbances (including depression, apathy, anxiety, and euphoria in dementia) in people with dementia living in the long-term care setting."
+keywords: []
+domains: [health-and-medicine, psychology-and-cognitive-science]
+originalSources: ["https://bioportal.bioontology.org/ontologies/DREAMDNPTO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/DREAMDNPTO/submissions/1/download
+    name: dreamdnpto.owl
+    sha256: "92a7b408bc8f366ac685bf57130be77982c4fdcaa4c2b3d787a8d8b625366de0"
+    size: 1021729
+  - url: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
+    sha256: "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd"
+    size: 20850

@@ -1,0 +1,28 @@
+namespace: ceon
+name: ceon-statement
+version: "0.2"
+language: owl
+syntax: rdfxml
+roots: [ceon-statement.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Circular Economy Ontology Network (CEON) - Statement Module"
+authors:
+  - name: "Huanyu Li"
+publishers:
+  - name: "Onto-DESIDE"
+contributors:
+  - name: "Eva Blomqvist"
+description: "A module to represent statements of CEON resources."
+keywords: []
+domains: [economy-and-finance, manufacturing-and-engineering, earth-and-environment]
+originalSources: ["https://github.com/liusemweb/CEON", "http://w3id.org/CEON/ontology/statement/0.2/"]
+sources:
+  - url: https://raw.githubusercontent.com/liusemweb/CEON/8d9962987a5b9030568b05378dbf2d2bd338c62b/docs/ontology/statement/0.2/statement.owl
+    name: ceon-statement.rdf
+    sha256: "af511678a1f8e66b45931242b7c08291c8c8de572df317f79faf22e483eef81b"
+    size: 129188
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,31 @@
+namespace: obo
+name: fideo
+version: "2023-12-18"
+language: owl
+syntax: rdfxml
+roots: [fideo.rdf]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Food Interactions with Drugs Evidence Ontology"
+authors:
+  - name: "Georgeta Bordea"
+publishers:
+  - name: "Georgeta Bordea"
+contributors:
+  - name: "AHeaD Research Team, Bordeaux Population Health Research Center"
+  - name: "Fleur Mougin"
+  - name: "Georgeta Bordea"
+  - name: "Rabia Azzi"
+description: "The Food Interactions with Drugs Evidence Ontology (FIDEO) represents Food-Drug Interactions and underlying interaction mechanisms described in scientific publications, drug and adverse effects databases, and drug interactions compendia."
+keywords: []
+domains: [health-and-medicine, agriculture-and-food]
+originalSources: ["https://gitub.u-bordeaux.fr/erias/fideo", "https://bioportal.bioontology.org/ontologies/FIDEO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/FIDEO/submissions/8/download
+    name: fideo.rdf
+    sha256: "4b6c51b857b7e83cc950b1d009d8b7380e3b80366f3bac4d8617fd5b8508defc"
+    size: 3229407
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

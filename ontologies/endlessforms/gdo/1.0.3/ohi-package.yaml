@@ -1,0 +1,28 @@
+namespace: endlessforms
+name: gdo
+version: "1.0.3"
+language: owl
+syntax: rdfxml
+roots: [gdo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Graphic Descriptor Ontology (GDO)"
+authors:
+  - name: "Landon Todd Detwiler"
+  - name: "Melissa Clarkson"
+publishers:
+  - name: "Landon Todd Detwiler"
+  - name: "Melissa Clarkson"
+description: "The Graphic Descriptor Ontology (GDO) is intended for use in describing graphics that represent the form of objects."
+keywords: []
+domains: [organisms-and-anatomy, science-and-research]
+originalSources: ["https://gdo.endlessforms.info", "https://bioportal.bioontology.org/ontologies/GDOA"]
+sources:
+  - url: https://data.bioontology.org/ontologies/GDOA/submissions/6/download
+    name: gdo.owl
+    sha256: "073343492799fc81fd3df09e0bc659c1558b6fd7f9a654366d86ea9c4bb86066"
+    size: 244355
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

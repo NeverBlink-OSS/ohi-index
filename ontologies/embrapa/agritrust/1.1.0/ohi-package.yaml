@@ -1,0 +1,44 @@
+namespace: embrapa
+name: agritrust
+version: "1.1.0"
+language: owl
+syntax: turtle
+roots: [agritrust.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "AgriTrust Core Ontology"
+authors:
+  - name: "Embrapa"
+publishers:
+  - name: "Empresa Brasileira de Pesquisa Agropecuária"
+    link: "https://www.embrapa.br"
+contributors:
+  - name: "Édson Bolfe"
+    link: "https://orcid.org/0000-0001-7777-2445"
+  - name: "Filipi Miranda Soares"
+    link: "https://orcid.org/0000-0002-0674-7960"
+  - name: "Debora Pignatari Drucker"
+    link: "https://orcid.org/0000-0003-4177-1322"
+  - name: "Jayme Barbedo"
+    link: "https://orcid.org/0000-0002-1156-8270"
+  - name: "Ivan Bergier"
+    link: "https://orcid.org/0000-0002-1076-8617"
+  - name: "Ricardo Yassushi Inamasu"
+    link: "https://orcid.org/0000-0001-8368-8709"
+  - name: "Silvia Maria Fonseca Silveira Massruhá"
+    link: "https://orcid.org/0000-0002-8055-0680"
+  - name: "Luciana Alvim Santos Romani"
+    link: "https://orcid.org/0000-0002-7386-3515"
+description: "A core ontology for agricultural traceability and trusted data sharing across multiple blockchain providers and platforms."
+keywords: ["Agricultural Data Economy", "Data Sovereignty", "Ontology Engineering", "Semantic Interoperability", "Supply Chain Traceability"]
+domains: [agriculture-and-food, data-and-metadata]
+originalSources: ["https://www.gitlab.cnptia.embrapa.br/m327882/agritrust-ontology", "https://agroportal.eu/ontologies/AGRITRUST"]
+sources:
+  - url: https://www.gitlab.cnptia.embrapa.br/m327882/agritrust-ontology/-/raw/151b7a48b5d72d577c2f22b6b96655e2a1890f25/AgriTrust_AgroPortal.ttl
+    name: agritrust.ttl
+    sha256: "6beee235d25b1b56ed1b28f5e121820332b508e7b621a7276fce63325ac54204"
+    size: 27410
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

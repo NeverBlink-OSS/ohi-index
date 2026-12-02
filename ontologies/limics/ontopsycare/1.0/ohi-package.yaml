@@ -1,0 +1,36 @@
+namespace: limics
+name: ontopsycare
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [ontopsycare.owl]
+licenses: ["CC-BY-NC-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Ontology developed during PsyCARE project"
+authors:
+  - name: "Jacques Hilbey"
+publishers:
+  - name: "Jacques Hilbey"
+contributors:
+  - name: "Jacques Hilbey jacques.hilbey-at-inserm.fr"
+  - name: "Pierre-Yves Hervé pyherve-at-fealinx.com"
+  - name: "Amel Raboudi"
+  - name: "Christophe Lemey"
+  - name: "Jean Charlet"
+  - name: "Pavel Lindberg"
+  - name: "Pierre-Yves Hervé"
+  - name: "Quentin Le Boterff"
+  - name: "Valeria Lucarini"
+description: "OntoPOF, the \"Petite Ontologie Fondationnelle\", is an ontology developed at LIMICS to act as a foundational ontology in modular ontologies in the medical domain."
+keywords: []
+domains: [health-and-medicine, psychology-and-cognitive-science]
+originalSources: ["https://bioportal.bioontology.org/ontologies/ONTOPSYCARE"]
+sources:
+  - url: https://data.bioontology.org/ontologies/ONTOPSYCARE/submissions/1/download
+    name: ontopsycare.owl
+    sha256: "022063a0ea71b6f3a59261dcd4cf438a38f5c23f085ae3e3292568b9729f7eaf"
+    size: 9546159
+  - url: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
+    sha256: "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd"
+    size: 20850
