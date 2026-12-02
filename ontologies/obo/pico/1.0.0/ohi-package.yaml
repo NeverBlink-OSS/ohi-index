@@ -1,0 +1,57 @@
+namespace: obo
+name: pico
+version: "1.0.0"
+language: owl
+syntax: rdfxml
+roots: [pico.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["dcmi/dcelements@2026-10-20"]
+title: "Pathogen-related Informed Consent Ontology (PICO：病原体相关知情同意本体)"
+authors:
+  - name: "Jian Guan (关健)"
+  - name: "Jiangan Xie (谢江安)"
+publishers:
+  - name: "Jian Guan (关健)"
+  - name: "Jiangan Xie (谢江安)"
+contributors:
+  - name: "Alan Ruttenberg"
+  - name: "Albert Goldfain"
+  - name: "Barry Smith"
+  - name: "Bill Duncan"
+  - name: "Bjoern Peters"
+  - name: "Chris Mungall"
+  - name: "David Osumi-Sutherland"
+  - name: "Fabian Neuhaus"
+  - name: "Holger Stenzhorn"
+  - name: "James A. Overton"
+  - name: "Janna Hastings"
+  - name: "Jie Zheng"
+  - name: "Jonathan Bona"
+  - name: "Larry Hunter"
+  - name: "Leonard Jacuzzo"
+  - name: "Ludger Jansen"
+  - name: "Mark Ressler"
+  - name: "Mathias Brochhausen"
+  - name: "Mauricio Almeida"
+  - name: "Melanie Courtot"
+  - name: "Pierre Grenon"
+  - name: "Randall Dipert"
+  - name: "Ron Rudnicki"
+  - name: "Selja Seppälä"
+  - name: "Stefan Schulz"
+  - name: "Thomas Bittner"
+  - name: "Werner Ceusters"
+  - name: "Yongqun \"Oliver\" He"
+description: "The Pathogen-related Informed Consent Ontology (PICO) is an ontology for the informed consent and informed consent process in the pathogen-related medical fields, especially for pathological data use."
+keywords: []
+domains: [health-and-medicine, law-and-regulation]
+originalSources: ["https://github.com/PICO-ontology/PICO", "https://bioportal.bioontology.org/ontologies/PICO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/PICO/submissions/2/download
+    name: pico.owl
+    sha256: "0338ea3e06b9dc695f5f1e748e636909f23cddbc7f6e94c59996a76e92de11f6"
+    size: 447908
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,55 @@
+namespace: bfo
+name: bfo-classes-only
+version: "2026-11-30"
+language: owl
+syntax: rdfxml
+roots: [bfo-classes-only.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Basic Formal Ontology 2.0, classes only"
+authors:
+  - name: "Basic Formal Ontology (BFO)"
+    link: "http://basic-formal-ontology.org/"
+publishers:
+  - name: "Basic Formal Ontology (BFO)"
+    link: "http://basic-formal-ontology.org/"
+contributors:
+  - name: "Ron Rudnicki"
+  - name: "Jonathan Bona"
+  - name: "Pierre Grenon"
+  - name: "Werner Ceusters"
+  - name: "Ludger Jansen"
+  - name: "Barry Smith"
+  - name: "Chris Mungall"
+  - name: "Albert Goldfain"
+  - name: "Robert Rovetto"
+  - name: "Larry Hunter"
+  - name: "Randall Dipert"
+  - name: "Mathias Brochhausen"
+  - name: "Leonard Jacuzzo"
+  - name: "Janna Hastings"
+  - name: "David Osumi-Sutherland"
+  - name: "Mauricio Almeida"
+  - name: "Bjoern Peters"
+  - name: "Fabian Neuhaus"
+  - name: "Mark Ressler"
+  - name: "Melanie Courtot"
+  - name: "Stefan Schulz"
+  - name: "Bill Duncan"
+  - name: "Alan Ruttenberg"
+  - name: "Jie Zheng"
+  - name: "James A. Overton"
+  - name: "Thomas Bittner"
+description: "The http://purl.obolibary.org/obo/bfo/classes-only.owl variant of BFO (\"bfo_classes_only.owl\") includes only the class hierarchy and annotations from the full OWL version of BFO 2: http://purl.obolibary.org/obo/bfo.owl (\"bfo.owl\")."
+keywords: []
+domains: [foundational-ontologies]
+originalSources: ["https://github.com/BFO-ontology/BFO", "http://purl.obolibrary.org/obo/bfo/2014-05-03/classes-only.owl"]
+sources:
+  - url: https://raw.githubusercontent.com/BFO-ontology/BFO/releases/bfo_classes_only_latest.owl
+    name: bfo-classes-only.owl
+    sha256: "71cc1013265ff869351c530ef67d2bff997bb8982d428d4d1d64142f085a35ac"
+    size: 164193
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

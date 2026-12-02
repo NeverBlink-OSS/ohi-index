@@ -1,0 +1,31 @@
+namespace: inrae
+name: transformon
+version: "6.0"
+language: owl
+syntax: turtle
+roots: [transformon.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Transform"
+authors:
+  - name: "INRAE"
+publishers:
+  - name: "INRAE"
+contributors:
+  - name: "MWeber"
+  - name: "MWEber"
+  - name: "pbuche"
+  - name: "sdervaux"
+description: "Domain ontology on food and bioproduct processing and characterization."
+keywords: []
+domains: [agriculture-and-food, manufacturing-and-engineering]
+originalSources: ["https://agroportal.eu/ontologies/TRANSFORMON"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/TRANSFORMON/submissions/5/download
+    name: transformon.ttl
+    sha256: "892251baa2f382c36937de81cebf882f940c2cd09bc7093c00a3240c3a88a666"
+    size: 5701276
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

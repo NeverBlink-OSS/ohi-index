@@ -1,0 +1,26 @@
+namespace: cropontology
+name: co-326
+version: "2024-04-30"
+language: owl
+syntax: rdfxml
+roots: [co-326.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Coconut ontology"
+authors:
+  - name: "Crop Ontology Helpdesk"
+publishers:
+  - name: "Crop Ontology Helpdesk"
+description: "Coconut Ontology v1.0 - Coconut trait dictionary started by CIRAD, based on the \"Guidelines for collecting coconut germplasm characterisation data during prospecting missions\", COGENT (to be published); the \"Descriptors for Coconut, (Cocos nucifera L.)\", IPGRI (1995); and the \"Manual on…"
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["https://cropontology.org/term/CO_326:ROOT", "https://agroportal.eu/ontologies/CO_326"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_326/submissions/2/download
+    name: co-326.rdf
+    sha256: "bae79ab07f9511a57879cc5a381d19bef28959998b23d59f580abd96ebf67505"
+    size: 734173
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

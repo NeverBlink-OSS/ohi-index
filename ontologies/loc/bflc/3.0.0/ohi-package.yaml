@@ -1,0 +1,26 @@
+namespace: loc
+name: bflc
+version: "3.0.0"
+language: owl
+syntax: rdfxml
+roots: [bflc.rdf]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["loc/bibframe@2017-05-04", "vocabulary/mrel@2026-11-02"]
+title: "BIBFRAME vocabulary with LC extensions"
+authors:
+  - name: "Nancy Lorimer"
+publishers:
+  - name: "Nancy Lorimer"
+description: "An experimental extension to BIBFRAME 2.0 primarily for use by the Library of Congress, but with additions also applicable for other users."
+keywords: []
+domains: [publishing-and-scholarly-communication, data-and-metadata]
+originalSources: ["http://id.loc.gov/ontologies/bflc.html", "https://bioportal.bioontology.org/ontologies/BFLC"]
+sources:
+  - url: https://data.bioontology.org/ontologies/BFLC/submissions/5/download
+    name: bflc.rdf
+    sha256: "d396491738c56e645555e08a42827e995c3de3464b210ae6d87a5ff542cdf00e"
+    size: 28135
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

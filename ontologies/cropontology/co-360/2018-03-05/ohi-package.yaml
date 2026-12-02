@@ -1,0 +1,27 @@
+namespace: cropontology
+name: co-360
+version: "2018-03-05"
+language: owl
+syntax: rdfxml
+roots: [co-360.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Sugar Kelp ontology"
+authors:
+  - name: "Joshua Mao"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+description: "Sugar Kelp trait ontology."
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_360-sugar-kelp-traits", "https://agroportal.eu/ontologies/CO_360"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_360/submissions/50/download
+    name: co-360.rdf
+    sha256: "14efcbce7f1cecbc9c52c7ebbf2c7a57bd2922c49ae22d5d0647d7e5deb0e70e"
+    size: 174656
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

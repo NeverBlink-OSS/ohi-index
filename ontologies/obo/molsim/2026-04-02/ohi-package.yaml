@@ -1,0 +1,28 @@
+namespace: obo
+name: molsim
+version: "2026-04-02"
+language: owl
+syntax: rdfxml
+roots: [molsim.owl]
+licenses: ["CC-BY-NC-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Molecular Simulation Ontology"
+authors:
+  - name: "CPCLab"
+    link: "https://github.com/CPCLab"
+publishers:
+  - name: "CPCLab"
+    link: "https://github.com/CPCLab"
+description: "MOLSIM is an interoperable domain ontology designed to semantically represent platform-agnostic atomistic biomolecular simulations as FAIR (Findable, Accessible, Interoperable, and Reusable) datasets."
+keywords: ["biomolecular simulation"]
+domains: [chemistry, software-and-computing]
+originalSources: ["https://github.com/CPCLab/molsim-ontology", "https://bioportal.bioontology.org/ontologies/MOLSIM"]
+sources:
+  - url: https://raw.githubusercontent.com/CPCLab/molsim-ontology/d2057ed33bf3f8c98e74dc2ba1ea2467f5043452/molsim-full.owl
+    name: molsim.owl
+    sha256: "e262eeae898228c60c22bbc376200d659d808db7baa8094d5e9a531d985c1702"
+    size: 2730395
+  - url: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
+    sha256: "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd"
+    size: 20850

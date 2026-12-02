@@ -1,0 +1,26 @@
+namespace: edem-connect
+name: dranpto
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [dranpto.owl]
+licenses: ["CC-BY-NC-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Dementia-Related Agitation Non-Pharmacological Treatment Ontology (DRANPTO)"
+authors:
+  - name: "Zhenyu Zhang"
+publishers:
+  - name: "Zhenyu Zhang"
+description: "DRANPTO is developed for representing the domain knowledge specific to non-pharmacological intervention for agitation in dementia, particularly for the long-term care setting."
+keywords: []
+domains: [health-and-medicine, psychology-and-cognitive-science]
+originalSources: ["https://bioportal.bioontology.org/ontologies/DRANPTO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/DRANPTO/submissions/1/download
+    name: dranpto.owl
+    sha256: "2329c65a7647737ec6345826fa02de2e01a861e8ef5f5d88789419468aa13372"
+    size: 579469
+  - url: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
+    sha256: "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd"
+    size: 20850

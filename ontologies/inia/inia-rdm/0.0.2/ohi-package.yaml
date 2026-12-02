@@ -1,0 +1,27 @@
+namespace: inia
+name: inia-rdm
+version: "0.0.2"
+language: owl
+syntax: rdfxml
+roots: [inia-rdm.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["foaf/foaf@2014-01-14", "spar/datacite@2.0.0", "w3c/org@2014"]
+title: "Ontología datasets INIA"
+authors:
+  - name: "María Poveda-Villalon"
+    link: "https://orcid.org/0000-0003-3587-0367"
+publishers:
+  - name: "Instituto Nacional de Investigación y Tecnología Agraria y Alimentaria"
+    link: "http://www.inia.es"
+contributors:
+  - name: "Antonio J. Sánchez-Padial"
+    link: "https://orcid.org/0000-0001-9532-3133"
+description: "Esta ontología representa los datasets publicados por el INIA."
+keywords: []
+domains: [data-and-metadata, agriculture-and-food]
+originalSources: ["http://data.inia.es/def/", "https://agroportal.eu/ontologies/INIA-RDM"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

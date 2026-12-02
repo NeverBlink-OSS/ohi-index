@@ -1,0 +1,28 @@
+namespace: digiwind
+name: digiwind
+version: "0.0.1"
+language: owl
+syntax: rdfxml
+roots: [digiwind.owl]
+licenses: ["BSD-3-Clause"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "DigiWind"
+authors:
+  - name: "DigiWind-Platform"
+    link: "https://github.com/DigiWind-Platform"
+publishers:
+  - name: "DigiWind-Platform"
+    link: "https://github.com/DigiWind-Platform"
+description: "A wind turbine digital twin ontology developed by Fraunhofer Institute for Wind Energy Systems and Institut für Energietechnik und Thermodynamik at TU Wien for the DigiWind project."
+keywords: []
+domains: [energy, sensors-and-devices]
+originalSources: ["https://github.com/DigiWind-Platform/DigiWind-Platform", "https://technoportal.hevs.ch/ontologies/DIGIWIND"]
+sources:
+  - url: https://raw.githubusercontent.com/DigiWind-Platform/DigiWind-Platform/v1.1.0/DigiWindOntology/DigiWindOnt.owl
+    name: digiwind.owl
+    sha256: "ea07e1b6391d0b9e49f84b5236cb6b582354f733d1444a0e04de2d7203f671e8"
+    size: 18704
+  - url: https://github.com/DigiWind-Platform/DigiWind-Platform/blob/v1.1.0/LICENSE
+    sha256: "2d54bc2e7ba2166780c89f0e347a3ccac8d00cf68b16c93702526a3c17b44b78"
+    size: 1504

@@ -1,0 +1,27 @@
+namespace: obo
+name: sbo
+version: "2026-11-01"
+language: owl
+syntax: rdfxml
+roots: [SBO_OWL.owl]
+licenses: ["Artistic-2.0"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Systems Biology Ontology"
+authors:
+  - name: "BioModels"
+    link: "https://www.biomodels.org"
+publishers:
+  - name: "BioModels"
+    link: "https://www.biomodels.org"
+description: "Terms commonly used in Systems Biology, and in particular in computational modeling."
+keywords: ["chemistry and biochemistry", "OBO"]
+domains: [molecular-and-cell-biology, mathematics-and-statistics]
+originalSources: ["https://github.com/EBI-BioModels/SBO", "http://www.ebi.ac.uk/sbo"]
+sources:
+  - url: https://github.com/EBI-BioModels/SBO/blob/2143b2973f8912db9d4324a4fe543aabcd8f8ba7/SBO_OWL.owl
+    sha256: "b6a6671bbaa0936fb9f11f093b07b77cd89ab476c2b55b2e11184e0473634105"
+    size: 582599
+  - url: https://github.com/EBI-BioModels/SBO/blob/2143b2973f8912db9d4324a4fe543aabcd8f8ba7/LICENSE
+    sha256: "59895914aed89bb09fb3f29b52e27921571ed93497b74ee2938f5286c72792ec"
+    size: 8671

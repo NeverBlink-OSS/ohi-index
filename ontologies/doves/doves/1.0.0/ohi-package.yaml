@@ -1,0 +1,32 @@
+namespace: doves
+name: doves
+version: "1.0.0"
+language: owl
+syntax: rdfxml
+roots: [doves.owl]
+licenses: ["CC-BY-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Digital medicine Outcomes Value Set (DOVeS) Ontology"
+authors:
+  - name: "Benjamin Rosner"
+  - name: "Matthew Horridge"
+publishers:
+  - name: "Benjamin Rosner"
+  - name: "Matthew Horridge"
+contributors:
+  - name: "Andrew Auerbach"
+  - name: "Guillen Austria"
+  - name: "Tiffany Lee"
+description: "The Digital medicine Outcomes Value Set (DOVeS) ontology aims to provide users with a set of ontologically structured healthcare outcomes (clinical, operational, economic, technical, and others) tailored to digital medicine and digital therapeutic applications."
+keywords: ["DHT", "digital health", "digital health tool", "digital medicine", "digital medicine outcomes value set", "digital therapeutics", "health systems", "medical informatics", "value set"]
+domains: [health-and-medicine]
+originalSources: ["https://github.com/dovesproject/doves-ontology", "https://bioportal.bioontology.org/ontologies/DOVES"]
+sources:
+  - url: https://data.bioontology.org/ontologies/DOVES/submissions/5/download
+    name: doves.owl
+    sha256: "140a3fc4d1db87327676ba8b293cded0b9867a9f5fa344cf7acc5798e04a3dcf"
+    size: 34069943
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

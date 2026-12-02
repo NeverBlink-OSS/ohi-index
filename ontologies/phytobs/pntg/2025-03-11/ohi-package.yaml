@@ -1,0 +1,26 @@
+namespace: phytobs
+name: pntg
+version: "2025-03-11"
+language: owl
+syntax: rdfxml
+roots: [pntg.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Phytobs Network Taxonomic Groupings"
+authors:
+  - name: "HOEBEKE Mark"
+publishers:
+  - name: "HOEBEKE Mark"
+description: "Phytoplankton Taxon Groupings and their descriptions, as used by the PHYTOBS-Network French National Observation Service."
+keywords: []
+domains: [ecology-and-biodiversity, organisms-and-anatomy]
+originalSources: ["https://biodivportal.gfbio.org/ontologies/PNTG"]
+sources:
+  - url: https://data.biodivportal.gfbio.org/ontologies/PNTG/submissions/4/download
+    name: pntg.rdf
+    sha256: "23b1dd774f66cc163ff913354fc14bd7b146c8e76d283d68dcaf9fdd66ab2df0"
+    size: 795888
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

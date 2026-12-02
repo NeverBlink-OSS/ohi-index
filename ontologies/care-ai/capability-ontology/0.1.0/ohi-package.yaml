@@ -1,0 +1,26 @@
+namespace: care-ai
+name: capability-ontology
+version: "0.1.0"
+language: owl
+syntax: rdfxml
+roots: [capability-ontology.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "CARE-AI Initial Capability Ontology"
+authors:
+  - name: "Sharare Taheri Moghadam"
+publishers:
+  - name: "Sharare Taheri Moghadam"
+description: "A preliminary research ontology prototype for representing organisational capabilities, capability configurations, capability evolution and implementation-related outcomes in trustworthy AI adoption in healthcare."
+keywords: ["Trustworthy AI", "Healthcare AI", "Organisational capability", "Socio-technical systems"]
+domains: [artificial-intelligence, health-and-medicine]
+originalSources: ["https://bioportal.bioontology.org/ontologies/CARE-AI-CO-VI0-1"]
+sources:
+  - url: https://data.bioontology.org/ontologies/CARE-AI-CO-VI0-1/submissions/1/download
+    name: capability-ontology.rdf
+    sha256: "ea868f3e4effa57cb9baf076dd65074959457a8fce17cbea5f789aa4ae88f677"
+    size: 42954
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

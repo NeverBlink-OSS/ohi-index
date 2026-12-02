@@ -1,0 +1,28 @@
+namespace: obo
+name: fbcv
+version: "2015-11-19"
+language: owl
+syntax: rdfxml
+roots: [fbcv.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "FlyBase Controlled Vocabulary"
+authors:
+  - name: "FlyBase"
+    link: "https://flybase.org"
+publishers:
+  - name: "FlyBase"
+    link: "https://flybase.org"
+description: "A miscellaneous ontology of terms used for curation in FlyBase, including the DPO."
+keywords: []
+domains: [molecular-and-cell-biology, organisms-and-anatomy]
+originalSources: ["http://sourceforge.net/p/fbcv/wiki/Home/", "https://github.com/FlyBase/flybase-controlled-vocabulary", "https://bioportal.bioontology.org/ontologies/FB-CV"]
+sources:
+  - url: https://raw.githubusercontent.com/FlyBase/flybase-controlled-vocabulary/v2019-08-28/releases/2016-10-27/dpo.owl
+    name: fbcv.owl
+    sha256: "bbcde0e1d63b2f3e9dc7820bf96d93f1223a692e36fb4cf18b6b6efb45760263"
+    size: 1600766
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

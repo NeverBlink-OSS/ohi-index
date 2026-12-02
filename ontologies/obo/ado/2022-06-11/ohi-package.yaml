@@ -1,0 +1,31 @@
+namespace: obo
+name: ado
+version: "2022-06-11"
+language: owl
+syntax: rdfxml
+roots: [ado.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Alzheimer's Disease Ontology"
+authors:
+  - name: "Alpha Tom Kodamullil"
+  - name: "Astghik Sargsyan"
+  - name: "Bide Zhang"
+  - name: "Philipp Wegner"
+  - name: "Stephan Gebel"
+  - name: "Vanessa Lage-Rupprecht"
+publishers:
+  - name: "Applied Semantics, Fraunhofer Institute for Algorithms and Scientific Computing SCAI"
+    link: "https://github.com/Fraunhofer-SCAI-Applied-Semantics"
+description: "Alzheimer's Disease Ontology is a knowledge-based ontology that encompasses varieties of concepts related to Alzheimer'S Disease, structured by upper level Basic Formal Ontology(BFO)."
+keywords: ["health", "OBO"]
+domains: [health-and-medicine]
+originalSources: ["https://github.com/Fraunhofer-SCAI-Applied-Semantics/ADO"]
+sources:
+  - url: https://github.com/Fraunhofer-SCAI-Applied-Semantics/ADO/blob/v2022-06-11/ado.owl
+    sha256: "a4bcf807744a39dedd850de9c1ba63020c882c16d0417db8fb68a9c3be570d23"
+    size: 6805081
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

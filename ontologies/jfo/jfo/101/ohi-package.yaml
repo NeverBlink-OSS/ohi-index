@@ -1,0 +1,26 @@
+namespace: jfo
+name: jfo
+version: "101"
+language: owl
+syntax: turtle
+roots: [jfo.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["bfo/bfo@2019-08-26"]
+title: "Japanese Food Ontology"
+authors:
+  - name: "Chihiro Higuchi"
+publishers:
+  - name: "Chihiro Higuchi"
+description: "The Japanese Food Ontology (JFO) is a comprehensive ontology of Japanese foods that integrates FGNHNS (National Health and Nutrition Survey) food groups, the Standard Tables of Food Composition in Japan (foodcomp), FoodOn cross-references, MeSH/OMOP medical terminologies, allergen data (including…"
+keywords: []
+domains: [agriculture-and-food, health-and-medicine]
+originalSources: ["https://bioportal.bioontology.org/ontologies/JFO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/JFO/submissions/71/download
+    name: jfo.ttl
+    sha256: "4a3dc1384e015d8cabb52ac3bfd9d4558080515b21562caef7648719a34dad13"
+    size: 14036373
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

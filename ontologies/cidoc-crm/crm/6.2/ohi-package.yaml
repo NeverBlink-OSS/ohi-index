@@ -1,0 +1,26 @@
+namespace: cidoc-crm
+name: crm
+version: "6.2"
+language: rdfs
+syntax: rdfxml
+roots: [crm.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "CIDOC Conceptual Reference Model"
+authors:
+  - name: "Patrick Le Bœuf"
+publishers:
+  - name: "Patrick Le Bœuf"
+description: "The CIDOC Conceptual Reference Model (CRM) provides definitions and a formal structure for describing the implicit and explicit concepts and relationships used in cultural heritage documentation."
+keywords: []
+domains: [cultural-heritage]
+originalSources: ["http://www.cidoc-crm.org/", "https://bioportal.bioontology.org/ontologies/CIDOC-CRM"]
+sources:
+  - url: https://data.bioontology.org/ontologies/CIDOC-CRM/submissions/1/download
+    name: crm.rdf
+    sha256: "a0e8dd2a4f9eb23a2877b983215fcddb11efd3134750a4c58e29e57f43f1aa92"
+    size: 351991
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

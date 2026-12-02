@@ -1,0 +1,26 @@
+namespace: cdoh
+name: cdoh
+version: "1"
+language: owl
+syntax: rdfxml
+roots: [cdoh.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["w3c/time@2016"]
+title: "Commercial determinant of Health Ontology"
+authors:
+  - name: "Navya Martin"
+publishers:
+  - name: "Navya Martin"
+description: "Commercial factors including the production, distribution, and marketing of goods and services, may exert a substantial influence on health outcomes."
+keywords: []
+domains: [health-and-medicine, commerce-and-trade]
+originalSources: ["https://bioportal.bioontology.org/ontologies/CDOH"]
+sources:
+  - url: https://data.bioontology.org/ontologies/CDOH/submissions/1/download
+    name: cdoh.owl
+    sha256: "357d1b1a03ba6f8dfd8d521913139509392f3dbbf72dbf00acfc8000ee54e4f9"
+    size: 156762
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

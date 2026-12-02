@@ -1,0 +1,27 @@
+namespace: utwente
+name: sustainhealthyfood
+version: "1.0.0"
+language: owl
+syntax: turtle
+roots: [sustainhealthyfood.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Sustainable Healthy Food Ontology (SustainHealthyFood)"
+authors:
+  - name: "Donika Xhani"
+publishers:
+  - name: "University of Twente"
+    link: "https://www.utwente.nl"
+description: "SustainHealthyFood ontology establishes a semantic connection between the sustainability, health and food domains, supporting individuals in making informed nutritional decisions and receiving personalized recommendations based on dietary needs and personal preferences."
+keywords: ["diet", "food", "health restrictions", "nutrition", "sustainability"]
+domains: [agriculture-and-food, health-and-medicine]
+originalSources: ["https://github.com/DonikaXhani/SustainHealthyFood_Ontology", "https://agroportal.eu/ontologies/SHFO"]
+sources:
+  - url: https://raw.githubusercontent.com/DonikaXhani/SustainHealthyFood_Ontology/f63b14b6a601dd47b79391b1b90be2626c8d610d/SustainHealthyFoodOntology_with_metadata_version1.1.1ttl
+    name: sustainhealthyfood.ttl
+    sha256: "9316d55c87fa030438bd9d8ae8724298e5f02191ecd49a326a3ed132cf20a315"
+    size: 3122103
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

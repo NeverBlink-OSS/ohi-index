@@ -1,0 +1,36 @@
+namespace: ibisba
+name: mife
+version: "2025-05-27"
+language: owl
+syntax: turtle
+roots: [mife.ttl]
+licenses: ["GPL-3.0-only"]
+licenseFiles: [gpl-3.0.txt]
+dependencies: []
+title: "ExperimentSchema"
+authors:
+  - name: "Georgios Georgakilas"
+  - name: "Brett Metcalfe"
+  - name: "Matthew Crowther"
+  - name: "Ariane Bize"
+  - name: "Emilie Fernandez"
+  - name: "Jasper Koehorst"
+publishers:
+  - name: "Georgios Georgakilas"
+  - name: "Brett Metcalfe"
+  - name: "Matthew Crowther"
+  - name: "Ariane Bize"
+  - name: "Emilie Fernandez"
+  - name: "Jasper Koehorst"
+description: "Minimum Information for Fermentation Experiments (MIFE) was designed to thoroughly describe industrial biotechnology fermentation experiments."
+keywords: []
+domains: [molecular-and-cell-biology, science-and-research]
+originalSources: ["https://bioportal.bioontology.org/ontologies/MIFE"]
+sources:
+  - url: https://data.bioontology.org/ontologies/MIFE/submissions/1/download
+    name: mife.ttl
+    sha256: "3af4197ee23065df62789ee113e0632c02815c127f99f66080fd412e35b093a7"
+    size: 113442
+  - url: https://www.gnu.org/licenses/gpl-3.0.txt
+    sha256: "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    size: 35149

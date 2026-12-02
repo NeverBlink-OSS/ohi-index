@@ -1,0 +1,23 @@
+namespace: emso
+name: oso
+version: "0.12"
+language: owl
+syntax: turtle
+roots: [oso.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Open Seas Observatory Ontology"
+authors:
+  - name: "<https://orcid.org/0009-0008-1759-5254>"
+publishers:
+  - name: "EMSO ERIC"
+    link: "https://github.com/emso-eric/oso-ontology"
+description: "Descriptive ontology for open seas observatories (including all EMSO observatories for European Multidisciplinary Seafloor and water column Observatories)."
+keywords: ["EMSO, observatories, ontology, OSO, EarthPortal"]
+domains: [earth-and-environment, sensors-and-devices]
+originalSources: ["https://github.com/emso-eric/oso-ontology", "https://earthportal.eu/ontologies/OSO"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

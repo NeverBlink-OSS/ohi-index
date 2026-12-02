@@ -1,0 +1,28 @@
+namespace: cropontology
+name: co-374
+version: "2024-08-21"
+language: owl
+syntax: rdfxml
+roots: [co-374.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Red clover ontology"
+authors:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+description: "This red clover (Trifolium pratense) onthology defines variables and traits to support the standardization of phenotypic data collected in the framework of breeding."
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://agroportal.eu/ontologies/CO_374"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_374/submissions/1/download
+    name: co-374.rdf
+    sha256: "c1f4a0aa64f3f529860cbea7b15058e1c8c629e69e673c2670e6948ddf0daf05"
+    size: 79649
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

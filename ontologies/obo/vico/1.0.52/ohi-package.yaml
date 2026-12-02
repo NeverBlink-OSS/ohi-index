@@ -1,0 +1,29 @@
+namespace: obo
+name: vico
+version: "1.0.52"
+language: owl
+syntax: rdfxml
+roots: [vico.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Vaccination Informed Consent Ontology"
+authors:
+  - name: "Yongqun \"Oliver\" He (YH)"
+  - name: "Jie Zheng (JZ)"
+  - name: "Asiyah Yu Lin (YL)"
+publishers:
+  - name: "VICO-ontology"
+    link: "https://github.com/VICO-ontology"
+description: "The vaccination informed consent Ontology (VICO) is an ontology in the domain of vaccination/immunization informed consent."
+keywords: []
+domains: [health-and-medicine, law-and-regulation]
+originalSources: ["https://github.com/VICO-ontology", "https://github.com/VICO-ontology/VICO", "https://bioportal.bioontology.org/ontologies/VICO"]
+sources:
+  - url: https://raw.githubusercontent.com/VICO-ontology/VICO/febe02cdd623d82a255b810ac184c6f0ae570da6/src/ontology/release_merged_file/vico_merged.owl
+    name: vico.owl
+    sha256: "2bb433ff2c76254a1bcf7c684100429bc0ec45c3cb058d4791ec135bc2d482ad"
+    size: 1264526
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

@@ -1,0 +1,27 @@
+namespace: twc
+name: poem
+version: "1.59"
+language: owl
+syntax: rdfxml
+roots: [poem.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["semanticscience/sio@1.62"]
+title: "Psychometric Ontology of Experience and Measures"
+authors:
+  - name: "Kelsey Rook"
+publishers:
+  - name: "Tetherless World Constellation at Rensselaer (RPI)"
+    link: "http://tw.rpi.edu/"
+description: "The Psychometric Ontology of Experience and Measures provides an ontology of domain concepts for the measurement of symptoms and syndromes related to psychiatric conditions."
+keywords: []
+domains: [psychology-and-cognitive-science, health-and-medicine]
+originalSources: ["https://tetherless-world.github.io/POEM/", "https://github.com/tetherless-world/POEM", "https://bioportal.bioontology.org/ontologies/POEM"]
+sources:
+  - url: https://raw.githubusercontent.com/tetherless-world/POEM/852ba6f0651923c3473248ab8999e6162b2548df/POEM.rdf
+    name: poem.rdf
+    sha256: "5f1b2c97031a72fdeaa3e03ab92556a168603081bdddbe4529721480ef21d756"
+    size: 55962
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,27 @@
+namespace: berkeleybop
+name: metpo
+version: "2025-03-13"
+language: owl
+syntax: rdfxml
+roots: [metpo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "METPO"
+authors:
+  - name: "Berkeley BOP"
+    link: "https://berkeleybop.org"
+publishers:
+  - name: "Berkeley BOP"
+    link: "https://berkeleybop.org"
+description: "An ontology of ecophysiological traits of microbes, including tolerated and preferred growth conditions."
+keywords: []
+domains: [organisms-and-anatomy, ecology-and-biodiversity]
+originalSources: ["https://github.com/berkeleybop/metpo", "https://bioportal.bioontology.org/ontologies/METPO"]
+sources:
+  - url: https://raw.githubusercontent.com/berkeleybop/metpo/v0.1.0/metpo.owl
+    sha256: "4d5c12d2c4f9888faf44025cbe7c7f9204755c865f96306334fbd3ea24cc2361"
+    size: 106960
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,33 @@
+namespace: cropontology
+name: co-326
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [co-326.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Coconut ontology"
+authors:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Luc Baudouin"
+    link: "https://orcid.org/0000-0003-2620-7125"
+  - name: "Chantal Hamelin"
+    link: "https://orcid.org/0000-0001-7462-2345"
+description: "Coconut Ontology v1.0 - Coconut trait dictionary started by CIRAD, based on the \"Guidelines for collecting coconut germplasm characterisation data during prospecting missions\", COGENT (to be published); the \"Descriptors for Coconut, (Cocos nucifera L.)\", IPGRI (1995); and the \"Manual on…"
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_326-coconut-traits", "https://agroportal.eu/ontologies/CO_326"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_326/submissions/3/download
+    name: co-326.rdf
+    sha256: "a7f2a0961f43eb3abd031492a5f07df2231c213769a35709066f08a7f9f31284"
+    size: 734195
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

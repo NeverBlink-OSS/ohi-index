@@ -1,0 +1,28 @@
+namespace: bioint
+name: dseo
+version: "1.0.1"
+language: owl
+syntax: turtle
+roots: [dseo.ttl]
+licenses: ["GPL-3.0-only"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Data Science Education Ontology"
+authors:
+  - name: "bioint"
+    link: "https://github.com/bioint"
+publishers:
+  - name: "bioint"
+    link: "https://github.com/bioint"
+description: "Simple ISA hierarchical taxonomy denoting subfields of study in data science for use in educational applications."
+keywords: []
+domains: [education, data-and-metadata]
+originalSources: ["http://bigdatau.org/about_erudite", "https://github.com/bioint/DSEO", "https://bioportal.bioontology.org/ontologies/DSEO"]
+sources:
+  - url: https://raw.githubusercontent.com/bioint/DSEO/4dfb2a2cd734311fda13290401621b246fb5cd85/ontology_files/dseo-current.ttl
+    name: dseo.ttl
+    sha256: "9927f2c45e6580b167e149f95620967c3279061cc5cd157b7c353e7a1d1758bb"
+    size: 35240
+  - url: https://github.com/bioint/DSEO/blob/4dfb2a2cd734311fda13290401621b246fb5cd85/LICENSE
+    sha256: "589ed823e9a84c56feb95ac58e7cf384626b9cbf4fda2a907bc36e103de1bad2"
+    size: 35141

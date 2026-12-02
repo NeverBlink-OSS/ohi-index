@@ -1,0 +1,28 @@
+namespace: linked-data-gov-au
+name: project
+version: "2013-04-30"
+language: owl
+syntax: turtle
+roots: [project.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["dcmi/dcterms@2026-10-20", "w3c/prov@2013", "w3c/skos-owl1-dl@2009"]
+title: "A Project ontology"
+authors:
+  - name: "Simon Cox"
+publishers:
+  - name: "Simon Cox"
+contributors:
+  - name: "Peter Brenton, CSIRO"
+description: "The PROJECT ontology is designed to enable publication of information describing projects, including research projects."
+keywords: []
+domains: [science-and-research]
+originalSources: ["http://linked.data.gov.au/def/project", "https://bioportal.bioontology.org/ontologies/PROJ"]
+sources:
+  - url: https://data.bioontology.org/ontologies/PROJ/submissions/2/download
+    name: project.ttl
+    sha256: "069c2483aeb9a628ddc1d7c96e3e9d78861cbf3833ea9f8f40c9ab582000c949"
+    size: 26306
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,26 @@
+namespace: plant-health
+name: phvl
+version: "0.2.2"
+language: owl
+syntax: rdfxml
+roots: [phvl.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Plant Health Vision-Language ontology (PHVL)"
+authors:
+  - name: "Allan Lincoln Rodrigues Siriani"
+publishers:
+  - name: "Faculdade de Tecnologia Shunji Nishimura (Fatec Pompeia), Centro Estadual de Educação Tecnológica Paula Souza"
+description: "Host-condition concepts that map the class labels of public plant disease, pest and weed image datasets to a common vocabulary, with links to NCBI Taxonomy, EPPO, AGROVOC, Wikidata, the Plant Ontology and the Plant Stress Ontology."
+keywords: ["dataset harmonisation", "host-pathogen", "image datasets", "plant disease", "plant pests", "vision-language models", "weeds"]
+domains: [agriculture-and-food, artificial-intelligence]
+originalSources: ["https://doi.org/10.5281/zenodo.23893673", "https://agroportal.eu/ontologies/PHVL"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/PHVL/submissions/2/download
+    name: phvl.owl
+    sha256: "5fefa61f285652cc5b15cc564b9d5af38cd7e62c7efb1abc7d1d37dc9b5ac46d"
+    size: 1429250
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

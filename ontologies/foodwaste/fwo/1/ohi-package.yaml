@@ -1,0 +1,26 @@
+namespace: foodwaste
+name: fwo
+version: "1"
+language: owl
+syntax: turtle
+roots: [fwo.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["vann/vann@2010-06-07", "w3c/prov-o-inverses@2013-04-30"]
+title: "Food Wastage Ontology"
+authors:
+  - name: "Shivam Ganguly"
+publishers:
+  - name: "Shivam Ganguly"
+description: "An ontology to model food donation logistics."
+keywords: ["Food", "Industry"]
+domains: [agriculture-and-food, mobility-and-transport]
+originalSources: ["https://agroportal.eu/ontologies/FWO"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/FWO/submissions/1/download
+    name: fwo.ttl
+    sha256: "2840e8519217e70585bed8e487d4e0cebe7863d91593b20479ac31f4b763ae47"
+    size: 87828
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,41 @@
+namespace: obo
+name: oostt
+version: "2022-09-23"
+language: owl
+syntax: rdfxml
+roots: [oostt.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["d-acts/d-acts@2025-08-27"]
+title: "Ontology of Organizational Structures of Trauma centers and Trauma Systems"
+authors:
+  - name: "Mathias Brochhausen"
+publishers:
+  - name: "OOSTT"
+    link: "https://github.com/OOSTT"
+contributors:
+  - name: "Amanda Hicks"
+  - name: "J. Neil Otte"
+  - name: "Jane Ball"
+  - name: "John Judkins"
+  - name: "Jonathan Bona"
+  - name: "Mihail Eduard Tudoreanu"
+  - name: "Nels D. Sanddal"
+  - name: "Robert J. Winchell"
+  - name: "Robert T. Maxson"
+  - name: "Rohit Pradhan"
+  - name: "Rosemary Nabaweesi"
+  - name: "Sarah Bost"
+  - name: "Stephen M. Bowman"
+  - name: "William R. Hogan"
+description: "Development of this ontology is funded by a grant from the National Institute of General Medical Sciences of the National Institutes of Health."
+keywords: []
+domains: [health-and-medicine, people-and-organizations]
+originalSources: ["https://github.com/OOSTT/OOSTT", "https://bioportal.bioontology.org/ontologies/OOSTT"]
+sources:
+  - url: https://raw.githubusercontent.com/OOSTT/OOSTT/2022-09-23/oostt.owl
+    sha256: "dbcc68f2431714591d97b0e02ee9764a4d0a1fe21a39e16675fbd97f62eb3960"
+    size: 523228
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

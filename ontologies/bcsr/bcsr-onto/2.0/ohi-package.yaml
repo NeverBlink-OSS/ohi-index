@@ -1,0 +1,32 @@
+namespace: bcsr
+name: bcsr-onto
+version: "2.0"
+language: owl
+syntax: rdfxml
+roots: [bcsr-onto.owl]
+licenses: ["CC-BY-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Breast cancer recommendation"
+authors:
+  - name: "Cindy Acuña"
+  - name: "Edelweis Rohrer"
+  - name: "Regina Motz"
+  - name: "Yasmine Anchén"
+publishers:
+  - name: "Cindy Acuña"
+  - name: "Edelweis Rohrer"
+  - name: "Regina Motz"
+  - name: "Yasmine Anchén"
+description: "This ontology representes the knowledge about existing recommendations of different guidelines elaborated to prevent breast cancer."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://bioportal.bioontology.org/ontologies/BCSR-ONTO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/BCSR-ONTO/submissions/2/download
+    name: bcsr-onto.owl
+    sha256: "d4ecea6763057216087e16f1593d858b19b040e0dc36c5c616b768a38bb33843"
+    size: 161458
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

@@ -1,0 +1,22 @@
+namespace: academie-eau
+name: lexeau
+version: "1.8"
+language: owl
+syntax: rdfxml
+roots: [lexeau.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "A lexicon of water related textual and geophysicla data - Un lexique de données textuelles et géophysiques sur l'eau"
+authors:
+  - name: "Jean-Louis Janin"
+publishers:
+  - name: "Jean-Louis Janin"
+description: "A bilingual lexicon of water related geophysical and textual data."
+keywords: []
+domains: [earth-and-environment, linguistics-and-language]
+originalSources: ["https://agroportal.eu/ontologies/LEXEAU"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

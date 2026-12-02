@@ -1,0 +1,32 @@
+namespace: ontoopt
+name: option
+version: "1.0.0"
+language: owl
+syntax: rdfxml
+roots: [option.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["obo/iao@2020-06-10"]
+title: "OPTION - Ontology for Benchmarking Optimization Algorithms"
+authors:
+  - name: "Ana Kostovska"
+publishers:
+  - name: "Ana Kostovska"
+contributors:
+  - name: "Ana Kostovska"
+  - name: "Carola Doerr"
+  - name: "Diederick Vermetten"
+  - name: "Panče Panov"
+  - name: "Tome Eftimov"
+description: "OPTImization Algorithm Benchmarking ONtology, The Information Artifact Ontology (IAO) is an ontology of information entities, originally driven by work by the OBI digital entity and realizable information entity branch."
+keywords: []
+domains: [mathematics-and-statistics, software-and-computing]
+originalSources: ["https://bioportal.bioontology.org/ontologies/OPTION-ONTOLOGY"]
+sources:
+  - url: https://data.bioontology.org/ontologies/OPTION-ONTOLOGY/submissions/3/download
+    name: option.owl
+    sha256: "92add33c6ba5b5c9f33909370546270f039a074df9b0ce906abe1074a19f093f"
+    size: 74593
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

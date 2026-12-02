@@ -1,0 +1,26 @@
+namespace: pino
+name: pino
+version: "1.1"
+language: owl
+syntax: rdfxml
+roots: [pino.owl]
+licenses: ["GPL-3.0-only"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Pregnancy Information Needs Ontology"
+authors:
+  - name: "Zhe He"
+publishers:
+  - name: "Zhe He"
+description: "An ontology about pregnancy information needs across all stages of pregnancy."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://github.com/henryhezhe2003/Pregnancy_Infomation_Needs_Ontology", "https://bioportal.bioontology.org/ontologies/PINO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/PINO/submissions/2/download
+    name: pino.owl
+    sha256: "c50be7f624ff8cb92ef90893a045d29d4a3803874b0877dd08de2121b75d77d7"
+    size: 121317
+  - url: https://github.com/henryhezhe2003/Pregnancy_Infomation_Needs_Ontology/blob/02523bad62d71263959a789ec5723e7be3d6d1ec/LICENSE
+    sha256: "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    size: 35149

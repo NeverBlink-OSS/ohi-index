@@ -1,0 +1,27 @@
+namespace: inrae
+name: transmat
+version: "2015-10-23"
+language: owl
+syntax: rdfxml
+roots: [transmat.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Matter Transfer Ontology"
+authors:
+  - name: "Valérie Guillard, Patrice Buche, Luc Menut, Stéphane Dervaux"
+publishers:
+  - name: "INRA"
+    link: "http://www.inra.fr/"
+description: "The Matter Transfer ontology is dedicated to matter transfer (e.g."
+keywords: ["matter transfer, material characterization"]
+domains: [agriculture-and-food, materials]
+originalSources: ["https://www6.inra.fr/cati-icat-atweb/Ontologies/Transmat", "https://agroportal.eu/ontologies/TRANSMAT"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/TRANSMAT/submissions/1/download
+    name: transmat.owl
+    sha256: "1241f6682ef2da603b12f2ea81a3e4681cc526ddcd9166be8c4a10ac92b9e14a"
+    size: 626336
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

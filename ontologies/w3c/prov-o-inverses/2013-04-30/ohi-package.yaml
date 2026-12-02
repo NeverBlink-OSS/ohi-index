@@ -1,0 +1,24 @@
+namespace: w3c
+name: prov-o-inverses
+version: "2013-04-30"
+language: owl
+syntax: turtle
+roots: [prov-o-inverses.ttl]
+base: http://www.w3.org/ns/prov-o-inverses
+licenses: ["W3C-20150513"]
+licenseFiles: [LICENSE]
+dependencies: ["w3c/prov-o@2013"]
+title: "PROV-O inverse property names"
+authors:
+  - name: "W3C"
+publishers:
+  - name: "W3C"
+description: "Names for the inverses of PROV-O properties, as the PROV-O Recommendation lists them."
+keywords: []
+domains: [data-and-metadata, knowledge-representation]
+originalSources: ["http://www.w3.org/ns/prov-o-inverses-20130430"]
+sources:
+  - url: https://www.w3.org/ns/prov-o-inverses-20130430
+    name: prov-o-inverses.ttl
+    sha256: "bec212d7fdc947d61f3ae9f0a93d8869f571fb2ccc88b278babfaf552ab3bac7"
+    size: 11043

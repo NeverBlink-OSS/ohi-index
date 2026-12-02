@@ -1,0 +1,28 @@
+namespace: goudatijdmachine
+name: gtm
+version: "2024-12-10"
+language: owl
+syntax: turtle
+roots: [gtm.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Gouda Time Machine Ontology"
+authors:
+  - name: "Bob Coret"
+    link: "https://bob.coret.org/"
+publishers:
+  - name: "Gouda Time Machine"
+    link: "https://www.goudatijdmachine.nl"
+description: "The Gouda Time Machine Ontology describes the geo-temporal classes and properties used within the Gouda Time Machine."
+keywords: ["Geography", "Time"]
+originalSources: ["https://www.goudatijdmachine.nl/def/index-en.html"]
+domains: [cultural-heritage, geography-and-places]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/gtm/versions/2024-12-10.n3
+    name: gtm.ttl
+    sha256: "50ddc404747d4888e66d7e55bbf604a2253174e0af93e394c5fd4aedff169534"
+    size: 19507
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

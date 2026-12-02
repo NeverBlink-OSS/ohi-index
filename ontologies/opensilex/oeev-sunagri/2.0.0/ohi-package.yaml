@@ -1,0 +1,27 @@
+namespace: opensilex
+name: oeev-sunagri
+version: "2.0.0"
+language: owl
+syntax: rdfxml
+roots: [oeev-sunagri.rdf]
+licenses: ["CC-BY-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "OpenSILEX - Vitis"
+authors:
+  - name: "Arnaud Charleroy, Sandrine Vrignon, Anne Tireau, Lionel Ley, Eric Duchene, Nathalie Ollat , Pascal Neveu"
+publishers:
+  - name: "National Research Institute for Agriculture, Food and the Environment"
+    link: "https://www.inrae.fr/"
+description: "Oeso extention ontology for SIXTINE Vigne."
+keywords: []
+domains: [agriculture-and-food, science-and-research]
+originalSources: ["https://agroportal.eu/ontologies/OESO-SIXTINE-V"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/OESO-SIXTINE-V/submissions/5/download
+    name: oeev-sunagri.rdf
+    sha256: "b31c7e8c41bacdcaab05fee1525aa7355bb7204b0eb47a0d98d89fcff950f6b3"
+    size: 124200
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

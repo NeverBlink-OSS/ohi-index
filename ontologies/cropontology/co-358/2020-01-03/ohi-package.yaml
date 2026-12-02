@@ -1,0 +1,33 @@
+namespace: cropontology
+name: co-358
+version: "2020-01-03"
+language: owl
+syntax: rdfxml
+roots: [co-358.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Cotton ontology"
+authors:
+  - name: "Jing Yu"
+    link: "https://orcid.org/0000-0003-1318-0189"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Richard Percy"
+  - name: "Lori Hinze"
+    link: "https://orcid.org/0000-0003-3356-1245"
+  - name: "Russell Kohel"
+description: "This ontology is a part of the the Crop Ontology project, as an essential source of traits and variables to support the standardization of the breeding databases."
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_358-cotton-traits", "https://agroportal.eu/ontologies/CO_358"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_358/submissions/53/download
+    name: co-358.rdf
+    sha256: "c9e1694e473507391c8b16868682166ab5a5b798034d007f6e728c02727ad102"
+    size: 823011
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

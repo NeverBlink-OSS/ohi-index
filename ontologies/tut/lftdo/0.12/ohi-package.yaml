@@ -1,0 +1,31 @@
+namespace: tut
+name: lftdo
+version: "0.12"
+language: owl
+syntax: rdfxml
+roots: [lftdo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Livestock Farming Theft Detection Ontology"
+authors:
+  - name: "Tumelo Modise"
+publishers:
+  - name: "Tshwane University of Technology"
+    link: "https://tut.ac.za"
+contributors:
+  - name: "Zubeida Dawood"
+    link: "https://orcid.org/0000-0002-1081-9322"
+  - name: "Albertus Abraham Kruger Buitendag"
+description: "Livestock Farming Theft Detection Ontology(LFTDO) Author: Tumelo Modise, 209332175,Date : 13 September 2023, Updated: 01/03/2026 University: Tshwane University of Technology(TUT) Subject:Masters of Computing in Computer Science Supervisors: Dr A Buitengdag,Dr Z Dawood,Prof J Introduction…"
+keywords: []
+domains: [agriculture-and-food, public-safety-and-emergencies]
+originalSources: ["https://github.com/tumelomodise/LFTDO/", "https://github.com/tumelomodise/LFTDO", "https://agroportal.eu/ontologies/LFTDO"]
+sources:
+  - url: https://raw.githubusercontent.com/tumelomodise/LFTDO/ad14acdec13fa6de0e5c7b671ae558d2996ba71f/v0.12/LFTDO_v0.12.owl
+    name: lftdo.owl
+    sha256: "5b3da75713849437e2e2373367eda3e18d304b3c0a86782d282ca130ccb3ca4d"
+    size: 3477288
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

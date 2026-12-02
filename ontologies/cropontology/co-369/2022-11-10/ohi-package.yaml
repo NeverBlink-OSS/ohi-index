@@ -1,0 +1,28 @@
+namespace: cropontology
+name: co-369
+version: "2022-11-10"
+language: owl
+syntax: rdfxml
+roots: [co-369.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Sainfoin ontology"
+authors:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+description: "This ontology describes a standard trait lexicon used in phenotyping the forage and pulse crop, Sainfoin (Onobrychis viciifolia), with the intention of increasing trait consistency across different breeding programs."
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["https://cropontology.org/term/CO_369:ROOT", "https://github.com/Planteome/CO_369-sainfoin-traits", "https://agroportal.eu/ontologies/CO_369"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_369/submissions/1/download
+    name: co-369.rdf
+    sha256: "a6be82ba0fd8d04d4c20ee98fa27fbc591ec879e81c8637b28169837e169d2e8"
+    size: 366409
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

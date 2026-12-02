@@ -1,0 +1,28 @@
+namespace: inrae
+name: durum-wheat
+version: "2019-07-04"
+language: owl
+syntax: rdfxml
+roots: [durum-wheat.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Durum Wheat"
+authors:
+  - name: "Patrice Buche"
+    link: "https://orcid.org/0000-0002-9134-5404"
+publishers:
+  - name: "National Research Institute for Agriculture, Food and the Environment"
+    link: "https://www.inrae.fr/"
+description: "The durum wheat ontology (DURUM_WHEAT) is dedicated to the sustainability analysis of the durum wheat chain.Current data available on this ontology concern durum wheat quality criteria criteria used in different countries (Moisture content rate, chemical content, etc.)."
+keywords: []
+domains: [agriculture-and-food]
+originalSources: ["http://lovinra.inra.fr/", "https://agroportal.eu/ontologies/DURUM_WHEAT"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/DURUM_WHEAT/submissions/3/download
+    name: durum-wheat.owl
+    sha256: "a49568474d9cf06c04da92a6fa2ec0e934c0bac7c2c193e1f7d182304830cdab"
+    size: 108742
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

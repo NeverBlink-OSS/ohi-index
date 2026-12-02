@@ -1,0 +1,33 @@
+namespace: agroforestry
+name: afy
+version: "1.0.0"
+language: owl
+syntax: rdfxml
+roots: [afy.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["w3c/rdfs@2026-10-20"]
+title: "AFY"
+authors:
+  - name: "Raphaël Conde Salazar"
+    link: "https://orcid.org/0000-0002-6926-5299"
+publishers:
+  - name: "Raphaël Conde Salazar"
+    link: "https://orcid.org/0000-0002-6926-5299"
+contributors:
+  - name: "Isabelle Mougenot"
+    link: "https://orcid.org/0000-0002-1287-3269"
+  - name: "Alexia Stokes"
+    link: "https://orcid.org/0000-0002-2276-0911"
+description: "Ontology of agroforestry systems."
+keywords: []
+domains: [agriculture-and-food, ecology-and-biodiversity]
+originalSources: ["https://agroforesterie.github.io/", "https://agroportal.eu/ontologies/AFY"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/AFY/submissions/1/download
+    name: afy.owl
+    sha256: "f548f4e12d6d005e0e28580f3377c7992ad894972540c19e7f0a235092523d92"
+    size: 20909
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

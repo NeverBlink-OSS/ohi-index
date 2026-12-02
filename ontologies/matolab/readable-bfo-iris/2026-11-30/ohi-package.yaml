@@ -1,0 +1,30 @@
+namespace: matolab
+name: readable-bfo-iris
+version: "2026-11-30"
+language: owl
+syntax: turtle
+roots: [readable-bfo-iris.ttl]
+licenses: ["MIT"]
+licenseFiles: [LICENSE]
+dependencies: ["bfo/bfo-temporalized-relations@2024-01-29"]
+title: "Readable BFO IRIs"
+authors:
+  - name: "Thomas Hanke, Fraunhofer IWM"
+publishers:
+  - name: "Materials Open Laboratory"
+    link: "https://github.com/Mat-O-Lab"
+contributors:
+  - name: "Thomas Hanke, Fraunhofer IWM"
+description: "This Ontology is a helper creating readable iri for all bfo object properties and classes by creating equivalent relations with snake case iri for properties and pascal case iri for class from there labels."
+keywords: []
+domains: [foundational-ontologies]
+originalSources: ["https://github.com/Mat-O-Lab/MSEO", "https://github.com/Mat-O-Lab/MSEO/raw/main/domain/util/readable_bfo_iris.ttl/"]
+sources:
+  - url: https://raw.githubusercontent.com/Mat-O-Lab/MSEO/059141b5289b4517fd03e5d354ee68786fbb41a1/domain/util/readable_bfo_iris.ttl
+    name: readable-bfo-iris.ttl
+    sha256: "7b6f5a603a41dba620c21d790834be75e7e33b0110b5170f8d84fbc9423a3b5b"
+    size: 14143
+  - url: https://raw.githubusercontent.com/spdx/license-list-data/v3.29.0/text/MIT.txt
+    name: LICENSE
+    sha256: "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5"
+    size: 1078

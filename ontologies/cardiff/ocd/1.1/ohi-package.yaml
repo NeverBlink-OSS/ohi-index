@@ -1,0 +1,29 @@
+namespace: cardiff
+name: ocd
+version: "1.1"
+language: owl
+syntax: rdfxml
+roots: [ocd.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "OCD Ontology"
+authors:
+  - name: "Combined from multiple sources"
+  - name: "Areej Muhajab"
+  - name: "Alia I. Abdelmoty"
+  - name: "Athanasios Hassoulas"
+publishers:
+  - name: "Cardiff University, School of Computer Science and Informatics"
+description: "A comprehensive ontology for Obsessive-Compulsive Disorder (OCD) developed at Cardiff University."
+keywords: ["obsessive-compulsive disorder, OCD, mental health, psychiatric ontology, clinical ontology, Description Logic, OntoLex-Lemon, lexical enrichment, biomedical ontology, DSM-5"]
+domains: [health-and-medicine, psychology-and-cognitive-science]
+originalSources: ["https://github.com/Aliaia/ocd-ontology", "https://bioportal.bioontology.org/ontologies/OCD"]
+sources:
+  - url: https://data.bioontology.org/ontologies/OCD/submissions/10/download
+    name: ocd.owl
+    sha256: "ac155311e56fcf66c88ffdb49621299cf9c8eefbf63d8a6cefea84eb3f3a4a3f"
+    size: 2294062
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

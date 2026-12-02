@@ -1,0 +1,28 @@
+namespace: virtualflybrain
+name: vfb-drivers
+version: "2021-12-20"
+language: owl
+syntax: rdfxml
+roots: [vfb-drivers.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "VFB Driver Ontology"
+authors:
+  - name: "Virtual Fly Brain"
+    link: "https://www.virtualflybrain.org/"
+publishers:
+  - name: "Virtual Fly Brain"
+    link: "https://www.virtualflybrain.org/"
+description: "An ontology of Drosophila melanogaster drivers and expression patterns."
+keywords: []
+domains: [organisms-and-anatomy, molecular-and-cell-biology]
+originalSources: ["https://github.com/VirtualFlyBrain/vfb-driver-ontology", "https://bioportal.bioontology.org/ontologies/VFB_DRIVERS"]
+sources:
+  - url: https://raw.githubusercontent.com/VirtualFlyBrain/vfb-driver-ontology/7b94590fe9226e9dd530bae8bec763b5f3b44f03/VFB_drivers.owl
+    name: vfb-drivers.owl
+    sha256: "0f4cc592baf85b44148d11f2b9f2a36c0d3e83c3210d9aa0defb3616997e2155"
+    size: 18138855
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

@@ -1,0 +1,30 @@
+namespace: fair-nanopubs
+name: fair-vocabulary
+version: "2025-12-10"
+language: owl
+syntax: turtle
+roots: [fair-vocabulary.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "FAIR Vocabulary"
+authors:
+  - name: "Michel Dumontier"
+    link: "https://orcid.org/0000-0003-4727-9435"
+  - name: "Tobias Kuhn"
+    link: "https://orcid.org/0000-0002-1267-0234"
+publishers:
+  - name: "peta pico web"
+    link: "https://github.com/peta-pico"
+description: "This is the formal vocabulary (ontology) describing the FAIR principles."
+keywords: []
+domains: [data-and-metadata, science-and-research]
+originalSources: ["https://peta-pico.github.io/FAIR-nanopubs/principles/index-en.html", "https://github.com/peta-pico/FAIR-nanopubs", "https://ecoportal.lifewatch.eu/ontologies/FAIR_VOCABULARY"]
+sources:
+  - url: https://raw.githubusercontent.com/peta-pico/FAIR-nanopubs/eb9c288f16e9daf2e255280206675cbaea87723b/principles.ttl
+    name: fair-vocabulary.ttl
+    sha256: "1793bcabd8032d5d77db3f1293804cd12e03a79be79fb420fdbb886132ab001c"
+    size: 20136
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

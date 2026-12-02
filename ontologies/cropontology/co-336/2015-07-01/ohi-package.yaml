@@ -1,0 +1,45 @@
+namespace: cropontology
+name: co-336
+version: "2015-07-01"
+language: owl
+syntax: rdfxml
+roots: [co-336.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Soybean ontology"
+authors:
+  - name: "Hesham Agrama"
+  - name: "Dinesh K. Agarwal"
+  - name: "Mohammed Ishaq"
+  - name: "Rex T. Nelson"
+    link: "https://orcid.org/0000-0001-6222-3347"
+  - name: "Randall L. Nelson"
+    link: "https://orcid.org/0000-0001-9482-1763"
+  - name: "Brian W. Diers"
+    link: "https://orcid.org/0000-0003-3584-5495"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Hesham Agrama"
+  - name: "Dinesh K. Agarwal"
+  - name: "Mohammed Ishaq"
+  - name: "Rex T. Nelson"
+    link: "https://orcid.org/0000-0001-6222-3347"
+  - name: "Randall L. Nelson"
+    link: "https://orcid.org/0000-0001-9482-1763"
+  - name: "Brian W. Diers"
+    link: "https://orcid.org/0000-0003-3584-5495"
+description: "Soybean Trait Dictionary in template v5."
+keywords: ["soybean traits"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_336-soybean-traits", "https://agroportal.eu/ontologies/CO_336"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_336/submissions/12/download
+    name: co-336.rdf
+    sha256: "3cac84b665b5cccc68ffcd63df9f78d35a44b313833af5acb5483ec7796e8995"
+    size: 306581
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

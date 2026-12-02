@@ -1,0 +1,29 @@
+namespace: bfo
+name: bfo
+version: "1.1.1"
+language: owl
+syntax: rdfxml
+roots: [bfo.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Basic Formal Ontology (BFO)"
+authors:
+  - name: "Holger Stenzhorn"
+publishers:
+  - name: "Institute for Formal Ontology and Medical Information Science (IFOMIS)"
+contributors:
+  - name: "Andrew Spear"
+  - name: "Pierre Grenon"
+  - name: "Alan Ruttenberg"
+description: "The upper level ontology upon which OBO Foundry ontologies are built."
+keywords: []
+domains: [foundational-ontologies]
+originalSources: ["https://github.com/BFO-ontology/BFO", "http://www.ifomis.org/bfo/1.1"]
+sources:
+  - url: https://raw.githubusercontent.com/BFO-ontology/BFO/releases/1.1.1/bfo.owl
+    sha256: "deb8cc897df55549d14b562dbff91ca4ba5fe8e4313c5aac25e3ecb153b10390"
+    size: 45264
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

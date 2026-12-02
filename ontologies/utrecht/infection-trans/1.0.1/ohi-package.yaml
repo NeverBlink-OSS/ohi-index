@@ -1,0 +1,26 @@
+namespace: utrecht
+name: infection-trans
+version: "1.0.1"
+language: owl
+syntax: turtle
+roots: [infection-trans.ttl]
+licenses: ["MIT"]
+licenseFiles: [LICENSE.md]
+dependencies: []
+title: "Infection Transmission Ontology"
+authors:
+  - name: "Elena Slavco"
+publishers:
+  - name: "Elena Slavco"
+description: "The Infection Transmission Ontology is developed in order to make transmission data reusable and interoperable."
+keywords: []
+domains: [health-and-medicine, organisms-and-anatomy]
+originalSources: ["https://raw.githubusercontent.com/UtrechtUniversity/summer-fair/master/src/create_ontology/map_ontology/infection_trans.owl#", "https://bioportal.bioontology.org/ontologies/INFECTION_TRANS"]
+sources:
+  - url: https://data.bioontology.org/ontologies/INFECTION_TRANS/submissions/1/download
+    name: infection-trans.ttl
+    sha256: "e37f089d5f9ca2dd4346afbaa960914edfedda46ca317475683a9f94f921c18c"
+    size: 18536
+  - url: https://github.com/UtrechtUniversity/summer-fair/blob/bad78400879e6005f70a48c0a4b9ef5a013f83eb/LICENSE.md
+    sha256: "b459a3995eb6bf85b95d850b9aa1cc14f96b8d5df883ce0b8a45f422739556e4"
+    size: 1071

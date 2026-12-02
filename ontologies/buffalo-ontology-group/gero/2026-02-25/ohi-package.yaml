@@ -1,0 +1,37 @@
+namespace: buffalo-ontology-group
+name: gero
+version: "2026-02-25"
+language: owl
+syntax: rdfxml
+roots: [gero.owl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Gerotranscendence Ontology"
+authors:
+  - name: "Buffalo-Ontology-Group"
+    link: "https://github.com/Buffalo-Ontology-Group"
+publishers:
+  - name: "Buffalo-Ontology-Group"
+    link: "https://github.com/Buffalo-Ontology-Group"
+contributors:
+  - name: "Julie C. Bowker"
+  - name: "Damayanthi Jesudas"
+  - name: "Oliver He"
+  - name: "Bill Duncan"
+  - name: "John Beverley"
+  - name: "Jie Zheng"
+  - name: "Hollen N. Reischer"
+  - name: "Leo Yeh"
+  - name: "Sam Smith"
+description: "The Gerotranscendence Ontology contains terms for defining and classifying concepts related to gerotranscendence, including its dimensions, experiences, and outcomes."
+keywords: []
+domains: [psychology-and-cognitive-science, health-and-medicine]
+originalSources: ["https://github.com/Buffalo-Ontology-Group/phases", "https://bioportal.bioontology.org/ontologies/GERO"]
+sources:
+  - url: https://raw.githubusercontent.com/Buffalo-Ontology-Group/phases/v2026-02-25/src/ontology/subsets/gero.owl
+    sha256: "af11f72f1a64a5cd4a2dc06f2529823a7051a11fe1ad9f82cb87bf95350c977a"
+    size: 167054
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

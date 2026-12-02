@@ -1,0 +1,29 @@
+namespace: obo
+name: idobru
+version: "1.2.92"
+language: owl
+syntax: rdfxml
+roots: [idobru.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "IDOBRU: Brucellosis Ontology"
+authors:
+  - name: "Asiyah Yu Lin (YL)"
+  - name: "Yongqun \"Oliver\" He (YH)"
+  - name: "Zuoshuang \"Allen\" Xiang"
+publishers:
+  - name: "biomedontology"
+    link: "https://github.com/biomedontology"
+contributors:
+  - name: "Jiangan Xie (Hardy)"
+  - name: "Salwa Ali (S.A.) (contributed the epidemiology related terms)"
+  - name: "Edison Ong"
+description: "Brucellosis Ontology is a biomedical ontology in the domain of zoonotic disease brucellosis that is caused by Brucella, a facultative intracellular baterium."
+keywords: ["The Brucellosis Ontology (IDOBRU) as an extension of the Infectious Disease Ontology (IDO)"]
+domains: [health-and-medicine, organisms-and-anatomy]
+originalSources: ["http://www.phidias.us/bbp/idobru/index.php", "https://github.com/biomedontology/idobru", "https://bioportal.bioontology.org/ontologies/IDOBRU"]
+sources:
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

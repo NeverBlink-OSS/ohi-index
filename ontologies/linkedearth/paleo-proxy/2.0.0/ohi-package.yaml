@@ -1,0 +1,37 @@
+namespace: linkedearth
+name: paleo-proxy
+version: "2.0.0"
+language: owl
+syntax: turtle
+roots: [paleo-proxy.ttl]
+licenses: ["CC-BY-2.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "The Paleo Proxy Ontology"
+authors:
+  - name: "USCDornsife, Department of Earth Sciences"
+    link: "http://earth.usc.edu/~khider/"
+  - name: "Paleoclimate Dynamics Laboratory"
+    link: "http://www.cefns.nau.edu/~npm4/"
+  - name: "Julien Emile-Geay"
+    link: "https://orcid.org/0000-0001-5920-4751"
+publishers:
+  - name: "USCDornsife, Department of Earth Sciences"
+    link: "http://earth.usc.edu/~khider/"
+  - name: "Paleoclimate Dynamics Laboratory"
+    link: "http://www.cefns.nau.edu/~npm4/"
+  - name: "Julien Emile-Geay"
+    link: "https://orcid.org/0000-0001-5920-4751"
+contributors:
+  - name: "USCDornsife, Department of Earth Sciences"
+    link: "http://earth.usc.edu/~khider/"
+  - name: "http://w3id.org/people/varunr"
+description: "The Paleo Units Ontology defines different types of paleo units that we can find in a paleo climate dataset."
+keywords: []
+domains: [earth-and-environment]
+originalSources: ["http://linked.earth/ontology/#IntegrationTime", "https://ecoportal.lifewatch.eu/ontologies/PALEO_PROXY"]
+sources:
+  - url: https://data.ecoportal.lifewatch.eu/ontologies/PALEO_PROXY/submissions/1/download
+    name: paleo-proxy.ttl
+    sha256: "b0376ad2ab43dd95e460262d8a2d4e9cc045d705af591bc29b3efb7dc5e135da"
+    size: 54109

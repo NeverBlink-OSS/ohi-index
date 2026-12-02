@@ -1,0 +1,35 @@
+namespace: edamontology
+name: edam
+version: "1.25-20260626T1230Z"
+language: owl
+syntax: rdfxml
+roots: [edam.owl]
+licenses: ["CC-BY-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "EDAM - The ontology of data analysis and management"
+authors:
+  - name: "Federico Bianchini"
+  - name: "Hervé Ménager"
+  - name: "Jon Ison"
+  - name: "Jonathan Hunter"
+  - name: "Matúš Kalaš"
+  - name: "Claire Rioualen"
+publishers:
+  - name: "EDAMontology"
+    link: "http://edamontology.org"
+contributors:
+  - name: "Veit Schwämmle"
+    link: "https://orcid.org/0000-0002-9708-6722"
+description: "EDAM is a domain ontology of data analysis and data management in bio- and other sciences, and science-based applications."
+keywords: []
+domains: [software-and-computing, data-and-metadata, molecular-and-cell-biology]
+originalSources: ["http://edamontology.org/page", "https://github.com/edamontology/edamontology", "https://agroportal.eu/ontologies/EDAM"]
+sources:
+  - url: https://raw.githubusercontent.com/edamontology/edamontology/1.25.20260626T1230Z/releases/EDAM.owl
+    name: edam.owl
+    sha256: "a3ebbd7df78f845854c285389f5e788bb6a4852bb50cc6f7a991843dbc538158"
+    size: 3413870
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

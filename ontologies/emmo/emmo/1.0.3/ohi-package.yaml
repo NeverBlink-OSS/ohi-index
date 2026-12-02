@@ -1,0 +1,45 @@
+namespace: emmo
+name: emmo
+version: "1.0.3"
+language: owl
+syntax: turtle
+roots: [emmo.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Elementary Multiperspective Material Ontology (EMMO)"
+authors:
+  - name: "Jesper Friis"
+    link: "https://orcid.org/0000-0002-1560-809X"
+  - name: "Gerhard Goldbeck"
+    link: "https://orcid.org/0000-0002-4181-2852"
+  - name: "Emanuele Ghedini"
+    link: "https://www.unibo.it/sitoweb/emanuele.ghedini/en"
+publishers:
+  - name: "EMMC ASBL"
+    contact: "contact@emmc.eu"
+    link: "https://emmc.eu"
+contributors:
+  - name: "Otello Maria Roscioni"
+    link: "https://orcid.org/0000-0001-7815-6636"
+  - name: "Francesca Lønstad Bleken"
+    link: "https://orcid.org/0000-0001-8869-3718"
+  - name: "Simon Clark"
+    link: "https://orcid.org/0000-0002-8758-6109"
+  - name: "Adham Hashibon"
+    link: "https://orcid.org/0000-0003-0514-9229"
+  - name: "Georg J. Schmitz"
+    link: "https://orcid.org/0000-0003-4065-9742"
+  - name: "Francesco Antonio Zaccarini"
+    link: "https://orcid.org/0009-0008-8009-5009"
+description: "Elementary Multiperspective Material Ontology (EMMO) EMMO is a multidisciplinary effort to develop a standard representational framework (the ontology) based on current materials modelling knowledge, including physical sciences, analytical philosophy and information and communication technologies."
+keywords: ["Industry"]
+domains: [materials, foundational-ontologies, physics-and-astronomy]
+originalSources: ["https://github.com/emmo-repo/EMMO"]
+sources:
+  - url: https://emmo-repo.github.io/emmo.ttl
+    sha256: "3b517ad3139835da74b53c6dcad7223d0b9c1a41ad7892e58ceb7859403aa69a"
+    size: 4156536
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

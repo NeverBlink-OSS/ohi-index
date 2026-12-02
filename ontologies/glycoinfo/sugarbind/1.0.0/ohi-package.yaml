@@ -1,0 +1,32 @@
+namespace: glycoinfo
+name: sugarbind
+version: "1.0.0"
+language: owl
+syntax: rdfxml
+roots: [sugarbind.owl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "SugarBind"
+authors:
+  - name: "Eijiro Amagasa"
+  - name: "Kiyoko Aoki-Kinoshita"
+  - name: "Yasunori Yamamoto"
+  - name: "koichi Arakawa"
+publishers:
+  - name: "Eijiro Amagasa"
+  - name: "Kiyoko Aoki-Kinoshita"
+  - name: "Yasunori Yamamoto"
+  - name: "koichi Arakawa"
+description: "Ontology for representing glycan and pathogen binding interaction data in RDF."
+keywords: []
+domains: [molecular-and-cell-biology, chemistry]
+originalSources: ["https://bioportal.bioontology.org/ontologies/SUGARBIND"]
+sources:
+  - url: https://data.bioontology.org/ontologies/SUGARBIND/submissions/1/download
+    name: sugarbind.owl
+    sha256: "0c73a0108d17a2354f9ca226998e0567fbf829378027ae3815d5ab6bd1899911"
+    size: 17464
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

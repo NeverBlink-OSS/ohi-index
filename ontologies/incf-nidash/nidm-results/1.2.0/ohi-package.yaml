@@ -1,0 +1,28 @@
+namespace: incf-nidash
+name: nidm-results
+version: "1.2.0"
+language: owl
+syntax: turtle
+roots: [nidm-results.ttl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "NIDM-Results"
+authors:
+  - name: "INCF-NIDASH"
+    link: "https://github.com/incf-nidash"
+publishers:
+  - name: "INCF-NIDASH"
+    link: "https://github.com/incf-nidash"
+description: "NIDM-Results is a data model that enable sharing neuroimaging results using a common descriptive standard across neuroimaging software."
+keywords: []
+domains: [health-and-medicine, data-and-metadata]
+originalSources: ["http://nidm.nidash.org/specs/nidm-results.html", "https://github.com/incf-nidash/nidm", "https://bioportal.bioontology.org/ontologies/NIDM-RESULTS"]
+sources:
+  - url: https://raw.githubusercontent.com/incf-nidash/nidm/NIDM-Results_1.2.0/nidm/nidm-results/terms/releases/nidm-results_120.owl
+    name: nidm-results.ttl
+    sha256: "68369752b9b8a41d6dbae855631dd4d9896c120ef29cfeadca7b79ff1c3dcd50"
+    size: 289597
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

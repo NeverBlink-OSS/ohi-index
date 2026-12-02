@@ -1,0 +1,29 @@
+namespace: raras
+name: rdao
+version: "3.3"
+language: owl
+syntax: rdfxml
+roots: [rdao.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Rare Diseases Awareness Ontology"
+authors:
+  - name: "Yamada, Diego"
+publishers:
+  - name: "Yamada, Diego"
+contributors:
+  - name: "Diego Bettiol Yamada"
+  - name: "Domingos Alves"
+description: "The Rare Diseases Awareness Ontology (RDAO) is a domain ontology developed using the Basic Formal Ontology (BFO) as its foundational framework."
+keywords: []
+domains: [health-and-medicine, education]
+originalSources: ["https://eduraras.org/rare-diseases-awareness-ontology/", "https://bioportal.bioontology.org/ontologies/RDAO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/RDAO/submissions/6/download
+    name: rdao.rdf
+    sha256: "a4e60229b05221251c8ac75b46de6c23719679570eef366e19677bff51f88ecc"
+    size: 304345
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

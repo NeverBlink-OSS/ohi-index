@@ -1,0 +1,27 @@
+namespace: ontoforge
+name: bdo
+version: "0.0.2"
+language: owl
+syntax: rdfxml
+roots: [bdo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Wind turbine blade damage ontology"
+authors:
+  - name: "https://w3id.org/people/jpcik/me"
+publishers:
+  - name: "OST Eastern Switzerland University of Applied Sciences"
+    link: "https://ost.ch"
+description: "This ontology aims to model Blade damage based on a white paper by EPRI."
+keywords: []
+domains: [energy, manufacturing-and-engineering]
+originalSources: ["https://github.com/jpcik/ontoforge", "https://technoportal.hevs.ch/ontologies/BDO"]
+sources:
+  - url: https://raw.githubusercontent.com/jpcik/ontoforge/cc9053e43919fa8a728457d998482f1433e51487/bdo/ontology.owl
+    name: bdo.owl
+    sha256: "c04cdbc717c560c2b06a2c3a77fe1b8315f1db92bd5cc5ab77da394623478716"
+    size: 40512
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,26 @@
+namespace: ivoa
+name: ivoasem
+version: "2026-01-14"
+language: owl
+syntax: turtle
+roots: [ivoasem.ttl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "IVOA Semantics"
+authors:
+  - name: "Demleitner, M."
+publishers:
+  - name: "International Virtual Observatory Alliance"
+description: "This vocabulary defines several properties used in the management of IVOA vocabularies."
+keywords: []
+domains: [physics-and-astronomy, data-and-metadata]
+originalSources: ["http://www.ivoa.net/rdf/ivoasem", "https://github.com/ivoa-std/Vocabularies/tree/master/ivoasem", "https://ontoportal-astro.eu/ontologies/IVOASEM"]
+sources:
+  - url: https://data.ontoportal-astro.eu/ontologies/IVOASEM/submissions/2/download
+    name: ivoasem.ttl
+    sha256: "82705cf396cd9294ecba1eb71aef14fceae835209efe7e89f0211565da73101a"
+    size: 2348
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

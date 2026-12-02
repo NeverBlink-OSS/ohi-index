@@ -1,0 +1,26 @@
+namespace: frmo
+name: frmo
+version: "0000"
+language: owl
+syntax: rdfxml
+roots: [frmo.owl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Symptom Ontology"
+authors:
+  - name: "Fatimah Altuhaifa"
+publishers:
+  - name: "Fatimah Altuhaifa"
+description: "The Symptom Ontology has been developed as a standardized ontology for symptoms of human diseases."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://bioportal.bioontology.org/ontologies/FRMO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/FRMO/submissions/3/download
+    name: frmo.owl
+    sha256: "c074e81cafd0a664b5da20ea140963ae1cda80f9719b00e8c39f30810c4771f1"
+    size: 866173
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

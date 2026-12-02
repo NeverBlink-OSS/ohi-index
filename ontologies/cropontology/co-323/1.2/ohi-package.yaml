@@ -1,0 +1,28 @@
+namespace: cropontology
+name: co-323
+version: "1.2"
+language: owl
+syntax: ntriples
+roots: [co-323.nt]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Barley Ontology"
+authors:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+description: "Reference Plant Ontologies are being developed in the context of the Plantome project and are being integrated with the Crop Ontology, which provides harmonized breeder's trait names, measurement methods, scales, and standard variables for many crops."
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_323-barley-traits", "https://agroportal.eu/ontologies/CO_323"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_323/submissions/2/download
+    name: co-323.nt
+    sha256: "415fd091764258e8f28b58efa90870f62711262f6643bb97bd5bcfd9ba3be5d4"
+    size: 1140256
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

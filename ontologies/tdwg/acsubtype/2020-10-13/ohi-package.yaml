@@ -1,0 +1,28 @@
+namespace: tdwg
+name: acsubtype
+version: "2020-10-13"
+language: rdfs
+syntax: turtle
+roots: [acsubtype.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Audubon Core subtype Controlled Vocabulary"
+authors:
+  - name: "Biodiversity Information Standards"
+  - name: "TDWG Audubon Core Maintenance Group"
+publishers:
+  - name: "Biodiversity Information Standards"
+  - name: "TDWG Audubon Core Maintenance Group"
+description: "Audubon Core uses the terms ac:subtype and ac:subtypeLiteral to refine the type of a media item to a level more specific than the Dublin Core Type Vocabulary, http://purl.org/dc/dcmitype/."
+keywords: ["Media types"]
+domains: [ecology-and-biodiversity, data-and-metadata]
+originalSources: ["http://rs.tdwg.org/ac/doc/subtype/", "https://ecoportal.lifewatch.eu/ontologies/ACSUBTYPE"]
+sources:
+  - url: https://data.ecoportal.lifewatch.eu/ontologies/ACSUBTYPE/submissions/1/download
+    name: acsubtype.ttl
+    sha256: "2e0fb551f03752af6ea00d3098a64e0da7b947d62666ac25820a2b96786f1ea0"
+    size: 32226
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

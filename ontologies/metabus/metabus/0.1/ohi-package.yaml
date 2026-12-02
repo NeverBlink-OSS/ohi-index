@@ -1,0 +1,26 @@
+namespace: metabus
+name: metabus
+version: "0.1"
+language: owl
+syntax: rdfxml
+roots: [metabus.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "metaBUS controlled vocabulary for organizational and applied psychology research"
+authors:
+  - name: "Frank Bosco"
+publishers:
+  - name: "Frank Bosco"
+description: "The metaBUS hierarchical taxonomy of ~5,000 constructs studied in applied psychology, organizational behavior, and human resource management."
+keywords: []
+domains: [psychology-and-cognitive-science, work-and-employment]
+originalSources: ["http://www.metabus.org", "https://bioportal.bioontology.org/ontologies/METABUS"]
+sources:
+  - url: https://data.bioontology.org/ontologies/METABUS/submissions/18/download
+    name: metabus.rdf
+    sha256: "9ccc280f61dcaf43d3e8bc0271f53a33efab1d046c79975318900be44f45959f"
+    size: 1781574
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

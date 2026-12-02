@@ -1,0 +1,38 @@
+namespace: cropontology
+name: co-334
+version: "2015-07-01"
+language: owl
+syntax: rdfxml
+roots: [co-334.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Cassava ontology"
+authors:
+  - name: "Peter Kulakow"
+    link: "https://orcid.org/0000-0002-7574-2645"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Peter Kulakow"
+    link: "https://orcid.org/0000-0002-7574-2645"
+  - name: "Bakare Moshood"
+  - name: "Chiedozie Egesi"
+    link: "https://orcid.org/0000-0002-9063-2727"
+  - name: "Robert Kawuki"
+    link: "https://orcid.org/0000-0002-5153-9191"
+  - name: "Belà Teeken"
+    link: "https://orcid.org/0000-0002-3150-1532"
+description: "This ontology is a part of the the Crop Ontology project, as an essential source of traits and variables to support the standardization of the breeding databases."
+keywords: ["cassava trait"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_334-cassava-traits", "https://agroportal.eu/ontologies/CO_334"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_334/submissions/60/download
+    name: co-334.rdf
+    sha256: "4bc612433c1d5dfc760f278f70e1bbba7aedbdebdbba6fa9b51716070199505e"
+    size: 919130
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

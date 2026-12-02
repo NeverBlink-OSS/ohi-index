@@ -1,0 +1,28 @@
+namespace: aramis
+name: admo
+version: "2018-10-17"
+language: owl
+syntax: rdfxml
+roots: [admo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Alzheimer Disease Map Ontology"
+authors:
+  - name: "Henry Vincent"
+  - name: "Colliot Olivier"
+publishers:
+  - name: "Henry Vincent"
+  - name: "Colliot Olivier"
+description: "Alzheimer Disease Map Ontology - ADMO 1."
+keywords: []
+domains: [health-and-medicine, molecular-and-cell-biology]
+originalSources: ["https://bioportal.bioontology.org/ontologies/ADMO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/ADMO/submissions/1/download
+    name: admo.owl
+    sha256: "7284bb0f5ca84afb35dd8c7ae78cb00a28bd271aa5cb313735498fe3ee05438e"
+    size: 4545656
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

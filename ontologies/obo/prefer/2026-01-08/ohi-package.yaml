@@ -1,0 +1,28 @@
+namespace: obo
+name: prefer
+version: "2026-01-08"
+language: owl
+syntax: rdfxml
+roots: [prefer.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "PREFER Ontology"
+authors:
+  - name: "Multi-omics Network Analytics Group"
+    link: "https://github.com/Multiomics-Analytics-Group"
+publishers:
+  - name: "Multi-omics Network Analytics Group"
+    link: "https://github.com/Multiomics-Analytics-Group"
+description: "An ontology for PREcision FERmentation."
+keywords: []
+domains: [manufacturing-and-engineering, molecular-and-cell-biology]
+originalSources: ["https://bioportal.bioontology.org/ontologies/PREFER"]
+sources:
+  - url: https://data.bioontology.org/ontologies/PREFER/submissions/2/download
+    name: prefer.owl
+    sha256: "da0c27986fc593878ed9bd57f4837d03d2a6b920728afd4b1596ddb4ccec982a"
+    size: 302083
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

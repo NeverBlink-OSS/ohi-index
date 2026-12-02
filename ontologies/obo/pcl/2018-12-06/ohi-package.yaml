@@ -1,0 +1,26 @@
+namespace: obo
+name: pcl
+version: "2018-12-06"
+language: owl
+syntax: rdfxml
+roots: [pcl.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Provisional Cell Ontology"
+authors:
+  - name: "Mohamed Keshk"
+publishers:
+  - name: "Mohamed Keshk"
+description: "Cell types that are provisionally defined by experimental techniques such as single cell or single nucleus transcriptomics rather than a straightforward & coherent set of properties."
+keywords: []
+domains: [molecular-and-cell-biology, organisms-and-anatomy]
+originalSources: ["https://bioportal.bioontology.org/ontologies/PCL"]
+sources:
+  - url: https://data.bioontology.org/ontologies/PCL/submissions/1/download
+    name: pcl.owl
+    sha256: "555a3c611d0724de7483869136dc2e0490c4d5d0a74f6553420888e211376be3"
+    size: 35073
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

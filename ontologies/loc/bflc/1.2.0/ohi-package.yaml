@@ -1,0 +1,23 @@
+namespace: loc
+name: bflc
+version: "1.2.0"
+language: owl
+syntax: rdfxml
+roots: [bflc.rdf]
+licenses: ["public domain"]
+licenseFiles: [LICENSE]
+dependencies: ["loc/bibframe@2017-05-04", "vocabulary/mrel@2026-11-02"]
+title: "BIBFRAME vocabulary with LC extensions"
+authors:
+  - name: "Library of Congress"
+publishers:
+  - name: "Library of Congress"
+description: "An experimental extension to BIBFRAME 2.0 primarily for use by the Library of Congress, but with additions also applicable for other users."
+keywords: []
+domains: [publishing-and-scholarly-communication, data-and-metadata]
+originalSources: ["http://id.loc.gov/ontologies/bflc.html", "https://bioportal.bioontology.org/ontologies/BFLC"]
+sources:
+  - url: https://data.bioontology.org/ontologies/BFLC/submissions/3/download
+    name: bflc.rdf
+    sha256: "8df3f0cf76f5f4f01d71dc037ef421c823d7259b57cc0834719c1c7f1f3fefa8"
+    size: 27224

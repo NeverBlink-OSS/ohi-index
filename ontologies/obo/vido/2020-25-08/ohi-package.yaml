@@ -1,0 +1,34 @@
+namespace: obo
+name: vido
+version: "2020-25-08"
+language: owl
+syntax: turtle
+roots: [vido.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Virus Infectious Disease Ontology"
+authors:
+  - name: "John Beverley"
+publishers:
+  - name: "John Beverley"
+contributors:
+  - name: "Barry Smith"
+  - name: "Gustavo Carvalho"
+  - name: "Regina Hurley"
+  - name: "Sebastian Deusing"
+  - name: "Shane Babcock"
+  - name: "Sydney Cohen"
+  - name: "Yongqun He"
+description: "The Virus Infectious Disease Ontology (VIDO) is an extension of the Infectious Disease Ontology (IDO)."
+keywords: []
+domains: [health-and-medicine, organisms-and-anatomy]
+originalSources: ["https://github.com/infectious-disease-ontology-extensions/ido-virus", "https://bioportal.bioontology.org/ontologies/VIDO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/VIDO/submissions/3/download
+    name: vido.ttl
+    sha256: "010eff6b46fa6890ad79424701772bf85a6878dd6effdbd3944d7d7aed571ce7"
+    size: 569999
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

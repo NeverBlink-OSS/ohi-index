@@ -1,0 +1,35 @@
+namespace: pfas
+name: ontopfas
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [ontopfas.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "OntoPFAS"
+authors:
+  - name: "Davide Di Pierro"
+    link: "https://orcid.org/0000-0002-8081-3292"
+publishers:
+  - name: "Davide Di Pierro"
+    link: "https://orcid.org/0000-0002-8081-3292"
+contributors:
+  - name: "Lylia Abrouk"
+    link: "https://orcid.org/0000-0003-2764-4175"
+  - name: "Alexis Guyot"
+    link: "https://orcid.org/0000-0001-5896-7693"
+  - name: "Danaï Symeonidou"
+    link: "https://orcid.org/0000-0003-1152-5200"
+description: "OntoPFAS is a conceptualization of the PFAS domain, concerning its exposure, measurement, and spread aspects."
+keywords: []
+domains: [chemistry, health-and-medicine, earth-and-environment]
+originalSources: ["https://github.com/davide1797/OntoPFAS", "https://agroportal.eu/ontologies/ONTOPFAS"]
+sources:
+  - url: https://raw.githubusercontent.com/davide1797/OntoPFAS/cda1fd2f17b6a57bfc80909b0c37a0b66d325463/ontology/pfas.rdf
+    name: ontopfas.rdf
+    sha256: "d786b8255058d4956c647adc804e37e447070a002b6f9a1e3f07a511c12337a0"
+    size: 103538
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

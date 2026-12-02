@@ -1,0 +1,26 @@
+namespace: healtheconomics
+name: helo
+version: "0.1.0"
+language: owl
+syntax: rdfxml
+roots: [helo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Health Economics Learning Ontology (HELO), merged file for BioPortal"
+authors:
+  - name: "Intelligent Parameters Ltd"
+publishers:
+  - name: "Intelligent Parameters Ltd"
+description: "HELO 0.1.0 core terms and the records of the eight learning pathways of HealthEconomics.wiki and the draft semantic layer course, merged with BFO 2020, the IAO terms HELO uses and the HEAO linking kinds."
+keywords: []
+domains: [health-and-medicine, economy-and-finance, education]
+originalSources: ["https://healtheconomics.wiki/ontologies/helo", "https://bioportal.bioontology.org/ontologies/HELO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/HELO/submissions/1/download
+    name: helo.owl
+    sha256: "c2e9be2cc0be1fc55ed26f3cef98a5141ccbda6c3f215949abe600c85c1535f0"
+    size: 844225
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

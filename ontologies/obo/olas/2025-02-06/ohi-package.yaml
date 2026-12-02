@@ -1,0 +1,30 @@
+namespace: obo
+name: olas
+version: "2025-02-06"
+language: owl
+syntax: rdfxml
+roots: [olas.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "OLAS: Ontology of Laboratory Animal Science"
+authors:
+  - name: "Jean Nemzek"
+  - name: "Jie Zheng"
+  - name: "Yongqun \"Oliver\" He (YH)"
+publishers:
+  - name: "OLAS-ontology"
+    link: "https://github.com/OLAS-ontology"
+contributors:
+  - name: "Bob Dysko"
+description: "OLAS is a biomedical ontology in the area of laboratory animal science."
+keywords: ["laboratory animal science"]
+domains: [organisms-and-anatomy, science-and-research]
+originalSources: ["https://github.com/OLAS-ontology/OLAS", "https://bioportal.bioontology.org/ontologies/OLAS"]
+sources:
+  - url: https://raw.githubusercontent.com/OLAS-ontology/OLAS/ecb01876125890945cfcfc0589ad1bcf72cba1d8/olas.owl
+    sha256: "646d989d8db14524fa699adb8f9d2dd7e17791927b37eb9ce675f006970820f3"
+    size: 1535261
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

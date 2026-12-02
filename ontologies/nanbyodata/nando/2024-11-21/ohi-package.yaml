@@ -1,0 +1,48 @@
+namespace: nanbyodata
+name: nando
+version: "2024-11-21"
+language: owl
+syntax: turtle
+roots: [nando.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Nanbyo Disease Ontology"
+authors:
+  - name: "Atsuo Kikuchi"
+  - name: "Hiroshi Masuya"
+  - name: "Kota Ninomiya"
+  - name: "Orion Buske"
+  - name: "Ryota Yamada"
+  - name: "Shuichi Kawashima"
+  - name: "Soichi Ogishima"
+  - name: "Tatsuya Kushida"
+  - name: "Terue Takatsuki"
+  - name: "Toshiaki Katayama"
+  - name: "Toyofumi Fujiwara"
+  - name: "Yasunori Yamamoto"
+publishers:
+  - name: "Atsuo Kikuchi"
+  - name: "Hiroshi Masuya"
+  - name: "Kota Ninomiya"
+  - name: "Orion Buske"
+  - name: "Ryota Yamada"
+  - name: "Shuichi Kawashima"
+  - name: "Soichi Ogishima"
+  - name: "Tatsuya Kushida"
+  - name: "Terue Takatsuki"
+  - name: "Toshiaki Katayama"
+  - name: "Toyofumi Fujiwara"
+  - name: "Yasunori Yamamoto"
+description: "Creating a comprehensive hierarchical controlled vocabulary for intractable and rare disease (i.e., nanbyo) representation in Japan."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://nanbyodata.jp", "https://bioportal.bioontology.org/ontologies/NANDO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/NANDO/submissions/16/download
+    name: nando.ttl
+    sha256: "c5a4404f6b564645ee29b6e53028ad90f17ee6f751f3300d951ed21a255d1646"
+    size: 2958607
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

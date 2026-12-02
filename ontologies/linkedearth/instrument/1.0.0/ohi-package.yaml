@@ -1,0 +1,37 @@
+namespace: linkedearth
+name: instrument
+version: "1.0.0"
+language: owl
+syntax: turtle
+roots: [instrument.ttl]
+licenses: ["CC-BY-2.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "The Linked Earth Instrument Ontology"
+authors:
+  - name: "USCDornsife, Department of Earth Sciences"
+    link: "http://earth.usc.edu/~khider/"
+  - name: "Paleoclimate Dynamics Laboratory"
+    link: "http://www.cefns.nau.edu/~npm4/"
+  - name: "Julien Emile-Geay"
+    link: "https://orcid.org/0000-0001-5920-4751"
+publishers:
+  - name: "USCDornsife, Department of Earth Sciences"
+    link: "http://earth.usc.edu/~khider/"
+  - name: "Paleoclimate Dynamics Laboratory"
+    link: "http://www.cefns.nau.edu/~npm4/"
+  - name: "Julien Emile-Geay"
+    link: "https://orcid.org/0000-0001-5920-4751"
+contributors:
+  - name: "Yolanda Gil"
+  - name: "Daniel Garijo"
+    link: "https://orcid.org/0000-0003-0454-7145"
+description: "The Instrument Ontology defines the different types of instruments that can be used to measure in a paleo climate dataset."
+keywords: []
+domains: [earth-and-environment, sensors-and-devices]
+originalSources: ["http://linked.earth/ontology/#IntegrationTime", "https://ecoportal.lifewatch.eu/ontologies/INSTRUMENT"]
+sources:
+  - url: https://data.ecoportal.lifewatch.eu/ontologies/INSTRUMENT/submissions/1/download
+    name: instrument.ttl
+    sha256: "9d5f1fee05d22663b1216ca217eaeedab1095076bf5078ff8a7c61766b5e9cea"
+    size: 9892

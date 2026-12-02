@@ -1,0 +1,29 @@
+namespace: qcl-onto
+name: qclonto
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [qclonto.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "An Ontology of Properties in the Quantum Cascade Laser Domain"
+authors:
+  - name: "Deperias Kerre"
+publishers:
+  - name: "Deperias Kerre"
+contributors:
+  - name: "Anne Laurent"
+  - name: "Dicskson Owuor"
+  - name: "Kenneth Maussang"
+description: "This is an ontological representation of properties in the quantum cascade laser domain."
+keywords: []
+domains: [materials, physics-and-astronomy]
+originalSources: ["https://github.com/DeperiasKerre/qcl_Onto", "https://matportal.org/ontologies/QPONTO"]
+sources:
+  - url: https://raw.githubusercontent.com/DeperiasKerre/qcl_Onto/c034f3cbebd12528cdb82a465caad438184b35e6/qclontology/version-1.0/qclonto.owl
+    sha256: "f1e9daf32ab77ba9731bb9830d40e8968ddcb49915b5c7a2014bcecbcda9f736"
+    size: 34272
+  - url: https://github.com/DeperiasKerre/qcl_Onto/blob/0c1f765ed85569b03f8e5ab332d880f9c0ac2a8f/LICENSE
+    sha256: "fb9ec31805e44d7bf56b5219998a6e3e72abff4b8bf80312037f39db6e97bcf9"
+    size: 244

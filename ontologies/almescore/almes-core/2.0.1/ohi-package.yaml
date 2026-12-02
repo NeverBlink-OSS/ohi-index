@@ -1,0 +1,44 @@
+namespace: almescore
+name: almes-core
+version: "2.0.1"
+language: owl
+syntax: turtle
+roots: [almes-core.ttl]
+licenses: ["GPL-3.0-only"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "AlmesCore application profile for resources, datasets, agents, places and observations"
+authors:
+  - name: "Filipi Miranda Soares"
+    link: "https://orcid.org/0000-0002-0674-7960"
+  - name: "Fernando Elias Corrêa"
+    link: "https://orcid.org/0000-0002-2744-6104"
+publishers:
+  - name: "Almes Core Management Group"
+contributors:
+  - name: "Alexandre Cláudio Botazzo Delbem"
+    link: "https://orcid.org/0000-0003-1810-1742"
+  - name: "Antonio Mauro Saraiva"
+    link: "https://orcid.org/0000-0003-2283-1123"
+  - name: "Luís Ferreira Pires"
+    link: "https://orcid.org/0000-0001-7432-7653"
+  - name: "Luiz Olavo Bonino da Silva Santos"
+    link: "https://orcid.org/0000-0002-1164-1351"
+  - name: "Dilvan de Abreu Moreira"
+    link: "https://orcid.org/0000-0002-4801-2225"
+  - name: "Debora Pignatari Drucker"
+    link: "https://orcid.org/0000-0003-4177-1322"
+  - name: "Kelly Rosa Braghetto"
+    link: "https://orcid.org/0000-0001-6218-6849"
+description: "Application OWL profile adding labels, domains/ranges and mapping links over reused vocabularies (DCAT, DCMI, FOAF, GeoNames, Schema.org)."
+keywords: ["Agricultural products", "Commodity", "Price index", "Time series"]
+domains: [agriculture-and-food, data-and-metadata]
+originalSources: ["https://almescore.github.io/Almes-Core", "https://github.com/AlmesCore/Almes-Core", "https://agroportal.eu/ontologies/ALM"]
+sources:
+  - url: https://raw.githubusercontent.com/AlmesCore/Almes-Core/525375be29ee4694a43c81fae49c94b4c0244665/Serializations/alm.owl
+    name: almes-core.ttl
+    sha256: "742b435f5a9b54d780305d7b212ac5d3f48ea38c2282f4723e3a8da1fbc75f51"
+    size: 21889
+  - url: https://github.com/AlmesCore/Almes-Core/blob/525375be29ee4694a43c81fae49c94b4c0244665/LICENSE
+    sha256: "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    size: 35149

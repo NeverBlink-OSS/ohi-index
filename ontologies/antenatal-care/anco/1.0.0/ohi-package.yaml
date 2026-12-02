@@ -1,0 +1,26 @@
+namespace: antenatal-care
+name: anco
+version: "1.0.0"
+language: owl
+syntax: turtle
+roots: [anco.ttl]
+licenses: ["GPL-3.0-only"]
+licenseFiles: [gpl-3.0.txt]
+dependencies: []
+title: "Antenatal Care Ontology (ANC-O)"
+authors:
+  - name: "Health Data Research Team"
+publishers:
+  - name: "Health Data Research Team"
+description: "Ontology for Antenatal Care data capture, visits, services, risks, and outcomes."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://bioportal.bioontology.org/ontologies/ANCO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/ANCO/submissions/1/download
+    name: anco.ttl
+    sha256: "32d8e991f921bae11c54a35da3847da059d430d98bb5ded400121b202d8ff85a"
+    size: 4603
+  - url: https://www.gnu.org/licenses/gpl-3.0.txt
+    sha256: "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    size: 35149

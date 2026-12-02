@@ -1,0 +1,29 @@
+namespace: sustainability
+name: sco
+version: "2025-02-26"
+language: owl
+syntax: turtle
+roots: [sco.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["bfo/bfo-temporalized-relations@2024-01-29"]
+title: "Sustainability Core Ontology (SCO)"
+authors:
+  - name: "Giorgio A. Ubbiali"
+publishers:
+  - name: "Giorgio A. Ubbiali"
+contributors:
+  - name: "Matthew Lange"
+  - name: "Andrea Borghini"
+    link: "https://orcid.org/0000-0002-2239-1482"
+description: "SCO is a middle-level ontology, representing the major theoretical challenges to sustainability."
+keywords: ["Complex Systems"]
+domains: [earth-and-environment, foundational-ontologies]
+originalSources: ["https://github.com/gioUbbiali/Sustainability-Core-Ontology", "https://agroportal.eu/ontologies/SCO"]
+sources:
+  - url: https://raw.githubusercontent.com/gioUbbiali/Sustainability-Core-Ontology/8d880c6ca32401b587102cc6d05c1c9f2580d6a6/sco.ttl
+    sha256: "5d3237ae651c6faa854f57fe0f7569f74945509249ab3ff888a08575ecf7458c"
+    size: 487703
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

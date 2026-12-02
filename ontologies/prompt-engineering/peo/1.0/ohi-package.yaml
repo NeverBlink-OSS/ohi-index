@@ -1,0 +1,26 @@
+namespace: prompt-engineering
+name: peo
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [peo.rdf]
+licenses: ["GPL-3.0-only"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "PEO ontology: an ontology for prompt engineering and large language models."
+authors:
+  - name: "simone"
+publishers:
+  - name: "simone"
+description: "The PEO ontology is a modern ontology that covers state-of-art prompt engineering techniques and large language models."
+keywords: []
+domains: [artificial-intelligence]
+originalSources: ["https://github.com/simonegramegna/peo", "https://bioportal.bioontology.org/ontologies/PEO_ONTOLOGY"]
+sources:
+  - url: https://raw.githubusercontent.com/simonegramegna/peo/89590abb24ebbb00aa3d3f6b453244f308323b67/peo_ontology.rdf
+    name: peo.rdf
+    sha256: "657f3e6ab62dd1ded6a6bdd35c09615a5ac5d93d80888027761534d79c573a27"
+    size: 362772
+  - url: https://github.com/simonegramegna/peo/blob/89590abb24ebbb00aa3d3f6b453244f308323b67/LICENSE
+    sha256: "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    size: 35149

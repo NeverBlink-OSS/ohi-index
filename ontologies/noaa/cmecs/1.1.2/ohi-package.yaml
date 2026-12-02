@@ -1,0 +1,30 @@
+namespace: noaa
+name: cmecs
+version: "1.1.2"
+language: owl
+syntax: rdfxml
+roots: [cmecs.owl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Coastal and Marine Ecological Classification Standard"
+authors:
+  - name: "NOAA - Office for  Coastal Management"
+    link: "https://coast.noaa.gov/"
+publishers:
+  - name: "NOAA - Office for  Coastal Management"
+    link: "https://coast.noaa.gov/"
+contributors:
+  - name: "Kate Rose"
+    link: "https://orcid.org/0000-0002-8454-8481"
+description: "The Coastal and Marine Ecological Classifcation Standard (CMECS) is a collection of terms and and defintions for classifying and describing aquatic environments."
+keywords: ["Benthic Habitat", "Biota", "Lacustrine", "Coast"]
+domains: [earth-and-environment, ecology-and-biodiversity]
+originalSources: ["https://iocm.noaa.gov/standards/cmecs-home.html", "https://github.com/NOAA-OCM/cmecs", "https://ecoportal.lifewatch.eu/ontologies/CMECS"]
+sources:
+  - url: https://raw.githubusercontent.com/NOAA-OCM/cmecs/v1.1.2/src/cmecs.owl
+    sha256: "be24a4706193305c4bedfc887b098733d559ea0c61d228032e25cc6b86ec7c74"
+    size: 1476727
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

@@ -1,0 +1,34 @@
+namespace: cropontology
+name: co-345
+version: "2016-10-01"
+language: owl
+syntax: rdfxml
+roots: [co-345.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Brachiaria ontology"
+authors:
+  - name: "Margaret Worthington"
+    link: "https://orcid.org/0000-0001-8019-165X"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Marie-Angélique Laporte"
+    link: "https://orcid.org/0000-0002-8461-9745"
+  - name: "Leo Valette"
+  - name: "Margaret Worthington"
+    link: "https://orcid.org/0000-0001-8019-165X"
+description: "This ontology is a part of the the Crop Ontology project (http://www.cropontology.org), as an essential source of traits and variables to support the standardization of the breeding databases."
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_345-brachiaria-traits", "https://agroportal.eu/ontologies/CO_345"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_345/submissions/57/download
+    name: co-345.rdf
+    sha256: "44a248a48988c6bfc919b802a383cc2ae63164d825b30c959d226fef6c685a6d"
+    size: 237090
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

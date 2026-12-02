@@ -1,0 +1,28 @@
+namespace: cropontology
+name: co-372
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [co-372.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Strawberry ontology"
+authors:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+description: "Strawberry traits ontology from the Crop Ontology."
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_372-strawberry-traits", "https://agroportal.eu/ontologies/CO_372"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_372/submissions/1/download
+    name: co-372.rdf
+    sha256: "86f3a95b01f5bd5014a6d03b698cd2ed6b5e9ebdc8448dd0a220f57d6e6de249"
+    size: 110774
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,37 @@
+namespace: marineregions
+name: mr
+version: "1"
+language: owl
+syntax: turtle
+roots: [mr.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "The Marine Regions Gazetteer Ontology"
+authors:
+  - name: "Marine Regions Data Management team"
+publishers:
+  - name: "Flanders Marine Institute"
+    link: "https://www.vliz.be/"
+  - name: "Marine Regions Data Management team"
+contributors:
+  - name: "Harm Delva"
+  - name: "Marc Portier"
+  - name: "Britt Lonneville"
+  - name: "Laurian Van Maldeghem"
+  - name: "Bart Vanhoorne"
+  - name: "Dias Bakeev"
+  - name: "Lennert Schepers"
+  - name: "Lennert Tyberghein"
+description: "The Marine Regions Gazetteer ontology provides definitions for the classes and properties used in the [Marine Regions](//marineregions.org) gazetteer."
+keywords: []
+domains: [geography-and-places, earth-and-environment]
+originalSources: ["https://marineregions.org/ontology/documentation.html", "https://ecoportal.lifewatch.eu/ontologies/MR"]
+sources:
+  - url: https://www.marineregions.org/ontology/ontology.ttl
+    name: mr.ttl
+    sha256: "c00dff80f07eeb9d0b78e4b8e252ffdb328828a0b93b957b37666410bea95afd"
+    size: 13602
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

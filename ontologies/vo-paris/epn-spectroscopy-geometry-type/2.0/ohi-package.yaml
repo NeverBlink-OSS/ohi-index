@@ -1,0 +1,27 @@
+namespace: vo-paris
+name: epn-spectroscopy-geometry-type
+version: "2.0"
+language: owl
+syntax: turtle
+roots: [epn-spectroscopy-geometry-type.ttl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Spectroscopy Geometry Type"
+authors:
+  - name: "Cecconi, B."
+  - name: "Erard, S."
+publishers:
+  - name: "VO-Paris Data Centre"
+description: "A vocabulary for describing the illumination and observation geometry for spectral measurements."
+keywords: []
+domains: [physics-and-astronomy, space-and-spaceflight]
+originalSources: ["https://ontoportal-astro.eu/ontologies/EPN_SPECGEOMTYPE"]
+sources:
+  - url: https://data.ontoportal-astro.eu/ontologies/EPN_SPECGEOMTYPE/submissions/1/download
+    name: epn-spectroscopy-geometry-type.ttl
+    sha256: "0b97ccd141be2f2fd6aa97c77b10032b8bbc731af1f150508e7ed9cb17f1d3fa"
+    size: 4656
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

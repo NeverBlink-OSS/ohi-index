@@ -1,0 +1,36 @@
+namespace: ibisba
+name: mifd
+version: "2025-05-29"
+language: owl
+syntax: turtle
+roots: [mifd.ttl]
+licenses: ["GPL-3.0-only"]
+licenseFiles: [gpl-3.0.txt]
+dependencies: []
+title: "MIFD"
+authors:
+  - name: "Georgios Georgakilas"
+  - name: "Brett Metcalfe"
+  - name: "Matthew Crowther"
+  - name: "Ariane Bize"
+  - name: "Emilie Fernandez"
+  - name: "Jasper Koehorst"
+publishers:
+  - name: "Georgios Georgakilas"
+  - name: "Brett Metcalfe"
+  - name: "Matthew Crowther"
+  - name: "Ariane Bize"
+  - name: "Emilie Fernandez"
+  - name: "Jasper Koehorst"
+description: "MIFD is an ontology schema for modeling fermentation devices, their components and all the intricate hierarchical dependencies involved in such equipment configurations."
+keywords: []
+domains: [molecular-and-cell-biology, manufacturing-and-engineering]
+originalSources: ["https://bioportal.bioontology.org/ontologies/MIFD"]
+sources:
+  - url: https://data.bioontology.org/ontologies/MIFD/submissions/4/download
+    name: mifd.ttl
+    sha256: "51388556554256ae2487aa342e92fd12cf4f529667dd8ccdc510a913f37e9f3e"
+    size: 26888
+  - url: https://www.gnu.org/licenses/gpl-3.0.txt
+    sha256: "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    size: 35149

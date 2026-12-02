@@ -1,0 +1,38 @@
+namespace: pan-science
+name: panet
+version: "1.2.0"
+language: owl
+syntax: rdfxml
+roots: [panet.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "The Photon and Neutron Experimental Techniques Ontology"
+authors:
+  - name: "Alejandra Gonzalez-Beltran"
+  - name: "D. Iyayi"
+  - name: "H. Gorzig"
+  - name: "S. Da Graca Ramos"
+  - name: "S. P. Collins"
+  - name: "G.Koumoutsos"
+  - name: "Paul Millar"
+publishers:
+  - name: "Alejandra Gonzalez-Beltran"
+  - name: "D. Iyayi"
+  - name: "H. Gorzig"
+  - name: "S. Da Graca Ramos"
+  - name: "S. P. Collins"
+  - name: "G.Koumoutsos"
+  - name: "Paul Millar"
+description: "Photon and Neutron Experimental Techniques: An ontology of techniques within the photon and neutron (PaN) domain."
+keywords: []
+domains: [physics-and-astronomy, science-and-research]
+originalSources: ["https://bioportal.bioontology.org/ontologies/PANET"]
+sources:
+  - url: https://data.bioontology.org/ontologies/PANET/submissions/26/download
+    name: panet.owl
+    sha256: "b6872bee1e000d1d512c1f5b018dd9771634e4284299fae14eb1246440b52338"
+    size: 205469
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

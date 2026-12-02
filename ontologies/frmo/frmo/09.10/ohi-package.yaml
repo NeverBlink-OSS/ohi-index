@@ -1,0 +1,26 @@
+namespace: frmo
+name: frmo
+version: "09.10"
+language: owl
+syntax: rdfxml
+roots: [frmo.owl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Fall Risk Management Ontology (FRMO)"
+authors:
+  - name: "Fatimah Altuhaifa"
+publishers:
+  - name: "Fatimah Altuhaifa"
+description: "We have developed an ontology representing major fall risk management entities to support approaches to text mining, data descriptions and linkage in the context of fall risk management."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://bioportal.bioontology.org/ontologies/FRMO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/FRMO/submissions/19/download
+    name: frmo.owl
+    sha256: "5224a6ac149d5b9c905664df0fc3299971bb717719b8d7a73fcc2b5025e225a8"
+    size: 867041
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

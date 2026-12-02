@@ -1,0 +1,27 @@
+namespace: ivoa
+name: content-type
+version: "2016-08-17"
+language: owl
+syntax: turtle
+roots: [content-type.ttl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Content types of VO resources"
+authors:
+  - name: "Plante, R."
+  - name: "Demleitner, M."
+publishers:
+  - name: "International Virtual Observatory Alliance"
+description: "This vocabulary enumerates types of resources in the Virtual Observatory in a very general manner."
+keywords: []
+domains: [physics-and-astronomy, data-and-metadata]
+originalSources: ["http://www.ivoa.net/rdf/voresource/content_type", "https://github.com/ivoa-std/Vocabularies/tree/master/voresource/content_type", "https://ontoportal-astro.eu/ontologies/CONTENT_TYPE"]
+sources:
+  - url: https://data.ontoportal-astro.eu/ontologies/CONTENT_TYPE/submissions/1/download
+    name: content-type.ttl
+    sha256: "a73b851cb874b1d6384268e8193b988a7268bfea6af44d43e6444855d8cabd2f"
+    size: 4324
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

@@ -1,0 +1,43 @@
+namespace: inrae
+name: po2
+version: "2.0"
+language: owl
+syntax: turtle
+roots: [po2.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "PO² - Process and Observation Ontology"
+authors:
+  - name: "Joe Raad"
+    link: "https://orcid.org/0000-0002-7891-7738"
+  - name: "Liliana Ibanescu"
+    link: "https://orcid.org/0000-0003-3373-437X"
+  - name: "Juliette Dibie"
+    link: "https://orcid.org/0000-0003-0395-1306"
+  - name: "Stéphane Dervaux"
+    link: "https://orcid.org/0000-0002-9825-3756"
+publishers:
+  - name: "National Research Institute for Agriculture, Food and the Environment"
+    link: "https://www.inrae.fr/"
+contributors:
+  - name: "Joe Raad"
+    link: "https://orcid.org/0000-0002-7891-7738"
+  - name: "Liliana Ibanescu"
+    link: "https://orcid.org/0000-0003-3373-437X"
+  - name: "Juliette Dibie"
+    link: "https://orcid.org/0000-0003-0395-1306"
+  - name: "Stéphane Dervaux"
+    link: "https://orcid.org/0000-0002-9825-3756"
+description: "A core ontology for modeling transformation processes and their observations."
+keywords: []
+domains: [agriculture-and-food, science-and-research]
+originalSources: ["http://lovinra.inra.fr/2016/08/03/process-and-observation-ontology/", "https://agroportal.eu/ontologies/PO2"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/PO2/submissions/4/download
+    name: po2.ttl
+    sha256: "0b5a383fd4cdcf6c0f4b2d05a496e3c6d158372963cc9ba98409d6cc2898ac5a"
+    size: 190762
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

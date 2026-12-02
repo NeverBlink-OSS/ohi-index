@@ -19,7 +19,7 @@ Licensed under CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/ (as s
 
 # Changes
 
-`base: http://www.w3.org/ns/ui` in `ohi-package.yaml` adds `@base <http://www.w3.org/ns/ui> .` as the first line when the package is published, so that its relative IRIs resolve to the IRIs the file means. The file as downloaded is published too, as `ui.original.ttl`. Nothing else changed.
+`base: http://www.w3.org/ns/ui` in `ohi-package.yaml` adds `@base <http://www.w3.org/ns/ui> .` as the first line when the package is published, so that its relative IRIs resolve to the IRIs the file means. Nothing else changed.
 
 # License file
 

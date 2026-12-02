@@ -1,0 +1,38 @@
+namespace: beniculturali
+name: arco-location
+version: "1.0"
+language: owl
+syntax: turtle
+roots: [arco-location.ttl]
+licenses: ["CC-BY-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["beniculturali/arco-core@1.2"]
+title: "Location Ontology (ArCo network)"
+authors:
+  - name: "Valentina Presutti (ISTC-CNR, STLab)"
+  - name: "Valentina Carriero (ISTC-CNR, STLab)"
+  - name: "Ludovica Marinucci (ISTC-CNR, STLab)"
+  - name: "Chiara Veninata (MiBAC, ICCD)"
+  - name: "Aldo Gangemi (ISTC-CNR, STLab)"
+  - name: "Marialetizia Mancinelli (MiBAC, ICCD)"
+  - name: "Andrea Nuzzolese (ISTC-CNR, STLab)"
+publishers:
+  - name: "Valentina Presutti (ISTC-CNR, STLab)"
+  - name: "Valentina Carriero (ISTC-CNR, STLab)"
+  - name: "Ludovica Marinucci (ISTC-CNR, STLab)"
+  - name: "Chiara Veninata (MiBAC, ICCD)"
+  - name: "Aldo Gangemi (ISTC-CNR, STLab)"
+  - name: "Marialetizia Mancinelli (MiBAC, ICCD)"
+  - name: "Andrea Nuzzolese (ISTC-CNR, STLab)"
+description: "The module Location models information related to the localization and georeferencing of a cultural property."
+keywords: ["Geography"]
+domains: [cultural-heritage, geography-and-places]
+originalSources: ["https://earthportal.eu/ontologies/A-LOC"]
+sources:
+  - url: https://data.earthportal.eu/ontologies/A-LOC/submissions/1/download
+    name: arco-location.ttl
+    sha256: "abaa7f9dea60dd656ef5a05d47306376b79313bbfdb6ae65d85d11ddce917635"
+    size: 103527
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

@@ -17,7 +17,7 @@ Copyright W3C. Licensed under the W3C Software and Document License: https://www
 
 # Changes
 
-`base: http://www.w3.org/ns/auth/acl` in `ohi-package.yaml` adds `@base <http://www.w3.org/ns/auth/acl> .` as the first line when the package is published, so that its relative IRIs resolve to the IRIs the file means. The file as downloaded is published too, as `acl.original.ttl`. Nothing else changed.
+`base: http://www.w3.org/ns/auth/acl` in `ohi-package.yaml` adds `@base <http://www.w3.org/ns/auth/acl> .` as the first line when the package is published, so that its relative IRIs resolve to the IRIs the file means. Nothing else changed.
 
 # License file
 

@@ -1,0 +1,36 @@
+namespace: orphanet
+name: ordo
+version: "1.4"
+language: owl
+syntax: rdfxml
+roots: [ordo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Orphanet Rare Disease Ontology"
+authors:
+  - name: "Ana Rath"
+  - name: "Marc Hanauer"
+  - name: "Drashtti Vasant"
+  - name: "Laetitia Chanas"
+  - name: "Annie Olry"
+  - name: "James Malone"
+publishers:
+  - name: "Ana Rath"
+  - name: "Marc Hanauer"
+  - name: "Drashtti Vasant"
+  - name: "Laetitia Chanas"
+  - name: "Annie Olry"
+  - name: "James Malone"
+description: "The Orphanet Rare Disease ontology (ORDO) is jointly developed by Orphanet and the EBI to provide a structured vocabulary for rare diseases capturing relationships between diseases, genes and other relevant features which will form a useful resource for the computational analysis of rare diseases."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["http://www.orpha.net", "https://bioportal.bioontology.org/ontologies/ORDO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/ORDO/submissions/5/download
+    name: ordo.owl
+    sha256: "30e28d491c8824804334d0afcd4948315261f3bd864f5019904ad784152184f3"
+    size: 24876637
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

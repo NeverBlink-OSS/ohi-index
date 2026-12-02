@@ -1,0 +1,28 @@
+namespace: dataone
+name: adcad
+version: "1.0.0"
+language: owl
+syntax: turtle
+roots: [adcad.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Arctic Data Center Academic Disciplines Ontology (ADCAD)"
+authors:
+  - name: "National Center for Ecological Analysis and Synthesis"
+    link: "https://www.nceas.ucsb.edu"
+publishers:
+  - name: "National Center for Ecological Analysis and Synthesis"
+    link: "https://www.nceas.ucsb.edu"
+description: "Ontology to support disciplinary annotation of datasets housed at the Arctic Data Center (https://arcticdata.io)."
+keywords: []
+domains: [science-and-research, data-and-metadata]
+originalSources: ["https://github.com/NCEAS/adc-disciplines", "https://bioportal.bioontology.org/ontologies/ADCAD"]
+sources:
+  - url: https://raw.githubusercontent.com/NCEAS/adc-disciplines/v1.0.0/ADCAD.ttl
+    name: adcad.ttl
+    sha256: "6625c1c7f2e6e407e3ca6252db8cc27ed604afb19d8a531b83cb35d88320e7d5"
+    size: 13048
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

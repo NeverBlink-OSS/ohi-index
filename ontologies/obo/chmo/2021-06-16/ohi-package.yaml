@@ -1,0 +1,27 @@
+namespace: obo
+name: chmo
+version: "2021-06-16"
+language: owl
+syntax: rdfxml
+roots: [chmo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Chemical Methods Ontology"
+authors:
+  - name: "rsc-ontology"
+    link: "https://github.com/rsc-ontology"
+publishers:
+  - name: "rsc-ontology"
+    link: "https://github.com/rsc-ontology"
+description: "CHMO, the chemical methods ontology, describes methods used to collect data in chemical experiments, such as mass spectrometry and electron microscopy prepare and separate material for further analysis, such as sample ionisation, chromatography, and electrophoresis synthesise materials, such as…"
+keywords: []
+domains: [chemistry, science-and-research]
+originalSources: ["https://code.google.com/p/rsc-cmo/", "https://github.com/rsc-ontology/rsc-cmo", "https://bioportal.bioontology.org/ontologies/CHMO"]
+sources:
+  - url: https://raw.githubusercontent.com/rsc-ontology/rsc-cmo/adc0de7a9813f5e43ff268a5dd1a1f66ba8833aa/chmo.owl
+    sha256: "92fee7188ef475e6f17b05df4937cd58d84f4fda98229d954762fc3c03693268"
+    size: 6234535
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

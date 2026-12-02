@@ -1,0 +1,28 @@
+namespace: zcu
+name: nihss
+version: "2024"
+language: owl
+syntax: rdfxml
+roots: [nihss.owl]
+licenses: ["CC-BY-NC-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Stroke Scale Ontology"
+authors:
+  - name: "Petr Vcelak"
+publishers:
+  - name: "Západočeská univerzita v Plzni"
+contributors:
+  - name: "Petr Vcelak"
+description: "Domain ontology for describing the standardized neurological examination of stroke patients according to the National Institutes of Health Stroke Scale (NIHSS)."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://bioportal.bioontology.org/ontologies/NIHSS"]
+sources:
+  - url: https://data.bioontology.org/ontologies/NIHSS/submissions/15/download
+    name: nihss.owl
+    sha256: "d9f3900250e8ed9023517bb06e4cb4e9974ced44e31e32378a756196a59d2711"
+    size: 106694
+  - url: https://creativecommons.org/licenses/by-nc/4.0/legalcode.txt
+    sha256: "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0"
+    size: 19347

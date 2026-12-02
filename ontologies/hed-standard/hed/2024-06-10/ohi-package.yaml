@@ -1,0 +1,32 @@
+namespace: hed-standard
+name: hed
+version: "2024-06-10"
+language: owl
+syntax: rdfxml
+roots: [hed.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "HED Schema Ontology (HEDS)"
+authors:
+  - name: "Hierarchical Event Descriptors (HED)"
+    link: "https://www.hedtags.org"
+publishers:
+  - name: "Hierarchical Event Descriptors (HED)"
+    link: "https://www.hedtags.org"
+contributors:
+  - name: "Ian Callanan"
+  - name: "Kay Robbins"
+  - name: "Scott Makeig"
+description: "This ontology defines the HED Hierarchical Event Descriptor schema structure."
+keywords: []
+domains: [psychology-and-cognitive-science, health-and-medicine]
+originalSources: ["https://www.hedtags.org", "https://github.com/hed-standard/hed-ontology", "https://bioportal.bioontology.org/ontologies/HED"]
+sources:
+  - url: https://raw.githubusercontent.com/hed-standard/hed-ontology/0885530843c6c7d9cafa7e23601836260fab4638/hed-standard.owl
+    name: hed.owl
+    sha256: "33501e6584f6b56b88f3fe58c31be481f3224e3cfe845cf8e04a699e501524fb"
+    size: 925369
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

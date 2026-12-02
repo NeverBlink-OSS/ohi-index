@@ -1,0 +1,32 @@
+namespace: edamontology
+name: edam
+version: "1.21"
+language: owl
+syntax: rdfxml
+roots: [edam.owl]
+licenses: ["CC-BY-SA-4.0"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Bioinformatics operations, data types, formats, identifiers and topics"
+authors:
+  - name: "Hervé Ménager"
+  - name: "Matúš Kalaš"
+  - name: "Jon Ison"
+publishers:
+  - name: "Hervé Ménager"
+  - name: "Matúš Kalaš"
+  - name: "Jon Ison"
+contributors:
+  - name: "Veit Schwämmle"
+description: "EDAM is a simple ontology of well established, familiar concepts that are prevalent within bioinformatics, including types of data and data identifiers, data formats, operations and topics."
+keywords: []
+domains: [software-and-computing, data-and-metadata, molecular-and-cell-biology]
+originalSources: ["http://edamontology.org/page", "https://github.com/edamontology/edamontology", "https://agroportal.eu/ontologies/EDAM"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/EDAM/submissions/11/download
+    name: edam.owl
+    sha256: "fbb6ddc0575350ac2ba2256314d15ba54945ba8886af95913d60be9fe84bc48b"
+    size: 3173271
+  - url: https://github.com/edamontology/edamontology/blob/de7f2507cc5e4e6597a95f354d924a665303f596/LICENSE
+    sha256: "bae5ccc863235f984a52c07d011e48a86c0c12f923be2dedd8624c7abdc22c6c"
+    size: 20132

@@ -1,0 +1,29 @@
+namespace: fairdatateam
+name: fdt-o
+version: "2022-11-30"
+language: owl
+syntax: rdfxml
+roots: [fdt-o.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "FAIR Data Train Ontology"
+authors:
+  - name: "Kees Burger"
+  - name: "Luiz Olavo Bonino da Silva Santos"
+  - name: "Rajaram Kaliyaperumal"
+publishers:
+  - name: "FAIR Data Team"
+    link: "https://fairdatateam.org"
+description: "This ontology describes the elements of the FAIR Data Train (FDT) and their relations."
+keywords: []
+domains: [data-and-metadata, software-and-computing]
+originalSources: ["https://github.com/FAIRDataTeam/FDT-O", "https://bioportal.bioontology.org/ontologies/FDT-O"]
+sources:
+  - url: https://raw.githubusercontent.com/FAIRDataTeam/FDT-O/5f9d31858af8314018f689f0ca3584e302aaeffe/fdt-ontology.owl
+    name: fdt-o.owl
+    sha256: "a9ae1d2d53e7a432a08c66cfb4124362982139af63789063ca74b85d85e9f42b"
+    size: 35749
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

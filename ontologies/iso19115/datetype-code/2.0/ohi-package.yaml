@@ -1,0 +1,23 @@
+namespace: iso19115
+name: datetype-code
+version: "2.0"
+language: owl
+syntax: rdfxml
+roots: [datetype-code.rdf]
+licenses: ["public domain"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "ISO19115 DateType Code"
+authors:
+  - name: "Library of Congress"
+publishers:
+  - name: "Library of Congress"
+description: "Date Type Codes."
+keywords: []
+domains: [geography-and-places, data-and-metadata, time-and-events]
+originalSources: ["https://bioportal.bioontology.org/ontologies/ISO19115DTC"]
+sources:
+  - url: https://data.bioontology.org/ontologies/ISO19115DTC/submissions/1/download
+    name: datetype-code.rdf
+    sha256: "f2d5eac7c75021565c07a78ac250a25de3a831eee8de6d40f6608bf9e878eac5"
+    size: 23715

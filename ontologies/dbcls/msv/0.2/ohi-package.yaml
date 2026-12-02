@@ -1,0 +1,28 @@
+namespace: dbcls
+name: msv
+version: "0.2"
+language: owl
+syntax: turtle
+roots: [msv.ttl]
+licenses: ["CC-BY-SA-2.1-JP"]
+licenseFiles: [legalcode.txt]
+dependencies: ["dcmi/dcelements@2026-10-20", "semanticscience/sio@1.62"]
+title: "MSV: Metagenome Sample Vocabulary"
+authors:
+  - name: "Jun'ichi Takehara"
+  - name: "Shinya Suzuki"
+publishers:
+  - name: "Jun'ichi Takehara"
+  - name: "Shinya Suzuki"
+contributors:
+  - name: "Hiroshi Mori"
+  - name: "Ken Kurokawa"
+description: "An ontology to descrive sampling environment state of metagenome sequeunce."
+keywords: []
+domains: [molecular-and-cell-biology, data-and-metadata]
+originalSources: ["http://microbedb.jp", "https://bioportal.bioontology.org/ontologies/MSV"]
+sources:
+  - url: https://data.bioontology.org/ontologies/MSV/submissions/2/download
+    name: msv.ttl
+    sha256: "c319bc22024392b142f47afec7493a60f8832a11d8d2d23a162074d6c38c0c19"
+    size: 719403

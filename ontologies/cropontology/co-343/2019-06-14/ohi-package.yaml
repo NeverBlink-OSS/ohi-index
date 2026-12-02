@@ -1,0 +1,37 @@
+namespace: cropontology
+name: co-343
+version: "2019-06-14"
+language: owl
+syntax: rdfxml
+roots: [co-343.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Yam ontology"
+authors:
+  - name: "Asrat A. Amele"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Antonio Jose Lopes Montez"
+  - name: "Denis Cornet"
+    link: "https://orcid.org/0000-0001-9297-2680"
+  - name: "Abiola Tanimola"
+    link: "https://orcid.org/0000-0001-8242-8796"
+  - name: "Oroniran Oluyinka"
+    link: "https://orcid.org/0000-0003-1710-006X"
+  - name: "Bolanle Otegbayo"
+    link: "https://orcid.org/0000-0002-8672-1479"
+description: "Yam trait ontology."
+keywords: ["yam traits"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_343-yam-traits", "https://agroportal.eu/ontologies/CO_343"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_343/submissions/56/download
+    name: co-343.rdf
+    sha256: "9d30f8f4fcbdb2bb258ef641a9a0eed0171fef76cc70234db7e892babcc2bf97"
+    size: 613647
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

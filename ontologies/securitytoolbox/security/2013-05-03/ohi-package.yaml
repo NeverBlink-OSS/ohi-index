@@ -1,0 +1,32 @@
+namespace: securitytoolbox
+name: security
+version: "2013-05-03"
+language: owl
+syntax: turtle
+roots: [security.ttl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Security Ontology"
+authors:
+  - name: "Anya Kim"
+    contact: "kim@itd.nrl.navy.mil"
+  - name: "Jim Luo"
+    contact: "luo@itd.nrl.navy.mil"
+  - name: "Myong Kang"
+    contact: "mkang@itd.nrl.navy.mil"
+publishers:
+  - name: "Naval Research Laboratory"
+    link: "https://www.nrl.navy.mil/"
+description: "A security ontology to annotate resources with security-related information."
+keywords: ["Security"]
+originalSources: ["https://lov.linkeddata.es/dataset/vocabs/security"]
+domains: [cybersecurity]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/security/versions/2013-05-03.n3
+    name: security.ttl
+    sha256: "bb54882a09110c5dd2e67ff269e995a31a36de7842a31f1e7ed2491f3e435185"
+    size: 9932
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

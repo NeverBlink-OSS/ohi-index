@@ -1,0 +1,30 @@
+namespace: berkeleybop
+name: aio
+version: "2026-07-22"
+language: owl
+syntax: rdfxml
+roots: [aio.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Artificial Intelligence Ontology"
+authors:
+  - name: "Christopher J. Mungall"
+  - name: "J. Harry Caufield"
+  - name: "Marcin P. Joachimiak"
+  - name: "Mark A. Miller"
+publishers:
+  - name: "Berkeley BOP"
+    link: "https://berkeleybop.org"
+description: "The Artificial Intelligence Ontology (AIO) is a systematization of artificial intelligence concepts, methodologies, and their interrelations, spanning networks, layers, functions, large language models, preprocessing, and bias."
+keywords: []
+domains: [artificial-intelligence, software-and-computing]
+originalSources: ["https://github.com/berkeleybop/artificial-intelligence-ontology", "https://bioportal.bioontology.org/ontologies/AIO"]
+sources:
+  - url: https://raw.githubusercontent.com/berkeleybop/artificial-intelligence-ontology/v2026-07-22/aio-full.owl
+    name: aio.owl
+    sha256: "87baf256cd742c32abb8d9c24fb6d5e36e9ebb67e54dcaa91817650072d98ecc"
+    size: 531541
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

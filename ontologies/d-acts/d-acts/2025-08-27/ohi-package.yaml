@@ -1,0 +1,36 @@
+namespace: d-acts
+name: d-acts
+version: "2025-08-27"
+language: owl
+syntax: rdfxml
+roots: [d-acts.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["propernameontology/pno@2021-06-11"]
+title: "document act ontology"
+authors:
+  - name: "Amanda Hicks"
+  - name: "Laura Slaughter"
+  - name: "Mathias Brochhausen"
+  - name: "Mauricio B. Almeida"
+publishers:
+  - name: "d-acts"
+    link: "https://github.com/d-acts"
+contributors:
+  - name: "Cooper Stansbury"
+  - name: "J. Neil Otte"
+  - name: "Matthew Diller"
+  - name: "S. Clint Dowland"
+  - name: "Sarah Bost"
+  - name: "William R. Hogan"
+description: "The ontology is based on a theory of document acts proposed by Barry Smith and Reinach's theory of social acts and legal entities: Reinach, A."
+keywords: []
+domains: [social-sciences, law-and-regulation]
+originalSources: ["https://github.com/d-acts/d-acts", "http://purl.obolibrary.org/obo/iao/d-acts.owl"]
+sources:
+  - url: https://raw.githubusercontent.com/d-acts/d-acts/2025-08-27/d-acts.owl
+    sha256: "49721116b47cf324b56accf23fce92f27079cbc14e9bd3e6834cd2f452bde4fa"
+    size: 68107
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

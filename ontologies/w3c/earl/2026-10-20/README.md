@@ -17,7 +17,7 @@ Copyright W3C. Licensed under the W3C Software and Document License: https://www
 
 # Changes
 
-`base: http://www.w3.org/ns/earl` in `ohi-package.yaml` sets the empty `xml:base` of `rdf:RDF` to `"http://www.w3.org/ns/earl"` when the package is published, so that its relative IRIs resolve to the IRIs the file means. The file as downloaded is published too, as `earl.original.rdf`. The copy stored here before had the same change, the only difference from upstream. Nothing else changed.
+`base: http://www.w3.org/ns/earl` in `ohi-package.yaml` sets the empty `xml:base` of `rdf:RDF` to `"http://www.w3.org/ns/earl"` when the package is published, so that its relative IRIs resolve to the IRIs the file means. Nothing else changed.
 
 # License file
 

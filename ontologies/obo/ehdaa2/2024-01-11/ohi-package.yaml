@@ -1,0 +1,27 @@
+namespace: obo
+name: ehdaa2
+version: "2024-01-11"
+language: owl
+syntax: rdfxml
+roots: [ehdaa2.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Human Developmental Anatomy Ontology, abstract version 2"
+authors:
+  - name: "obophenotype"
+    link: "https://github.com/obophenotype"
+publishers:
+  - name: "obophenotype"
+    link: "https://github.com/obophenotype"
+description: "Jonathon Bard Human Ontology."
+keywords: []
+domains: [organisms-and-anatomy]
+originalSources: ["http://genex.hgu.mrc.ac.uk/", "https://github.com/obophenotype/human-developmental-anatomy-ontology", "https://bioportal.bioontology.org/ontologies/EHDAA2"]
+sources:
+  - url: https://raw.githubusercontent.com/obophenotype/human-developmental-anatomy-ontology/cebc2be955caf6fe347df8a7e844e8c64ad35c97/src/ontology/ehdaa2.owl
+    sha256: "8cd86994ebc2de313698489fcad44bd445112f5149b8d75c28d8ac02a48abd79"
+    size: 4607538
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

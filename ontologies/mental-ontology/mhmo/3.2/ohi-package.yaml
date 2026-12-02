@@ -1,0 +1,57 @@
+namespace: mental-ontology
+name: mhmo
+version: "3.2"
+language: owl
+syntax: rdfxml
+roots: [mhmo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Mental Health Management Ontology (MHMO)"
+authors:
+  - name: "Diego Yamada"
+publishers:
+  - name: "Diego Yamada"
+contributors:
+  - name: "Alan Ruttenberg"
+  - name: "Albert Goldfain"
+  - name: "Barry Smith"
+  - name: "Bill Duncan"
+  - name: "Bjoern Peters"
+  - name: "Chris Mungall"
+  - name: "David Osumi-Sutherland"
+  - name: "Diego Yamada"
+  - name: "Domingos Alves"
+  - name: "Fabian Neuhaus"
+  - name: "Holger Stenzhorn"
+  - name: "James A. Overton"
+  - name: "Janna Hastings"
+  - name: "Jie Zheng"
+  - name: "Jonathan Bona"
+  - name: "Larry Hunter"
+  - name: "Leonard Jacuzzo"
+  - name: "Ludger Jansen"
+  - name: "Mark Ressler"
+  - name: "Mathias Brochhausen"
+  - name: "Mauricio Almeida"
+  - name: "Melanie Courtot"
+  - name: "Pierre Grenon"
+  - name: "Randall Dipert"
+  - name: "Ron Rudnicki"
+  - name: "Selja Seppälä"
+  - name: "Stefan Schulz"
+  - name: "Thomas Bittner"
+  - name: "Werner Ceusters"
+  - name: "Yongqun \"Oliver\" He"
+description: "The Mental Health Management Ontology is based in the BFO standard and can be used to assist in the management of mental healthcare network to allow the integration and interoperability between independent databases and to enable the generation of relevant indicators to mental health, to improve decision making, increasing the efficiency and effectiveness of mental health management."
+keywords: []
+domains: [health-and-medicine, psychology-and-cognitive-science]
+originalSources: ["http://basic-formal-ontology.org/", "https://bioportal.bioontology.org/ontologies/MHMO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/MHMO/submissions/9/download
+    name: mhmo.owl
+    sha256: "3c0494688e67cc118bc14df0e1ee4799c8597def950e7d02a9d0f2eb8725d617"
+    size: 347111
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

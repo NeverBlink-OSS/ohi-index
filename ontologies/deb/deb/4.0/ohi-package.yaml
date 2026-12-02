@@ -1,0 +1,26 @@
+namespace: deb
+name: deb
+version: "4.0"
+language: owl
+syntax: rdfxml
+roots: [deb.owl]
+licenses: ["GPL-3.0-only"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Devices, Experimental scaffolds and Biomaterials Ontology (DEB)"
+authors:
+  - name: "Osnat Hakimi"
+publishers:
+  - name: "Osnat Hakimi"
+description: "An ontology developed to facilitate information curation in the area of medical devices, experimental scaffolds and biomaterials."
+keywords: []
+domains: [health-and-medicine, materials]
+originalSources: ["https://projectdebbie.github.io/", "https://bioportal.bioontology.org/ontologies/DEB"]
+sources:
+  - url: https://data.bioontology.org/ontologies/DEB/submissions/6/download
+    name: deb.owl
+    sha256: "8fdd9698ad045d1b2fa97082d3de5457864abb940b456de66799d2b9c2b9aa9f"
+    size: 315434
+  - url: https://github.com/ProjectDebbie/Ontology_DEB/blob/519eee1b6b688078ab47da88305d3da79822423e/LICENSE
+    sha256: "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    size: 35149

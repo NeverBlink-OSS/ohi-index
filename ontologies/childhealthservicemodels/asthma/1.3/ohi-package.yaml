@@ -1,0 +1,32 @@
+namespace: childhealthservicemodels
+name: asthma
+version: "1.3"
+language: owl
+syntax: rdfxml
+roots: [asthma.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Asthma Ontology"
+authors:
+  - name: "Stacy Shinneman"
+  - name: "Richard J McNulty"
+  - name: "Harshana Liyanage"
+  - name: "Simon de Lusignan"
+publishers:
+  - name: "Stacy Shinneman"
+  - name: "Richard J McNulty"
+  - name: "Harshana Liyanage"
+  - name: "Simon de Lusignan"
+description: "The Asthma Ontology (AO) is a biomedical ontology used for modelling asthma-related data in routine clinical databases."
+keywords: ["An ontology in the domain of asthma in child health care."]
+domains: [health-and-medicine]
+originalSources: ["http://www.clininf.eu", "https://bioportal.bioontology.org/ontologies/AO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/AO/submissions/1/download
+    name: asthma.owl
+    sha256: "a5022689121af912c3d12ec26b3957fe6d51ec9ef6d78963e1a5ef2db2f8e1e1"
+    size: 108464
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

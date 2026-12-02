@@ -1,0 +1,31 @@
+namespace: gfbio
+name: oribatida
+version: "2017-01-31"
+language: owl
+syntax: rdfxml
+roots: [oribatida.owl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Oribatida Taxonomy"
+authors:
+  - name: "Andreas Allspach"
+publishers:
+  - name: "Andreas Allspach"
+contributors:
+  - name: "Lothar Menner"
+  - name: "Eva-Maria Gerstner"
+  - name: "Claus Weiland"
+  - name: "Andreas Allspach"
+description: "A working list of the taxon names of the order Oribatida (moss- or beetle-mites)."
+keywords: []
+domains: [organisms-and-anatomy, ecology-and-biodiversity]
+originalSources: ["https://terminologies.gfbio.org/terminology/ORIBATIDA", "https://biodivportal.gfbio.org/ontologies/ORIBATIDA"]
+sources:
+  - url: https://data.biodivportal.gfbio.org/ontologies/ORIBATIDA/submissions/1/download
+    name: oribatida.owl
+    sha256: "1d3e695be514ab342c2e3fe549f410275d8bc95ef698f5076c6dd29486ebc377"
+    size: 9946482
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

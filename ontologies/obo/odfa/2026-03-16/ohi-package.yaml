@@ -1,0 +1,37 @@
+namespace: obo
+name: odfa
+version: "2026-03-16"
+language: owl
+syntax: rdfxml
+roots: [odfa.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Ontology of Dental care-related Fear, Anxiety, and/or Phobia (ODFA)"
+authors:
+  - name: "oral-health-and-disease-ontologies"
+    link: "https://github.com/oral-health-and-disease-ontologies"
+publishers:
+  - name: "oral-health-and-disease-ontologies"
+    link: "https://github.com/oral-health-and-disease-ontologies"
+contributors:
+  - name: "Astha Singhal"
+  - name: "Bill Duncan"
+  - name: "Alexander D. Diehl"
+  - name: "Daniel W. McNeil"
+  - name: "Brenda Heaton"
+  - name: "Olga Ensz"
+  - name: "Finn Wilson"
+  - name: "Ram A. N. R. Challa"
+  - name: "Elena Milivinti"
+description: "The Ontology of Dental care-related Fear, Anxiety, and/or Phobia (ODFA) contains terms for defining and classifying dental-care related fear, anxiety, and/or phobia (DFA)."
+keywords: []
+domains: [health-and-medicine, psychology-and-cognitive-science]
+originalSources: ["https://github.com/oral-health-and-disease-ontologies/ohd-ontology", "https://bioportal.bioontology.org/ontologies/ODFA"]
+sources:
+  - url: https://raw.githubusercontent.com/oral-health-and-disease-ontologies/ohd-ontology/v2026-03-26/subsets/odfa.owl
+    sha256: "7e2e761167c4e2085a957070e649e35bfd4c9a4fbbfa94f1248d7eb44d56759c"
+    size: 478529
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

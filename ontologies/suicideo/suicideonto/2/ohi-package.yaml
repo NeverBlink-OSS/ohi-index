@@ -1,0 +1,26 @@
+namespace: suicideo
+name: suicideonto
+version: "2"
+language: owl
+syntax: rdfxml
+roots: [suicideonto.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["obo/iao-ontology-metadata@2019-08-26"]
+title: "suicideonto"
+authors:
+  - name: "alexander garcia"
+publishers:
+  - name: "alexander garcia"
+description: "Clinical Psychology Terms is a controlled vocabulary with a wide variety of concepts used in the psychological literature to facilitate the search and retrieval about specific concepts."
+keywords: []
+domains: [health-and-medicine, psychology-and-cognitive-science]
+originalSources: ["https://bioportal.bioontology.org/ontologies/suicideo"]
+sources:
+  - url: https://data.bioontology.org/ontologies/suicideo/submissions/1/download
+    name: suicideonto.owl
+    sha256: "80e8936ee0553d79928b96b2daf0624423e0debad9e7ef561ba637186286176f"
+    size: 245227
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

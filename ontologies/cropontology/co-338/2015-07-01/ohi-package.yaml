@@ -1,0 +1,30 @@
+namespace: cropontology
+name: co-338
+version: "2015-07-01"
+language: owl
+syntax: rdfxml
+roots: [co-338.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Chickpea ontology"
+authors:
+  - name: "Trushar Shah"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Prasad Peteti"
+    link: "https://orcid.org/0000-0002-6013-8947"
+description: "This ontology is a part of the the Crop Ontology project, as an essential source of traits and variables to support the standardization of the breeding databases."
+keywords: ["chickpea traits"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_338-chickpea-traits", "https://agroportal.eu/ontologies/CO_338"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_338/submissions/63/download
+    name: co-338.rdf
+    sha256: "4cafbfc9ed0bd97b95fc8b4faa031d0649a609defb67df07f1fcaf4528f1d8b1"
+    size: 264241
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

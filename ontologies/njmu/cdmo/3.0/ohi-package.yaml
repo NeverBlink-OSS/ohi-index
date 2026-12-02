@@ -1,0 +1,28 @@
+namespace: njmu
+name: cdmo
+version: "3.0"
+language: owl
+syntax: rdfxml
+roots: [cdmo.owl]
+licenses: ["CC-BY-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Chinese Diabetes Mellitus Ontology"
+authors:
+  - name: "Jie Hu"
+  - name: "Yun Liu"
+publishers:
+  - name: "Jie Hu"
+  - name: "Yun Liu"
+description: "CDMO is an OWL 2 ontology designed to cover the diabetes mellitus knowledge represented in chinese language."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://bioportal.bioontology.org/ontologies/CDO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/CDO/submissions/6/download
+    name: cdmo.owl
+    sha256: "0f02fc79d01de6d4ff27c62b746d6940bf787df9443dbc1bffa007344dcd14d6"
+    size: 11900382
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

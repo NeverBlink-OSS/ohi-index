@@ -1,0 +1,26 @@
+namespace: stroke
+name: sto
+version: "2017-11-01"
+language: owl
+syntax: rdfxml
+roots: [sto.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Stroke Ontology (STO)"
+authors:
+  - name: "Dr. Erfan Younesi"
+publishers:
+  - name: "Dr. Erfan Younesi"
+description: "The Stroke Ontology (STO) is a disease-specific ontology to representation of the Stroke knowledge domain."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://bioportal.bioontology.org/ontologies/CVAO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/CVAO/submissions/2/download
+    name: sto.owl
+    sha256: "cef1c63bfc6204962ad67532da71c62841eb7fb4f04b5e9d64b4320c72eb1bc4"
+    size: 2541188
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

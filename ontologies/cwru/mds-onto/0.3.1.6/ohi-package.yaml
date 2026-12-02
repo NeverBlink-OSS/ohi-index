@@ -1,0 +1,22 @@
+namespace: cwru
+name: mds-onto
+version: "0.3.1.6"
+language: owl
+syntax: turtle
+roots: [mds-onto.ttl]
+licenses: ["CC-BY-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "MDS-Onto"
+authors:
+  - name: "SDLE Research Center"
+publishers:
+  - name: "SDLE Research Center"
+description: "MDS-Onto is a domain (low) level ontology that describes terms in Materials Data Science."
+keywords: []
+domains: [materials, data-and-metadata]
+originalSources: ["https://cwrusdle.bitbucket.io/files/MDS_Onto/index-en.html", "https://matportal.org/ontologies/MDS"]
+sources:
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

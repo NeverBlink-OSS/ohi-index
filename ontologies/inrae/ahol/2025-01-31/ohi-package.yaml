@@ -1,0 +1,44 @@
+namespace: inrae
+name: ahol
+version: "2025-01-31"
+language: owl
+syntax: rdfxml
+roots: [ahol.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Animal Health Ontology for Livestock"
+authors:
+  - name: "Jérôme Bugeon"
+  - name: "Marie-Christine Meunier-Salaün"
+  - name: "Matthieu Reichstadt"
+  - name: "Olivier Dameron"
+  - name: "Pierre-Yves Le Bail"
+publishers:
+  - name: "INRA"
+contributors:
+  - name: "Xavier Berthelot"
+    link: "https://orcid.org/0000-0001-8508-4343"
+  - name: "Nathalie Le Floc'h"
+    link: "https://orcid.org/0000-0001-9858-1584"
+  - name: "Bertrand Bed'Hom"
+    link: "https://orcid.org/0000-0002-0825-0886"
+  - name: "Edwige Quillet"
+  - name: "Gilles Foucras"
+    link: "https://orcid.org/0000-0002-0363-0337"
+  - name: "Sylvie Combes"
+    link: "https://orcid.org/0000-0002-2945-4423"
+  - name: "Séverine Deretz"
+  - name: "Mily Maridor"
+description: "AHOL (Animal Health Ontology for Livestock) is an ontology of characteristics defining phenotypes of livestock in their environment (EOL)."
+keywords: []
+domains: [agriculture-and-food, health-and-medicine]
+originalSources: ["http://www.atol-ontology.com/", "https://agroportal.eu/ontologies/AHOL"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/AHOL/submissions/3/download
+    name: ahol.owl
+    sha256: "90313fa3d69267bc2811ddb1e48ef7e95a99b999820572589ac6e97c90665be2"
+    size: 20422644
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

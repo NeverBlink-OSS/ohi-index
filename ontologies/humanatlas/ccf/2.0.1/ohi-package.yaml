@@ -1,0 +1,24 @@
+namespace: humanatlas
+name: ccf
+version: "2.0.1"
+language: owl
+syntax: rdfxml
+roots: [ccf.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Common Coordinate Framework (CCF) Ontology"
+authors:
+  - name: "HuBMAP Consortium"
+    link: "https://hubmapconsortium.org"
+publishers:
+  - name: "HuBMAP Consortium"
+    link: "https://hubmapconsortium.org"
+description: "This ontology provides a view of the Uberon anatomy ontology and the Cell Ontology based on expert reviewed content provided by the HuBMaP project."
+keywords: []
+domains: [organisms-and-anatomy, molecular-and-cell-biology]
+originalSources: ["https://hubmapconsortium.github.io/ccf/", "https://github.com/hubmapconsortium/ccf-ontology", "https://bioportal.bioontology.org/ontologies/CCF"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

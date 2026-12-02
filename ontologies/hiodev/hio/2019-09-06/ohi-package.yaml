@@ -1,0 +1,25 @@
+namespace: hiodev
+name: hio
+version: "2019-09-06"
+language: owl
+syntax: rdfxml
+roots: [hio.owl]
+licenses: ["GPL-3.0-only"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Hearing Impairment Ontology"
+authors:
+  - name: "Jade Hotchkiss"
+publishers:
+  - name: "Jade Hotchkiss"
+description: "The Hearing Impairment Ontology (HIO) is a common controlled hearing impairment (HI) vocabulary, which is expected to enhance collaborative research."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://github.com/hiodev/hi-ontology", "https://bioportal.bioontology.org/ontologies/HIO"]
+sources:
+  - url: https://raw.githubusercontent.com/hiodev/hi-ontology/7d2f69d2f5c8fb5e052b4ea26868c99f1e24c182/src/ontology/hio.owl
+    sha256: "6a81266ac72a3329f8cff6069595133bb9de3cae63dd50f0067e008b4369685f"
+    size: 478028
+  - url: https://github.com/hiodev/hi-ontology/blob/7d2f69d2f5c8fb5e052b4ea26868c99f1e24c182/LICENSE
+    sha256: "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    size: 35149

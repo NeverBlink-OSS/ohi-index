@@ -1,0 +1,26 @@
+namespace: biomo
+name: biomo
+version: "0.0.1"
+language: owl
+syntax: rdfxml
+roots: [biomo.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["semanticscience/sio@1.62"]
+title: "Biological Observation Matrix Ontology"
+authors:
+  - name: "Mikel Egaña Aranguren"
+publishers:
+  - name: "Mikel Egaña Aranguren"
+description: "Direct translation of the BIOM file format to OWL (http://biom-format.org/documentation/format_versions/biom-2.0.html)."
+keywords: []
+domains: [molecular-and-cell-biology, data-and-metadata]
+originalSources: ["https://bioportal.bioontology.org/ontologies/BIOMO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/BIOMO/submissions/1/download
+    name: biomo.owl
+    sha256: "b4d1b5618a49085123b0f660666a4957e994ed289ae2c8e18cf40de07cc08abc"
+    size: 20061
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

@@ -1,0 +1,34 @@
+namespace: matolab
+name: moco
+version: "1.0.0"
+language: owl
+syntax: turtle
+roots: [moco.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["spar/co@2.1.0"]
+title: "Mat-O-Lab container ontology"
+authors:
+  - name: "Akhil Thomas"
+  - name: "Elena Trelles"
+  - name: "Philipp von Hartrott"
+  - name: "Sascha Fliegner"
+publishers:
+  - name: "Akhil Thomas"
+  - name: "Elena Trelles"
+  - name: "Philipp von Hartrott"
+  - name: "Sascha Fliegner"
+contributors:
+  - name: "Fraunhofer IWM, DE"
+description: "A lightweight ontology to describe the structure of tabluar (series) data stored in hdf5 containers."
+keywords: []
+domains: [materials, data-and-metadata]
+originalSources: ["https://gitlab.cc-asp.fraunhofer.de/fraunhofer-iwm-hub-materialdigital/semantic-containers", "https://matportal.org/ontologies/MOCO"]
+sources:
+  - url: https://rest.matportal.org/ontologies/MOCO/submissions/2/download
+    name: moco.ttl
+    sha256: "28e3dc5f8763851f3b53af69641635f389669fb6729df4fca60d064dcc67bfed"
+    size: 4149
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

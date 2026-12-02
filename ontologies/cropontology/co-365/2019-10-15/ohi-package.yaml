@@ -1,0 +1,28 @@
+namespace: cropontology
+name: co-365
+version: "2019-10-15"
+language: owl
+syntax: rdfxml
+roots: [co-365.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Faba bean ontology"
+authors:
+  - name: "Fouad Maalouf"
+    link: "https://orcid.org/0000-0002-7642-7102"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+description: "The Faba Bean Ontology is part of the Crop Ontology (CO) project."
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_365-faba-bean-traits", "https://agroportal.eu/ontologies/CO_365"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_365/submissions/51/download
+    name: co-365.rdf
+    sha256: "1b997551b391f08c64a0d2589394ca38b308fda179e032c7e4f8cdd35ef0e7ff"
+    size: 294619
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

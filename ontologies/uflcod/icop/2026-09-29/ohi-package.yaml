@@ -1,0 +1,36 @@
+namespace: uflcod
+name: icop
+version: "2026-09-29"
+language: owl
+syntax: rdfxml
+roots: [icop.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "International Classification of Orofacial Pain (ICOP)"
+authors:
+  - name: "University of Florida College of Dentistry"
+    link: "https://github.com/uflcod"
+publishers:
+  - name: "University of Florida College of Dentistry"
+    link: "https://github.com/uflcod"
+contributors:
+  - name: "Matthew Diller"
+  - name: "Nivedita Dutta (Chowdhury)"
+  - name: "Bill Duncan"
+  - name: "Alexander D. Diehl"
+  - name: "Finn Wilson"
+  - name: "Ava E. Cunningham"
+  - name: "Ram A. N. R. Challa"
+  - name: "Elena Milivinti"
+description: "The International Classification of Orofacial Pain Ontology (ICOP) contains terms for defining and classifying Orofacial Pain types."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://github.com/uflcod/pain-ontology", "https://bioportal.bioontology.org/ontologies/ICOP"]
+sources:
+  - url: https://raw.githubusercontent.com/uflcod/pain-ontology/v2026-09-29/subsets/icop.owl
+    sha256: "8882da300f6d6bf25634d731a44c320ab7875919e14d64b13dd0167baff3c579"
+    size: 825070
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

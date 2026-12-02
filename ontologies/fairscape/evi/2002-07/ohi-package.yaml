@@ -1,0 +1,29 @@
+namespace: fairscape
+name: evi
+version: "2002-07"
+language: owl
+syntax: rdfxml
+roots: [evi.owl]
+licenses: ["CC-BY-NC-SA-2.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "EVI: Evidence Graph Ontology"
+authors:
+  - name: "Sadnan Al Manir"
+    link: "https://orcid.org/0000-0003-4647-3877"
+  - name: "Timothy Clark"
+    link: "https://orcid.org/0000-0003-4060-7360"
+publishers:
+  - name: "evidencegraph"
+    link: "https://github.com/evidencegraph"
+contributors:
+  - name: "https://github.com/jniestroy"
+  - name: "https://github.com/mlev71"
+description: "The Evidence Graph ontology extends core concepts from the W3C Provenance Ontology PROV-O and Bioschemas' Profiles to describe evidence for correctness of findings in biomedical publications."
+keywords: []
+domains: [data-and-metadata, science-and-research]
+originalSources: ["https://evidencegraph.github.io/EVI/", "https://github.com/evidencegraph/EVI", "https://bioportal.bioontology.org/ontologies/EVI"]
+sources:
+  - url: https://raw.githubusercontent.com/evidencegraph/EVI/v1.6/Ontology/versions/v1.0/evi.owl
+    sha256: "0a62d4cb3fbcb6eac4368edd90662a909f019132c6a4c67809895d53786249a5"
+    size: 52951

@@ -1,0 +1,32 @@
+namespace: obo
+name: ocvdae
+version: "1.0.1"
+language: owl
+syntax: rdfxml
+roots: [ocvdae.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "OCVDAE: Ontology of Cardiovascular Disease Drug Adverse Events"
+authors:
+  - name: "Jiangan Xie"
+  - name: "Mei Li"
+  - name: "Liwei Wang"
+publishers:
+  - name: "Jiangan Xie"
+  - name: "Mei Li"
+  - name: "Liwei Wang"
+contributors:
+  - name: "Yongqun \"Oliver\" He"
+description: "OCVDAE is a biomedical ontology of cardiovascular disease drug-associated adverse events."
+keywords: ["An ontology of adverse events associated with cardiovascular disease drugs."]
+domains: [health-and-medicine]
+originalSources: ["https://bioportal.bioontology.org/ontologies/OCVDAE"]
+sources:
+  - url: https://data.bioontology.org/ontologies/OCVDAE/submissions/1/download
+    name: ocvdae.owl
+    sha256: "0a451820a0d0b2241916affb821edaad48c42428b8b364f8d22bcbff02abcda9"
+    size: 6735508
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

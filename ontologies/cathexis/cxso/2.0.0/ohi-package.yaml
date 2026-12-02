@@ -1,0 +1,25 @@
+namespace: cathexis
+name: cxso
+version: "2.0.0"
+language: owl
+syntax: rdfxml
+roots: [cxso.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Cathexis Somatic Ontology (CSO)"
+authors:
+  - name: "Justin DeGarbo"
+publishers:
+  - name: "Cathexis Health LLC"
+description: "The Cathexis Somatic Ontology (CSO) is an open, machine-readable vocabulary for first-person somatic experience."
+keywords: []
+domains: [health-and-medicine, psychology-and-cognitive-science]
+originalSources: ["https://github.com/cathexis-health/cxso", "https://bioportal.bioontology.org/ontologies/CXSO"]
+sources:
+  - url: https://raw.githubusercontent.com/cathexis-health/cxso/v2.0.0/cxso.owl
+    sha256: "9765cec7a1a1e2d2d5e19d880afe6cdc7b1d233daf79e61839ce21cb7f7c70c1"
+    size: 242532
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

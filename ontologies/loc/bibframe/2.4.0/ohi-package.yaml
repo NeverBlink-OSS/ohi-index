@@ -1,0 +1,24 @@
+namespace: loc
+name: bibframe
+version: "2.4.0"
+language: owl
+syntax: rdfxml
+roots: [bibframe.rdf]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "BIBFRAME vocabulary"
+authors:
+  - name: "Network Development and MARC Standards Office"
+    link: "https://github.com/lcnetdev"
+publishers:
+  - name: "Network Development and MARC Standards Office"
+    link: "https://github.com/lcnetdev"
+description: "The Bibframe vocabulary consists of RDF classes and properties used for the description of items cataloged principally by libraries, but may also be used to describe items cataloged by museums and archives."
+keywords: []
+domains: [publishing-and-scholarly-communication, data-and-metadata]
+originalSources: ["https://www.loc.gov/bibframe/", "https://github.com/lcnetdev/bibframe-ontology", "https://bioportal.bioontology.org/ontologies/BIBFRAME"]
+sources:
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

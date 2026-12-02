@@ -1,0 +1,28 @@
+namespace: materialdigital
+name: vto
+version: "2.2.3"
+language: owl
+syntax: turtle
+roots: [vto.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Vickers Test Ontology (VTO)"
+authors:
+  - name: "Beygi Nasrabadi, Hossein (www.orcid.org/0000-0002-3092-0532)"
+  - name: "Skrotzki, Birgit"
+publishers:
+  - name: "Beygi Nasrabadi, Hossein (www.orcid.org/0000-0002-3092-0532)"
+  - name: "Skrotzki, Birgit"
+description: "KupferDigital project (www.materialdigital.de/project/1)."
+keywords: []
+domains: [materials, manufacturing-and-engineering]
+originalSources: ["https://gitlab.com/kupferdigital/process-graphs/vickers-hardness-test", "https://matportal.org/ontologies/VTO"]
+sources:
+  - url: https://rest.matportal.org/ontologies/VTO/submissions/1/download
+    name: vto.ttl
+    sha256: "a569fe0da197f7c181e979943ef5ba9c46a7a983e9bd835bdeb3967bc07b0145"
+    size: 34785
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

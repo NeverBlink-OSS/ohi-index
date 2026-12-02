@@ -1,0 +1,26 @@
+namespace: ivoa
+name: object-type
+version: "2020-10-06"
+language: owl
+syntax: turtle
+roots: [object-type.ttl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Object Types"
+authors:
+  - name: "Simbad"
+publishers:
+  - name: "International Virtual Observatory Alliance"
+description: "A vocabulary of types of astronomical objects, ranging from stars to galaxies."
+keywords: []
+domains: [physics-and-astronomy]
+originalSources: ["http://www.ivoa.net/rdf/object-type", "https://github.com/ivoa-std/Vocabularies/tree/master/object-type", "https://ontoportal-astro.eu/ontologies/IVOA_OBJ_TYPE"]
+sources:
+  - url: https://data.ontoportal-astro.eu/ontologies/IVOA_OBJ_TYPE/submissions/1/download
+    name: object-type.ttl
+    sha256: "3d7e785b64022628b4774e13fbce66d79dceecc3bb35348e90ac8c7bc77d4bf8"
+    size: 39268
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

@@ -1,0 +1,27 @@
+namespace: soil
+name: sfwo
+version: "2022-02-15"
+language: owl
+syntax: rdfxml
+roots: [sfwo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Soil Trophic Web Ontology"
+authors:
+  - name: "Nicolas Le Guillarme"
+  - name: "Mickaël Hedde"
+publishers:
+  - name: "Nicolas Le Guillarme"
+  - name: "Mickaël Hedde"
+description: "The Soil Food Web Ontology (SFWO) is a domain ontology which represents and maps together knowledge about trophic interactions (consumer-resource relationships) and trophic groups (feeding habits, diets), with a focus on soil food webs."
+keywords: []
+domains: [ecology-and-biodiversity, earth-and-environment]
+originalSources: ["https://github.com/nleguillarme/soil_food_web_ontology/", "https://github.com/nleguillarme/soil_food_web_ontology", "https://agroportal.eu/ontologies/SFWO"]
+sources:
+  - url: https://raw.githubusercontent.com/nleguillarme/soil_food_web_ontology/v2022-02-15/sfwo.owl
+    sha256: "0511650079bf898e834635c005d0a84a61b5e8b35e8aad9c9117750309bca64f"
+    size: 883129
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

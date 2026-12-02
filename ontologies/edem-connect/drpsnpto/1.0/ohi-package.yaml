@@ -1,0 +1,26 @@
+namespace: edem-connect
+name: drpsnpto
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [drpsnpto.owl]
+licenses: ["CC-BY-NC-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Dementia-Related Psychotic Symptoms Non-Pharmacological Treatment Ontology (DRPSNPTO)"
+authors:
+  - name: "Zhenyu Zhang"
+publishers:
+  - name: "Zhenyu Zhang"
+description: "The DRPSNPTO ontology represents the domain knowledge specific to non-pharmacological treatment of psychotic symptoms in dementia in the long-term care setting."
+keywords: []
+domains: [health-and-medicine, psychology-and-cognitive-science]
+originalSources: ["https://bioportal.bioontology.org/ontologies/DRPSNPTO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/DRPSNPTO/submissions/1/download
+    name: drpsnpto.owl
+    sha256: "ef0f04bfd20d1f34008f5e11238c05bb978a9542595a641a9b833af31693910b"
+    size: 575707
+  - url: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
+    sha256: "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd"
+    size: 20850

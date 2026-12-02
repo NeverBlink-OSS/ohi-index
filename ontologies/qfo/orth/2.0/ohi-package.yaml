@@ -1,0 +1,39 @@
+namespace: qfo
+name: orth
+version: "2.0"
+language: owl
+syntax: turtle
+roots: [orth.ttl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Orthology Ontology"
+authors:
+  - name: "Tarcisio Mendes de Farias"
+  - name: "Jesualdo Tomás Fernández-Breis"
+  - name: "Hirokazu Chiba"
+publishers:
+  - name: "Quest for Orthologs consortium"
+    link: "http://questfororthologs.org"
+contributors:
+  - name: "Christophe Dessimoz"
+  - name: "Erick Antezana"
+  - name: "Tarcisio Mendes de Farias"
+  - name: "Jesualdo Tomás Fernández-Breis"
+  - name: "Ikuo Uchiyama"
+  - name: "María del Carmen Legaz-García"
+  - name: "Hirokazu Chiba"
+  - name: "Dmitry Kuznetsov"
+  - name: "Florent Villers"
+description: "The ORTH ontology mainly accommodates three different types of data structures to represent homology information."
+keywords: []
+domains: [molecular-and-cell-biology]
+originalSources: ["https://github.com/qfo/OrthologyOntology", "https://bioportal.bioontology.org/ontologies/ORTH"]
+sources:
+  - url: https://raw.githubusercontent.com/qfo/OrthologyOntology/ddd226053533d1ccdabf213ea7d8826202ecf853/docs/ontology.ttl
+    name: orth.ttl
+    sha256: "3a5bf87433b23441c06d78d15cd53ae973780a17e3a4a387d0fdbb0b4838aef1"
+    size: 90527
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

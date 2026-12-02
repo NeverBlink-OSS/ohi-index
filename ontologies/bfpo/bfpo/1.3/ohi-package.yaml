@@ -1,0 +1,26 @@
+namespace: bfpo
+name: bfpo
+version: "1.3"
+language: owl
+syntax: rdfxml
+roots: [bfpo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Bioreactor Fermentation Process Ontology"
+authors:
+  - name: "Karen Viviana Muñoz Portilla"
+publishers:
+  - name: "Universidad del Cauca"
+description: "Ontología de dominio que formaliza el conocimiento del bioproceso de fermentación en biorreactor."
+keywords: []
+domains: [manufacturing-and-engineering, molecular-and-cell-biology]
+originalSources: ["https://bioportal.bioontology.org/ontologies/BFPO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/BFPO/submissions/4/download
+    name: bfpo.owl
+    sha256: "dc6a1cf92639ae7e3fd62df42ca16dd9c82beab3ea19eb5d1f430ca67e4b3834"
+    size: 106233
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

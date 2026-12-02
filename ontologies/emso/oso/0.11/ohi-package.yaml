@@ -1,0 +1,26 @@
+namespace: emso
+name: oso
+version: "0.11"
+language: owl
+syntax: turtle
+roots: [oso.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Observatories of the Seas Ontology"
+authors:
+  - name: "Steven PIEL"
+publishers:
+  - name: "Steven PIEL"
+description: "Ontology describing the relationships between Regional Facilities, Sites, Platforms, Research Infrastructures, Organizations, Cruises, and the persons in charge of each levels."
+keywords: ["EMSO, observatories, ontology, OSO, EarthPortal"]
+domains: [earth-and-environment, sensors-and-devices]
+originalSources: ["https://github.com/emso-eric/oso-ontology", "https://earthportal.eu/ontologies/OSO"]
+sources:
+  - url: https://data.earthportal.eu/ontologies/OSO/submissions/2/download
+    name: oso.ttl
+    sha256: "8602391ea180cd687b1ac1d73040f09006db2182912dba0cbde8c43aef13bc6f"
+    size: 131506
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

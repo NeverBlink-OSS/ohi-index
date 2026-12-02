@@ -1,0 +1,33 @@
+namespace: foodkg
+name: wtm-ingredient
+version: "2019-04-12"
+language: owl
+syntax: rdfxml
+roots: [wtm-ingredient.rdf]
+licenses: ["MIT"]
+licenseFiles: [LICENSE]
+dependencies: ["foodkg/wtm-food@2019-04-12", "omg/specification-metadata@20140801"]
+title: "What to Make Individuals"
+authors:
+  - name: "WhatToMake"
+publishers:
+  - name: "WhatToMake"
+contributors:
+  - name: "Kevin Blissett"
+  - name: "Miao Qi"
+  - name: "Yarden Ne'eman"
+    link: "https://orcid.org/0000-0002-3017-2722"
+  - name: "Forest Eckhardt"
+description: "The goal of this project is to create a system capable of recommending recipes to a user subject to the ingredients that user has on hand and the time they want to spend cooking."
+keywords: []
+domains: [agriculture-and-food]
+originalSources: ["https://github.com/foodkg/foodkg.github.io", "https://agroportal.eu/ontologies/WTM-IO"]
+sources:
+  - url: https://raw.githubusercontent.com/foodkg/foodkg.github.io/98418e46716968e380bf5e3d46b2b4879a121c25/ontologies/WhatToMake_Individuals.rdf
+    name: wtm-ingredient.rdf
+    sha256: "95a3f8bc84925ca61547c791e87d091765fc7360dc2ab6faaf3dd31e2cab4e13"
+    size: 113475
+  - url: https://raw.githubusercontent.com/spdx/license-list-data/v3.29.0/text/MIT.txt
+    name: LICENSE
+    sha256: "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5"
+    size: 1078

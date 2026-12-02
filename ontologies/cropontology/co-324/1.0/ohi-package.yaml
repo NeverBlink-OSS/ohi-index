@@ -1,0 +1,55 @@
+namespace: cropontology
+name: co-324
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [co-324.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Sorghum ontology"
+authors:
+  - name: "Ibrahima Sissoko"
+    link: "https://orcid.org/0009-0008-8430-2343"
+  - name: "Eva Weltzien"
+    link: "https://orcid.org/0000-0003-4484-1170"
+  - name: "Jean-François Rami"
+    link: "https://orcid.org/0000-0002-5679-3877"
+  - name: "Niaba Temé"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Ibrahima Sissoko"
+    link: "https://orcid.org/0009-0008-8430-2343"
+  - name: "Eva Weltzien"
+    link: "https://orcid.org/0000-0003-4484-1170"
+  - name: "Jean-François Rami"
+    link: "https://orcid.org/0000-0002-5679-3877"
+  - name: "Niaba Temé"
+  - name: "Praveen Reddy"
+  - name: "David Pot"
+    link: "https://orcid.org/0000-0001-6144-8448"
+  - name: "Françoise Potier"
+  - name: "Clarisse Barro-Kondombo"
+  - name: "Rekiya Abdulmalik"
+  - name: "Aru John Charles"
+  - name: "Nofou Ouedraogo"
+    link: "https://1000farms.net/"
+  - name: "Mary Yeye"
+    link: "https://orcid.org/0000-0002-2448-4375"
+  - name: "Daniel Aba"
+  - name: "Edward Mwenda"
+  - name: "Aboubacar Toure"
+description: "Sorghum TDv5 Ontology."
+keywords: []
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_324-sorghum-traits", "https://agroportal.eu/ontologies/CO_324"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_324/submissions/60/download
+    name: co-324.rdf
+    sha256: "54c4e34ede4ced002d8603a08bb7698d87d4d7e51a30961467b624d7bb3040ef"
+    size: 921555
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

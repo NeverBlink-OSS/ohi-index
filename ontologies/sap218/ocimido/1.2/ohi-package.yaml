@@ -1,0 +1,25 @@
+namespace: sap218
+name: ocimido
+version: "1.2"
+language: owl
+syntax: rdfxml
+roots: [ocimido.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Ocular Immune-Mediated Inflammatory Diseases Ontology"
+authors:
+  - name: "Samantha Pendleton"
+publishers:
+  - name: "Samantha Pendleton"
+description: "Ocular Immune-Mediated Inflammatory Disease Ontology."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://github.com/sap218/ocimido", "https://bioportal.bioontology.org/ontologies/OCIMIDO"]
+sources:
+  - url: https://raw.githubusercontent.com/sap218/ocimido/debb7d3f45b15b49aab668745b5fd4da800131fe/ontology/ocimido.owl
+    sha256: "71e9cec802bc4a2a75af295eb8270dc2d5279c30b47860d608ec3d58d81e79a6"
+    size: 812986
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

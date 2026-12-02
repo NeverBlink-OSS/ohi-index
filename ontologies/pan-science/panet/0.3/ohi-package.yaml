@@ -1,0 +1,30 @@
+namespace: pan-science
+name: panet
+version: "0.3"
+language: owl
+syntax: rdfxml
+roots: [panet.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "PaN Experimental technique"
+authors:
+  - name: "Daniel Iyayi"
+  - name: "Silvia da Graca Ramos"
+  - name: "Steve Collins"
+publishers:
+  - name: "Daniel Iyayi"
+  - name: "Silvia da Graca Ramos"
+  - name: "Steve Collins"
+description: "PaN Experimental ontology part of the ExPaNDs project."
+keywords: []
+domains: [physics-and-astronomy, science-and-research]
+originalSources: ["https://bioportal.bioontology.org/ontologies/PANET"]
+sources:
+  - url: https://data.bioontology.org/ontologies/PANET/submissions/16/download
+    name: panet.owl
+    sha256: "538af745ed51dbcee89523610232024eaf43520b5e119327c07d090bb6c1cea0"
+    size: 40235
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

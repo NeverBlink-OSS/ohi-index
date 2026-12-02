@@ -1,0 +1,26 @@
+namespace: nfdi4plants
+name: miappe-dp-v2
+version: "1.1"
+language: owl
+syntax: turtle
+roots: [miappe-dp-v2.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "DataPlant MIAPPE Ontology V2"
+authors:
+  - name: "Daniel Martini"
+publishers:
+  - name: "Daniel Martini"
+description: "This ontology is based off of the MIAPPE checklist (https://github.com/MIAPPE/MIAPPE/blob/master/MIAPPE_Checklist_Data_Model.pdf) and was designed by the DataPLANT team to help fill out MIAPPE-related templates in Swate."
+keywords: []
+domains: [agriculture-and-food, data-and-metadata]
+originalSources: ["https://agroportal.eu/ontologies/MIAPPE-DP-V2"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/MIAPPE-DP-V2/submissions/1/download
+    name: miappe-dp-v2.ttl
+    sha256: "ec108ddc5dedffc81d4e98ee28725380c7ecb6631ef2f52105bd5d06f1fcdf9a"
+    size: 151901
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,31 @@
+namespace: deal-us
+name: amrf
+version: "0.1.0"
+language: owl
+syntax: turtle
+roots: [amrf.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "AMRF: AntiMicrobial Resistance Framework vocabulary"
+authors:
+  - name: "María Quirós Quiroga"
+    link: "https://orcid.org/0009-0005-7434-9883"
+  - name: "Daniel Ayala"
+    link: "https://orcid.org/0000-0003-2095-1009"
+  - name: "Fernando Sola"
+    link: "https://orcid.org/0000-0003-1685-3270"
+publishers:
+  - name: "Data Engineering Applications Lab"
+    link: "https://deal.us.es"
+description: "Terms to describe antimicrobial resistance prediction models and the processing steps that prepare their inputs, so that a framework can discover which models can be applied to a sample."
+keywords: []
+domains: [health-and-medicine, molecular-and-cell-biology]
+originalSources: ["https://github.com/DEAL-US/Cocos", "https://bioportal.bioontology.org/ontologies/AMRF"]
+sources:
+  - url: https://raw.githubusercontent.com/DEAL-US/Cocos/c17fa2fbe4af77e8280421fe8fb0c532f8a7dd96/app/semantics/vocab/amrf.ttl
+    sha256: "10e15378ef1d123c2fb1cc359f3eee8b2aaf710fb2645bcb75af74f09da05ad5"
+    size: 3924
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

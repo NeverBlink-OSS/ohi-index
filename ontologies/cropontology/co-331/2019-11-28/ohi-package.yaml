@@ -1,0 +1,74 @@
+namespace: cropontology
+name: co-331
+version: "2019-11-28"
+language: owl
+syntax: rdfxml
+roots: [co-331.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Sweetpotato ontology"
+authors:
+  - name: "Raúl Cordova"
+    link: "https://orcid.org/0000-0001-7589-9637"
+  - name: "Vilma Hualla Mamani"
+    link: "https://orcid.org/0000-0003-0595-5271"
+  - name: "Dieudonné Harahagazwe"
+    link: "https://orcid.org/0000-0002-1337-1041"
+  - name: "Raúl Eyzaguirre"
+    link: "https://orcid.org/0000-0002-7428-4689"
+  - name: "Robert O. M. Mwanga"
+    link: "https://orcid.org/0000-0003-4405-2745"
+  - name: "Genoveva Rossel"
+    link: "https://orcid.org/0000-0003-2796-9674"
+  - name: "Wolfgang J. Gruneberg"
+    link: "https://orcid.org/0000-0002-8306-6704"
+  - name: "Jorge Espinoza"
+    link: "https://orcid.org/0000-0002-5147-3591"
+  - name: "Maria Andrade"
+  - name: "Harrison Dapaah"
+  - name: "Sammy Agili"
+    link: "https://orcid.org/0009-0009-4025-7971"
+  - name: "Felistus P. Ndingo-Chipungu"
+    link: "https://orcid.org/0000-0002-4926-8652"
+  - name: "Sreekanth Attaluri"
+  - name: "Regina Kapinga"
+    link: "https://orcid.org/0000-0002-6551-2942"
+  - name: "Tinh Nguyen"
+  - name: "Xie Kaiyung"
+  - name: "Koko Tjintokohadi"
+  - name: "Ted Carey"
+    link: "https://orcid.org/0000-0003-1007-2529"
+  - name: "Jan Low"
+    link: "https://orcid.org/0000-0001-8170-6045"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Vilma Hualla Mamani"
+    link: "https://orcid.org/0000-0003-0595-5271"
+  - name: "Reinhard Simon"
+    link: "https://orcid.org/0000-0002-4608-9077"
+  - name: "Raúl Eyzaguirre"
+    link: "https://orcid.org/0000-0002-7428-4689"
+  - name: "Genoveva Rossel"
+    link: "https://orcid.org/0000-0003-2796-9674"
+  - name: "Wolfgang J. Gruneberg"
+    link: "https://orcid.org/0000-0002-8306-6704"
+  - name: "Maria Andrade"
+  - name: "Bernard Yada"
+  - name: "Godwill Makunde"
+    link: "https://orcid.org/0000-0002-9003-7266"
+  - name: "Rueben Ssali"
+description: "Sweet Potato Trait Dictionary in template v5."
+keywords: ["sweet potato traits"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_331-sweetpotato-traits", "https://agroportal.eu/ontologies/CO_331"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_331/submissions/61/download
+    name: co-331.rdf
+    sha256: "484524955c298f94d4b935da3e5a47164340e0067d81dc9f7451e486aebdc3cf"
+    size: 1114686
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

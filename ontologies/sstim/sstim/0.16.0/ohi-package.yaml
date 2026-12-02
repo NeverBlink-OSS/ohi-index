@@ -1,0 +1,26 @@
+namespace: sstim
+name: sstim
+version: "0.16.0"
+language: owl
+syntax: rdfxml
+roots: [sstim.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Sensory Stimulation Ontology (SSTIM)"
+authors:
+  - name: "Renato Fabbri"
+publishers:
+  - name: "Renato Fabbri"
+description: "An OWL 2 ontology for describing parameter-specified delivery of structured sensory input, including techniques, protocols, implementations, exposure conditions, observations, safety metadata, and evidence-qualified claims."
+keywords: []
+domains: [health-and-medicine, psychology-and-cognitive-science]
+originalSources: ["https://w3c-cg.github.io/sstim/ontology/docs/", "https://github.com/w3c-cg/sstim", "https://bioportal.bioontology.org/ontologies/SSTIM"]
+sources:
+  - url: https://data.bioontology.org/ontologies/SSTIM/submissions/29/download
+    name: sstim.owl
+    sha256: "7a2133692b6adcca6e411c79c91868954d37112545ea2c2c427e27fb6f73bb11"
+    size: 1239332
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

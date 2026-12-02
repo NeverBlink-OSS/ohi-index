@@ -1,0 +1,28 @@
+namespace: mdo
+name: mdo-full
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [mdo-full.owl]
+licenses: ["MIT"]
+licenseFiles: [LICENSE]
+dependencies: ["mdo/core@1.0", "mdo/mdo-calc@1.0", "mdo/mdo-struc@1.0", "mdo/mdoprov@1.0"]
+title: "Materials Design Ontology - Full"
+authors:
+  - name: "Huanyu Li"
+publishers:
+  - name: "Huanyu Li"
+contributors:
+  - name: "Patrick Lambrix"
+  - name: "Rickard Armiento"
+description: "This is the Materials Design Ontology."
+keywords: []
+domains: [materials, chemistry]
+originalSources: ["https://github.com/huanyu-li/Materials-Design-Ontology", "https://matportal.org/ontologies/MDO-FULL"]
+sources:
+  - url: https://raw.githubusercontent.com/huanyu-li/Materials-Design-Ontology/84082e8a640149b6fd0157be2bfd0437e718183d/mdo-full.owl
+    sha256: "ab4ff9d544985ed22ae211d233af82a7674bf3c888c82c4d3618f3bb8b49e89a"
+    size: 3477
+  - url: https://github.com/huanyu-li/Materials-Design-Ontology/blob/9d0fd411b6c398fe90c842be568b751908041326/LICENSE
+    sha256: "2f32d3f3825d66ba17eb59662ea9b12905e30cd6c6c5715c6881accf7cf3c166"
+    size: 1052

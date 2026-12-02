@@ -1,0 +1,63 @@
+namespace: obo
+name: iao
+version: "2015-02-23"
+language: owl
+syntax: rdfxml
+roots: [iao.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Information Artifact Ontology"
+authors:
+  - name: "IAO"
+    link: "https://github.com/information-artifact-ontology"
+publishers:
+  - name: "IAO"
+    link: "https://github.com/information-artifact-ontology"
+contributors:
+  - name: "Adam Goldstein"
+  - name: "Alan Ruttenberg"
+  - name: "Albert Goldfain"
+  - name: "Barry Smith"
+  - name: "Bjoern Peters"
+  - name: "Carlo Torniai"
+  - name: "Chris Mungall"
+  - name: "Chris Stoeckert"
+  - name: "Christian A. Boelling"
+  - name: "Darren Natale"
+  - name: "David Osumi-Sutherland"
+  - name: "Gwen Frishkoff"
+  - name: "Holger Stenzhorn"
+  - name: "James A. Overton"
+  - name: "James Malone"
+  - name: "Jennifer Fostel"
+  - name: "Jie Zheng"
+  - name: "Jonathan Rees"
+  - name: "Larisa Soldatova"
+  - name: "Lawrence Hunter"
+  - name: "Mathias Brochhausen"
+  - name: "Matt Brush"
+  - name: "Melanie Courtot"
+  - name: "Michel Dumontier"
+  - name: "Paolo Ciccarese"
+  - name: "Pat Hayes"
+  - name: "Philippe Rocca-Serra"
+  - name: "Randy Dipert"
+  - name: "Ron Rudnicki"
+  - name: "Satya Sahoo"
+  - name: "Sivaram Arabandi"
+  - name: "Werner Ceusters"
+  - name: "William Duncan"
+  - name: "William Hogan"
+  - name: "Yongqun (Oliver) He"
+description: "An information artifact is, loosely, a dependent continuant or its bearer that is created as the result of one or more intentional processes."
+keywords: []
+domains: [data-and-metadata]
+originalSources: ["https://github.com/information-artifact-ontology/IAO", "http://purl.obolibrary.org/obo/iao/2015-02-23/iao.owl"]
+sources:
+  - url: https://raw.githubusercontent.com/information-artifact-ontology/IAO/releases/2015-02-23/iao.owl
+    sha256: "5252243e1820e779525080d24236548376a2b558225cefdabee647ee468bbd75"
+    size: 460534
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

@@ -1,0 +1,24 @@
+namespace: obo
+name: actan
+version: "2026-10-13"
+language: owl
+syntax: rdfxml
+roots: [actan.owl]
+licenses: ["CC0-1.0"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Active Animals Behaviour Ontology"
+authors:
+  - name: "Karina M. Torres"
+  - name: "Ditch Townsend"
+publishers:
+  - name: "Karina M. Torres"
+  - name: "Ditch Townsend"
+description: "This is an editable reference ontology for animal behaviours."
+keywords: []
+domains: [organisms-and-anatomy, ecology-and-biodiversity]
+originalSources: ["https://bioportal.bioontology.org/ontologies/ACTAN"]
+sources:
+  - url: https://github.com/Active-Animals/ACTAN-ontology/blob/910d2a1a4e7368506491e47abcbebcfbb2031505/LICENSE
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

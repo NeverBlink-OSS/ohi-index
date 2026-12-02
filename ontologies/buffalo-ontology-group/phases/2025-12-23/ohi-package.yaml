@@ -1,0 +1,36 @@
+namespace: buffalo-ontology-group
+name: phases
+version: "2025-12-23"
+language: owl
+syntax: rdfxml
+roots: [phases.owl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Promoting Health Aging through Semantic Enrichment of Solitude Research (PHASES) Ontology"
+authors:
+  - name: "Buffalo-Ontology-Group"
+    link: "https://github.com/Buffalo-Ontology-Group"
+publishers:
+  - name: "Buffalo-Ontology-Group"
+    link: "https://github.com/Buffalo-Ontology-Group"
+contributors:
+  - name: "Damayanthi Jesudas"
+  - name: "Oliver He"
+  - name: "Bill Duncan"
+  - name: "John Beverley"
+  - name: "Jie Zheng"
+  - name: "Leo Yeh"
+  - name: "Finn Wilson"
+  - name: "Sam Smith"
+description: "PHASES provides an ontology for integrating research in solitude and gerotranscendence."
+keywords: []
+domains: [psychology-and-cognitive-science, health-and-medicine]
+originalSources: ["https://github.com/Buffalo-Ontology-Group/phases", "https://bioportal.bioontology.org/ontologies/PHASES"]
+sources:
+  - url: https://raw.githubusercontent.com/Buffalo-Ontology-Group/phases/v2025-12-23/phases.owl
+    sha256: "2464216058600b0b3618ca0fe3621ef3d01e96e9231e482f3d016ad2d4675f4c"
+    size: 322842
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

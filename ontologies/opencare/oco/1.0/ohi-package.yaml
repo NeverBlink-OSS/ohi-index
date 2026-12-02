@@ -1,0 +1,28 @@
+namespace: opencare
+name: oco
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [oco.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "OCO: Open healthCare Ontology"
+authors:
+  - name: "Bain, Debanjali"
+  - name: "Dutta, Biswanath"
+publishers:
+  - name: "Bain, Debanjali"
+  - name: "Dutta, Biswanath"
+description: "Open healthCare Ontology (OpenCare) is an integrated metadata vocabulary expressed as an ontological data model, to facilitate the effective reasoning of patient-specific electronic health record (EHR) data."
+keywords: []
+domains: [health-and-medicine, data-and-metadata]
+originalSources: ["https://w3id.org/opencare", "https://bioportal.bioontology.org/ontologies/OCO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/OCO/submissions/2/download
+    name: oco.rdf
+    sha256: "c2a88894731725abcb9dce7682c166f31b627fdc416870c0dc9c7f64ba001dd1"
+    size: 386135
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

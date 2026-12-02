@@ -1,0 +1,28 @@
+namespace: wikipathways
+name: wp
+version: "2022-09-25"
+language: owl
+syntax: turtle
+roots: [wp.ttl]
+licenses: ["Apache-2.0"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "WikiPathways WP Ontology"
+authors:
+  - name: "WikiPathways"
+    link: "https://www.wikipathways.org"
+publishers:
+  - name: "WikiPathways"
+    link: "https://www.wikipathways.org"
+description: "The WP ontology for WikiPathways."
+keywords: []
+domains: [molecular-and-cell-biology, data-and-metadata]
+originalSources: ["https://www.wikipathways.org/", "https://github.com/wikipathways/WpVocabularies", "https://bioportal.bioontology.org/ontologies/WIKIPATHWAYS"]
+sources:
+  - url: https://raw.githubusercontent.com/wikipathways/WpVocabularies/bed3ddccc8a3926bef0239e52929539123789757/OWL/wp.owl
+    name: wp.ttl
+    sha256: "0664093ef0db582c33e2fc2410a1814e467af79fd94a53eaa4b01f864a79752c"
+    size: 13670
+  - url: https://github.com/wikipathways/WpVocabularies/blob/bed3ddccc8a3926bef0239e52929539123789757/LICENSE
+    sha256: "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08"
+    size: 11358

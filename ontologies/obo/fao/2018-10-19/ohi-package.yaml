@@ -1,0 +1,27 @@
+namespace: obo
+name: fao
+version: "2018-10-19"
+language: owl
+syntax: rdfxml
+roots: [fao.owl]
+licenses: ["CC0-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Fungal Gross Anatomy Ontology"
+authors:
+  - name: "obophenotype"
+    link: "https://github.com/obophenotype"
+publishers:
+  - name: "obophenotype"
+    link: "https://github.com/obophenotype"
+description: "A structured controlled vocabulary for the anatomy of fungi."
+keywords: []
+domains: [organisms-and-anatomy]
+originalSources: ["https://github.com/obophenotype/fungal-anatomy-ontology", "https://bioportal.bioontology.org/ontologies/FAO"]
+sources:
+  - url: https://raw.githubusercontent.com/obophenotype/fungal-anatomy-ontology/v2018-10-19/fao.owl
+    sha256: "fc8da63ab097c9d8ad2c86d3d89e13d3cf76d2ed586f4d52792d5401d62ff96c"
+    size: 185684
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

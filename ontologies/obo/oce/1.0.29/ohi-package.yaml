@@ -1,0 +1,29 @@
+namespace: obo
+name: oce
+version: "1.0.29"
+language: owl
+syntax: rdfxml
+roots: [oce.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "OCE: Ontology of Chemical Elements"
+authors:
+  - name: "Kaiyong Liu"
+  - name: "Yongqun \"Oliver\" He"
+  - name: "Sam Smith"
+publishers:
+  - name: "ontologyofchemicalelements"
+    link: "https://github.com/ontologyofchemicalelements"
+description: "OCE is a formal ontology that represents various chemical elements from Mendeleev's 1871 periodic table."
+keywords: ["OCE: A formal ontology in the area of chemical elements"]
+domains: [chemistry]
+originalSources: ["https://github.com/ontologyofchemicalelements/OCE", "https://bioportal.bioontology.org/ontologies/OCE"]
+sources:
+  - url: https://raw.githubusercontent.com/ontologyofchemicalelements/OCE/d2f2a6c2f5b4f43b9b85fc03d74b9cc7529a3bfc/src/oce-merged.owl
+    name: oce.owl
+    sha256: "4a32cce0f67898413c33bc4f774b3b8483f4de59b978a46cbe2d6dea9e64f3dc"
+    size: 591863
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

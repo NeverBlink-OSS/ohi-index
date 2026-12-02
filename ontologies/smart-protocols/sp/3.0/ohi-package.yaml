@@ -1,0 +1,29 @@
+namespace: smart-protocols
+name: sp
+version: "3.0"
+language: owl
+syntax: rdfxml
+roots: [sp.owl]
+licenses: ["CC-BY-NC-SA-2.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "SMART Protocols Ontology: the modules SP-Document and SP-Workflow are represented in a single ontology."
+authors:
+  - name: "Olga Giraldo"
+    link: "http://oxgiraldo.wordpress.com/"
+publishers:
+  - name: "Olga Giraldo"
+    link: "http://oxgiraldo.wordpress.com/"
+contributors:
+  - name: "http://delicias.dia.fi.upm.es/members/DGarijo/#me"
+  - name: "http://www.alexandergarcia.name/"
+  - name: "http://www.dia.fi.upm.es/index.php?page=oscar-corcho/"
+description: "The SP ontology reuse and expand The Information Artifact Ontology (IAO) to represent the document aspects in the protocol."
+keywords: []
+domains: [science-and-research, molecular-and-cell-biology]
+originalSources: ["https://bioportal.bioontology.org/ontologies/SP"]
+sources:
+  - url: https://data.bioontology.org/ontologies/SP/submissions/4/download
+    name: sp.owl
+    sha256: "e9f700e18293df2708add63d7d4f33ba8e4febcff0d2ef23f968b9ac84ed65ea"
+    size: 374211

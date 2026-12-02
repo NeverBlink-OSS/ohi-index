@@ -1,0 +1,30 @@
+namespace: kupferdigital
+name: tto
+version: "2.2.9"
+language: owl
+syntax: turtle
+roots: [tto.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Tensile Test Ontology (TTO)"
+authors:
+  - name: "Beygi Nasrabadi, Hossein (www.orcid.org/0000-0002-3092-0532)"
+  - name: "Hanke, Thomas"
+  - name: "Skrotzki, Birgit"
+publishers:
+  - name: "Beygi Nasrabadi, Hossein (www.orcid.org/0000-0002-3092-0532)"
+  - name: "Hanke, Thomas"
+  - name: "Skrotzki, Birgit"
+description: "KupferDigital project (www.materialdigital.de/project/1)."
+keywords: []
+domains: [materials, manufacturing-and-engineering]
+originalSources: ["https://gitlab.com/kupferdigital/process-graphs/tensile-test", "https://matportal.org/ontologies/TTO"]
+sources:
+  - url: https://rest.matportal.org/ontologies/TTO/submissions/1/download
+    name: tto.ttl
+    sha256: "65c814e2b229ae1b3f82227deab1d4ca6b642598c78b9476411f36ebf88e3a61"
+    size: 29922
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,27 @@
+namespace: obo
+name: aeo
+version: "2014-12-05"
+language: owl
+syntax: rdfxml
+roots: [aeo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Anatomical Entity Ontology"
+authors:
+  - name: "obophenotype"
+    link: "https://github.com/obophenotype"
+publishers:
+  - name: "obophenotype"
+    link: "https://github.com/obophenotype"
+description: "This version corrects the namespace and includes some flybase alt_IDs."
+keywords: []
+domains: [organisms-and-anatomy]
+originalSources: ["https://github.com/obophenotype/human-developmental-anatomy-ontology/", "https://github.com/obophenotype/human-developmental-anatomy-ontology", "https://bioportal.bioontology.org/ontologies/AEO"]
+sources:
+  - url: https://raw.githubusercontent.com/obophenotype/human-developmental-anatomy-ontology/18921a002cd84c7a34c33573afbd4a901d7f4718/src/ontology/aeo.owl
+    sha256: "8a5d93987509ae30dea044774615dc6bd50751528c889207fdb1c11606b17901"
+    size: 407189
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

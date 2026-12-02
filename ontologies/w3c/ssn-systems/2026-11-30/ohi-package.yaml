@@ -1,0 +1,26 @@
+namespace: w3c
+name: ssn-systems
+version: "2026-11-30"
+language: owl
+syntax: turtle
+roots: [ssn-systems.ttl]
+licenses: ["OGC-1.0", "W3C-20150513"]
+licenseFiles: [LICENSE-ogc-1.0, LICENSE-w3c-20150513]
+dependencies: ["w3c/ssn@2017"]
+title: "System capabilities, operating ranges, and survival ranges ontology"
+authors:
+  - name: "W3C/OGC Spatial Data on the Web Working Group"
+publishers:
+  - name: "World Wide Web Consortium"
+    link: "https://www.w3.org/"
+  - name: "Open Geospatial Consortium"
+    link: "https://www.ogc.org/"
+description: "This ontology describes system capabilities, operating ranges, and survival ranges."
+keywords: []
+domains: [sensors-and-devices, units-and-measurement]
+originalSources: ["http://www.w3.org/ns/ssn/systems/"]
+sources:
+  - url: https://www.w3.org/ns/ssn/systems/
+    name: ssn-systems.ttl
+    sha256: "1750d2b3bb5635261586ef49ecd43278942e84e3328b172a046011b18a11af02"
+    size: 27565

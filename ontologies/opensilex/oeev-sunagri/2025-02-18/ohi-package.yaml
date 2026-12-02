@@ -1,0 +1,27 @@
+namespace: opensilex
+name: oeev-sunagri
+version: "2025-02-18"
+language: owl
+syntax: rdfxml
+roots: [oeev-sunagri.rdf]
+licenses: ["CC-BY-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "OpenSILEX - Sixtine - Vigne"
+authors:
+  - name: "Arnaud Charleroy, Anne Tireau, Lionel Ley, Eric Duchene, Nathalie Ollat , Pascal Neveu"
+publishers:
+  - name: "National Research Institute for Agriculture, Food and the Environment"
+    link: "https://www.inrae.fr/"
+description: "Oeso extention ontology for SIXTINE Vigne."
+keywords: []
+domains: [agriculture-and-food, science-and-research]
+originalSources: ["https://agroportal.eu/ontologies/OESO-SIXTINE-V"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/OESO-SIXTINE-V/submissions/4/download
+    name: oeev-sunagri.rdf
+    sha256: "58a59046bf6d1c225dd0f885afb14e8233c2d50b27d97b234a7195ecb835e560"
+    size: 119359
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

@@ -1,0 +1,28 @@
+namespace: idg
+name: idg-gene-list
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [idg-gene-list.owl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "IDGene"
+authors:
+  - name: "Dusica Vidovic"
+publishers:
+  - name: "Dusica Vidovic"
+contributors:
+  - name: "John Turner,Dusica Vidovic,Amar Koleti,Stephan C. Schürer*"
+description: "Contact: Stephan Schurer: stephan dot schurer at gmail dot com."
+keywords: []
+domains: [molecular-and-cell-biology, health-and-medicine]
+originalSources: ["https://bioportal.bioontology.org/ontologies/IDG_GL"]
+sources:
+  - url: https://data.bioontology.org/ontologies/IDG_GL/submissions/5/download
+    name: idg-gene-list.owl
+    sha256: "9c36054e2e78c4bd90f4de2c6d321b830a6f22cbc409a9429e7dd83e3f5000f9"
+    size: 126758
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

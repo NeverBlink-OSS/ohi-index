@@ -1,0 +1,61 @@
+namespace: cropontology
+name: co-330
+version: "2018-12-01"
+language: owl
+syntax: rdfxml
+roots: [co-330.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Potato ontology"
+authors:
+  - name: "Elisa Salas Murrugarra"
+    link: "https://orcid.org/0000-0002-8247-6920"
+  - name: "Rene Gomez"
+    link: "https://orcid.org/0000-0003-1892-8563"
+  - name: "Raúl Cordova"
+    link: "https://orcid.org/0000-0001-7589-9637"
+  - name: "Stef de Haan"
+    link: "https://orcid.org/0000-0001-8690-1886"
+  - name: "Merideth Boniebale"
+    link: "https://orcid.org/0000-0002-5157-187X"
+  - name: "Vilma Hualla Mamani"
+    link: "https://orcid.org/0000-0003-0595-5271"
+  - name: "Alberto Salas"
+    link: "https://orcid.org/0000-0002-9663-2592"
+  - name: "Dieudonné Harahagazwe"
+    link: "https://orcid.org/0000-0002-1337-1041"
+publishers:
+  - name: "Crop Ontology"
+    link: "http://www.cropontology.org"
+contributors:
+  - name: "Rene Gomez"
+    link: "https://orcid.org/0000-0003-1892-8563"
+  - name: "Merideth Boniebale"
+    link: "https://orcid.org/0000-0002-5157-187X"
+  - name: "Vilma Hualla Mamani"
+    link: "https://orcid.org/0000-0003-0595-5271"
+  - name: "Alberto Salas"
+    link: "https://orcid.org/0000-0002-9663-2592"
+  - name: "Reinhard Simon"
+    link: "https://orcid.org/0000-0002-4608-9077"
+  - name: "Bioversity International"
+    link: "http://www.bioversityinternational.org/"
+  - name: "Ellis Davis"
+  - name: "Van Etten Jacob"
+    link: "https://orcid.org/0000-0001-7554-2558"
+  - name: "Rhys Manner"
+  - name: "Hannele Lindqvist-Kreuze"
+    link: "https://orcid.org/0000-0002-6523-8824"
+description: "The Potato Ontology is part of the Crop Ontology (CO) project."
+keywords: ["potato traits"]
+domains: [agriculture-and-food, organisms-and-anatomy]
+originalSources: ["http://www.cropontology.org/", "https://github.com/Planteome/CO_330-potato-traits", "https://agroportal.eu/ontologies/CO_330"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/CO_330/submissions/57/download
+    name: co-330.rdf
+    sha256: "de9fd2b59ed090a691506a190c3cf079b64ea85b393dfadd876638f9ef27c4b9"
+    size: 892377
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

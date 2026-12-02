@@ -1,0 +1,26 @@
+namespace: inrae
+name: ebo
+version: "1"
+language: owl
+syntax: rdfxml
+roots: [ebo.owl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "EBO - Environmental Biorafinery Ontology"
+authors:
+  - name: "Emilie Fernandez, Pascal Neveu, Virginie Rossard, Anne Tireau, Eric Latrille"
+publishers:
+  - name: "Emilie Fernandez, Pascal Neveu, Virginie Rossard, Anne Tireau, Eric Latrille"
+description: "Authors: Emilie Fernandez, Eric Latrille, Pascal Neveu, Virginie Rossard, Anne Tireau."
+keywords: []
+domains: [earth-and-environment, energy, chemistry]
+originalSources: ["https://forgemia.inra.fr/lbe/opensilexlbe/ontologielbe", "https://agroportal.eu/ontologies/EBO"]
+sources:
+  - url: https://data.agroportal.eu/ontologies/EBO/submissions/4/download
+    name: ebo.owl
+    sha256: "7d908a8e4d90e7114dc02d19b2262cbb6931ffb00e1ca4640cd3c072e6b7137c"
+    size: 140037
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657
