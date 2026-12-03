@@ -17,6 +17,7 @@ publishers:
     link: "https://www.inria.fr/"
 description: "A lightweight vocabulary to create fine-grained access control policies for Linked Data."
 keywords: ["API"]
+domains: [cybersecurity]
 originalSources: ["http://ns.inria.fr/s4ac/v2/s4ac_v2.html"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/s4ac/versions/2011-10-06.n3

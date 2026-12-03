@@ -21,6 +21,7 @@ contributors:
     link: "https://www.unibo.it/sitoweb/silvio.peroni/en"
 description: "Ontology of peer reviews and other reviews of scholarly works."
 keywords: ["peer review", "scholarly publications"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/fr"]
 sources:
   - url: https://github.com/SPAROntologies/fr/blob/6705fc46696fef00ee33f2d46f52e2bfb0f5c04f/LICENSE.md

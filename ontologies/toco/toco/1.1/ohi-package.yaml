@@ -20,6 +20,7 @@ contributors:
   - name: "Stephen McLaughlin"
 description: "A ontology developed for telecommunciation network systems with hybrid technologies, e.g., WiFi, LiFi, LTE, 2G/3G, optical, etc."
 keywords: ["API"]
+domains: [telecommunications]
 originalSources: ["https://lov.linkeddata.es/dataset/vocabs/toco"]
 sources:
   - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt

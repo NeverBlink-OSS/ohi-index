@@ -23,6 +23,7 @@ publishers:
     link: "https://orcid.org/0000-0002-7702-4495"
 description: "The Software Ontology (SWO) is a resource for describing software tools, their types, tasks, versions, provenance and associated data."
 keywords: ["information technology", "software", "OBO"]
+domains: [software-and-computing]
 originalSources: ["https://github.com/allysonlister/swo"]
 publications:
   - title: "The Software Ontology (SWO): a resource for reproducibility in biomedical data analysis, curation and digital preservation"

@@ -17,6 +17,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "This ontology contains terms for defining a context-free grammar."
 keywords: ["computing", "language", "linguistics", "w3"]
+domains: [knowledge-representation]
 originalSources: ["https://www.w3.org/Addressing/BNF.html"]
 sources:
   - url: https://www.w3.org/2000/10/swap/grammar/bnf

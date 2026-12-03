@@ -25,6 +25,7 @@ contributors:
     contact: "nicholas.car@ga.gov.au"
 description: "The data.gov.au Dataset Ontology is an OWL ontology designed to describe the characteristics of datasets published on data.gov.au."
 keywords: ["Government", "Metadata"]
+domains: [data-and-metadata, government-and-public-sector]
 originalSources: ["https://github.com/AGLDWG/dataset-ont"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/donto/versions/2015-06-19.n3

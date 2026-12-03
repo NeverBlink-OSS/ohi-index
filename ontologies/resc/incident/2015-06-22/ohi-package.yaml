@@ -14,6 +14,7 @@ publishers:
   - name: "Bart van Leeuwen"
 description: "Vocabulary to describe the response to a incident by emergency services."
 keywords: ["Methods"]
+domains: [public-safety-and-emergencies]
 originalSources: ["http://vocab.resc.info/incident.html"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/incident/versions/2015-06-22.n3

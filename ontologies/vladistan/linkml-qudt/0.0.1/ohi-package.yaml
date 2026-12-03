@@ -18,6 +18,7 @@ publishers:
     link: "https://blog.v-lad.org"
 description: "Conversion of QUDT ontology to LinkML."
 keywords: ["knowledge-graph", "linkml", "linkml-schema", "ontology", "pydantic", "Computer Science"]
+domains: [units-and-measurement]
 originalSources: ["https://github.com/vladistan/linkml-qudt"]
 sources:
   - url: https://github.com/vladistan/linkml-qudt/blob/4fdf01c5caade8e7f9633044665a7cf8018e038d/src/linkml_qudt/schema/linkml_qudt.yaml

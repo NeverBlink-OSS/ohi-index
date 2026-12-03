@@ -9,7 +9,8 @@ licenseFiles: [legalcode.txt]
 dependencies: []
 title: "Soil Texture Ontology"
 authors:
-  - name: "d.martini@ktbl.de"
+  - name: "Daniel Martini"
+    contact: "d.martini@ktbl.de"
 publishers:
   - name: "Kuratorium für Technik und Bauwesen in der Landwirtschaft"
     link: "https://www.ktbl.de/"

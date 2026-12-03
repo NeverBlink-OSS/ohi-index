@@ -16,6 +16,7 @@ publishers:
     link: "https://www.dnb.de/"
 description: "The DNB RDF Vocabulary (dnb:) is a collection of classes, properties and datatypes used within the DNB's linked data service.It complements the GND Ontology (gndo:) which is specifically geared towards authority data from the Integrated Authority File (GND), whereas this vocabulary is more…"
 keywords: ["Metadata"]
+domains: [cultural-heritage]
 originalSources: ["https://d-nb.info/standards/elementset/dnb"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/dnbt/versions/2017-01-17.n3

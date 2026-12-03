@@ -9,15 +9,17 @@ licenseFiles: [legalcode.txt]
 dependencies: []
 title: "Brinell Test Ontology (BTO)"
 authors:
-  - name: "Beygi Nasrabadi, Hossein (www.orcid.org/0000-0002-3092-0532)"
-  - name: "Chen, Yue"
-  - name: "Hanke, Thomas"
-  - name: "Skrotzki, Birgit"
+  - name: "Hossein Beygi Nasrabadi"
+    link: "https://orcid.org/0000-0002-3092-0532"
+  - name: "Yue Chen"
+  - name: "Thomas Hanke"
+  - name: "Birgit Skrotzki"
 publishers:
-  - name: "Beygi Nasrabadi, Hossein (www.orcid.org/0000-0002-3092-0532)"
-  - name: "Chen, Yue"
-  - name: "Hanke, Thomas"
-  - name: "Skrotzki, Birgit"
+  - name: "Hossein Beygi Nasrabadi"
+    link: "https://orcid.org/0000-0002-3092-0532"
+  - name: "Yue Chen"
+  - name: "Thomas Hanke"
+  - name: "Birgit Skrotzki"
 description: "Brinell Test Ontology (BTO) has developed for representing the Brinell testing process, testing equipment requirements, test pieces charactristics, and related testing parameters and their measurement procedure according to DIN EN ISO 6506-1 standard."
 keywords: []
 domains: [materials, manufacturing-and-engineering]

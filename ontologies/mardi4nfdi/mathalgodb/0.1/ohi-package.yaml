@@ -24,6 +24,7 @@ publishers:
     link: "https://www.mardi4nfdi.de"
 description: "This vocabulary and grammar defines which types of objects are admissible to the MathAlgoDB - the algorithm knowledge graph - and by which properties they can relate."
 keywords: ["mardi", "mathematics", "ontology"]
+domains: [mathematics-and-statistics]
 originalSources: ["https://mathalgodb.mardi4nfdi.de/static/widoco/v1/index-en.9634daaec9f8.html"]
 sources:
   - url: https://mathalgodb.mardi4nfdi.de/static/widoco/v1/ontology.ttl

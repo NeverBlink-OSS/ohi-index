@@ -9,7 +9,8 @@ licenseFiles: [legalcode.txt]
 dependencies: []
 title: "Wind turbine blade damage ontology"
 authors:
-  - name: "https://w3id.org/people/jpcik/me"
+  - name: "Jean-Paul Calbimonte"
+    link: "https://w3id.org/people/jpcik/me"
 publishers:
   - name: "OST Eastern Switzerland University of Applied Sciences"
     link: "https://ost.ch"

@@ -23,6 +23,7 @@ contributors:
     link: "https://orcid.org/0000-0002-0799-1527"
 description: "Ontology of peer reviews and other reviews of scholarly works."
 keywords: ["peer review", "scholarly publications"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/fr"]
 sources:
   - url: https://sparontologies.github.io/fr/2026-08-14/fr.xml

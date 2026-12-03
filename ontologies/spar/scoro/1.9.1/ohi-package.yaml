@@ -18,6 +18,7 @@ publishers:
     link: "https://opencitations.net/"
 description: "Ontology of contributions to scholarly works and the roles of contributors."
 keywords: ["research", "contributions", "roles"]
+domains: [science-and-research, publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/scoro"]
 sources:
   - url: https://sparontologies.github.io/scoro/2017-09-04/scoro.xml

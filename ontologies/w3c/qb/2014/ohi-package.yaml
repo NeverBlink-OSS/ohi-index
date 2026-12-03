@@ -25,6 +25,7 @@ contributors:
     contact: "ian@epimorphics.com"
 description: "W3C vocabulary for multi-dimensional data, such as statistics, as RDF."
 keywords: ["statistics", "data cubes", "multidimensional data"]
+domains: [data-and-metadata, mathematics-and-statistics]
 originalSources: ["https://github.com/UKGovLD/publishing-statistical-data"]
 sources:
   - url: https://github.com/UKGovLD/publishing-statistical-data/blob/d382ad5900af922384a8624a03f3d08aa0ed9c98/specs/src/main/vocab/cube.ttl

@@ -22,6 +22,7 @@ publishers:
     link: "https://www.etsi.org/"
 description: "SAREF extension for agriculture and food: crops, livestock and the devices that monitor them."
 keywords: ["agriculture", "IoT", "smart farming"]
+domains: [sensors-and-devices, agriculture-and-food]
 originalSources: ["https://saref.etsi.org/saref4agri"]
 sources:
   - url: https://saref.etsi.org/saref4agri/v2.1.1/saref4agri.ttl

@@ -17,6 +17,7 @@ publishers:
     link: "https://cdno.info"
 description: "CDNO provides structured terminologies to describe nutritional attributes of material entities that contribute to human diet."
 keywords: ["diet, metabolomics, and nutrition", "OBO"]
+domains: [agriculture-and-food, chemistry]
 originalSources: ["https://github.com/CompositionalDietaryNutritionOntology/cdno", "https://cdno.info"]
 publications:
   - title: "Establishing a Common Nutritional Vocabulary - From Food Production to Diet"

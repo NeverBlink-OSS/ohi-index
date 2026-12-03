@@ -17,6 +17,7 @@ contributors:
   - name: "Einkaufsbüro Deutscher Eisenhändler GmbH"
 description: "An Ontology for representing EDIFACT Messages."
 keywords: ["Methods"]
+domains: [commerce-and-trade]
 originalSources: ["https://github.com/DE-TUM/edifact-ontology"]
 sources:
   - url: https://raw.githubusercontent.com/DE-TUM/edifact-ontology/main/ontology.owl

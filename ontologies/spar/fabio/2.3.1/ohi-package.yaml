@@ -24,6 +24,7 @@ contributors:
     link: "https://orcid.org/0000-0002-0799-1527"
 description: "FRBR-aligned Bibliographic Ontology for publications and other entities that are published or referred to."
 keywords: ["bibliographic data", "publishing", "scholarly publications"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/fabio"]
 publications:
   - title: "Peroni, S., Shotton, D. (2012). FaBiO and CiTO: ontologies for describing bibliographic resources and citations. In Journal of Web Semantics, 17: 33-43. https://doi.org/10.1016/j.websem.2012.08.001. Open Access at: https://doi.org/10.2139/ssrn.3198992"

@@ -15,4 +15,5 @@ publishers:
     link: "http://ontologydesignpatterns.org/"
 description: "Ontology design pattern for parameters that constrain concepts."
 keywords: ["ontology design patterns", "parameters"]
+domains: [knowledge-representation]
 originalSources: ["http://ontologydesignpatterns.org"]

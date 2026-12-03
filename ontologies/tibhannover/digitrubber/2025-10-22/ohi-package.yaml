@@ -20,6 +20,7 @@ contributors:
     link: "https://orcid.org/0000-0002-8280-0487"
 description: "An ontology demonstrating rich ontology for rubber extrusion."
 keywords: ["ontology"]
+domains: [materials, manufacturing-and-engineering]
 originalSources: ["https://github.com/TIBHannover/DIGIT-RUBBER", "https://tibhannover.github.io/DIGIT-RUBBER"]
 sources:
   - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt

@@ -17,6 +17,7 @@ publishers:
     link: "http://microbialphenotypes.org"
 description: "An ontology of phenotypes covering microbes."
 keywords: ["phenotype", "OBO"]
+domains: [organisms-and-anatomy, molecular-and-cell-biology]
 originalSources: ["https://github.com/microbialphenotypes/OMP-ontology", "http://microbialphenotypes.org"]
 publications:
   - title: "An ontology for microbial phenotypes"

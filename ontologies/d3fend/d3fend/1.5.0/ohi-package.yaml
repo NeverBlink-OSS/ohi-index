@@ -16,6 +16,7 @@ publishers:
     link: "https://d3fend.mitre.org/"
 description: "Knowledge graph of cybersecurity countermeasures and the attack techniques they address."
 keywords: ["cybersecurity", "countermeasures"]
+domains: [cybersecurity]
 originalSources: ["https://d3fend.mitre.org", "https://github.com/d3fend/d3fend-ontology"]
 sources:
   - url: https://d3fend.mitre.org/ontologies/d3fend/1.5.0/d3fend.ttl

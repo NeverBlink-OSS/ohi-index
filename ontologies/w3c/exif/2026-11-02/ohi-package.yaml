@@ -15,6 +15,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "Vocabulary to describe an Exif format picture data."
 keywords: ["Image"]
+domains: [media-and-entertainment]
 originalSources: ["http://www.w3.org/2003/12/exif"]
 sources:
   - url: https://www.w3.org/2003/12/exif/ns

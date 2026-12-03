@@ -19,6 +19,7 @@ publishers:
     link: "https://www.nfdi.de/"
 description: "Extension of the DCAT application profile for describing research data and the activities that produce it."
 keywords: ["research data", "data catalogs", "metadata"]
+domains: [data-and-metadata, science-and-research]
 originalSources: ["https://github.com/nfdi-de/dcat-ap-plus"]
 sources:
   - url: https://github.com/nfdi-de/dcat-ap-plus/blob/v0.1.0rc2/LICENSE

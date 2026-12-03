@@ -16,6 +16,7 @@ publishers:
     link: "https://www.animalgenome.org/"
 description: "An ontology of traits covering vertebrates."
 keywords: ["phenotype", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/AnimalGenome/vertebrate-trait-ontology"]
 sources:
   - url: https://github.com/AnimalGenome/vertebrate-trait-ontology/blob/2657dd8518336757bfcfc3d119936cd6420bc5f1/current_release/vt.owl

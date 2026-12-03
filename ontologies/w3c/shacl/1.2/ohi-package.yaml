@@ -15,6 +15,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "Shapes Constraint Language vocabulary for describing and validating RDF graphs."
 keywords: ["SHACL", "validation", "shapes"]
+domains: [knowledge-representation]
 originalSources: ["https://www.w3.org/TR/shacl"]
 sources:
   - url: https://www.w3.org/ns/shacl/

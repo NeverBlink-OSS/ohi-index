@@ -20,6 +20,7 @@ contributors:
   - name: "Felix Loesch"
 description: "This ontology describes the car's attributes, branches and signals defined in the Vehicle Signal Specification."
 keywords: ["fid move", "nfdi4ing", "ontology", "traffic engineering"]
+domains: [mobility-and-transport]
 originalSources: ["https://github.com/w3c/vsso", "https://www.w3.org/TR/2022/WD-vsso-core-20220303"]
 sources:
   - url: https://github.com/w3c/vsso/blob/34265a2ee01acfeb8807e07226ca9f58159c6aba/spec/vsso-core.ttl

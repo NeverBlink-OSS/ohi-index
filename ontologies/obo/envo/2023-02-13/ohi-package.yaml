@@ -26,6 +26,7 @@ contributors:
     link: "https://orcid.org/0000-0002-2996-719X"
 description: "An ontology of environmental systems, components, and processes."
 keywords: ["environment", "OBO"]
+domains: [earth-and-environment]
 originalSources: ["https://github.com/EnvironmentOntology/envo", "http://environmentontology.org"]
 publications:
   - title: "The environment ontology: contextualising biological and biomedical entities"

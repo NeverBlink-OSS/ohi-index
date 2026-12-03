@@ -16,6 +16,7 @@ publishers:
     link: "https://gitlab.com/fortunalab"
 description: "OntoAvida develops an integrated vocabulary for the description of the most widely-used computational approach for studying evolution using digital organisms (i.e., self-replicating computer programs that evolve within a user-defined computational environment)."
 keywords: ["simulation", "digital evolution", "artificial life", "OBO"]
+domains: [molecular-and-cell-biology, software-and-computing]
 originalSources: ["https://gitlab.com/fortunalab/ontoavida"]
 publications:
   - title: "Ontology for the Avida digital evolution platform"

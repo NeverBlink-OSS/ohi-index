@@ -25,6 +25,7 @@ publishers:
     link: "http://foodon.org"
 description: "A broadly scoped ontology representing entities which bear a “food role”."
 keywords: ["diet, metabolomics, and nutrition", "food", "OBO"]
+domains: [agriculture-and-food]
 originalSources: ["https://github.com/FoodOntology/foodon", "https://foodon.org"]
 publications:
   - title: "FoodOn: a harmonized food ontology to increase global food traceability, quality control and data integration"

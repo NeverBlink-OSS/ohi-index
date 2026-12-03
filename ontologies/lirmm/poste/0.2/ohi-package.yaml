@@ -20,6 +20,7 @@ publishers:
     link: "http://data.semanticweb.org/organization/eurecom"
 description: "This vocabulary describes the contact points of the postal agencies network in France."
 keywords: ["Society"]
+domains: [government-and-public-sector]
 originalSources: ["http://data.lirmm.fr/ontologies/poste.html"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/poste/versions/2014-03-12.n3

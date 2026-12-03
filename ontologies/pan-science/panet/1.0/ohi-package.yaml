@@ -12,10 +12,10 @@ authors:
   - name: "A. Gonzalez Beltran"
   - name: "D. Iyayi"
   - name: "H. Gorzig"
-  - name: "orcid.org/0000-0001-9121-8643"
+    link: "https://orcid.org/0000-0001-9121-8643"
   - name: "S. Da Graca Ramos"
   - name: "S. P. Collins"
-  - name: "orcid.org/0000-0001-5120-0764"
+    link: "https://orcid.org/0000-0001-5120-0764"
 publishers:
   - name: "ExPaNDS"
     link: "https://github.com/ExPaNDS-eu"

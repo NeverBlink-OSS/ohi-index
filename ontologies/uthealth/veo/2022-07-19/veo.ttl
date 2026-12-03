@@ -1,0 +1,1893 @@
+@prefix : <http://sbmi.uth.tmc.edu/ontology/VEO#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://sbmi.uth.tmc.edu/ontology/VEO> .
+
+<http://sbmi.uth.tmc.edu/ontology/VEO> rdf:type owl:Ontology ;
+  owl:imports <http://purl.obolibrary.org/obo/MFOEM.owl> ;
+  <http://purl.org/dc/elements/1.1/description> "Visual Emotion Ontology (VEO) is an ontology that links visualizations with specific emotions from the Ortony, Clore, and Collins' description of human emotions." ;
+  <http://purl.org/dc/terms/creator> "Cui Tao" ,
+  "Muhammad \"Tuan\" Amith" ,
+  "Rebecca Lin" .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.obolibrary.org/obo/IAO_0000115
+<http://purl.obolibrary.org/obo/IAO_0000115> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/IAO_0000119
+<http://purl.obolibrary.org/obo/IAO_0000119> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/description
+<http://purl.org/dc/elements/1.1/description> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/source
+<http://purl.org/dc/elements/1.1/source> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/abstract
+<http://purl.org/dc/terms/abstract> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/creator
+<http://purl.org/dc/terms/creator> rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#concernsActionsOf
+:concernsActionsOf rdf:type owl:ObjectProperty ;
+  rdfs:domain :Emotion ;
+  rdfs:range :Action ;
+  <http://purl.org/dc/elements/1.1/description> "an emotion concerns the actions of an agent" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#concernsAspect
+:concernsAspect rdf:type owl:ObjectProperty ;
+  rdfs:domain :Emotion ;
+  rdfs:range :Aspect ;
+  <http://purl.org/dc/elements/1.1/description> "an emotion concerns the aspect of an object" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#concernsConsequence
+:concernsConsequence rdf:type owl:ObjectProperty ;
+  rdfs:domain :Emotion ;
+  rdfs:range :Consequence ;
+  <http://purl.org/dc/elements/1.1/description> "an emotion concerns the consequence of an event" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#confirms
+:confirms rdf:type owl:ObjectProperty ;
+  rdfs:domain :Actual_Consequence ;
+  rdfs:range :Prospective_Consequence ;
+  owl:propertyDisjointWith :disconfirms .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#disconfirms
+:disconfirms rdf:type owl:ObjectProperty ;
+  rdfs:domain :Actual_Consequence ;
+  rdfs:range :Prospective_Consequence .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#hasColor
+:hasColor rdf:type owl:ObjectProperty ;
+  rdfs:domain [ rdf:type owl:Class ;
+    owl:unionOf ( :Lines
+      :Shape
+    )
+  ] ;
+  rdfs:range :Color .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#hasCompositeVisualization
+:hasCompositeVisualization rdf:type owl:ObjectProperty ;
+  rdfs:domain :Composite_Visualization ;
+  rdfs:range :Composite_Visualization .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#hasLines
+:hasLines rdf:type owl:ObjectProperty ;
+  rdfs:domain :Composite_Visualization ;
+  rdfs:range :Lines .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#hasShape
+:hasShape rdf:type owl:ObjectProperty ;
+  rdfs:domain :Composite_Visualization ;
+  rdfs:range :Shape .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#isEmotionallyLinkedTo
+:isEmotionallyLinkedTo rdf:type owl:ObjectProperty ;
+  rdfs:domain :Composite_Visualization ;
+  rdfs:range :Emotion .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#hasNumberOfLines
+:hasNumberOfLines rdf:type owl:DatatypeProperty ,
+  owl:FunctionalProperty ;
+  rdfs:domain :Lines ;
+  rdfs:range xsd:int .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#has_an_image
+:has_an_image rdf:type owl:DatatypeProperty ,
+  owl:FunctionalProperty ;
+  rdfs:domain :Visualization ;
+  rdfs:range xsd:string .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://purl.obolibrary.org/obo/GO_0007610
+<http://purl.obolibrary.org/obo/GO_0007610> rdf:type owl:Class ;
+  owl:equivalentClass :Action .
+
+
+###  http://purl.obolibrary.org/obo/MFOEM_000001
+<http://purl.obolibrary.org/obo/MFOEM_000001> rdf:type owl:Class ;
+  owl:equivalentClass :Emotion .
+
+
+###  http://purl.obolibrary.org/obo/MFOEM_000009
+<http://purl.obolibrary.org/obo/MFOEM_000009> rdf:type owl:Class ;
+  owl:equivalentClass :Anger .
+
+
+###  http://purl.obolibrary.org/obo/MFOEM_000019
+<http://purl.obolibrary.org/obo/MFOEM_000019> rdf:type owl:Class ;
+  owl:equivalentClass :Disgust .
+
+
+###  http://purl.obolibrary.org/obo/MFOEM_000026
+<http://purl.obolibrary.org/obo/MFOEM_000026> rdf:type owl:Class ;
+  owl:equivalentClass :Fear .
+
+
+###  http://purl.obolibrary.org/obo/MFOEM_000032
+<http://purl.obolibrary.org/obo/MFOEM_000032> rdf:type owl:Class ;
+  owl:equivalentClass :Surprise .
+
+
+###  http://purl.obolibrary.org/obo/MFOEM_000033
+<http://purl.obolibrary.org/obo/MFOEM_000033> rdf:type owl:Class ;
+  owl:equivalentClass :Interest .
+
+
+###  http://purl.obolibrary.org/obo/MFOEM_000035
+<http://purl.obolibrary.org/obo/MFOEM_000035> rdf:type owl:Class ;
+  owl:equivalentClass :Pleased .
+
+
+###  http://purl.obolibrary.org/obo/MFOEM_000041
+<http://purl.obolibrary.org/obo/MFOEM_000041> rdf:type owl:Class ;
+  owl:equivalentClass :Pride .
+
+
+###  http://purl.obolibrary.org/obo/MFOEM_000042
+<http://purl.obolibrary.org/obo/MFOEM_000042> rdf:type owl:Class ;
+  owl:equivalentClass :Joy .
+
+
+###  http://purl.obolibrary.org/obo/MFOEM_000051
+<http://purl.obolibrary.org/obo/MFOEM_000051> rdf:type owl:Class ;
+  owl:equivalentClass :Disappointment .
+
+
+###  http://purl.obolibrary.org/obo/MFOEM_000055
+<http://purl.obolibrary.org/obo/MFOEM_000055> rdf:type owl:Class ;
+  owl:equivalentClass :Shame .
+
+
+###  http://purl.obolibrary.org/obo/MFOEM_000056
+<http://purl.obolibrary.org/obo/MFOEM_000056> rdf:type owl:Class ;
+  owl:equivalentClass :Distress .
+
+
+###  http://purl.obolibrary.org/obo/MFOEM_000177
+<http://purl.obolibrary.org/obo/MFOEM_000177> rdf:type owl:Class ;
+  owl:equivalentClass :Hope .
+
+
+###  http://purl.obolibrary.org/obo/MFOEM_000211
+<http://purl.obolibrary.org/obo/MFOEM_000211> rdf:type owl:Class ;
+  owl:equivalentClass :Positive_Emotion .
+
+
+###  http://purl.obolibrary.org/obo/MFOEM_000212
+<http://purl.obolibrary.org/obo/MFOEM_000212> rdf:type owl:Class ;
+  owl:equivalentClass :Negative_Emotion .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Action
+:Action rdf:type owl:Class ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "something done or performed; act; deed" ;
+  <http://purl.obolibrary.org/obo/IAO_0000119> "http://www.dictionary.com/browse/action" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Action_Of_Other_Agent
+:Action_Of_Other_Agent rdf:type owl:Class ;
+  rdfs:subClassOf :Action ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "something done or performed by another person" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Action_Of_Self_Agent
+:Action_Of_Self_Agent rdf:type owl:Class ;
+  rdfs:subClassOf :Action ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "something done or performed by oneself" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Actual_Consequence
+:Actual_Consequence rdf:type owl:Class ;
+  rdfs:subClassOf :Consequence ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "an effect, result, or outcome that did happen" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Admiration
+:Admiration rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Approving
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsActionsOf ;
+        owl:someValuesFrom :Action_Of_Other_Agent
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "approving of someone else's action" ;
+  <http://purl.org/dc/elements/1.1/description> "pink circle surrounded by curved red lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=14OMyADQ0sQ4VpW7_pKDBGg8OTle5JFUT4fg1xNekJ9w" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Anger
+:Anger rdf:type owl:Class ;
+  rdfs:subClassOf :Distress ,
+  :Reproach ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "reproach about an action and distress about a related consequence" ;
+  <http://purl.org/dc/elements/1.1/description> "red triangle pointing down surrounded by double sharp black lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=1COGqrwCvnrr70KY45CC84t0c77pRNgwjfDRLdnP71h4" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Approving
+:Approving rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Positive_Emotion
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsActionsOf ;
+        owl:someValuesFrom :Action
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "being positive about an action (of an agent)" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Aspect
+:Aspect rdf:type owl:Class ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "nature; quality; character" ;
+  <http://purl.obolibrary.org/obo/IAO_0000119> "http://www.dictionary.com/browse/aspect" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Black
+:Black rdf:type owl:Class ;
+  rdfs:subClassOf :Color .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Black_Curved_Line
+:Black_Curved_Line rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Black
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasLines ;
+        owl:allValuesFrom :Curved_Line
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Black_Downward_Pointing_Triangle
+:Black_Downward_Pointing_Triangle rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Black
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasShape ;
+        owl:allValuesFrom :Downward_Pointing_Triangle
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Black_Sharp_Line
+:Black_Sharp_Line rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Black
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasLines ;
+        owl:allValuesFrom :Sharp_Line
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Black_Sharp_Lines_Doubled
+:Black_Sharp_Lines_Doubled rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Black
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasLines ;
+        owl:allValuesFrom :Sharp_Lines_Doubled
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Blue
+:Blue rdf:type owl:Class ;
+  rdfs:subClassOf :Color .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Blue_Curved_Line
+:Blue_Curved_Line rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Blue
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasLines ;
+        owl:allValuesFrom :Curved_Line
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Blue_Downward_Pointing_Triangle
+:Blue_Downward_Pointing_Triangle rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Blue
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasShape ;
+        owl:allValuesFrom :Downward_Pointing_Triangle
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Blue_Sharp_Line
+:Blue_Sharp_Line rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Blue
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasLines ;
+        owl:allValuesFrom :Sharp_Line
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Blue_Sharp_Lines_Doubled
+:Blue_Sharp_Lines_Doubled rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Blue
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasLines ;
+        owl:allValuesFrom :Sharp_Lines_Doubled
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Brown
+:Brown rdf:type owl:Class ;
+  rdfs:subClassOf :Color .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Brown_Downward_Pointing_Triangle
+:Brown_Downward_Pointing_Triangle rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Brown
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasShape ;
+        owl:allValuesFrom :Downward_Pointing_Triangle
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Brown_Sharp_Lines_Doubled
+:Brown_Sharp_Lines_Doubled rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Brown
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasLines ;
+        owl:allValuesFrom :Sharp_Lines_Doubled
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Circle
+:Circle rdf:type owl:Class ;
+  rdfs:subClassOf :Shape .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Color
+:Color rdf:type owl:Class ;
+  rdfs:subClassOf :Visualization .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Composite_Visualization
+:Composite_Visualization rdf:type owl:Class ;
+  rdfs:subClassOf :Visualization .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Confirmed_Consequence
+:Confirmed_Consequence rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Actual_Consequence
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :confirms ;
+        owl:someValuesFrom :Prospective_Consequence
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Confirmed_Desirable_Consequence
+:Confirmed_Desirable_Consequence rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Confirmed_Consequence
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :confirms ;
+        owl:someValuesFrom :Prospective_Desirable_Consequence
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Confirmed_Undesirable_Consequence
+:Confirmed_Undesirable_Consequence rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Confirmed_Consequence
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :confirms ;
+        owl:someValuesFrom :Prospective_Undesirable_Consequence
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Consequence
+:Consequence rdf:type owl:Class ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "the effect, result, or outcome of something occurring earlier" ;
+  <http://purl.obolibrary.org/obo/IAO_0000119> "http://www.dictionary.com/browse/consequence" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Consequence_Desirable_For_Other
+:Consequence_Desirable_For_Other rdf:type owl:Class ;
+  rdfs:subClassOf :Actual_Consequence ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "a good effect, result, or outcome that did happen" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Consequence_Undesirable_For_Other
+:Consequence_Undesirable_For_Other rdf:type owl:Class ;
+  rdfs:subClassOf :Actual_Consequence ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "a bad effect, result, or outcome that did happen" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Curved_Line
+:Curved_Line rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Curved_Lines
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasNumberOfLines ;
+        owl:hasValue 1
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Curved_Lines
+:Curved_Lines rdf:type owl:Class ;
+  rdfs:subClassOf :Lines .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Curved_Lines_Doubled
+:Curved_Lines_Doubled rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Curved_Lines
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasNumberOfLines ;
+        owl:hasValue 2
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Disappointment
+:Disappointment rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Distress
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsConsequence ;
+        owl:someValuesFrom :Disconfirmed_Desirable_Consequence
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "distress about the disconfirmation of a prospective desirable consequence" ;
+  <http://purl.org/dc/elements/1.1/description> "red triangle pointing down surrounded by sharp blue lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=1B1MFhQxQkzKEBJeDdx7G5sxlXcugbiRzaUC4tmoQcZ0" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Disapproving
+:Disapproving rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Negative_Emotion
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsActionsOf ;
+        owl:someValuesFrom :Action
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "being negative about an action (of an agent)" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Disconfirmed_Consequence
+:Disconfirmed_Consequence rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Actual_Consequence
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :disconfirms ;
+        owl:someValuesFrom :Prospective_Consequence
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Disconfirmed_Desirable_Consequence
+:Disconfirmed_Desirable_Consequence rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Disconfirmed_Consequence
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :disconfirms ;
+        owl:someValuesFrom :Prospective_Desirable_Consequence
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Disconfirmed_Undesirable_Consequence
+:Disconfirmed_Undesirable_Consequence rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Disconfirmed_Consequence
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :disconfirms ;
+        owl:someValuesFrom :Prospective_Undesirable_Consequence
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Disgust
+:Disgust rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Disliking
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsAspect ;
+        owl:someValuesFrom :Unfamiliar_Aspect
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "disliking an unfamiliar aspect (of an object)" ;
+  <http://purl.org/dc/elements/1.1/description> "green triangle pointing down surrounded by double sharp brown lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=1fHTHEwUv2VcmBhLbOooBdPllAhF1BkelqHhji1Q4VfA" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Disliking
+:Disliking rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Negative_Emotion
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsAspect ;
+        owl:someValuesFrom :Aspect
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "being negative about an aspect (of an object)" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Displeased
+:Displeased rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Negative_Emotion
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsConsequence ;
+        owl:someValuesFrom :Consequence
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "being negative about a consequence (of an event)" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Distress
+:Distress rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Displeased
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsConsequence ;
+        owl:someValuesFrom :Actual_Consequence
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "being displeased about an actual consequence (of an event)" ;
+  <http://purl.org/dc/elements/1.1/description> "blue triangle pointing down surrounded by double sharp purple lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=1FMOB3FRZ57jOzckqfKPMQPYH0Ku4GjrqUvLknZatDyo" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Downward_Pointing_Triangle
+:Downward_Pointing_Triangle rdf:type owl:Class ;
+  rdfs:subClassOf :Triangle ;
+  owl:disjointWith :Upward_Pointing_Triangle .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Emotion
+:Emotion rdf:type owl:Class ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "an affective state of consciousness" ;
+  <http://purl.obolibrary.org/obo/IAO_0000119> "http://www.dictionary.com/browse/emotion" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Familiar_Aspect
+:Familiar_Aspect rdf:type owl:Class ;
+  rdfs:subClassOf :Aspect ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "characteristic of a well-known object" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Fear
+:Fear rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Displeased
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsConsequence ;
+        owl:someValuesFrom :Prospective_Consequence
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "being displeased about a prospective consequence (of an event)" ;
+  <http://purl.org/dc/elements/1.1/description> "black triangle pointing down surrounded by double sharp purple lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=16aRMCe6wQHnxtdE1X8i9yuLgIEVGgzDh8cu2agpfNSc" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Fears_Confirmed
+:Fears_Confirmed rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Distress
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsConsequence ;
+        owl:someValuesFrom :Confirmed_Undesirable_Consequence
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "distress about the confirmation of a prospective undesirable consequence" ;
+  <http://purl.org/dc/elements/1.1/description> "black triangle pointing down surrounded by sharp purple lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=1Kc2WsRZIbkjHQFR02guhe0q5OZJqUtnneftwCeC1sAU" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Gloating
+:Gloating rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Joy
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsConsequence ;
+        owl:someValuesFrom :Consequence_Undesirable_For_Other
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "joy about a consequence (of an event) presumed to be undesirable for someone else" ;
+  <http://purl.org/dc/elements/1.1/description> "purple circle surrounded by curved black lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=1AFRTmWHYvXB3YIxBh33ZVdEAVkCVgf9SFLvjZ-VivdI" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Gratification
+:Gratification rdf:type owl:Class ;
+  rdfs:subClassOf :Joy ,
+  :Pride ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "pride about an action and joy about a related consequence" ;
+  <http://purl.org/dc/elements/1.1/description> "yellow circle surrounded by curved purple lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=1IxWn4kTWjO17kTiZshyVDMTCvfwjzlGgS8Gvi9n40G4" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Gratitude
+:Gratitude rdf:type owl:Class ;
+  rdfs:subClassOf :Admiration ,
+  :Joy ;
+  <http://purl.org/dc/elements/1.1/description> "Yellow circle surrounded by curved pink lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=1Q18Qb_aVcRG5PxzajfIXdHhzBVIe4PjmJ-riFVXZf9Y" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Green
+:Green rdf:type owl:Class ;
+  rdfs:subClassOf :Color .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Green_Circle
+:Green_Circle rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Green
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasShape ;
+        owl:allValuesFrom :Circle
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Green_Downward_Pointing_Triangle
+:Green_Downward_Pointing_Triangle rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Green
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasShape ;
+        owl:allValuesFrom :Downward_Pointing_Triangle
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Grey
+:Grey rdf:type owl:Class ;
+  rdfs:subClassOf :Color .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Grey_Downward_Pointing_Triangle
+:Grey_Downward_Pointing_Triangle rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Grey
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasShape ;
+        owl:allValuesFrom :Downward_Pointing_Triangle
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Grey_Sharp_Line
+:Grey_Sharp_Line rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Grey
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasLines ;
+        owl:allValuesFrom :Sharp_Line
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Happy_For
+:Happy_For rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Joy
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsConsequence ;
+        owl:someValuesFrom :Consequence_Desirable_For_Other
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "joy about a consequence (of an event) presumed to be desirable for someone else" ;
+  <http://purl.org/dc/elements/1.1/description> "yellow circle surrounded by curved orange lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=1umUPYC1lmfX_0dcinA_L_BFqBP14LLDUZcuKVViFNA4" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Hate
+:Hate rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Disliking
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsAspect ;
+        owl:someValuesFrom :Familiar_Aspect
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "disliking a familiar aspect (of an object)" ;
+  <http://purl.org/dc/elements/1.1/description> "black triangle pointing down surrounded by sharp red lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=1oQq1xXqvQQmxf7nX9ngJcZWtHbGkY0K3sUJ9zj2w9JI" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Hope
+:Hope rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Pleased
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsConsequence ;
+        owl:someValuesFrom :Prospective_Consequence
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "being pleased about a prospective consequence (of an event)" ;
+  <http://purl.org/dc/elements/1.1/description> "white circle surrounded by curved yellow lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=1ZroClB5MXNcxZS8Blk_8Db6QJNKJPHWbyPZQxRmDm_k" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Interest
+:Interest rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Liking
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsAspect ;
+        owl:someValuesFrom :Unfamiliar_Aspect
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "liking an unfamiliar aspect (of an object)" ;
+  <http://purl.org/dc/elements/1.1/description> "orange circle surrounded by curved yellow lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=1fWji5_lGwPFAVNaRdU-1pQeTkZjh91QrZs8Z8TWe-vA" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Joy
+:Joy rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Pleased
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsConsequence ;
+        owl:someValuesFrom :Actual_Consequence
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "being pleased about an actual consequence (of an event)" ;
+  <http://purl.org/dc/elements/1.1/description> "yellow circle surrounded by double curved orange lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=1c0ybAzh2QXH8BsoZSiYNneQIaXiHkCHpEgnvPfXcaMo" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Liking
+:Liking rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Positive_Emotion
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsAspect ;
+        owl:someValuesFrom :Aspect
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "being positive about an aspect (of an object)" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Lines
+:Lines rdf:type owl:Class ;
+  rdfs:subClassOf :Visualization .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Love
+:Love rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Liking
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsAspect ;
+        owl:someValuesFrom :Familiar_Aspect
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "liking a familiar aspect (of an object)" ;
+  <http://purl.org/dc/elements/1.1/description> "red circle surrounded by curved pink lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=15akfIdJzzv01u7KVCpSfrW2liX-r4mMLW-is57B-amA" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Negative_Emotion
+:Negative_Emotion rdf:type owl:Class ;
+  rdfs:subClassOf :Emotion ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "valenced reaction (to \"something\")" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Orange
+:Orange rdf:type owl:Class ;
+  rdfs:subClassOf :Color .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Orange_Circle
+:Orange_Circle rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Orange
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasShape ;
+        owl:allValuesFrom :Circle
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Orange_Curved_Line
+:Orange_Curved_Line rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Orange
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasLines ;
+        owl:allValuesFrom :Curved_Line
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Orange_Curved_Lines_Doubled
+:Orange_Curved_Lines_Doubled rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Orange
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasLines ;
+        owl:allValuesFrom :Curved_Lines_Doubled
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Pink
+:Pink rdf:type owl:Class ;
+  rdfs:subClassOf :Color .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Pink_Circle
+:Pink_Circle rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Pink
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasShape ;
+        owl:allValuesFrom :Circle
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Pink_Curved_Line
+:Pink_Curved_Line rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Pink
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasLines ;
+        owl:allValuesFrom :Curved_Line
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Pity
+:Pity rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Distress
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsConsequence ;
+        owl:someValuesFrom :Consequence_Undesirable_For_Other
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "distress about a consequence (of an event) presumed to be undesirable for someone else" ;
+  <http://purl.org/dc/elements/1.1/description> "brown triangle pointing down surrounded by sharp blue lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=1Iy4Is6iFTsP1EoetPOwI_0xKMzPH-hWGOFZE7EHTR_o" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Pleased
+:Pleased rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Positive_Emotion
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsConsequence ;
+        owl:someValuesFrom :Consequence
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "being positive about a consequence (of an event)" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Positive_Emotion
+:Positive_Emotion rdf:type owl:Class ;
+  rdfs:subClassOf :Emotion ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "valenced reaction (to \"something\")" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Pride
+:Pride rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Approving
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsActionsOf ;
+        owl:someValuesFrom :Action_Of_Self_Agent
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "approving of one's own action" ;
+  <http://purl.org/dc/elements/1.1/description> "purple circle surrounded by curved yellow lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=1bFyJFV-VbNwlIAzaXI5Q6OvcPsOjpoUTXvwLL-tEANw" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Prospective_Consequence
+:Prospective_Consequence rdf:type owl:Class ;
+  rdfs:subClassOf :Consequence ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "an effect, result, or outcome that could happen" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Prospective_Desirable_Consequence
+:Prospective_Desirable_Consequence rdf:type owl:Class ;
+  rdfs:subClassOf :Prospective_Consequence ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "a good effect, result, or outcome that could happen" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Prospective_Undesirable_Consequence
+:Prospective_Undesirable_Consequence rdf:type owl:Class ;
+  rdfs:subClassOf :Prospective_Consequence ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "a bad effect, result, or outcome that could happen" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Purple
+:Purple rdf:type owl:Class ;
+  rdfs:subClassOf :Color .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Purple_Circle
+:Purple_Circle rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Purple
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasShape ;
+        owl:allValuesFrom :Circle
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Purple_Curved_Line
+:Purple_Curved_Line rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Purple
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasLines ;
+        owl:allValuesFrom :Curved_Line
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Purple_Sharp_Line
+:Purple_Sharp_Line rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Purple
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasLines ;
+        owl:allValuesFrom :Sharp_Line
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Purple_Sharp_Lines_Doubled
+:Purple_Sharp_Lines_Doubled rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Purple
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasLines ;
+        owl:allValuesFrom :Sharp_Lines_Doubled
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Red
+:Red rdf:type owl:Class ;
+  rdfs:subClassOf :Color .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Red_Circle
+:Red_Circle rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Red
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasShape ;
+        owl:allValuesFrom :Circle
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Red_Curved_Line
+:Red_Curved_Line rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Red
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasLines ;
+        owl:allValuesFrom :Curved_Line
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Red_Downward_Pointing_Triangle
+:Red_Downward_Pointing_Triangle rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Red
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasShape ;
+        owl:allValuesFrom :Downward_Pointing_Triangle
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Red_Sharp_Line
+:Red_Sharp_Line rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Red
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasLines ;
+        owl:allValuesFrom :Sharp_Line
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Relief
+:Relief rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Joy
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsConsequence ;
+        owl:someValuesFrom :Disconfirmed_Undesirable_Consequence
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "joy about the disconfirmation of a prospective undesirable consequence" ;
+  <http://purl.org/dc/elements/1.1/description> "green circle surrounded by curved blue lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=1zXrDMfL6IqYz8CJ7paXa7601sARfCZWPRPjoINAbOl0" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Remorse
+:Remorse rdf:type owl:Class ;
+  rdfs:subClassOf :Distress ,
+  :Shame ;
+  <http://purl.org/dc/elements/1.1/description> "Blue triangle pointing down surrounded by sharp grey lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=1C4vWt3h1EKp2RQkMSD3FJi5nBJeetIwQXilO3CuM8_g" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Reproach
+:Reproach rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Disapproving
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsActionsOf ;
+        owl:someValuesFrom :Action_Of_Other_Agent
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "disapproving of someone else's action" ;
+  <http://purl.org/dc/elements/1.1/description> "green triangle pointing down surrounded by sharp black lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=1BVNln9ST9TXKhu-Pyd1P-hhA_qgolrpHsJOU-tcFPck" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Resentment
+:Resentment rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Distress
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsConsequence ;
+        owl:someValuesFrom :Consequence_Desirable_For_Other
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "distress about a consequence (of an event) presumed to be desirable for someone else" ;
+  <http://purl.org/dc/elements/1.1/description> "blue triangle pointing down surrounded by sharp black lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=1NJ4IZwQSakkp5K5FsJrieHNueWwA__65srhL5SCUIvk" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Satisfaction
+:Satisfaction rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Joy
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsConsequence ;
+        owl:someValuesFrom :Confirmed_Desirable_Consequence
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "joy about the confirmation of a prospective desirable consequence" ;
+  <http://purl.org/dc/elements/1.1/description> "green circle surrounded by curved yellow lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=1eC79XtPUGO6kNku0DNdRi0aCKxVh72AsIgAJiYRh9N8" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Shame
+:Shame rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Disapproving
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsActionsOf ;
+        owl:someValuesFrom :Action_Of_Self_Agent
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "disapproving of one's own action" ;
+  <http://purl.org/dc/elements/1.1/description> "grey triangle pointing down surrounded by sharp blue lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=19sT-Kkavn-6Y4vCyOFprqzWjtZYC0T7C7rrBejMC8ZI" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Shape
+:Shape rdf:type owl:Class ;
+  rdfs:subClassOf :Visualization .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Sharp_Line
+:Sharp_Line rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Sharp_Lines
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasNumberOfLines ;
+        owl:hasValue 1
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Sharp_Lines
+:Sharp_Lines rdf:type owl:Class ;
+  rdfs:subClassOf :Lines .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Sharp_Lines_Doubled
+:Sharp_Lines_Doubled rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Sharp_Lines
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasNumberOfLines ;
+        owl:hasValue 2
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Surprise
+:Surprise rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Distress
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsConsequence ;
+        owl:someValuesFrom :Disconfirmed_Consequence
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ,
+  [ owl:intersectionOf ( :Joy
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :concernsConsequence ;
+        owl:someValuesFrom :Disconfirmed_Consequence
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "joy or distress about the disconfirmation of a prospective consequence" ;
+  <http://purl.org/dc/elements/1.1/description> "yellow triangle pointing up surrounded by double sharp blue lines" ;
+  <http://purl.org/dc/elements/1.1/source> "https://drive.google.com/open?id=169Smnp0Uqqcb3wzECXUejpWBqtbyr9-qdLmmD-nY1w0" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Triangle
+:Triangle rdf:type owl:Class ;
+  rdfs:subClassOf :Shape .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Unfamiliar_Aspect
+:Unfamiliar_Aspect rdf:type owl:Class ;
+  rdfs:subClassOf :Aspect ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "characteristic of a not well-known object" .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Upward_Pointing_Triangle
+:Upward_Pointing_Triangle rdf:type owl:Class ;
+  rdfs:subClassOf :Triangle .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Visualization
+:Visualization rdf:type owl:Class .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#White
+:White rdf:type owl:Class ;
+  rdfs:subClassOf :Color .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#White_Circle
+:White_Circle rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :White
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasShape ;
+        owl:allValuesFrom :Circle
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Yellow
+:Yellow rdf:type owl:Class ;
+  rdfs:subClassOf :Color .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Yellow_Circle
+:Yellow_Circle rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Yellow
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasShape ;
+        owl:allValuesFrom :Circle
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Yellow_Curved_Line
+:Yellow_Curved_Line rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Yellow
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasLines ;
+        owl:allValuesFrom :Curved_Line
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#Yellow_Upward_Pointing_Triangle
+:Yellow_Upward_Pointing_Triangle rdf:type owl:Class ;
+  rdfs:subClassOf [ owl:intersectionOf ( :Composite_Visualization
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasColor ;
+        owl:someValuesFrom :Yellow
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :hasShape ;
+        owl:allValuesFrom :Upward_Pointing_Triangle
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#admiration_visualization
+:admiration_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Pink_Circle
+          :Red_Curved_Line
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Admiration
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#anger_visualization
+:anger_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Black_Sharp_Lines_Doubled
+          :Red_Downward_Pointing_Triangle
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Anger
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#disappointment_visualization
+:disappointment_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Blue_Sharp_Line
+          :Red_Downward_Pointing_Triangle
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Disappointment
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#disgust_visualization
+:disgust_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Brown_Sharp_Lines_Doubled
+          :Green_Downward_Pointing_Triangle
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Disgust
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#distress_visualization
+:distress_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Blue_Downward_Pointing_Triangle
+          :Purple_Sharp_Lines_Doubled
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Distress
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#fear_visualization
+:fear_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Black_Downward_Pointing_Triangle
+          :Purple_Sharp_Lines_Doubled
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Fear
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#fears-confirmed_visualization
+:fears-confirmed_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Black_Downward_Pointing_Triangle
+          :Purple_Sharp_Line
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Fears_Confirmed
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#gloating_visualization
+:gloating_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Black_Curved_Line
+          :Purple_Circle
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Gloating
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#gratification_visualization
+:gratification_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Purple_Curved_Line
+          :Yellow_Circle
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Gratification
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#gratitude_visualization
+:gratitude_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Pink_Curved_Line
+          :Yellow_Circle
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Gratitude
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#happy-for_visualization
+:happy-for_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Orange_Curved_Line
+          :Yellow_Circle
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Happy_For
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#hate_visualization
+:hate_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Black_Downward_Pointing_Triangle
+          :Red_Sharp_Line
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Hate
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#hope_visualization
+:hope_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :White_Circle
+          :Yellow_Curved_Line
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Hope
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#interest_visualization
+:interest_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Orange_Circle
+          :Yellow_Curved_Line
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Interest
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#joy_visualization
+:joy_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Orange_Curved_Lines_Doubled
+          :Yellow_Circle
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Joy
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#love_visualization
+:love_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Pink_Curved_Line
+          :Red_Circle
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Love
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#pity_visualization
+:pity_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Blue_Sharp_Line
+          :Brown_Downward_Pointing_Triangle
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Pity
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#pride_visualization
+:pride_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Purple_Circle
+          :Yellow_Curved_Line
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Pride
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#relief_visualization
+:relief_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Blue_Curved_Line
+          :Green_Circle
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Relief
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#remorse_visualization
+:remorse_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Blue_Downward_Pointing_Triangle
+          :Grey_Sharp_Line
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Remorse
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#reproach_visualization
+:reproach_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Black_Sharp_Line
+          :Green_Downward_Pointing_Triangle
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Reproach
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#resentment_visualization
+:resentment_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Black_Sharp_Line
+          :Blue_Downward_Pointing_Triangle
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Resentment
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#satisfaction_visualization
+:satisfaction_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Green_Circle
+          :Yellow_Curved_Line
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Satisfaction
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#shame_visualization
+:shame_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Blue_Curved_Line
+          :Grey_Downward_Pointing_Triangle
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Shame
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+###  http://sbmi.uth.tmc.edu/ontology/VEO#surprise_visualization
+:surprise_visualization rdf:type owl:NamedIndividual ,
+  [ owl:intersectionOf ( [ owl:intersectionOf ( :Blue_Sharp_Lines_Doubled
+          :Yellow_Upward_Pointing_Triangle
+        ) ;
+        rdf:type owl:Class
+      ]
+      [ rdf:type owl:Restriction ;
+        owl:onProperty :isEmotionallyLinkedTo ;
+        owl:allValuesFrom :Surprise
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :Action
+      :Aspect
+      :Consequence
+      :Emotion
+      :Visualization
+    )
+  ] .
+
+
+###  Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi

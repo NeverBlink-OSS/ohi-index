@@ -16,6 +16,7 @@ publishers:
     link: "https://robertomdias.wordpress.com/"
 description: "InfoSecSoS - Ontology for Information Security Management in Systems-of-Systems."
 keywords: ["engineering", "nfdi4ing", "nfdixcs"]
+domains: [cybersecurity]
 originalSources: ["https://github.com/rmbelmont/InfoSecSoS-ontology.", "https://zenodo.org/record/6621882"]
 sources:
   - url: https://github.com/rmbelmont/InfoSecSoS-ontology./blob/2a8db2a9d86f62168d7e17c9f72377d2d571b884/InfoSecSoS.rdf

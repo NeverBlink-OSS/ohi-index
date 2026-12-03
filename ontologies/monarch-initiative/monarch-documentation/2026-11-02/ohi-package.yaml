@@ -26,6 +26,7 @@ publishers:
     link: "https://monarchinitiative.org/"
 description: "Technical documentation for all Monarch applications, packages, services and related projects."
 keywords: ["Schema"]
+domains: [software-and-computing]
 originalSources: ["https://github.com/monarch-initiative/monarch-documentation"]
 sources:
   - url: https://github.com/monarch-initiative/monarch-documentation/blob/f67625c4e3a2016636de60df25118b785f215c97/src/monarch_documentation/schema/monarch_documentation.yaml

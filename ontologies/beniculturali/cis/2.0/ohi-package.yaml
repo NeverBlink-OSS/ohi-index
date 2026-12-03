@@ -23,6 +23,7 @@ publishers:
   - name: "Ministero dei Beni e delle Attività Culturali e il Turismo"
 description: "The ontology aims at modelling the data on cultural institutes or sites such as data regarding the agents that play a specific role on cultural institutes or sites, the sites themselves, the contact points, all multimedia files which describe the cultural institute or site and any other information…"
 keywords: ["Events", "Government", "Multimedia"]
+domains: [cultural-heritage, time-and-events]
 originalSources: ["http://dati.beniculturali.it/lodview/cis/.html"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/cis/versions/2016-03-30.n3

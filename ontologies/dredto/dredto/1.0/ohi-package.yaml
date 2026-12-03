@@ -1,0 +1,32 @@
+namespace: dredto
+name: dredto
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [dredto.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Ontology of cyberdiseases - diseases resulting from exposure to digital technologies"
+authors:
+  - name: "Cezary Dmowski"
+  - name: "Marcin Golec"
+  - name: "Pawel Barczyk"
+  - name: "Izabela Rosinska"
+publishers:
+  - name: "Cezary Dmowski"
+  - name: "Marcin Golec"
+  - name: "Pawel Barczyk"
+  - name: "Izabela Rosinska"
+description: "Ontology of diseases resulting from exposure to digital technologies."
+keywords: []
+domains: [health-and-medicine, software-and-computing]
+originalSources: ["https://bioportal.bioontology.org/ontologies/DREDTO"]
+sources:
+  - url: https://data.bioontology.org/ontologies/DREDTO/submissions/1/download
+    name: dredto.rdf
+    sha256: "42717943cdfaa8cbc169be329a0610fc90d55ec705265175b29b753ce4510ee2"
+    size: 206766
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

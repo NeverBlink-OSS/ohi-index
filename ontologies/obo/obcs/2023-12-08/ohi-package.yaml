@@ -30,6 +30,7 @@ contributors:
   - name: "Chris Stoeckert"
 description: "A biomedical ontology in the domain of biological and clinical statistics."
 keywords: ["information technology", "statistics", "OBO"]
+domains: [mathematics-and-statistics, health-and-medicine]
 originalSources: ["https://github.com/obcs/obcs"]
 sources:
   - url: https://github.com/obcs/obcs/blob/c37d4bdb0db8543ee48814a05393531b0bda9b8c/obcs.owl

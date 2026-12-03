@@ -17,6 +17,7 @@ publishers:
     link: "https://www.apache.org/"
 description: "Apache Ossie example ontology of flights, airports and airlines."
 keywords: ["aviation", "flights", "example"]
+domains: [mobility-and-transport]
 originalSources: ["https://github.com/apache/ossie"]
 sources:
   - url: https://raw.githubusercontent.com/apache/ossie/891f007945b5666464a45e2c75c1a0a8be9cd7f7/examples/flights.ontology.yaml

@@ -1,0 +1,2654 @@
+@prefix : <https://purl.dsmz.de/schema/> .
+@prefix bd: <http://www.tib.eu/bd> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix bd1: <http://www.tib.eu/bd/#> .
+@prefix bd2: <http://purl.bacdive.de/bd/#> .
+@prefix bd3: <http://purl.bacdive.de/bd/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix untitled-ontology-43: <http://www.semanticweb.org/gautam/ontologies/2020/5/untitled-ontology-43#> .
+@base <https://purl.dsmz.de/schema/> .
+
+<https://purl.dsmz.de/schema/> rdf:type owl:Ontology ;
+  dc:creator "Gautam Kishore Shahi" ;
+  dc:title "13:04:2021 14:52"@en ,
+  "Bacdive Ontology"@en ;
+  rdfs:comment "Ontology for capturing, describing, distributing and publishing of Bacterial Information."@en ;
+  owl:versionInfo 0.1 ;
+  :browsingUI "http://www.tib.eu/bd"^^xsd:anyURI .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/elements/1.1/creator
+dc:creator rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/title
+dc:title rdf:type owl:AnnotationProperty ;
+  rdfs:range xsd:string .
+
+
+###  https://purl.dsmz.de/schema/browsingUI
+:browsingUI rdf:type owl:AnnotationProperty .
+
+
+###  https://purl.dsmz.de/schema/date
+:date rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  https://purl.dsmz.de/schema/describesStrain
+:describesStrain rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://purl.dsmz.de/schema/hasMediaLink
+:hasMediaLink rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://purl.dsmz.de/schema/hasReference
+:hasReference rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf owl:topObjectProperty .
+
+
+###  https://purl.dsmz.de/schema/refersTo
+:refersTo rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf owl:topObjectProperty .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.w3.org/2002/07/owl#topDataProperty
+owl:topDataProperty rdfs:label "TopDataProperty"@en .
+
+
+###  https://purl.dsmz.de/schema/fromSequenceDB
+:fromSequenceDB rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasSequenceInformation .
+
+
+###  https://purl.dsmz.de/schema/growthObserved
+:growthObserved rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasGrowthInformation .
+
+
+###  https://purl.dsmz.de/schema/hasAbility
+:hasAbility rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasActivity
+:hasActivity rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasAssemblyLevel
+:hasAssemblyLevel rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasSequenceInformation .
+
+
+###  https://purl.dsmz.de/schema/hasBacDiveID
+:hasBacDiveID rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasStrainNames .
+
+
+###  https://purl.dsmz.de/schema/hasBibliographicInformation
+:hasBibliographicInformation rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasBiosafetyLevel
+:hasBiosafetyLevel rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasBookTitle
+:hasBookTitle rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasBibliographicInformation .
+
+
+###  https://purl.dsmz.de/schema/hasCatalogueID
+:hasCatalogueID rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasCatalogueInformation .
+
+
+###  https://purl.dsmz.de/schema/hasCatalogueInformation
+:hasCatalogueInformation rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasCatalogueInstitution
+:hasCatalogueInstitution rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasCatalogueInformation .
+
+
+###  https://purl.dsmz.de/schema/hasClass
+:hasClass rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasTaxonomicRank .
+
+
+###  https://purl.dsmz.de/schema/hasColonyColor
+:hasColonyColor rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasColonyMorphologyInformation .
+
+
+###  https://purl.dsmz.de/schema/hasColonyLength
+:hasColonyLength rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasColonyMorphologyInformation .
+
+
+###  https://purl.dsmz.de/schema/hasColonyLengthRangeEnd
+:hasColonyLengthRangeEnd rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasColonyMorphologyInformation .
+
+
+###  https://purl.dsmz.de/schema/hasColonyLengthRangeStart
+:hasColonyLengthRangeStart rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasColonyMorphologyInformation .
+
+
+###  https://purl.dsmz.de/schema/hasColonyMorphologyInformation
+:hasColonyMorphologyInformation rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasColonyShape
+:hasColonyShape rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasColonyMorphologyInformation .
+
+
+###  https://purl.dsmz.de/schema/hasColonyWidth
+:hasColonyWidth rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasColonyMorphologyInformation .
+
+
+###  https://purl.dsmz.de/schema/hasColonyWidthRangeEnd
+:hasColonyWidthRangeEnd rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasColonyMorphologyInformation .
+
+
+###  https://purl.dsmz.de/schema/hasColonyWidthRangeStart
+:hasColonyWidthRangeStart rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasColonyMorphologyInformation .
+
+
+###  https://purl.dsmz.de/schema/hasCountry
+:hasCountry rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasLocation .
+
+
+###  https://purl.dsmz.de/schema/hasDesignation
+:hasDesignation rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasStrainNames .
+
+
+###  https://purl.dsmz.de/schema/hasDocumentType
+:hasDocumentType rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasBibliographicInformation .
+
+
+###  https://purl.dsmz.de/schema/hasDomain
+:hasDomain rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasTaxonomicRank .
+
+
+###  https://purl.dsmz.de/schema/hasECNumber
+:hasECNumber rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasEnzyme .
+
+
+###  https://purl.dsmz.de/schema/hasEditor
+:hasEditor rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasBibliographicInformation .
+
+
+###  https://purl.dsmz.de/schema/hasEnzyme
+:hasEnzyme rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasFamily
+:hasFamily rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasTaxonomicRank .
+
+
+###  https://purl.dsmz.de/schema/hasFlagellumArrangement
+:hasFlagellumArrangement rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasPhenotypeInformation .
+
+
+###  https://purl.dsmz.de/schema/hasGCContentRangeEnd
+:hasGCContentRangeEnd rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasGCInformation .
+
+
+###  https://purl.dsmz.de/schema/hasGCContentRangeStart
+:hasGCContentRangeStart rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasGCInformation .
+
+
+###  https://purl.dsmz.de/schema/hasGCInformation
+:hasGCInformation rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasGCMethod
+:hasGCMethod rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasGCInformation .
+
+
+###  https://purl.dsmz.de/schema/hasGenus
+:hasGenus rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasTaxonomicRank .
+
+
+###  https://purl.dsmz.de/schema/hasGramStain
+:hasGramStain rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasPhenotypeInformation .
+
+
+###  https://purl.dsmz.de/schema/hasGrowthInformation
+:hasGrowthInformation rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasHemolysisAbility
+:hasHemolysisAbility rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasHemolysisInformation .
+
+
+###  https://purl.dsmz.de/schema/hasHemolysisInformation
+:hasHemolysisInformation rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasHemolysisType
+:hasHemolysisType rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasHemolysisInformation .
+
+
+###  https://purl.dsmz.de/schema/hasISBN
+:hasISBN rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasBibliographicInformation .
+
+
+###  https://purl.dsmz.de/schema/hasIncubationInformation
+:hasIncubationInformation rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasIncubationPeriod
+:hasIncubationPeriod rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasIncubationInformation .
+
+
+###  https://purl.dsmz.de/schema/hasIncubationPeriodRangeEnd
+:hasIncubationPeriodRangeEnd rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasIncubationInformation .
+
+
+###  https://purl.dsmz.de/schema/hasIncubationPeriodRangeStart
+:hasIncubationPeriodRangeStart rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasIncubationInformation .
+
+
+###  https://purl.dsmz.de/schema/hasJournalAbbreviation
+:hasJournalAbbreviation rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasBibliographicInformation .
+
+
+###  https://purl.dsmz.de/schema/hasJournalFullName
+:hasJournalFullName rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasBibliographicInformation .
+
+
+###  https://purl.dsmz.de/schema/hasLPSNID
+:hasLPSNID rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasStrainNames .
+
+
+###  https://purl.dsmz.de/schema/hasLatitude
+:hasLatitude rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasLocation .
+
+
+###  https://purl.dsmz.de/schema/hasLength
+:hasLength rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasPhenotypeInformation .
+
+
+###  https://purl.dsmz.de/schema/hasLengthRangeEnd
+:hasLengthRangeEnd rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasPhenotypeInformation .
+
+
+###  https://purl.dsmz.de/schema/hasLengthRangeStart
+:hasLengthRangeStart rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasPhenotypeInformation .
+
+
+###  https://purl.dsmz.de/schema/hasLengthUnit
+:hasLengthUnit rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasPhenotypeInformation .
+
+
+###  https://purl.dsmz.de/schema/hasLink
+:hasLink rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasLocation
+:hasLocation rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasLongitude
+:hasLongitude rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasLocation .
+
+
+###  https://purl.dsmz.de/schema/hasMediaDiveID
+:hasMediaDiveID rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasGrowthInformation .
+
+
+###  https://purl.dsmz.de/schema/hasMediumComposition
+:hasMediumComposition rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasGrowthInformation .
+
+
+###  https://purl.dsmz.de/schema/hasMediumGrowth
+:hasMediumGrowth rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasGrowthInformation .
+
+
+###  https://purl.dsmz.de/schema/hasOrder
+:hasOrder rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasTaxonomicRank .
+
+
+###  https://purl.dsmz.de/schema/hasOxygenTolerance
+:hasOxygenTolerance rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasGrowthInformation .
+
+
+###  https://purl.dsmz.de/schema/hasPHRangeEnd
+:hasPHRangeEnd rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasGrowthInformation .
+
+
+###  https://purl.dsmz.de/schema/hasPHRangeStart
+:hasPHRangeStart rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasGrowthInformation .
+
+
+###  https://purl.dsmz.de/schema/hasPHRangeType
+:hasPHRangeType rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasGrowthInformation .
+
+
+###  https://purl.dsmz.de/schema/hasPageRange
+:hasPageRange rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasBibliographicInformation .
+
+
+###  https://purl.dsmz.de/schema/hasPhenotypeInformation
+:hasPhenotypeInformation rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasPhylum
+:hasPhylum rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasTaxonomicRank .
+
+
+###  https://purl.dsmz.de/schema/hasPigmentColor
+:hasPigmentColor rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasPigmentInformation .
+
+
+###  https://purl.dsmz.de/schema/hasPigmentInformation
+:hasPigmentInformation rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasPigmentName
+:hasPigmentName rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasPigmentInformation .
+
+
+###  https://purl.dsmz.de/schema/hasPigmentProduction
+:hasPigmentProduction rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasPigmentInformation .
+
+
+###  https://purl.dsmz.de/schema/hasPubMedID
+:hasPubMedID rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasPublisher
+:hasPublisher rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasBibliographicInformation .
+
+
+###  https://purl.dsmz.de/schema/hasSaltConcentration
+:hasSaltConcentration rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasSaltInformation .
+
+
+###  https://purl.dsmz.de/schema/hasSaltConcentrationRangeEnd
+:hasSaltConcentrationRangeEnd rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasSaltInformation .
+
+
+###  https://purl.dsmz.de/schema/hasSaltConcentrationRangeStart
+:hasSaltConcentrationRangeStart rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasSaltInformation .
+
+
+###  https://purl.dsmz.de/schema/hasSaltConcentrationUnit
+:hasSaltConcentrationUnit rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasSaltInformation .
+
+
+###  https://purl.dsmz.de/schema/hasSaltInformation
+:hasSaltInformation rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasSaltType
+:hasSaltType rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasSaltInformation .
+
+
+###  https://purl.dsmz.de/schema/hasSequenceAccession
+:hasSequenceAccession rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasSequenceInformation .
+
+
+###  https://purl.dsmz.de/schema/hasSequenceInformation
+:hasSequenceInformation rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasSequenceLength
+:hasSequenceLength rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasSequenceInformation .
+
+
+###  https://purl.dsmz.de/schema/hasSpecies
+:hasSpecies rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasTaxonomicRank .
+
+
+###  https://purl.dsmz.de/schema/hasSpeciesEpithet
+:hasSpeciesEpithet rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasTaxonomicRank .
+
+
+###  https://purl.dsmz.de/schema/hasSporeType
+:hasSporeType rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasStrainNames
+:hasStrainNames rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasStrainNumber
+:hasStrainNumber rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasStrainNames .
+
+
+###  https://purl.dsmz.de/schema/hasSubspeciesEpithet
+:hasSubspeciesEpithet rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasTaxonomicRank .
+
+
+###  https://purl.dsmz.de/schema/hasTaxID
+:hasTaxID rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasTaxonomicRank
+:hasTaxonomicRank rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasTemperatureRange
+:hasTemperatureRange rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasGrowthInformation .
+
+
+###  https://purl.dsmz.de/schema/hasTemperatureRangeEnd
+:hasTemperatureRangeEnd rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasGrowthInformation .
+
+
+###  https://purl.dsmz.de/schema/hasTemperatureRangeStart
+:hasTemperatureRangeStart rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasGrowthInformation .
+
+
+###  https://purl.dsmz.de/schema/hasTestAbility
+:hasTestAbility rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasGrowthInformation .
+
+
+###  https://purl.dsmz.de/schema/hasTestType
+:hasTestType rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasGrowthInformation .
+
+
+###  https://purl.dsmz.de/schema/hasVariant
+:hasVariant rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/hasVolume
+:hasVolume rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasBibliographicInformation .
+
+
+###  https://purl.dsmz.de/schema/hasWidth
+:hasWidth rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasPhenotypeInformation .
+
+
+###  https://purl.dsmz.de/schema/hasWidthRangeEnd
+:hasWidthRangeEnd rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasPhenotypeInformation .
+
+
+###  https://purl.dsmz.de/schema/hasWidthRangeStart
+:hasWidthRangeStart rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasPhenotypeInformation .
+
+
+###  https://purl.dsmz.de/schema/hasWidthUnit
+:hasWidthUnit rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasPhenotypeInformation .
+
+
+###  https://purl.dsmz.de/schema/isAnimalPathogen
+:isAnimalPathogen rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :isPathogen .
+
+
+###  https://purl.dsmz.de/schema/isHumanPathogen
+:isHumanPathogen rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :isPathogen .
+
+
+###  https://purl.dsmz.de/schema/isMotile
+:isMotile rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasPhenotypeInformation .
+
+
+###  https://purl.dsmz.de/schema/isPathogen
+:isPathogen rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/isPlantPathogen
+:isPlantPathogen rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :isPathogen .
+
+
+###  https://purl.dsmz.de/schema/isTypeStrain
+:isTypeStrain rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+###  https://purl.dsmz.de/schema/matchesTaxIDLevel
+:matchesTaxIDLevel rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasTaxID .
+
+
+###  https://purl.dsmz.de/schema/providedBy
+:providedBy rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  https://purl.dsmz.de/schema/Activator
+:Activator rdf:type owl:Class ;
+  rdfs:subClassOf :Effector ;
+  owl:disjointWith :Inhibitor .
+
+
+###  https://purl.dsmz.de/schema/Alcohol
+:Alcohol rdf:type owl:Class ;
+  rdfs:subClassOf :Organic ;
+  owl:disjointWith :Aldehyde .
+
+
+###  https://purl.dsmz.de/schema/Aldehyde
+:Aldehyde rdf:type owl:Class ;
+  rdfs:subClassOf :Organic .
+
+
+###  https://purl.dsmz.de/schema/AminoAcidMetabolism
+:AminoAcidMetabolism rdf:type owl:Class ;
+  rdfs:subClassOf :MetabolicPathway .
+
+
+###  https://purl.dsmz.de/schema/AnaerobicBacteria
+:AnaerobicBacteria rdf:type owl:Class ;
+  rdfs:subClassOf :OrganismGroup .
+
+
+###  https://purl.dsmz.de/schema/AnatomicStructure
+:AnatomicStructure rdf:type owl:Class .
+
+
+###  https://purl.dsmz.de/schema/AnimalPathogenicity
+:AnimalPathogenicity rdf:type owl:Class ;
+  rdfs:subClassOf :Pathogenicity .
+
+
+###  https://purl.dsmz.de/schema/Anorganic
+:Anorganic rdf:type owl:Class ;
+  rdfs:subClassOf :ChemicalCompound ;
+  owl:disjointWith :Organic .
+
+
+###  https://purl.dsmz.de/schema/AnorganicMolecule
+:AnorganicMolecule rdf:type owl:Class ;
+  rdfs:subClassOf :Anorganic .
+
+
+###  https://purl.dsmz.de/schema/Archaea
+:Archaea rdf:type owl:Class ;
+  rdfs:subClassOf :Prokaryotes .
+
+
+###  https://purl.dsmz.de/schema/BRENDALigand-ID
+:BRENDALigand-ID rdf:type owl:Class ;
+  rdfs:subClassOf :CompoundIdentifier .
+
+
+###  https://purl.dsmz.de/schema/Bacteria
+:Bacteria rdf:type owl:Class ;
+  rdfs:subClassOf :Prokaryotes .
+
+
+###  https://purl.dsmz.de/schema/BioCycCompound-ID
+:BioCycCompound-ID rdf:type owl:Class ;
+  rdfs:subClassOf :CompoundIdentifier .
+
+
+###  https://purl.dsmz.de/schema/BiochemicalPathway
+:BiochemicalPathway rdf:type owl:Class ;
+  rdfs:subClassOf :Process .
+
+
+###  https://purl.dsmz.de/schema/BiochemicalReaction
+:BiochemicalReaction rdf:type owl:Class ;
+  rdfs:subClassOf :Process .
+
+
+###  https://purl.dsmz.de/schema/BiologicalMaterial
+:BiologicalMaterial rdf:type owl:Class .
+
+
+###  https://purl.dsmz.de/schema/BiologicalRole
+:BiologicalRole rdf:type owl:Class ;
+  rdfs:subClassOf :ConceptualEntity .
+
+
+###  https://purl.dsmz.de/schema/Blood
+:Blood rdf:type owl:Class ;
+  rdfs:subClassOf :BodyFluid .
+
+
+###  https://purl.dsmz.de/schema/BodyFluid
+:BodyFluid rdf:type owl:Class ;
+  rdfs:subClassOf :AnatomicStructure .
+
+
+###  https://purl.dsmz.de/schema/CASRegistryNumber
+:CASRegistryNumber rdf:type owl:Class ;
+  rdfs:subClassOf :CompoundIdentifier .
+
+
+###  https://purl.dsmz.de/schema/CarbohydratePathway
+:CarbohydratePathway rdf:type owl:Class ;
+  rdfs:subClassOf :MetabolicPathway .
+
+
+###  https://purl.dsmz.de/schema/CarbonSource
+:CarbonSource rdf:type owl:Class ;
+  rdfs:subClassOf :BiologicalRole .
+
+
+###  https://purl.dsmz.de/schema/CellArrangement
+:CellArrangement rdf:type owl:Class ;
+  rdfs:subClassOf :CellMorphology .
+
+
+###  https://purl.dsmz.de/schema/CellDensity
+:CellDensity rdf:type owl:Class ;
+  rdfs:subClassOf :Density .
+
+
+###  https://purl.dsmz.de/schema/CellLine
+:CellLine rdf:type owl:Class ;
+  rdfs:subClassOf :BiologicalMaterial .
+
+
+###  https://purl.dsmz.de/schema/CellMorphology
+:CellMorphology rdf:type owl:Class ;
+  rdfs:subClassOf :MicrobialPhenotype ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/OMP_0000071> .
+
+
+###  https://purl.dsmz.de/schema/CellMotility
+:CellMotility rdf:type owl:Class ;
+  rdfs:subClassOf :MicrobialPhenotype ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/OMP_0000001> .
+
+
+###  https://purl.dsmz.de/schema/CellPigmentation
+:CellPigmentation rdf:type owl:Class ;
+  rdfs:subClassOf :CellMorphology .
+
+
+###  https://purl.dsmz.de/schema/CellShape
+:CellShape rdf:type owl:Class ;
+  rdfs:subClassOf :CellMorphology ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/OMP_0000073> .
+
+
+###  https://purl.dsmz.de/schema/CellSize
+:CellSize rdf:type owl:Class ;
+  rdfs:subClassOf :CellMorphology ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/OMP_0000074> .
+
+
+###  https://purl.dsmz.de/schema/ChEBI-ID
+:ChEBI-ID rdf:type owl:Class ;
+  rdfs:subClassOf :CompoundIdentifier .
+
+
+###  https://purl.dsmz.de/schema/ChEMBL-ID
+:ChEMBL-ID rdf:type owl:Class ;
+  rdfs:subClassOf :CompoundIdentifier .
+
+
+###  https://purl.dsmz.de/schema/Chaperone
+:Chaperone rdf:type owl:Class ;
+  rdfs:subClassOf :Protein .
+
+
+###  https://purl.dsmz.de/schema/ChemSpider-ID
+:ChemSpider-ID rdf:type owl:Class ;
+  rdfs:subClassOf :CompoundIdentifier .
+
+
+###  https://purl.dsmz.de/schema/ChemicalCompound
+:ChemicalCompound rdf:type owl:Class ;
+  rdfs:subClassOf :ChemicalMaterial ;
+  rdfs:label "Chemical Compound"@en .
+
+
+###  https://purl.dsmz.de/schema/ChemicalMaterial
+:ChemicalMaterial rdf:type owl:Class ;
+  rdfs:label "Chemical Material"@en .
+
+
+###  https://purl.dsmz.de/schema/ChemicalRole
+:ChemicalRole rdf:type owl:Class ;
+  rdfs:subClassOf :ConceptualEntity .
+
+
+###  https://purl.dsmz.de/schema/Class
+:Class rdf:type owl:Class ;
+  rdfs:subClassOf :TaxonomicRank .
+
+
+###  https://purl.dsmz.de/schema/Cofactor
+:Cofactor rdf:type owl:Class ;
+  rdfs:subClassOf :ChemicalRole .
+
+
+###  https://purl.dsmz.de/schema/CofactorsAndVitaminsMetabolism
+:CofactorsAndVitaminsMetabolism rdf:type owl:Class ;
+  rdfs:subClassOf :MetabolicPathway .
+
+
+###  https://purl.dsmz.de/schema/ColonyColor
+:ColonyColor rdf:type owl:Class ;
+  rdfs:subClassOf :ColonyMorphology .
+
+
+###  https://purl.dsmz.de/schema/ColonyMorphology
+:ColonyMorphology rdf:type owl:Class ;
+  rdfs:subClassOf :MicrobialPhenotype .
+
+
+###  https://purl.dsmz.de/schema/ColonyShape
+:ColonyShape rdf:type owl:Class ;
+  rdfs:subClassOf :ColonyMorphology .
+
+
+###  https://purl.dsmz.de/schema/ColonySize
+:ColonySize rdf:type owl:Class ;
+  rdfs:subClassOf :ColonyMorphology .
+
+
+###  https://purl.dsmz.de/schema/Color
+:Color rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/CompoundIdentifier
+:CompoundIdentifier rdf:type owl:Class ;
+  rdfs:subClassOf :MoleculeIdentifier .
+
+
+###  https://purl.dsmz.de/schema/CompoundName
+:CompoundName rdf:type owl:Class ;
+  rdfs:subClassOf :MoleculeIdentifier .
+
+
+###  https://purl.dsmz.de/schema/Concentration
+:Concentration rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/ConceptualEntity
+:ConceptualEntity rdf:type owl:Class .
+
+
+###  https://purl.dsmz.de/schema/Contamination
+:Contamination rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/Coordinate
+:Coordinate rdf:type owl:Class ;
+  rdfs:subClassOf :GeographicArea .
+
+
+###  https://purl.dsmz.de/schema/CultivationCondition
+:CultivationCondition rdf:type owl:Class ;
+  rdfs:subClassOf :BiologicalRole .
+
+
+###  https://purl.dsmz.de/schema/CultivationMedium
+:CultivationMedium rdf:type owl:Class ;
+  rdfs:subClassOf :ChemicalMaterial ;
+  rdfs:label "Cultivation Medium"@en .
+
+
+###  https://purl.dsmz.de/schema/CultivationTime
+:CultivationTime rdf:type owl:Class ;
+  rdfs:subClassOf :Time ;
+  owl:disjointWith :DoublingTime .
+
+
+###  https://purl.dsmz.de/schema/CultureCollection
+:CultureCollection rdf:type owl:Class .
+
+
+###  https://purl.dsmz.de/schema/CultureCollectionNumber
+:CultureCollectionNumber rdf:type owl:Class ;
+  rdfs:subClassOf :StrainNumber .
+
+
+###  https://purl.dsmz.de/schema/CultureCondition
+:CultureCondition rdf:type owl:Class ;
+  rdfs:subClassOf :ConceptualEntity ;
+  rdfs:comment "Cultivation conditions are more defined since they are important to study bacteria in the lab"@en .
+
+
+###  https://purl.dsmz.de/schema/CultureMedium
+:CultureMedium rdf:type owl:Class ;
+  rdfs:subClassOf :CultureCondition .
+
+
+###  https://purl.dsmz.de/schema/CulturePH
+:CulturePH rdf:type owl:Class ;
+  rdfs:subClassOf :CultureCondition .
+
+
+###  https://purl.dsmz.de/schema/CultureTemperature
+:CultureTemperature rdf:type owl:Class ;
+  rdfs:subClassOf :CultureCondition ;
+  rdfs:comment "temperature for bacteria cultivation"@en .
+
+
+###  https://purl.dsmz.de/schema/Cytokine
+:Cytokine rdf:type owl:Class ;
+  rdfs:subClassOf :Protein .
+
+
+###  https://purl.dsmz.de/schema/DNASequence
+:DNASequence rdf:type owl:Class ;
+  rdfs:subClassOf :NucleotideSequence .
+
+
+###  https://purl.dsmz.de/schema/DOI
+:DOI rdf:type owl:Class ;
+  rdfs:subClassOf :LiteratureIdentifier .
+
+
+###  https://purl.dsmz.de/schema/Dataset
+:Dataset rdf:type owl:Class ;
+  rdfs:subClassOf :Record ;
+  owl:disjointWith :Literature .
+
+
+###  https://purl.dsmz.de/schema/DegradationPathway
+:DegradationPathway rdf:type owl:Class ;
+  rdfs:subClassOf :MetabolicPathway .
+
+
+###  https://purl.dsmz.de/schema/Density
+:Density rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/Diversity
+:Diversity rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/Domain
+:Domain rdf:type owl:Class ;
+  rdfs:subClassOf :TaxonomicRank .
+
+
+###  https://purl.dsmz.de/schema/DoublingTime
+:DoublingTime rdf:type owl:Class ;
+  rdfs:subClassOf :Time .
+
+
+###  https://purl.dsmz.de/schema/Drug
+:Drug rdf:type owl:Class ;
+  rdfs:subClassOf :ChemicalMaterial .
+
+
+###  https://purl.dsmz.de/schema/DrugOrDisease-associatedPathway
+:DrugOrDisease-associatedPathway rdf:type owl:Class ;
+  rdfs:subClassOf :BiochemicalPathway .
+
+
+###  https://purl.dsmz.de/schema/ECNumber
+:ECNumber rdf:type owl:Class ;
+  rdfs:subClassOf :EnzymeIdentifier ;
+  owl:disjointWith :EnzymeName .
+
+
+###  https://purl.dsmz.de/schema/Effector
+:Effector rdf:type owl:Class ;
+  rdfs:subClassOf :ChemicalRole .
+
+
+###  https://purl.dsmz.de/schema/ElectronAcceptor
+:ElectronAcceptor rdf:type owl:Class ;
+  rdfs:subClassOf :ChemicalRole .
+
+
+###  https://purl.dsmz.de/schema/Embryophyte
+:Embryophyte rdf:type owl:Class ;
+  rdfs:subClassOf :MulticelluarOrganism .
+
+
+###  https://purl.dsmz.de/schema/EnergyMetabolism
+:EnergyMetabolism rdf:type owl:Class ;
+  rdfs:subClassOf :MetabolicPathway .
+
+
+###  https://purl.dsmz.de/schema/EnergySource
+:EnergySource rdf:type owl:Class ;
+  rdfs:subClassOf :BiologicalRole ,
+  :MetabolicPhenotype .
+
+
+###  https://purl.dsmz.de/schema/EnrichmentProcedure
+:EnrichmentProcedure rdf:type owl:Class ;
+  rdfs:subClassOf :IsolationProcedure .
+
+
+###  https://purl.dsmz.de/schema/EnsemblGeneID
+:EnsemblGeneID rdf:type owl:Class ;
+  rdfs:subClassOf :GeneIdentifier .
+
+
+###  https://purl.dsmz.de/schema/EnsemblProteinID
+:EnsemblProteinID rdf:type owl:Class ;
+  rdfs:subClassOf :ProteinIdentifier .
+
+
+###  https://purl.dsmz.de/schema/Environment
+:Environment rdf:type owl:Class ;
+  rdfs:subClassOf :ConceptualEntity .
+
+
+###  https://purl.dsmz.de/schema/EnvironmentalCondition
+:EnvironmentalCondition rdf:type owl:Class ;
+  rdfs:comment "It describes the enviromental condition for the growth of  bacteria"@en .
+
+
+###  https://purl.dsmz.de/schema/Enzyme
+:Enzyme rdf:type owl:Class ;
+  rdfs:subClassOf :Protein .
+
+
+###  https://purl.dsmz.de/schema/EnzymeActivityAlteration
+:EnzymeActivityAlteration rdf:type owl:Class ;
+  rdfs:subClassOf :Process .
+
+
+###  https://purl.dsmz.de/schema/EnzymeIdentifier
+:EnzymeIdentifier rdf:type owl:Class ;
+  rdfs:subClassOf :MoleculeIdentifier .
+
+
+###  https://purl.dsmz.de/schema/EnzymeName
+:EnzymeName rdf:type owl:Class ;
+  rdfs:subClassOf :EnzymeIdentifier .
+
+
+###  https://purl.dsmz.de/schema/Eukaryotes
+:Eukaryotes rdf:type owl:Class ;
+  rdfs:subClassOf :Microorganism .
+
+
+###  https://purl.dsmz.de/schema/ExpressionFeature
+:ExpressionFeature rdf:type owl:Class ;
+  rdfs:subClassOf :Feature ;
+  owl:disjointWith :SequenceFeature .
+
+
+###  https://purl.dsmz.de/schema/ExpressionLevel
+:ExpressionLevel rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/FASTA
+:FASTA rdf:type owl:Class ;
+  rdfs:subClassOf :FileFormat .
+
+
+###  https://purl.dsmz.de/schema/FASTQ
+:FASTQ rdf:type owl:Class ;
+  rdfs:subClassOf :FileFormat .
+
+
+###  https://purl.dsmz.de/schema/Family
+:Family rdf:type owl:Class ;
+  rdfs:subClassOf :TaxonomicRank .
+
+
+###  https://purl.dsmz.de/schema/Feature
+:Feature rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/FileFormat
+:FileFormat rdf:type owl:Class ;
+  rdfs:subClassOf :ConceptualEntity .
+
+
+###  https://purl.dsmz.de/schema/FlowRate
+:FlowRate rdf:type owl:Class ;
+  rdfs:subClassOf :Rate .
+
+
+###  https://purl.dsmz.de/schema/FoodOrFoodProduct
+:FoodOrFoodProduct rdf:type owl:Class ;
+  rdfs:subClassOf :ChemicalMaterial ;
+  rdfs:label "Food or Food Product"@en .
+
+
+###  https://purl.dsmz.de/schema/FunctionalAnnotation
+:FunctionalAnnotation rdf:type owl:Class ;
+  rdfs:subClassOf :ConceptualEntity .
+
+
+###  https://purl.dsmz.de/schema/GCContent
+:GCContent rdf:type owl:Class ;
+  rdfs:subClassOf :MolecularProperty .
+
+
+###  https://purl.dsmz.de/schema/GMO
+:GMO rdf:type owl:Class ;
+  rdfs:subClassOf :OrganismGroup .
+
+
+###  https://purl.dsmz.de/schema/Gas
+:Gas rdf:type owl:Class ;
+  rdfs:subClassOf :Anorganic .
+
+
+###  https://purl.dsmz.de/schema/Gender
+:Gender rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/GeneExpression
+:GeneExpression rdf:type owl:Class ;
+  rdfs:subClassOf :Process .
+
+
+###  https://purl.dsmz.de/schema/GeneIdentifier
+:GeneIdentifier rdf:type owl:Class ;
+  rdfs:subClassOf :MoleculeIdentifier .
+
+
+###  https://purl.dsmz.de/schema/GeneProduct
+:GeneProduct rdf:type owl:Class .
+
+
+###  https://purl.dsmz.de/schema/GeneSequence
+:GeneSequence rdf:type owl:Class ;
+  rdfs:subClassOf :DNASequence .
+
+
+###  https://purl.dsmz.de/schema/GeneralStability
+:GeneralStability rdf:type owl:Class ;
+  rdfs:subClassOf :Stability .
+
+
+###  https://purl.dsmz.de/schema/GenomeIdentifier
+:GenomeIdentifier rdf:type owl:Class ;
+  rdfs:subClassOf :MoleculeIdentifier .
+
+
+###  https://purl.dsmz.de/schema/GenomeSequence
+:GenomeSequence rdf:type owl:Class ;
+  rdfs:subClassOf :DNASequence .
+
+
+###  https://purl.dsmz.de/schema/Genus
+:Genus rdf:type owl:Class ;
+  rdfs:subClassOf :TaxonomicRank .
+
+
+###  https://purl.dsmz.de/schema/GeographicArea
+:GeographicArea rdf:type owl:Class ;
+  rdfs:subClassOf :ConceptualEntity .
+
+
+###  https://purl.dsmz.de/schema/GeographicLocation
+:GeographicLocation rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/GlycanMetabolism
+:GlycanMetabolism rdf:type owl:Class ;
+  rdfs:subClassOf :MetabolicPathway .
+
+
+###  https://purl.dsmz.de/schema/GramNegativeBacteria
+:GramNegativeBacteria rdf:type owl:Class ;
+  rdfs:subClassOf :OrganismGroup .
+
+
+###  https://purl.dsmz.de/schema/GramPositiveBacteria
+:GramPositiveBacteria rdf:type owl:Class ;
+  rdfs:subClassOf :OrganismGroup .
+
+
+###  https://purl.dsmz.de/schema/GramStain
+:GramStain rdf:type owl:Class ;
+  rdfs:subClassOf :CellMorphology ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/OMP_0000191> .
+
+
+###  https://purl.dsmz.de/schema/GrowthFactor
+:GrowthFactor rdf:type owl:Class ;
+  rdfs:subClassOf :Protein .
+
+
+###  https://purl.dsmz.de/schema/GrowthPH
+:GrowthPH rdf:type owl:Class ;
+  rdfs:subClassOf :pH .
+
+
+###  https://purl.dsmz.de/schema/GrowthRate
+:GrowthRate rdf:type owl:Class ;
+  rdfs:subClassOf :Rate .
+
+
+###  https://purl.dsmz.de/schema/GrowthSalinity
+:GrowthSalinity rdf:type owl:Class ;
+  rdfs:subClassOf :Salinity .
+
+
+###  https://purl.dsmz.de/schema/GrowthTemperature
+:GrowthTemperature rdf:type owl:Class ;
+  rdfs:subClassOf :Temperature .
+
+
+###  https://purl.dsmz.de/schema/HTML
+:HTML rdf:type owl:Class ;
+  rdfs:subClassOf :FileFormat .
+
+
+###  https://purl.dsmz.de/schema/Habitat
+:Habitat rdf:type owl:Class ;
+  rdfs:subClassOf :Environment .
+
+
+###  https://purl.dsmz.de/schema/Height
+:Height rdf:type owl:Class ;
+  rdfs:subClassOf :Size .
+
+
+###  https://purl.dsmz.de/schema/Host
+:Host rdf:type owl:Class ;
+  rdfs:subClassOf :OrganismGroup .
+
+
+###  https://purl.dsmz.de/schema/HumanPathogenicity
+:HumanPathogenicity rdf:type owl:Class ;
+  rdfs:subClassOf :Pathogenicity .
+
+
+###  https://purl.dsmz.de/schema/Humidity
+:Humidity rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/Hydrolases
+:Hydrolases rdf:type owl:Class ;
+  rdfs:subClassOf :Enzyme .
+
+
+###  https://purl.dsmz.de/schema/IC50
+:IC50 rdf:type owl:Class ;
+  rdfs:subClassOf :MolecularProperty .
+
+
+###  https://purl.dsmz.de/schema/IUPACName
+:IUPACName rdf:type owl:Class ;
+  rdfs:subClassOf :CompoundName .
+
+
+###  https://purl.dsmz.de/schema/Identifier
+:Identifier rdf:type owl:Class .
+
+
+###  https://purl.dsmz.de/schema/Inchi
+:Inchi rdf:type owl:Class ;
+  rdfs:subClassOf :CompoundName .
+
+
+###  https://purl.dsmz.de/schema/InchiKey
+:InchiKey rdf:type owl:Class ;
+  rdfs:subClassOf :CompoundName .
+
+
+###  https://purl.dsmz.de/schema/IndustrialWaste
+:IndustrialWaste rdf:type owl:Class ;
+  rdfs:subClassOf :Habitat .
+
+
+###  https://purl.dsmz.de/schema/Ingredient
+:Ingredient rdf:type owl:Class ;
+  rdfs:subClassOf :ChemicalRole .
+
+
+###  https://purl.dsmz.de/schema/Inhibitor
+:Inhibitor rdf:type owl:Class ;
+  rdfs:subClassOf :Effector .
+
+
+###  https://purl.dsmz.de/schema/IsolationHost
+:IsolationHost rdf:type owl:Class ;
+  rdfs:subClassOf :IsolationInformation ;
+  owl:disjointWith :IsolationSource .
+
+
+###  https://purl.dsmz.de/schema/IsolationInformation
+:IsolationInformation rdf:type owl:Class ;
+  rdfs:subClassOf :Origin ;
+  owl:disjointWith :LocationOfOrigin .
+
+
+###  https://purl.dsmz.de/schema/IsolationProcedure
+:IsolationProcedure rdf:type owl:Class ;
+  rdfs:subClassOf :IsolationInformation .
+
+
+###  https://purl.dsmz.de/schema/IsolationSource
+:IsolationSource rdf:type owl:Class ;
+  rdfs:subClassOf :IsolationInformation .
+
+
+###  https://purl.dsmz.de/schema/Isomerases
+:Isomerases rdf:type owl:Class ;
+  rdfs:subClassOf :Enzyme .
+
+
+###  https://purl.dsmz.de/schema/JSON
+:JSON rdf:type owl:Class ;
+  rdfs:subClassOf :FileFormat .
+
+
+###  https://purl.dsmz.de/schema/KEGGCompound-ID
+:KEGGCompound-ID rdf:type owl:Class ;
+  rdfs:subClassOf :CompoundIdentifier .
+
+
+###  https://purl.dsmz.de/schema/Kingdom
+:Kingdom rdf:type owl:Class ;
+  rdfs:subClassOf :TaxonomicRank .
+
+
+###  https://purl.dsmz.de/schema/Km
+:Km rdf:type owl:Class ;
+  rdfs:subClassOf :MolecularProperty .
+
+
+###  https://purl.dsmz.de/schema/LSU
+:LSU rdf:type owl:Class ;
+  rdfs:subClassOf :rRNA ;
+  owl:disjointWith :SSU .
+
+
+###  https://purl.dsmz.de/schema/Lake
+:Lake rdf:type owl:Class ;
+  rdfs:subClassOf :Habitat .
+
+
+###  https://purl.dsmz.de/schema/Latitude
+:Latitude rdf:type owl:Class ;
+  rdfs:subClassOf :GeographicLocation ;
+  owl:disjointWith :Longitude .
+
+
+###  https://purl.dsmz.de/schema/Length
+:Length rdf:type owl:Class ;
+  rdfs:subClassOf :Size .
+
+
+###  https://purl.dsmz.de/schema/Ligases
+:Ligases rdf:type owl:Class ;
+  rdfs:subClassOf :Enzyme .
+
+
+###  https://purl.dsmz.de/schema/Light
+:Light rdf:type owl:Class ;
+  rdfs:subClassOf :PhysicalParameter .
+
+
+###  https://purl.dsmz.de/schema/LipidMetabolism
+:LipidMetabolism rdf:type owl:Class ;
+  rdfs:subClassOf :MetabolicPathway .
+
+
+###  https://purl.dsmz.de/schema/Literature
+:Literature rdf:type owl:Class ;
+  rdfs:subClassOf :Record .
+
+
+###  https://purl.dsmz.de/schema/LiteratureIdentifier
+:LiteratureIdentifier rdf:type owl:Class ;
+  rdfs:subClassOf :Identifier .
+
+
+###  https://purl.dsmz.de/schema/LocationOfOrigin
+:LocationOfOrigin rdf:type owl:Class ;
+  rdfs:subClassOf :Origin .
+
+
+###  https://purl.dsmz.de/schema/LocusTag
+:LocusTag rdf:type owl:Class ;
+  rdfs:subClassOf :GeneIdentifier .
+
+
+###  https://purl.dsmz.de/schema/Longitude
+:Longitude rdf:type owl:Class ;
+  rdfs:subClassOf :GeographicLocation .
+
+
+###  https://purl.dsmz.de/schema/Lyases
+:Lyases rdf:type owl:Class ;
+  rdfs:subClassOf :Enzyme .
+
+
+###  https://purl.dsmz.de/schema/Lymph
+:Lymph rdf:type owl:Class ;
+  rdfs:subClassOf :BodyFluid .
+
+
+###  https://purl.dsmz.de/schema/MarineOrganism
+:MarineOrganism rdf:type owl:Class ;
+  rdfs:subClassOf :OrganismGroup .
+
+
+###  https://purl.dsmz.de/schema/MaximumPH
+:MaximumPH rdf:type owl:Class ;
+  rdfs:subClassOf :pH .
+
+
+###  https://purl.dsmz.de/schema/MaximumSalinity
+:MaximumSalinity rdf:type owl:Class ;
+  rdfs:subClassOf :Salinity .
+
+
+###  https://purl.dsmz.de/schema/MaximumTemperature
+:MaximumTemperature rdf:type owl:Class ;
+  rdfs:subClassOf :Temperature .
+
+
+###  https://purl.dsmz.de/schema/MetabolicPathway
+:MetabolicPathway rdf:type owl:Class ;
+  rdfs:subClassOf :BiochemicalPathway .
+
+
+###  https://purl.dsmz.de/schema/MetabolicPhenotype
+:MetabolicPhenotype rdf:type owl:Class ;
+  rdfs:subClassOf :Phenotype ;
+  rdfs:seeAlso <http://purl.jp/bio/10/mpo#MPO_04000> .
+
+
+###  https://purl.dsmz.de/schema/MetabolicProcess
+:MetabolicProcess rdf:type owl:Class ;
+  rdfs:subClassOf :Process .
+
+
+###  https://purl.dsmz.de/schema/Metazoa
+:Metazoa rdf:type owl:Class ;
+  rdfs:subClassOf :MulticelluarOrganism .
+
+
+###  https://purl.dsmz.de/schema/Method
+:Method rdf:type owl:Class ;
+  rdfs:comment "Method to identify the details of the bacteria and it's related property" .
+
+
+###  https://purl.dsmz.de/schema/MicrobialPhenotype
+:MicrobialPhenotype rdf:type owl:Class ;
+  rdfs:subClassOf :Phenotype ;
+  rdfs:seeAlso :MicrobialPhenotype .
+
+
+###  https://purl.dsmz.de/schema/Microbiome
+:Microbiome rdf:type owl:Class ;
+  rdfs:subClassOf :OrganismGroup .
+
+
+###  https://purl.dsmz.de/schema/Microorganism
+:Microorganism rdf:type owl:Class ;
+  rdfs:subClassOf :BiologicalMaterial ,
+  :OrganismGroup .
+
+
+###  https://purl.dsmz.de/schema/MinimumPH
+:MinimumPH rdf:type owl:Class ;
+  rdfs:subClassOf :pH .
+
+
+###  https://purl.dsmz.de/schema/MinimumSalinity
+:MinimumSalinity rdf:type owl:Class ;
+  rdfs:subClassOf :Salinity .
+
+
+###  https://purl.dsmz.de/schema/MinimumTemperature
+:MinimumTemperature rdf:type owl:Class ;
+  rdfs:subClassOf :Temperature .
+
+
+###  https://purl.dsmz.de/schema/MolecularProperty
+:MolecularProperty rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/MolecularWeight
+:MolecularWeight rdf:type owl:Class ;
+  rdfs:subClassOf :MolecularProperty ,
+  :Weight .
+
+
+###  https://purl.dsmz.de/schema/MoleculeIdentifier
+:MoleculeIdentifier rdf:type owl:Class ;
+  rdfs:subClassOf :Identifier .
+
+
+###  https://purl.dsmz.de/schema/MotilityPathway
+:MotilityPathway rdf:type owl:Class ;
+  rdfs:subClassOf :BiochemicalPathway .
+
+
+###  https://purl.dsmz.de/schema/Mucus
+:Mucus rdf:type owl:Class ;
+  rdfs:subClassOf :BodyFluid .
+
+
+###  https://purl.dsmz.de/schema/Multi-DrugResistantOrganism
+:Multi-DrugResistantOrganism rdf:type owl:Class ;
+  rdfs:subClassOf :OrganismGroup .
+
+
+###  https://purl.dsmz.de/schema/MulticelluarOrganism
+:MulticelluarOrganism rdf:type owl:Class ;
+  rdfs:subClassOf :BiologicalMaterial .
+
+
+###  https://purl.dsmz.de/schema/Mutation
+:Mutation rdf:type owl:Class ;
+  rdfs:subClassOf :ConceptualEntity .
+
+
+###  https://purl.dsmz.de/schema/NCBIGeneID
+:NCBIGeneID rdf:type owl:Class ;
+  rdfs:subClassOf :GeneIdentifier .
+
+
+###  https://purl.dsmz.de/schema/NCBIGenomeAccession
+:NCBIGenomeAccession rdf:type owl:Class ;
+  rdfs:subClassOf :GenomeIdentifier .
+
+
+###  https://purl.dsmz.de/schema/NitrogenSource
+:NitrogenSource rdf:type owl:Class ;
+  rdfs:subClassOf :BiologicalRole .
+
+
+###  https://purl.dsmz.de/schema/NucleotideMetabolism
+:NucleotideMetabolism rdf:type owl:Class ;
+  rdfs:subClassOf :MetabolicPathway .
+
+
+###  https://purl.dsmz.de/schema/NucleotideSequence
+:NucleotideSequence rdf:type owl:Class .
+
+
+###  https://purl.dsmz.de/schema/NutritionType
+:NutritionType rdf:type owl:Class ;
+  rdfs:subClassOf :MetabolicPhenotype .
+
+
+###  https://purl.dsmz.de/schema/OBO
+:OBO rdf:type owl:Class ;
+  rdfs:subClassOf :FileFormat .
+
+
+###  https://purl.dsmz.de/schema/OpenAlexID
+:OpenAlexID rdf:type owl:Class ;
+  rdfs:subClassOf :LiteratureIdentifier .
+
+
+###  https://purl.dsmz.de/schema/OptimumPH
+:OptimumPH rdf:type owl:Class ;
+  rdfs:subClassOf :pH .
+
+
+###  https://purl.dsmz.de/schema/OptimumSalinity
+:OptimumSalinity rdf:type owl:Class ;
+  rdfs:subClassOf :Salinity .
+
+
+###  https://purl.dsmz.de/schema/OptimumTemperature
+:OptimumTemperature rdf:type owl:Class ;
+  rdfs:subClassOf :Temperature .
+
+
+###  https://purl.dsmz.de/schema/Order
+:Order rdf:type owl:Class ;
+  rdfs:subClassOf :TaxonomicRank .
+
+
+###  https://purl.dsmz.de/schema/Organ
+:Organ rdf:type owl:Class ;
+  rdfs:subClassOf :AnatomicStructure .
+
+
+###  https://purl.dsmz.de/schema/Organic
+:Organic rdf:type owl:Class ;
+  rdfs:subClassOf :ChemicalCompound .
+
+
+###  https://purl.dsmz.de/schema/OrganismCulture
+:OrganismCulture rdf:type owl:Class ;
+  rdfs:subClassOf :OrganismGroup .
+
+
+###  https://purl.dsmz.de/schema/OrganismGroup
+:OrganismGroup rdf:type owl:Class ;
+  rdfs:subClassOf :ConceptualEntity .
+
+
+###  https://purl.dsmz.de/schema/OrganismIdentifier
+:OrganismIdentifier rdf:type owl:Class ;
+  rdfs:subClassOf :Identifier .
+
+
+###  https://purl.dsmz.de/schema/OrganismStrain
+:OrganismStrain rdf:type owl:Class ;
+  rdfs:subClassOf :OrganismGroup .
+
+
+###  https://purl.dsmz.de/schema/Origin
+:Origin rdf:type owl:Class .
+
+
+###  https://purl.dsmz.de/schema/OxidationStability
+:OxidationStability rdf:type owl:Class ;
+  rdfs:subClassOf :Stability .
+
+
+###  https://purl.dsmz.de/schema/Oxidoreductases
+:Oxidoreductases rdf:type owl:Class ;
+  rdfs:subClassOf :Enzyme .
+
+
+###  https://purl.dsmz.de/schema/OxygenTolerance
+:OxygenTolerance rdf:type owl:Class ;
+  rdfs:subClassOf :MetabolicPhenotype ;
+  rdfs:seeAlso <http://purl.jp/bio/10/mpo#MPO_04001> .
+
+
+###  https://purl.dsmz.de/schema/PDB-ID
+:PDB-ID rdf:type owl:Class ;
+  rdfs:subClassOf :ProteinIdentifier .
+
+
+###  https://purl.dsmz.de/schema/PH
+:PH rdf:type owl:Class ;
+  rdfs:subClassOf :EnvironmentalCondition ;
+  rdfs:comment "Details about the PH conditions"@en .
+
+
+###  https://purl.dsmz.de/schema/Parasite
+:Parasite rdf:type owl:Class ;
+  rdfs:subClassOf :OrganismGroup .
+
+
+###  https://purl.dsmz.de/schema/Pathogenicity
+:Pathogenicity rdf:type owl:Class ;
+  rdfs:subClassOf :ConceptualEntity .
+
+
+###  https://purl.dsmz.de/schema/Phenotype
+:Phenotype rdf:type owl:Class ;
+  rdfs:label "Phenotype"@en .
+
+
+###  https://purl.dsmz.de/schema/Phylum
+:Phylum rdf:type owl:Class ;
+  rdfs:subClassOf :TaxonomicRank .
+
+
+###  https://purl.dsmz.de/schema/PhysicalParameter
+:PhysicalParameter rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/PlantPathogenicity
+:PlantPathogenicity rdf:type owl:Class ;
+  rdfs:subClassOf :Pathogenicity .
+
+
+###  https://purl.dsmz.de/schema/Precision
+:Precision rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/Pressure
+:Pressure rdf:type owl:Class ;
+  rdfs:subClassOf :PhysicalParameter .
+
+
+###  https://purl.dsmz.de/schema/Process
+:Process rdf:type owl:Class .
+
+
+###  https://purl.dsmz.de/schema/Product
+:Product rdf:type owl:Class ;
+  rdfs:subClassOf :ChemicalRole .
+
+
+###  https://purl.dsmz.de/schema/Prokaryote
+:Prokaryote rdf:type owl:Class ;
+  rdfs:subClassOf :OrganismGroup .
+
+
+###  https://purl.dsmz.de/schema/Prokaryotes
+:Prokaryotes rdf:type owl:Class ;
+  rdfs:subClassOf :Microorganism .
+
+
+###  https://purl.dsmz.de/schema/PropertyOrAttribute
+:PropertyOrAttribute rdf:type owl:Class .
+
+
+###  https://purl.dsmz.de/schema/Protein
+:Protein rdf:type owl:Class ;
+  rdfs:subClassOf :GeneProduct .
+
+
+###  https://purl.dsmz.de/schema/ProteinIdentifier
+:ProteinIdentifier rdf:type owl:Class ;
+  rdfs:subClassOf :MoleculeIdentifier .
+
+
+###  https://purl.dsmz.de/schema/Protozoa
+:Protozoa rdf:type owl:Class ;
+  rdfs:subClassOf :Eukaryotes .
+
+
+###  https://purl.dsmz.de/schema/PubChem-ID
+:PubChem-ID rdf:type owl:Class ;
+  rdfs:subClassOf :CompoundIdentifier .
+
+
+###  https://purl.dsmz.de/schema/PubmedID
+:PubmedID rdf:type owl:Class ;
+  rdfs:subClassOf :LiteratureIdentifier .
+
+
+###  https://purl.dsmz.de/schema/Purification
+:Purification rdf:type owl:Class ;
+  rdfs:subClassOf :MolecularProperty .
+
+
+###  https://purl.dsmz.de/schema/RDF
+:RDF rdf:type owl:Class ;
+  rdfs:subClassOf :FileFormat .
+
+
+###  https://purl.dsmz.de/schema/RNASequence
+:RNASequence rdf:type owl:Class ;
+  rdfs:subClassOf :NucleotideSequence .
+
+
+###  https://purl.dsmz.de/schema/Rate
+:Rate rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/ReactionRate
+:ReactionRate rdf:type owl:Class ;
+  rdfs:subClassOf :Rate .
+
+
+###  https://purl.dsmz.de/schema/Record
+:Record rdf:type owl:Class .
+
+
+###  https://purl.dsmz.de/schema/Reference
+:Reference rdf:type owl:Class .
+
+
+###  https://purl.dsmz.de/schema/RegulatoryPathway
+:RegulatoryPathway rdf:type owl:Class ;
+  rdfs:subClassOf :BiochemicalPathway .
+
+
+###  https://purl.dsmz.de/schema/Riboprotein
+:Riboprotein rdf:type owl:Class ;
+  rdfs:subClassOf :Protein .
+
+
+###  https://purl.dsmz.de/schema/RiskAssesment
+:RiskAssesment rdf:type owl:Class ;
+  rdfs:seeAlso <http://purl.bioontology.org/ontology/MESH/D018570> .
+
+
+###  https://purl.dsmz.de/schema/RiskAssessment
+:RiskAssessment rdf:type owl:Class .
+
+
+###  https://purl.dsmz.de/schema/SMILES
+:SMILES rdf:type owl:Class ;
+  rdfs:subClassOf :CompoundName .
+
+
+###  https://purl.dsmz.de/schema/SSU
+:SSU rdf:type owl:Class ;
+  rdfs:subClassOf :rRNA .
+
+
+###  https://purl.dsmz.de/schema/Salinity
+:Salinity rdf:type owl:Class ;
+  rdfs:subClassOf :PhysicalParameter .
+
+
+###  https://purl.dsmz.de/schema/Salt
+:Salt rdf:type owl:Class ;
+  rdfs:subClassOf :Anorganic .
+
+
+###  https://purl.dsmz.de/schema/SaltTolerance
+:SaltTolerance rdf:type owl:Class ;
+  rdfs:subClassOf :MetabolicPhenotype .
+
+
+###  https://purl.dsmz.de/schema/Sea
+:Sea rdf:type owl:Class ;
+  rdfs:subClassOf :Habitat .
+
+
+###  https://purl.dsmz.de/schema/SecondaryMetaboliteBiosynthesis
+:SecondaryMetaboliteBiosynthesis rdf:type owl:Class ;
+  rdfs:subClassOf :MetabolicPathway .
+
+
+###  https://purl.dsmz.de/schema/SequenceFeature
+:SequenceFeature rdf:type owl:Class ;
+  rdfs:subClassOf :Feature .
+
+
+###  https://purl.dsmz.de/schema/Serum
+:Serum rdf:type owl:Class ;
+  rdfs:subClassOf :BodyFluid .
+
+
+###  https://purl.dsmz.de/schema/Shape
+:Shape rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/SignalingPathway
+:SignalingPathway rdf:type owl:Class ;
+  rdfs:subClassOf :BiochemicalPathway .
+
+
+###  https://purl.dsmz.de/schema/Size
+:Size rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/Soil
+:Soil rdf:type owl:Class ;
+  rdfs:subClassOf :Habitat .
+
+
+###  https://purl.dsmz.de/schema/Species
+:Species rdf:type owl:Class ;
+  rdfs:subClassOf :TaxonomicRank .
+
+
+###  https://purl.dsmz.de/schema/Speed
+:Speed rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/SporeFormation
+:SporeFormation rdf:type owl:Class ;
+  rdfs:subClassOf :MicrobialPhenotype .
+
+
+###  https://purl.dsmz.de/schema/Stability
+:Stability rdf:type owl:Class ;
+  rdfs:subClassOf :MolecularProperty .
+
+
+###  https://purl.dsmz.de/schema/Strain
+:Strain rdf:type owl:Class .
+
+
+###  https://purl.dsmz.de/schema/StrainDesignation
+:StrainDesignation rdf:type owl:Class ;
+  rdfs:subClassOf :StrainNumber .
+
+
+###  https://purl.dsmz.de/schema/StrainInfo-ID
+:StrainInfo-ID rdf:type owl:Class ;
+  rdfs:subClassOf :OrganismIdentifier .
+
+
+###  https://purl.dsmz.de/schema/StrainNumber
+:StrainNumber rdf:type owl:Class ;
+  rdfs:subClassOf :OrganismIdentifier .
+
+
+###  https://purl.dsmz.de/schema/StructuralProtein
+:StructuralProtein rdf:type owl:Class ;
+  rdfs:subClassOf :Protein .
+
+
+###  https://purl.dsmz.de/schema/Subphylum
+:Subphylum rdf:type owl:Class ;
+  rdfs:subClassOf :TaxonomicRank .
+
+
+###  https://purl.dsmz.de/schema/Substrate
+:Substrate rdf:type owl:Class ;
+  rdfs:subClassOf :ChemicalRole .
+
+
+###  https://purl.dsmz.de/schema/Superphylum
+:Superphylum rdf:type owl:Class ;
+  rdfs:subClassOf :TaxonomicRank .
+
+
+###  https://purl.dsmz.de/schema/SurvivalRate
+:SurvivalRate rdf:type owl:Class ;
+  rdfs:subClassOf :Rate .
+
+
+###  https://purl.dsmz.de/schema/Symbiont
+:Symbiont rdf:type owl:Class ;
+  rdfs:subClassOf :OrganismGroup .
+
+
+###  https://purl.dsmz.de/schema/TaxonomicRank
+:TaxonomicRank rdf:type owl:Class ;
+  rdfs:subClassOf :ConceptualEntity .
+
+
+###  https://purl.dsmz.de/schema/Temperature
+:Temperature rdf:type owl:Class ;
+  rdfs:subClassOf :EnvironmentalCondition ,
+  :PhysicalParameter ;
+  rdfs:comment "Temperature condition of Bacteria"@en .
+
+
+###  https://purl.dsmz.de/schema/TemperatureStability
+:TemperatureStability rdf:type owl:Class ;
+  rdfs:subClassOf :Stability .
+
+
+###  https://purl.dsmz.de/schema/Time
+:Time rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/Tissue
+:Tissue rdf:type owl:Class ;
+  rdfs:subClassOf :AnatomicStructure .
+
+
+###  https://purl.dsmz.de/schema/TranscriptionFactor
+:TranscriptionFactor rdf:type owl:Class ;
+  rdfs:subClassOf :Protein .
+
+
+###  https://purl.dsmz.de/schema/Transferases
+:Transferases rdf:type owl:Class ;
+  rdfs:subClassOf :Enzyme .
+
+
+###  https://purl.dsmz.de/schema/Translocases
+:Translocases rdf:type owl:Class ;
+  rdfs:subClassOf :Enzyme .
+
+
+###  https://purl.dsmz.de/schema/TransportProcess
+:TransportProcess rdf:type owl:Class ;
+  rdfs:subClassOf :Process .
+
+
+###  https://purl.dsmz.de/schema/TurnoverNumber
+:TurnoverNumber rdf:type owl:Class ;
+  rdfs:subClassOf :MolecularProperty .
+
+
+###  https://purl.dsmz.de/schema/TypeStrain
+:TypeStrain rdf:type owl:Class ;
+  rdfs:subClassOf :OrganismGroup .
+
+
+###  https://purl.dsmz.de/schema/UncategorizedTaxon
+:UncategorizedTaxon rdf:type owl:Class ;
+  rdfs:subClassOf :TaxonomicRank .
+
+
+###  https://purl.dsmz.de/schema/UnicellularAlgae
+:UnicellularAlgae rdf:type owl:Class ;
+  rdfs:subClassOf :Eukaryotes .
+
+
+###  https://purl.dsmz.de/schema/UnicellularFungi
+:UnicellularFungi rdf:type owl:Class ;
+  rdfs:subClassOf :Eukaryotes .
+
+
+###  https://purl.dsmz.de/schema/Uniprot-ID
+:Uniprot-ID rdf:type owl:Class ;
+  rdfs:subClassOf :ProteinIdentifier .
+
+
+###  https://purl.dsmz.de/schema/UnitOfMeasure
+:UnitOfMeasure rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/Urine
+:Urine rdf:type owl:Class ;
+  rdfs:subClassOf :BodyFluid .
+
+
+###  https://purl.dsmz.de/schema/Value
+:Value rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/Volume
+:Volume rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/Weight
+:Weight rdf:type owl:Class ;
+  rdfs:subClassOf :PropertyOrAttribute .
+
+
+###  https://purl.dsmz.de/schema/Width
+:Width rdf:type owl:Class ;
+  rdfs:subClassOf :Size .
+
+
+###  https://purl.dsmz.de/schema/XLSX
+:XLSX rdf:type owl:Class ;
+  rdfs:subClassOf :FileFormat .
+
+
+###  https://purl.dsmz.de/schema/XML
+:XML rdf:type owl:Class ;
+  rdfs:subClassOf :FileFormat .
+
+
+###  https://purl.dsmz.de/schema/YAML
+:YAML rdf:type owl:Class ;
+  rdfs:subClassOf :FileFormat .
+
+
+###  https://purl.dsmz.de/schema/gcMethod
+:gcMethod rdf:type owl:Class ;
+  rdfs:subClassOf :Method .
+
+
+###  https://purl.dsmz.de/schema/kcat
+:kcat rdf:type owl:Class ;
+  rdfs:subClassOf :MolecularProperty .
+
+
+###  https://purl.dsmz.de/schema/mRNA
+:mRNA rdf:type owl:Class ;
+  rdfs:subClassOf :GeneProduct .
+
+
+###  https://purl.dsmz.de/schema/ncRNA
+:ncRNA rdf:type owl:Class ;
+  rdfs:subClassOf :GeneProduct .
+
+
+###  https://purl.dsmz.de/schema/pH
+:pH rdf:type owl:Class ;
+  rdfs:subClassOf :PhysicalParameter .
+
+
+###  https://purl.dsmz.de/schema/pHStability
+:pHStability rdf:type owl:Class ;
+  rdfs:subClassOf :Stability .
+
+
+###  https://purl.dsmz.de/schema/rRNA
+:rRNA rdf:type owl:Class ;
+  rdfs:subClassOf :GeneProduct .
+
+
+###  https://purl.dsmz.de/schema/rRNASequence
+:rRNASequence rdf:type owl:Class ;
+  rdfs:subClassOf :RNASequence .
+
+
+###  https://purl.dsmz.de/schema/tRNA
+:tRNA rdf:type owl:Class ;
+  rdfs:subClassOf :GeneProduct .
+
+
+###  https://purl.dsmz.de/schema/16SBacterial
+<https://purl.dsmz.de/schema/16SBacterial> rdf:type owl:Class ;
+  rdfs:subClassOf :SSU .
+
+
+###  https://purl.dsmz.de/schema/16SMitochondrial
+<https://purl.dsmz.de/schema/16SMitochondrial> rdf:type owl:Class ;
+  rdfs:subClassOf :SSU .
+
+
+###  https://purl.dsmz.de/schema/16SSequence
+<https://purl.dsmz.de/schema/16SSequence> rdf:type owl:Class ;
+  rdfs:subClassOf :rRNASequence .
+
+
+###  https://purl.dsmz.de/schema/18S
+<https://purl.dsmz.de/schema/18S> rdf:type owl:Class ;
+  rdfs:subClassOf :SSU .
+
+
+###  https://purl.dsmz.de/schema/23SBacterial
+<https://purl.dsmz.de/schema/23SBacterial> rdf:type owl:Class ;
+  rdfs:subClassOf :LSU .
+
+
+###  https://purl.dsmz.de/schema/23SMitochondrial
+<https://purl.dsmz.de/schema/23SMitochondrial> rdf:type owl:Class ;
+  rdfs:subClassOf :LSU .
+
+
+###  https://purl.dsmz.de/schema/28S
+<https://purl.dsmz.de/schema/28S> rdf:type owl:Class ;
+  rdfs:subClassOf :LSU .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  https://purl.dsmz.de/schema/2
+<https://purl.dsmz.de/schema/2> rdf:type owl:NamedIndividual ,
+  :Bacteria .
+
+
+###  https://purl.dsmz.de/schema/3
+<https://purl.dsmz.de/schema/3> rdf:type owl:NamedIndividual ,
+  :Bacteria .
+
+
+###  https://purl.dsmz.de/schema/39
+<https://purl.dsmz.de/schema/39> rdf:type owl:NamedIndividual ,
+  :Bacteria .
+
+
+###  https://purl.dsmz.de/schema/46
+<https://purl.dsmz.de/schema/46> rdf:type owl:NamedIndividual ,
+  :Bacteria .
+
+
+###  https://purl.dsmz.de/schema/47
+<https://purl.dsmz.de/schema/47> rdf:type owl:NamedIndividual ,
+  :Bacteria .
+
+
+###  https://purl.dsmz.de/schema/48
+<https://purl.dsmz.de/schema/48> rdf:type owl:NamedIndividual ,
+  :Bacteria .
+
+
+###  https://purl.dsmz.de/schema/49
+<https://purl.dsmz.de/schema/49> rdf:type owl:NamedIndividual ,
+  :Bacteria .
+
+
+###  https://purl.dsmz.de/schema/5
+<https://purl.dsmz.de/schema/5> rdf:type owl:NamedIndividual ,
+  :Bacteria .
+
+
+###  https://purl.dsmz.de/schema/52
+<https://purl.dsmz.de/schema/52> rdf:type owl:NamedIndividual ,
+  :Bacteria .
+
+
+###  https://purl.dsmz.de/schema/7758
+<https://purl.dsmz.de/schema/7758> rdf:type owl:NamedIndividual ,
+  :Bacteria .
+
+
+###  https://purl.dsmz.de/schema/7759
+<https://purl.dsmz.de/schema/7759> rdf:type owl:NamedIndividual ,
+  :Bacteria .
+
+
+#################################################################
+#    Annotations
+#################################################################
+
+<https://purl.dsmz.de/schema/#Archaea> rdfs:comment "microorganisms which are similar to bacteria in size and simplicity of structure but radically different in molecular organization."@en .
+
+
+<https://purl.dsmz.de/schema/#Bacteria> rdfs:comment "a member of a large group of unicellular microorganisms which have cell walls but lack organelles and an organized nucleus, including some which can cause disease."@en .
+
+
+<https://purl.dsmz.de/schema/#BiologicalMaterial> rdfs:comment "a living thing that has (or can develop) the ability to act or function independently."@en .
+
+
+<https://purl.dsmz.de/schema/#Embryophyte> rdfs:comment "Embryophytes are complex multicellular eukaryotes with specialized reproductive organs."@en ;
+  rdfs:label "Land Plants" .
+
+
+<https://purl.dsmz.de/schema/#Eukaryotes> rdfs:comment "Eukaryotic cells contain membrane bound organelles, such as mitochondria, a nucleus, and chloroplasts."@en .
+
+
+<https://purl.dsmz.de/schema/#Metazoa> rdfs:comment "Metazoa (also called Animals) are multicellular eukaryotic organisms that form the biological kingdom Animalia"@en .
+
+
+<https://purl.dsmz.de/schema/#Microorganism> rdfs:comment "A unicellular organism, also known as a single-celled organism, is an organism that consists of a single cell."@en .
+
+
+<https://purl.dsmz.de/schema/#MulticelluarOrganism> rdfs:comment "Multicellular organisms are organisms that consist of more than one cell, in contrast to unicellular organisms."@en .
+
+
+<https://purl.dsmz.de/schema/#Prokaryotes> rdfs:comment "Prokaryotes lack membrane-bound organelles, such as mitochondria or a nucleus."@en .
+
+
+<https://purl.dsmz.de/schema/#Protozoa> rdfs:comment "Protozoa are largely defined by their method of locomotion, including flagella, cilia, and pseudopodia."@en .
+
+
+<https://purl.dsmz.de/schema/#UnicellularAlgae> rdfs:comment "Unicellular algae are plant-like autotrophs and contain chlorophyll."@en .
+
+
+<https://purl.dsmz.de/schema/#UnicellularFungi> rdfs:comment "Unicellular fungi include the yeasts. Fungi are found in most habitats, although most are found on land."@en .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :AminoAcidMetabolism
+      :CarbohydratePathway
+      :CofactorsAndVitaminsMetabolism
+      :DegradationPathway
+      :EnergyMetabolism
+      :GlycanMetabolism
+      :LipidMetabolism
+      :NucleotideMetabolism
+      :SecondaryMetaboliteBiosynthesis
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :AnaerobicBacteria
+      :GMO
+      :GramNegativeBacteria
+      :GramPositiveBacteria
+      :Host
+      :MarineOrganism
+      :Microbiome
+      :Microorganism
+      :Multi-DrugResistantOrganism
+      :OrganismCulture
+      :OrganismStrain
+      :Parasite
+      :Prokaryote
+      :Symbiont
+      :TypeStrain
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :AnimalPathogenicity
+      :HumanPathogenicity
+      :PlantPathogenicity
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :AnorganicMolecule
+      :Gas
+      :Salt
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :BRENDALigand-ID
+      :BioCycCompound-ID
+      :CASRegistryNumber
+      :ChEBI-ID
+      :ChEMBL-ID
+      :ChemSpider-ID
+      :KEGGCompound-ID
+      :PubChem-ID
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :BiochemicalPathway
+      :BiochemicalReaction
+      :EnzymeActivityAlteration
+      :GeneExpression
+      :MetabolicProcess
+      :TransportProcess
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :BiologicalRole
+      :ChemicalRole
+      :CultureCondition
+      :Environment
+      :FileFormat
+      :FunctionalAnnotation
+      :GeographicArea
+      :Mutation
+      :OrganismGroup
+      :Pathogenicity
+      :TaxonomicRank
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :Blood
+      :Lymph
+      :Mucus
+      :Serum
+      :Urine
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :BodyFluid
+      :Organ
+      :Tissue
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :CarbonSource
+      :CultivationCondition
+      :EnergySource
+      :NitrogenSource
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :Chaperone
+      :Cytokine
+      :Enzyme
+      :GrowthFactor
+      :Riboprotein
+      :StructuralProtein
+      :TranscriptionFactor
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :ChemicalCompound
+      :CultivationMedium
+      :Drug
+      :FoodOrFoodProduct
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :Class
+      :Domain
+      :Family
+      :Genus
+      :Kingdom
+      :Order
+      :Phylum
+      :Species
+      :Subphylum
+      :Superphylum
+      :UncategorizedTaxon
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :Cofactor
+      :Effector
+      :ElectronAcceptor
+      :Ingredient
+      :Product
+      :Substrate
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :Color
+      :Concentration
+      :Contamination
+      :Density
+      :Diversity
+      :ExpressionLevel
+      :Feature
+      :Gender
+      :GeographicLocation
+      :Humidity
+      :MolecularProperty
+      :PhysicalParameter
+      :Precision
+      :Rate
+      :Shape
+      :Size
+      :Speed
+      :Time
+      :UnitOfMeasure
+      :Value
+      :Volume
+      :Weight
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :CompoundIdentifier
+      :CompoundName
+      :EnzymeIdentifier
+      :GeneIdentifier
+      :GenomeIdentifier
+      :ProteinIdentifier
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :CultureCollectionNumber
+      :StrainDesignation
+      :StrainInfo-ID
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :DOI
+      :OpenAlexID
+      :PubmedID
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :DrugOrDisease-associatedPathway
+      :MetabolicPathway
+      :MotilityPathway
+      :RegulatoryPathway
+      :SignalingPathway
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :EnsemblGeneID
+      :LocusTag
+      :NCBIGeneID
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :EnsemblProteinID
+      :PDB-ID
+      :Uniprot-ID
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :FASTA
+      :FASTQ
+      :HTML
+      :JSON
+      :OBO
+      :RDF
+      :XLSX
+      :XML
+      :YAML
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :FlowRate
+      :GrowthRate
+      :ReactionRate
+      :SurvivalRate
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :GCContent
+      :IC50
+      :Km
+      :MolecularWeight
+      :Purification
+      :Stability
+      :TurnoverNumber
+      :kcat
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :GeneralStability
+      :OxidationStability
+      :TemperatureStability
+      :pHStability
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :GrowthPH
+      :MaximumPH
+      :MinimumPH
+      :OptimumPH
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :GrowthSalinity
+      :MaximumSalinity
+      :MinimumSalinity
+      :OptimumSalinity
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :GrowthTemperature
+      :MaximumTemperature
+      :MinimumTemperature
+      :OptimumTemperature
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :Height
+      :Length
+      :Width
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :Hydrolases
+      :Isomerases
+      :Ligases
+      :Lyases
+      :Oxidoreductases
+      :Transferases
+      :Translocases
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :IUPACName
+      :Inchi
+      :InchiKey
+      :SMILES
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :IndustrialWaste
+      :Lake
+      :Sea
+      :Soil
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :Light
+      :Pressure
+      :Salinity
+      :Temperature
+      :pH
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :LiteratureIdentifier
+      :MoleculeIdentifier
+      :OrganismIdentifier
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( :Protein
+      :mRNA
+      :ncRNA
+      :rRNA
+      :tRNA
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( <https://purl.dsmz.de/schema/16SBacterial>
+      <https://purl.dsmz.de/schema/16SMitochondrial>
+      <https://purl.dsmz.de/schema/18S>
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( <https://purl.dsmz.de/schema/23SBacterial>
+      <https://purl.dsmz.de/schema/23SMitochondrial>
+      <https://purl.dsmz.de/schema/28S>
+    )
+  ] .
+
+
+###  Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi

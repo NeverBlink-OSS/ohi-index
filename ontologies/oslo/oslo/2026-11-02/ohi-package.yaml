@@ -21,6 +21,7 @@ publishers:
     link: "https://www.v-ict-or.be/"
 description: "This version of the OSLO Exchange Standard provides a minimum set of classes and properties for describing a natural person, i.e."
 keywords: ["Society"]
+domains: [people-and-organizations, government-and-public-sector]
 originalSources: ["https://github.com/v-ict-or/oslo_xml_schemas"]
 sources:
   - url: https://raw.githubusercontent.com/rafbuyle/oslo_xml_schemas/master/oslo-v1_1_0.rdf

@@ -17,6 +17,7 @@ contributors:
   - name: "Sylvie Cazalens"
 description: "This document is a vocabulary to describe compound measures, i.e."
 keywords: ["Metadata", "Methods"]
+domains: [mathematics-and-statistics]
 originalSources: ["https://github.com/Jendersen/TSoR-vocab", "https://jendersen.github.io/TSoR-vocab/"]
 sources:
   - url: https://jendersen.github.io/TSoR-vocab/cmd.ttl

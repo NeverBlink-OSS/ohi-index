@@ -23,6 +23,7 @@ contributors:
     link: "https://orcid.org/0000-0002-8962-6856"
 description: "Smart Building Evacuation Ontology (SBEO) is an ontology that couples the information about any building with its occupants such that it can be used in many useful ways."
 keywords: ["IoT", "Services"]
+domains: [built-environment, sensors-and-devices]
 originalSources: ["https://qasimkhalid.github.io/SBEO", "https://github.com/qasimkhalid/SBEO"]
 sources:
   - url: https://raw.githubusercontent.com/qasimkhalid/SBEO/master/Serialization/sbeo.ttl

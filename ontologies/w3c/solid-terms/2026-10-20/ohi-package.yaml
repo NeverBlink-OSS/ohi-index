@@ -16,6 +16,7 @@ publishers:
     link: "https://www.w3.org/community/solid/"
 description: "Vocabulary of terms used by the Solid specifications."
 keywords: ["Solid", "linked data", "decentralization"]
+domains: [software-and-computing]
 originalSources: ["https://www.w3.org/ns/solid/terms"]
 sources:
   - url: https://www.w3.org/ns/solid/terms

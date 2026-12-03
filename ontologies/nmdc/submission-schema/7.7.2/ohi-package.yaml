@@ -17,6 +17,7 @@ publishers:
     link: "https://microbiomedata.org/"
 description: "The NMDC submission schema."
 keywords: ["Schema"]
+domains: [molecular-and-cell-biology, earth-and-environment]
 originalSources: ["https://github.com/microbiomedata/submission-schema"]
 sources:
   - url: https://github.com/microbiomedata/submission-schema/blob/v7.7.2/src/nmdc_submission_schema/schema/nmdc_submission_schema.yaml

@@ -16,6 +16,7 @@ publishers:
   - name: "Margaret Warren"
 description: "A Lightweight Ontology for Describing Images."
 keywords: ["Image"]
+domains: [media-and-entertainment]
 originalSources: ["https://imagesnippets.com/lio/lio.owl"]
 sources:
   - url: https://imagesnippets.com/lio/lio.owl

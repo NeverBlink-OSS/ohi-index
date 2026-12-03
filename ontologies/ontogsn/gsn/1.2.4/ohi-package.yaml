@@ -19,6 +19,7 @@ contributors:
   - name: "Ingmar Kessler"
 description: "OntoGSN is an ontology for managing assurance cases in the Goal Structuring Notation (GSN)."
 keywords: ["Industry"]
+domains: [manufacturing-and-engineering]
 originalSources: ["https://github.com/fortiss/OntoGSN"]
 publications:
   - title: "Bueno Momcilovic, T., Gallina, B., Kessler, I., Hendricks, J., & Balta, D. (2025). OntoGSN: An Ontology-Based Framework for Semantic Management and Extension of Assurance Cases. Retrieved from https://fortiss.github.io/OntoGSN/"

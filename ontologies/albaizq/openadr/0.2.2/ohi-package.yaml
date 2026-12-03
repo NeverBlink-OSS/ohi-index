@@ -18,6 +18,7 @@ publishers:
     link: "https://github.com/albaizq"
 description: "This ontology describes the openADR protocol based on the documentation provided by the openADR Profile B."
 keywords: ["engineering", "nfdi4energy", "ontology"]
+domains: [energy]
 originalSources: ["https://github.com/albaizq/OpenADRontology", "https://albaizq.github.io/OpenADRontology/OnToology/ontology/openADRontology.owl/documentation/index-en.html"]
 sources:
   - url: https://github.com/albaizq/OpenADRontology/blob/17498ec714b67a97fdc586ef8c065f2f9316a124/ontology/openADRontology.owl

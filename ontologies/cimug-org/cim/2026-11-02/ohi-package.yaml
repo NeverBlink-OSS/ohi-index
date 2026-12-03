@@ -16,6 +16,7 @@ publishers:
     link: "https://ucaiug.org/"
 description: "An ontology export from the International ElectroChemical Commission (EIC)'s common information model produced by TNO."
 keywords: ["energy", "ontology"]
+domains: [energy]
 originalSources: ["https://github.com/cimug-org/IEC-CIM-Ontology", "http://cim.puffinsemantics.com"]
 sources:
   - url: https://github.com/cimug-org/IEC-CIM-Ontology/blob/585fde46d16329ecf45cc0021de0564ae5d98ab0/TheCimOntology.owl

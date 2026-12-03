@@ -14,6 +14,7 @@ publishers:
   - name: "Yves Raimond"
 description: "This ontology deals with the notion of reified events - events seen as first-class objects."
 keywords: ["Events"]
+domains: [time-and-events]
 originalSources: ["http://motools.sourceforge.net/event/event.html"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/event/versions/2007-10-25.n3

@@ -16,6 +16,7 @@ publishers:
     link: "https://ctdbase.org/"
 description: "Vocabularies for describing exposure data to inform understanding of environmental health."
 keywords: ["health", "OBO"]
+domains: [health-and-medicine, earth-and-environment]
 originalSources: ["https://github.com/CTDbase/exposure-ontology"]
 sources:
   - url: https://github.com/CTDbase/exposure-ontology/blob/aae5051e158c0fe504a62a844d476354441d4d57/exo.owl

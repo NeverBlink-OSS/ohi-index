@@ -15,6 +15,7 @@ publishers:
     link: "https://www.etsi.org/"
 description: "SAREF extension for energy devices and flexible energy use."
 keywords: ["energy", "IoT", "smart appliances"]
+domains: [sensors-and-devices, energy]
 originalSources: ["https://saref.etsi.org/saref4ener"]
 sources:
   - url: https://saref.etsi.org/saref4ener/v1.1.2/saref4ener.ttl

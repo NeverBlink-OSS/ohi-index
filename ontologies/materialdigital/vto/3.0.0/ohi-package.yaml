@@ -10,7 +10,8 @@ dependencies: []
 title: "Vickers Test Ontology"
 authors:
   - name: "Jörg Waitelonis"
-  - name: "https://orcid.org/0000-0002-3092-0532"
+  - name: "Hossein Beygi Nasrabadi"
+    link: "https://orcid.org/0000-0002-3092-0532"
 publishers:
   - name: "MaterialDigital"
     link: "https://material-digital.de"

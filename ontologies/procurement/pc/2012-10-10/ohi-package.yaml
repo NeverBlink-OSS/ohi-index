@@ -28,6 +28,7 @@ publishers:
     link: "http://www.opendata.cz"
 description: "Public Contracts Ontology offers a means of expression for describing public contracts in the public sector."
 keywords: ["Contracts"]
+domains: [government-and-public-sector, commerce-and-trade]
 originalSources: ["https://github.com/opendatacz/public-contracts-ontology"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/pc/versions/2012-10-10.n3

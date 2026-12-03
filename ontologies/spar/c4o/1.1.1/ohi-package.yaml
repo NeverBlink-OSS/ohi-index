@@ -18,6 +18,7 @@ publishers:
     link: "https://opencitations.net/"
 description: "Ontology of citation counts and the contexts in which citations appear."
 keywords: ["citations", "bibliometrics"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/c4o"]
 sources:
   - url: https://sparontologies.github.io/c4o/2013-05-11/c4o.xml

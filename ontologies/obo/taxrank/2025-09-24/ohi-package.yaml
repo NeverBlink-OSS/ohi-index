@@ -21,6 +21,7 @@ contributors:
     link: "https://cthoyt.com"
 description: "A vocabulary of taxonomic ranks (species, family, phylum, etc)."
 keywords: ["organisms", "taxonomy", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/phenoscape/taxrank"]
 publications:
   - title: "The vertebrate taxonomy ontology: a framework for reasoning across model organism and species phenotypes"

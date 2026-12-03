@@ -16,6 +16,7 @@ publishers:
     link: "https://dictybase.org/"
 description: "A structured controlled vocabulary of phenotypes of the slime-mould <i>Dictyostelium discoideum</i>."
 keywords: ["anatomy and development", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/obophenotype/dicty-phenotype-ontology", "http://dictybase.org"]
 publications:
   - title: "dictyBase and the Dicty Stock Center (version 2.0) - a progress report"

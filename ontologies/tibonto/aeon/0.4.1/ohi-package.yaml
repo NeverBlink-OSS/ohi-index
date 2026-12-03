@@ -20,6 +20,7 @@ contributors:
   - name: "Philip Strömert"
 description: "The academic event ontology, currently still in development and thus unstable, is an OBO compliant reference ontology for describing academic events such as conferences, workshops or seminars and their series."
 keywords: ["educational science", "history", "miscellaneous", "ontology", "social sciences"]
+domains: [science-and-research, time-and-events]
 originalSources: ["https://github.com/tibonto/aeon", "https://tibonto.github.io/aeon"]
 sources:
   - url: https://github.com/tibonto/aeon/blob/v0.4.1/aeon.owl

@@ -16,6 +16,7 @@ publishers:
     link: "http://www.monnet-project.eu/"
 description: "Lemon: The lexicon model for ontologies is designed to allow for descriptions of lexical information regarding ontological elements and other RDF resources."
 keywords: ["Vocabularies"]
+domains: [linguistics-and-language]
 originalSources: ["http://www.lemon-model.net"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/lemon/versions/2016-07-13.n3

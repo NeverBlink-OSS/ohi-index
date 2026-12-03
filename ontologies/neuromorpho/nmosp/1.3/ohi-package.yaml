@@ -1,0 +1,22 @@
+namespace: neuromorpho
+name: nmosp
+version: "1.3"
+language: owl
+syntax: turtle
+roots: [nmosp.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "NeuroMorpho.Org species ontology"
+authors:
+  - name: "NeuroMorpho.Org"
+publishers:
+  - name: "NeuroMorpho.Org"
+description: "The species ontology of NeuroMorpho.Org was updated (OntoSearch v1.3) to map the new species and strains added in NeuroMorpho.Org v6.3 release."
+keywords: []
+domains: [organisms-and-anatomy, molecular-and-cell-biology]
+originalSources: ["http://NeuroMorpho.Org", "https://bioportal.bioontology.org/ontologies/NMOSP"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

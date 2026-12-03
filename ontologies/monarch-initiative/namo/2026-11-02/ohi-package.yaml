@@ -19,6 +19,7 @@ publishers:
     link: "https://monarchinitiative.org/"
 description: "NAMO (New Approach Methodology Ontology) is a comprehensive schema for representing diverse in vitro and in silico model systems used as alternatives to traditional animal testing."
 keywords: ["ai4curation", "artificial-intelligence", "linkml", "model-systems", "monarchinitiative", "Computer Science"]
+domains: [molecular-and-cell-biology, health-and-medicine]
 originalSources: ["https://github.com/monarch-initiative/namo"]
 sources:
   - url: https://github.com/monarch-initiative/namo/blob/ec7a5fe9e322240eb10f94f5f801976ee914902c/src/namo/schema/namo.yaml

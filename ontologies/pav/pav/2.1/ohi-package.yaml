@@ -20,6 +20,7 @@ contributors:
     link: "http://soiland-reyes.com/stian/"
 description: "PAV is a lightweight ontology for tracking Provenance, Authoring and Versioning."
 keywords: ["Quality"]
+domains: [data-and-metadata]
 originalSources: ["http://pav-ontology.github.io/pav"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/pav/versions/2013-08-16.n3

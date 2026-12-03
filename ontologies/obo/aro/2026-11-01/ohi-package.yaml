@@ -59,6 +59,7 @@ publishers:
     link: "http://card.mcmaster.ca"
 description: "Antibiotic resistance genes and mutations."
 keywords: ["microbiology", "OBO"]
+domains: [molecular-and-cell-biology, health-and-medicine]
 originalSources: ["https://github.com/arpcard/aro"]
 publications:
   - title: "CARD 2020: antibiotic resistome surveillance with the comprehensive antibiotic resistance database."

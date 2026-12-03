@@ -14,6 +14,7 @@ publishers:
   - name: "Martin Hepp"
 description: "The Vehicle Sales Ontology for Semantic Web-based E-Commerce."
 keywords: ["eBusiness"]
+domains: [commerce-and-trade, mobility-and-transport]
 originalSources: ["https://www.heppnetz.de/ontologies/vso/ns.html"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/vso/versions/2010-10-02.n3

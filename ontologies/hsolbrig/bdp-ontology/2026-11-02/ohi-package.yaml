@@ -16,6 +16,7 @@ publishers:
     link: "https://github.com/hsolbrig"
 description: "BDP-Ontology."
 keywords: ["Schema"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/hsolbrig/BDP-Ontology"]
 sources:
   - url: https://github.com/hsolbrig/BDP-Ontology/blob/5588885f9c6ae3bfaddd62b44ca425ee177d0a7d/schema/BreastCancerRegistry.yaml

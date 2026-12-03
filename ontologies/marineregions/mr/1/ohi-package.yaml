@@ -28,7 +28,7 @@ keywords: []
 domains: [geography-and-places, earth-and-environment]
 originalSources: ["https://marineregions.org/ontology/documentation.html", "https://ecoportal.lifewatch.eu/ontologies/MR"]
 sources:
-  - url: https://www.marineregions.org/ontology/ontology.ttl
+  - url: https://data.ecoportal.lifewatch.eu/ontologies/MR/submissions/6/download
     name: mr.ttl
     sha256: "c00dff80f07eeb9d0b78e4b8e252ffdb328828a0b93b957b37666410bea95afd"
     size: 13602

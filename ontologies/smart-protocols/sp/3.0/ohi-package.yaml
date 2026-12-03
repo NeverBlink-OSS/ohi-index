@@ -15,9 +15,12 @@ publishers:
   - name: "Olga Giraldo"
     link: "http://oxgiraldo.wordpress.com/"
 contributors:
-  - name: "http://delicias.dia.fi.upm.es/members/DGarijo/#me"
-  - name: "http://www.alexandergarcia.name/"
-  - name: "http://www.dia.fi.upm.es/index.php?page=oscar-corcho/"
+  - name: "Daniel Garijo"
+    link: "http://delicias.dia.fi.upm.es/members/DGarijo/#me"
+  - name: "Alexander Garcia"
+    link: "http://www.alexandergarcia.name/"
+  - name: "Oscar Corcho"
+    link: "http://www.dia.fi.upm.es/index.php?page=oscar-corcho/"
 description: "The SP ontology reuse and expand The Information Artifact Ontology (IAO) to represent the document aspects in the protocol."
 keywords: []
 domains: [science-and-research, molecular-and-cell-biology]

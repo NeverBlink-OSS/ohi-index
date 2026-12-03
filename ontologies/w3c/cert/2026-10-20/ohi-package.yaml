@@ -16,6 +16,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "Ontology for public keys and certificates, as used by WebID."
 keywords: ["certificates", "cryptography", "WebID"]
+domains: [cybersecurity]
 originalSources: ["https://www.w3.org/ns/auth/cert"]
 sources:
   - url: https://www.w3.org/ns/auth/cert.rdf

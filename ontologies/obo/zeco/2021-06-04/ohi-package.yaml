@@ -16,6 +16,7 @@ publishers:
     link: "https://zfin.org"
 description: "Experimental conditions applied to zebrafish, developed to facilitate experiment condition annotation at ZFIN."
 keywords: ["environment", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/ZFIN/zebrafish-experimental-conditions-ontology"]
 sources:
   - url: https://github.com/ZFIN/zebrafish-experimental-conditions-ontology/blob/v20210604/zeco.owl

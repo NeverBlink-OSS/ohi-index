@@ -20,6 +20,7 @@ contributors:
   - name: "Tuscany Region"
 description: "A Knowledge Model to describe a smart city, that interconnect data from infomobility service, Open Data and other source."
 keywords: ["Environment", "Services", "Society"]
+domains: [built-environment, mobility-and-transport]
 originalSources: ["http://www.disit.org"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/km4c/versions/2015-07-28.n3

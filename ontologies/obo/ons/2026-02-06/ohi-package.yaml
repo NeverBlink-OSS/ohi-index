@@ -16,6 +16,7 @@ publishers:
     link: "http://www.enpadasi.eu/"
 description: "An ontology for description of concepts in the nutritional studies domain."
 keywords: ["diet, metabolomics, and nutrition", "nutrition, nutritional studies, nutrition professionals", "OBO"]
+domains: [agriculture-and-food, health-and-medicine]
 originalSources: ["https://github.com/enpadasi/Ontology-for-Nutritional-Studies"]
 publications:
   - title: "ONS: an ontology for a standardized description of interventions and observational studies in nutrition"

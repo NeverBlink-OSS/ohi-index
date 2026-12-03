@@ -16,6 +16,7 @@ publishers:
     link: "https://wormbase.org/"
 description: "A structured controlled vocabulary of <i>Caenorhabditis elegans</i> phenotypes."
 keywords: ["phenotype", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/obophenotype/c-elegans-phenotype-ontology"]
 publications:
   - title: "Worm Phenotype Ontology: integrating phenotype data within and beyond the C. elegans community."

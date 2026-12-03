@@ -16,6 +16,7 @@ publishers:
     link: "http://www.xenbase.org"
 description: "XAO represents the anatomy and development of the African frogs Xenopus laevis and tropicalis."
 keywords: ["anatomy and development", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/xenopus-anatomy/xao", "http://www.xenbase.org/anatomy/xao.do?method=display"]
 publications:
   - title: "An ontology for Xenopus anatomy and development."

@@ -16,6 +16,7 @@ publishers:
     link: "https://www.hl7.org/"
 description: "OWL model of the HL7 FHIR R5 resources and data types, for FHIR data in RDF."
 keywords: ["FHIR", "HL7", "health care", "clinical data"]
+domains: [health-and-medicine]
 originalSources: ["https://hl7.org/fhir/rdf.html"]
 sources:
   - url: https://hl7.org/fhir/R5/fhir.ttl

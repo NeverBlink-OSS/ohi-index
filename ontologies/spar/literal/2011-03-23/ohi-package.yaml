@@ -20,6 +20,7 @@ publishers:
     link: "https://opencitations.net/"
 description: "Pattern for using literal values as subjects of statements."
 keywords: ["patterns", "literals"]
+domains: [knowledge-representation]
 originalSources: ["https://github.com/SPAROntologies/literal"]
 sources:
   - url: https://sparontologies.github.io/literal/2011-03-23/literal.xml

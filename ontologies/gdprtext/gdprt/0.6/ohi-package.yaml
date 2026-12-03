@@ -15,6 +15,7 @@ publishers:
     link: "https://www.adaptcentre.ie/"
 description: "The General Data Protection Regulation (GDPR) is comprised of several articles, each with points that refer to specific concepts."
 keywords: ["Metadata", "People", "Society"]
+domains: [law-and-regulation]
 originalSources: ["https://openscience.adaptcentre.ie/ontologies/GDPRtEXT/deliverables/docs/ontology", "https://openscience.adaptcentre.ie/projects/GDPRtEXT"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/gdprt/versions/2018-07-03.n3

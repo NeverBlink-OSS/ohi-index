@@ -16,6 +16,7 @@ publishers:
     link: "http://www.planteome.org/"
 description: "The Plant Stress Ontology describes biotic and abiotic stresses that a plant may encounter."
 keywords: ["agriculture", "plant disease", "abiotic stress", "OBO"]
+domains: [agriculture-and-food]
 originalSources: ["https://github.com/Planteome/plant-stress-ontology"]
 publications:
   - title: "The Planteome database: an integrated resource for reference ontologies, plant genomics and phenomics."

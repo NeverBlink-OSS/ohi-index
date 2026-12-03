@@ -1,0 +1,1381 @@
+@prefix : <http://www.phenome-fppn.fr/vocabulary/2018/oepo#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix ns: <http://creativecommons.org/ns#> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix terms: <http://purl.org/dc/terms/> .
+@base <http://www.phenome-fppn.fr/vocabulary/2018/oepo> .
+
+<http://www.phenome-fppn.fr/vocabulary/2018/oepo> rdf:type owl:Ontology ;
+  dc:creator "Anne Tireau, Llorenç Cabrera-Bosquet, Pascal Neveu (INRA Montpellier)" ;
+  rdfs:comment """INRA MISTEA
+Copyright © - INRA - 2014 - 2018
+The Object Ontology is licensed by CC 4.0 (http://creativecommons.org/licenses/by-sa/4.0/legalcode)""" ;
+  rdfs:label "OpenSILEX - Ontology for Experimental Phenotypic Objects (OEPO)"@en ;
+  owl:versionInfo "Version 3.1 (2018-06-06) created by INRA - MISTEA - LEPSE" .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://creativecommons.org/ns#license
+ns:license rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/author
+dc:author rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/creator
+dc:creator rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/date
+dc:date rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/description
+dc:description rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/identifier
+dc:identifier rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/rights
+dc:rights rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/source
+dc:source rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/title
+dc:title rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/created
+terms:created rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/modified
+terms:modified rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2000/01/rdf-schema#comment
+rdfs:comment rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2000/01/rdf-schema#isDefinedBy
+rdfs:isDefinedBy rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2000/01/rdf-schema#label
+rdfs:label rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2000/01/rdf-schema#seeAlso
+rdfs:seeAlso rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2002/07/owl#deprecated
+owl:deprecated rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2004/02/skos/core#notation
+<http://www.w3.org/2004/02/skos/core#notation> rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasAdministrativeContact
+:hasAdministrativeContact rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf :hasContact ;
+  rdfs:label "Contact administratif"@fr ,
+  "has administrative contact"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasContact
+:hasContact rdf:type owl:ObjectProperty ;
+  rdfs:domain [ rdf:type owl:Class ;
+    owl:unionOf ( :Experiment
+      :Project
+    )
+  ] ;
+  rdfs:range foaf:Agent ;
+  rdfs:label "Contact"@en ,
+  "Correspondant"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasEnvironmentfeature
+:hasEnvironmentfeature rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf :hasQuality ;
+  rdfs:domain :ObservationVariable ;
+  rdfs:range :EnvironmentFeature .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasGenus
+:hasGenus rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf :hasGermplasmDescriptor ;
+  rdfs:domain :ScientificObject ;
+  rdfs:range :Genus .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasGeometry
+:hasGeometry rdf:type owl:ObjectProperty ;
+  rdfs:isDefinedBy "http://www.opengis.net/ont/geosparql#hasGeometry" .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasGermplasmDescriptor
+:hasGermplasmDescriptor rdf:type owl:ObjectProperty ;
+  rdfs:domain :ScientificObject ;
+  rdfs:range :GermplasmDescriptor .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasMethod
+:hasMethod rdf:type owl:ObjectProperty ,
+  owl:FunctionalProperty ;
+  rdfs:domain :ObservationVariable ;
+  rdfs:range :Method ;
+  rdfs:isDefinedBy "http://purl.org/ppeo/PPEO.owl#hasMethod" ;
+  rdfs:label "has method"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasObservation
+:hasObservation rdf:type owl:ObjectProperty ;
+  rdfs:domain :ScientificObject ;
+  rdfs:range :Observation ;
+  rdfs:label "has observation"@en ,
+  "observation"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasPart
+:hasPart rdf:type owl:ObjectProperty ;
+  owl:inverseOf :isPartOf ;
+  rdf:type owl:TransitiveProperty ;
+  rdfs:label "a pour part"@fr ,
+  "has part"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasParticipant
+:hasParticipant rdf:type owl:ObjectProperty ;
+  owl:inverseOf :participatesIn ;
+  rdfs:isDefinedBy "http://www.ontobee.org/ontology/rdf/RO?iri=http://purl.obolibrary.org/obo/RO_0000057" ;
+  rdfs:label "has participant"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasProjectCoordinator
+:hasProjectCoordinator rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf :hasContact ;
+  rdfs:domain [ rdf:type owl:Class ;
+    owl:unionOf ( :Experiment
+      :Project
+    )
+  ] ;
+  rdfs:label "Coordinateur"@fr ,
+  "Coordinator"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasQuality
+:hasQuality rdf:type owl:ObjectProperty ,
+  owl:FunctionalProperty ;
+  rdfs:domain :ObservationVariable ;
+  rdfs:range :Quality ;
+  rdfs:isDefinedBy "http://purl.org/ppeo/PPEO.owl#hasMethod" ;
+  rdfs:label "has quality"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasScientificContact
+:hasScientificContact rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf :hasContact ;
+  rdfs:label "Contact scientifique"@fr ,
+  "Scientific contact"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasScientificSupervisor
+:hasScientificSupervisor rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf :hasContact ;
+  rdfs:domain :Experiment ;
+  rdfs:label "has scientific supervisor"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasSeedLot
+:hasSeedLot rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf :hasGermplasmDescriptor ;
+  rdfs:domain :ScientificObject ;
+  rdfs:range :SeedLot ;
+  rdfs:label "Lot de graine"@fr ,
+  "Seed lot"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasSeedLotSample
+:hasSeedLotSample rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf :hasGermplasmDescriptor ;
+  rdfs:domain :ScientificObject ;
+  rdfs:range :SeedLotSample ;
+  rdfs:label "Echantillon de lot de semence"@fr ,
+  "Seed lot sample"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasSpecies
+:hasSpecies rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf :hasGermplasmDescriptor ;
+  rdfs:domain :ScientificObject ;
+  rdfs:range :Species .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasTechnicalContact
+:hasTechnicalContact rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf :hasContact ;
+  rdfs:domain :ExperimentalCondition ;
+  rdfs:label "Contact technique"@fr ,
+  "Technical contact"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasTechnicalSupervisor
+:hasTechnicalSupervisor rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf :hasContact ;
+  rdfs:domain :Experiment ;
+  rdfs:label "has technical supervisor"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasTrait
+:hasTrait rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf :hasQuality ;
+  rdfs:domain :ObservationVariable ;
+  rdfs:range :Trait .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasTreatment
+:hasTreatment rdf:type owl:ObjectProperty ;
+  rdfs:domain :ScientificObject ;
+  rdfs:range :Treatment ;
+  rdfs:label "Traitement"@fr ,
+  "has treatment"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasUnit
+:hasUnit rdf:type owl:ObjectProperty ,
+  owl:FunctionalProperty ;
+  rdfs:domain :ObservationVariable ;
+  rdfs:range :Unit ;
+  rdfs:isDefinedBy "http://purl.org/ppeo/PPEO.owl#hasScale" ;
+  rdfs:label "has unit"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasVariable
+:hasVariable rdf:type owl:ObjectProperty ;
+  rdfs:domain :Observation ;
+  rdfs:range :ObservationVariable ;
+  rdfs:isDefinedBy "http://purl.org/ppeo/PPEO.owl#hasVariable" ;
+  rdfs:label "Variable"@fr ,
+  "has variable"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasVariety
+:hasVariety rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf :hasGermplasmDescriptor ;
+  rdfs:domain :ScientificObject ;
+  rdfs:range :Variety ;
+  rdfs:label "Variety"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#isPartOf
+:isPartOf rdf:type owl:ObjectProperty ,
+  owl:TransitiveProperty ;
+  rdfs:label "est partie de"@fr ,
+  "is part of"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#participatesIn
+:participatesIn rdf:type owl:ObjectProperty ,
+  owl:TransitiveProperty ;
+  rdfs:domain [ rdf:type owl:Class ;
+    owl:unionOf ( :Device
+      :ScientificObject
+    )
+  ] ;
+  rdfs:range :Experiment ;
+  rdfs:isDefinedBy "http://www.ontobee.org/ontology/rdf/RO?iri=http://purl.obolibrary.org/obo/RO_0000056" ;
+  rdfs:label "participates in"@en ,
+  "participe à"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#sfContains
+:sfContains rdf:type owl:ObjectProperty ;
+  rdfs:isDefinedBy "http://www.opengis.net/ont/geosparql#sfContains" .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#uses
+:uses rdf:type owl:ObjectProperty ;
+  rdfs:domain :Experiment ;
+  rdfs:range :Installation ;
+  rdfs:label "uses"@en ,
+  "utilise"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#usesVector
+:usesVector rdf:type owl:ObjectProperty ;
+  rdfs:range [ rdf:type owl:Class ;
+    owl:unionOf ( :Device
+      :ScientificObject
+    )
+  ] .
+
+
+###  http://www.w3.org/2004/02/skos/core#broadMatch
+<http://www.w3.org/2004/02/skos/core#broadMatch> rdf:type owl:ObjectProperty ;
+  rdfs:label "has broader match"@en .
+
+
+###  http://www.w3.org/2004/02/skos/core#closeMatch
+<http://www.w3.org/2004/02/skos/core#closeMatch> rdf:type owl:ObjectProperty ;
+  rdfs:label "has close match"@en .
+
+
+###  http://www.w3.org/2004/02/skos/core#exactMatch
+<http://www.w3.org/2004/02/skos/core#exactMatch> rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf <http://www.w3.org/2004/02/skos/core#closeMatch> ;
+  rdfs:label "has exact match"@en .
+
+
+###  http://www.w3.org/2004/02/skos/core#narrowMatch
+<http://www.w3.org/2004/02/skos/core#narrowMatch> rdf:type owl:ObjectProperty ;
+  rdfs:label "has narrower match"@en .
+
+
+###  http://www.w3.org/2004/02/skos/core#relatedMatch
+<http://www.w3.org/2004/02/skos/core#relatedMatch> rdf:type owl:ObjectProperty ;
+  rdfs:label "has related match"@en .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasAcronym
+:hasAcronym rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Project ;
+  rdfs:label "Acronyme"@fr ,
+  "has acronym"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasAlias
+:hasAlias rdf:type owl:DatatypeProperty ;
+  rdfs:label "Alias"@en ,
+  "Alias"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasBrand
+:hasBrand rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Device .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasCarNumber
+:hasCarNumber rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Plant ;
+  rdfs:range xsd:string ;
+  rdfs:label "Car number"@en ,
+  "Numéro du chariot"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasDate
+:hasDate rdf:type owl:DatatypeProperty ;
+  rdfs:label "Date"@en ,
+  "Date"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasDescription
+:hasDescription rdf:type owl:DatatypeProperty ;
+  rdfs:domain owl:Thing ;
+  rdfs:label "Description"@en ,
+  "Description"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasDocument
+:hasDocument rdf:type owl:DatatypeProperty ;
+  rdfs:domain owl:Thing .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasEndDate
+:hasEndDate rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasDate ;
+  rdfs:label "Date de fin"@fr ,
+  "End date"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasFilePath
+:hasFilePath rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Document ;
+  rdfs:range xsd:string ;
+  rdfs:label "Chemin du fichier"@fr ,
+  "File path"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasFinancialName
+:hasFinancialName rdf:type owl:DatatypeProperty ;
+  rdfs:domain [ rdf:type owl:Class ;
+    owl:unionOf ( :Experiment
+      :Project
+    )
+  ] ;
+  rdfs:comment "Financial code"@en ;
+  rdfs:label "Financeur"@fr ,
+  "Has financial name"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasFinancialSupport
+:hasFinancialSupport rdf:type owl:DatatypeProperty ;
+  rdfs:domain :ExperimentalCondition ;
+  rdfs:label "Financial support"@en ,
+  "Type de financement"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasInitialPosition
+:hasInitialPosition rdf:type owl:DatatypeProperty ;
+  rdfs:domain :ScientificObject ;
+  rdfs:label "Initial position"@en ,
+  "Position initiale"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasKeywords
+:hasKeywords rdf:type owl:DatatypeProperty ;
+  rdfs:domain :ExperimentalCondition ;
+  rdfs:label "Keywords"@en ,
+  "Mot-clés"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasModel
+:hasModel rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Device .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasName
+:hasName rdf:type owl:DatatypeProperty ;
+  rdfs:label "has name"@en ,
+  "nom"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasObjective
+:hasObjective rdf:type owl:DatatypeProperty ;
+  rdfs:domain [ rdf:type owl:Class ;
+    owl:unionOf ( :Experiment
+      :Project
+    )
+  ] ;
+  rdfs:label "objective"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasRepetition
+:hasRepetition rdf:type owl:DatatypeProperty ;
+  rdfs:domain :ScientificObject ;
+  rdfs:range xsd:string ;
+  rdfs:label "Repetition"@en ,
+  "Répétition"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasStartDate
+:hasStartDate rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf :hasDate ;
+  rdfs:label "Date de début"@fr ,
+  "Start date"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasTagPattern
+:hasTagPattern rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Experiment ;
+  rdfs:comment "Alias description"@en ;
+  rdfs:label "Modèle de code barre"@fr ,
+  "Tag pattern"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasTareWeight
+:hasTareWeight rdf:type owl:DatatypeProperty ;
+  rdfs:domain :CarSupport ,
+  :Pot .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasTreatmentFactor
+:hasTreatmentFactor rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Treatment ;
+  rdfs:label "Facteur"@fr ,
+  "has treatment factor"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasTreatmentModality
+:hasTreatmentModality rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Treatment ;
+  rdfs:label "Modalité"@fr ,
+  "has treatment modality"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasValue
+:hasValue rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Observation ;
+  rdfs:label "Valeur"@fr ,
+  "has value"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#hasWebsite
+:hasWebsite rdf:type owl:DatatypeProperty ;
+  rdfs:label "Site web"@fr ,
+  "has website"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#maxInclusive
+:maxInclusive rdf:type owl:DatatypeProperty ;
+  rdfs:domain :ObservationVariable ;
+  rdfs:isDefinedBy "skos:exactMatch <https://www.w3.org/TR/xmlschema-2/#rf-maxInclusive>" .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#minInclusive
+:minInclusive rdf:type owl:DatatypeProperty ;
+  rdfs:domain :ObservationVariable ;
+  rdfs:isDefinedBy "skos:exactMatch https://www.w3.org/TR/xmlschema-2/#rf-minInclusive" .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#AccessionName
+:AccessionName rdf:type owl:Class ;
+  rdfs:subClassOf :GermplasmDescriptor ;
+  rdfs:isDefinedBy "skos:closeMatch http://www.cropontology.org/rdf/CO_020:0000011" ;
+  rdfs:label "Accession name"@en ,
+  "Nom de l'accession"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#AccessionNumber
+:AccessionNumber rdf:type owl:Class ;
+  rdfs:subClassOf :GermplasmDescriptor ;
+  rdfs:isDefinedBy "skos:closeMatch http://www.cropontology.org/rdf/CO_020:0000089" ;
+  rdfs:label "Accession number"@en ,
+  "Numéro d'accession"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#ActiveSpectroradiometer
+:ActiveSpectroradiometer rdf:type owl:Class ;
+  rdfs:subClassOf :Spectroradiometer ;
+  dc:source "https://earthobservatory.nasa.gov/Features/RemoteSensing/remote_08.php"@en ;
+  rdfs:comment "Active instruments provide their own energy (electromagnetic radiation) to illuminate the object or scene they observe. They send a pulse of energy from the sensor to the object and then receive the radiation that is reflected or backscattered from that object. Scientists use many different types of active remote sensors."@en ;
+  rdfs:label "Active spectroradiometer"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Actuator
+:Actuator rdf:type owl:Class ;
+  rdfs:subClassOf :Device ;
+  rdfs:comment "Devices that usually are responsible for moving and controlling a mechanism or system, for example by opening a valve or opening shadows in a greenhouse."@en ;
+  rdfs:label "Actionneur"@fr ,
+  "Actuator"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#AirConditioning
+:AirConditioning rdf:type owl:Class ;
+  rdfs:subClassOf :Actuator ;
+  rdfs:label "Aerotherme en chaud ou froid"@fr ,
+  "Hot or cold air conditioning system"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#AirMixer
+:AirMixer rdf:type owl:Class ;
+  rdfs:subClassOf :Actuator ;
+  rdfs:label "Air Mixer"@en ,
+  "Brassage air"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Area
+:Area rdf:type owl:Class ;
+  rdfs:subClassOf :Equipement ;
+  rdfs:comment """Zone au sens large.
+Peut définir une zone au sens physique ou théorique"""@fr ;
+  rdfs:label "Area"@en ,
+  "Zone"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#CO2Sensor
+:CO2Sensor rdf:type owl:Class ;
+  rdfs:subClassOf :SensingDevice ;
+  rdfs:label "CO2 sensor"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Camera
+:Camera rdf:type owl:Class ;
+  rdfs:subClassOf :SensingDevice ;
+  rdfs:label "Camera"@en ,
+  "Caméra"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#CapacitanceSensor
+:CapacitanceSensor rdf:type owl:Class ;
+  rdfs:subClassOf :HumiditySensor ;
+  rdfs:comment "certain materials interact with water vapour and undergo a change in capacitance, in relation to ambient humidity." ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#CapacitanceSensor" ;
+  rdfs:label "Capacitance sensor"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#CapacitiveThinFilmPolymer
+:CapacitiveThinFilmPolymer rdf:type owl:Class ;
+  rdfs:subClassOf :CapacitanceSensor ;
+  rdfs:comment "Certain materials interact with water vapour and undergo a change in capacitance, in relation to ambient humidity." ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#CapacitiveThinFilmPolymer" ;
+  rdfs:label "Capacitive - thin film polymer"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#CarSupport
+:CarSupport rdf:type owl:Class ;
+  rdfs:subClassOf :Vector ;
+  rdfs:label "Car support"@en ,
+  "Chariot"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Compartment
+:Compartment rdf:type owl:Class ;
+  rdfs:subClassOf :ProtectiveStructure ;
+  rdfs:label "Compartiment"@fr ,
+  "Compartment"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#ConveyorBelt
+:ConveyorBelt rdf:type owl:Class ;
+  rdfs:subClassOf :Vector ;
+  rdfs:label "Conveyor belt"@en ,
+  "Convoyeur"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#CupAnemometer
+:CupAnemometer rdf:type owl:Class ;
+  rdfs:subClassOf :WindSensor ;
+  rdfs:comment "The angular velocity of the cup is directly proportional to the component of the wind speed parallel to the axis of rotation." ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#CupAnemometer" ;
+  rdfs:label "Cup anemometer"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#DataFile
+:DataFile rdf:type owl:Class ;
+  rdfs:subClassOf :Document ;
+  rdfs:label "Data file"@en ,
+  "Fichier de données"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#DataSet
+:DataSet rdf:type owl:Class ;
+  rdfs:subClassOf :Document ;
+  rdfs:comment "A MIAPPE-compliant dataset, derived from a study or investigation"@en ;
+  rdfs:isDefinedBy "skos:exactMatch https://raw.githubusercontent.com/MIAPPE/MIAPPE-ontology/master/PPEO.owl#PPEO_000003"@en ;
+  rdfs:label "Data set"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Device
+:Device rdf:type owl:Class ;
+  rdfs:subClassOf :Equipement ;
+  rdfs:label "Device"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Document
+:Document rdf:type owl:Class ;
+  rdfs:label "Document"@en ,
+  "Document"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Dome
+:Dome rdf:type owl:Class ;
+  rdfs:subClassOf :ProtectiveStructure ;
+  rdfs:label "Chapelle"@fr ,
+  "Dome"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#EarInflorescence
+:EarInflorescence rdf:type owl:Class ;
+  rdfs:subClassOf :ScientificObject ;
+  rdfs:comment "A pistillate inflorescence  (PO:0025598) in Zea species that is highly compacted and bears the ear spikelets (PO:0006320) on a lateral inflorescence axis   (PO:0020122). [database_cross_reference: MaizeGDB_curator:Leszek_Vincent][database_cross_reference: POC:Laurel_Cooper]"@en ;
+  rdfs:isDefinedBy "skos:exactMatch http://www.ontobee.org/ontology/rdf/PO?iri=http://purl.obolibrary.org/obo/PO_0020136" ;
+  rdfs:label "Ear inflorescence"@en ,
+  "Epi"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#ElectricalResistanceBlock
+:ElectricalResistanceBlock rdf:type owl:Class ;
+  rdfs:subClassOf :HumiditySensor ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#ElectricalResistanceBlock" ;
+  rdfs:label "Electrical resistance block"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#ElectricalResistanceHumiditySensor
+:ElectricalResistanceHumiditySensor rdf:type owl:Class ;
+  rdfs:subClassOf :HumiditySensor ;
+  rdfs:comment "Certain materials interact with water vapour and undergo a change in electrical resistance, in relation to ambient humidity." ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#ElectricalResistanceHumiditySensor" ;
+  rdfs:label "Electrical resistance humidity sensor"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#ElectricalResistanceThermometer
+:ElectricalResistanceThermometer rdf:type owl:Class ;
+  rdfs:subClassOf :TemperatureSensor ;
+  rdfs:comment "For small temperature changes, the increase in resistance of pure metals is proportional to the change in temperature. Often made in Platinum." ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#ElectricalResistanceThermometer" ;
+  rdfs:label "Electrical resistance thermometer"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#EnvironmentFeature
+:EnvironmentFeature rdf:type owl:Class ;
+  rdfs:subClassOf :Quality ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.org/ppeo/PPEO.owl#PPEO_000010" ;
+  rdfs:label "Environment feature"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Equipement
+:Equipement rdf:type owl:Class ;
+  rdfs:subClassOf :ExperimentalCondition ;
+  rdfs:comment "An INSTALLATION is the elementary level for data acquisition in a specific type of experiments. It stands for other frequently used terms such as ‘platform’, ‘facility’ or others."@en ;
+  rdfs:label "Equipement"@en ,
+  "Equipement"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#EuropeanInfrastructure
+:EuropeanInfrastructure rdf:type owl:Class ;
+  rdfs:subClassOf :Infrastructure ;
+  rdfs:comment "The ESFRI listed project EMPHASIS aims at a synergistic development and long-term operation of plant phenotyping infrastructure in Europe (https://emphasis.plant-phenotyping.eu/) by developing tools and methods for multi-scale phenotyping, allowing one to analyze genotype performance and trait diversity in current and future European environmental conditions."@en ;
+  rdfs:label "European Infrastructure"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Experiment
+:Experiment rdf:type owl:Class ;
+  rdfs:comment "An EXPERIMENT is a planned activity carried out by a given set of persons on a given set of observation unit, like plants or microplots (see §2.1), involving a protocol, methods and a resulting dataset."@en ;
+  rdfs:isDefinedBy "EMPHASIS ontology" ,
+  "sko:exactMatch <brapi/v1/studies>" ;
+  rdfs:label "Experiment"@en ,
+  "Expérimentation"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#ExperimentalCondition
+:ExperimentalCondition rdf:type owl:Class ;
+  rdfs:comment "A set of environmental conditions, infrastructure and supporting equipment or resources necessary to conduct a given experiment and in which plants, plots or group of plants are raised"@en ;
+  rdfs:isDefinedBy "skos:closeMatch http://www.cropontology.org/rdf/CO_715:0000005" ,
+  "skos:closeMatch http://www.ontobee.org/ontology/rdf/PECO?iri=http://purl.obolibrary.org/obo/PECO_0007359"@en ;
+  rdfs:label "Context expérimental"@fr ,
+  "Experimental condition"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Fan
+:Fan rdf:type owl:Class ;
+  rdfs:subClassOf :Actuator ;
+  rdfs:label "Fan"@en ,
+  "Ventilateur"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#FiberGlassBlock
+:FiberGlassBlock rdf:type owl:Class ;
+  rdfs:subClassOf :ElectricalResistanceBlock ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#FiberGlassBlock" ;
+  rdfs:label "Fiber-glass block"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Field
+:Field rdf:type owl:Class ;
+  rdfs:subClassOf :Area ;
+  rdfs:label "Champ"@fr ,
+  "Field"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#FieldExperiment
+:FieldExperiment rdf:type owl:Class ;
+  rdfs:subClassOf :Experiment ;
+  rdfs:label "Field experiment"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#FieldRobot
+:FieldRobot rdf:type owl:Class ;
+  rdfs:subClassOf :Vector ;
+  rdfs:label "Field robot"@en ,
+  "Phenomobile"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Gantry
+:Gantry rdf:type owl:Class ;
+  rdfs:subClassOf :Vector ;
+  rdfs:label "Gantry"@en ,
+  "Portique"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Genus
+:Genus rdf:type owl:Class ;
+  rdfs:subClassOf :GermplasmDescriptor ;
+  rdfs:isDefinedBy "skos:exactMatch http://www.cropontology.org/rdf/CO_020:0000005" ;
+  rdfs:label "Genre"@fr ,
+  "Genus"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#GermplasmDescriptor
+:GermplasmDescriptor rdf:type owl:Class ;
+  rdfs:subClassOf owl:Thing ;
+  rdfs:isDefinedBy "skos:closeMatch http://www.cropontology.org/rdf/CO_020:0000000" ;
+  rdfs:label "Germplasm descriptor information"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Greenhouse
+:Greenhouse rdf:type owl:Class ;
+  rdfs:subClassOf :ProtectiveStructure ;
+  rdfs:label "Greenhouse"@en ,
+  "Serre"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#GreenhouseExperiment
+:GreenhouseExperiment rdf:type owl:Class ;
+  rdfs:subClassOf :Experiment ;
+  rdfs:label "Greenhouse experiment"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#GrippingArm
+:GrippingArm rdf:type owl:Class ;
+  rdfs:subClassOf :Vector ;
+  rdfs:label "Bras de préhension"@fr ,
+  "Gripping arm"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#GrowthChamber
+:GrowthChamber rdf:type owl:Class ;
+  rdfs:subClassOf :ProtectiveStructure ;
+  rdfs:label "Chambre de culture"@fr ,
+  "Growth chamber"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#GrowthChamberExperiment
+:GrowthChamberExperiment rdf:type owl:Class ;
+  rdfs:subClassOf :Experiment ;
+  rdfs:label "Growth chamber experiment"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#GypsumBlock
+:GypsumBlock rdf:type owl:Class ;
+  rdfs:subClassOf :ElectricalResistanceBlock ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#GypsumBlock" ;
+  rdfs:label "Gypsum block"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#HemisphericalCamera
+:HemisphericalCamera rdf:type owl:Class ;
+  rdfs:subClassOf :Camera ;
+  rdfs:label "Caméra hémisphérique"@fr ,
+  "Hemispherical camera"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#HorizontalScreen
+:HorizontalScreen rdf:type owl:Class ;
+  rdfs:subClassOf :Actuator ;
+  rdfs:label "Horizontal screen"@en ,
+  "Ouvrant horizontal"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#HumiditySensor
+:HumiditySensor rdf:type owl:Class ;
+  rdfs:subClassOf :SensingDevice ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#HumiditySensor" ;
+  rdfs:label "Capteur d'humidité"@fr ,
+  "Humidity sensor"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#HyperspectralCamera
+:HyperspectralCamera rdf:type owl:Class ;
+  rdfs:subClassOf :Camera ;
+  rdfs:label "Caméra hyperspectrale"@fr ,
+  "Hyperspectral camera"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#ImagingCabin
+:ImagingCabin rdf:type owl:Class ;
+  rdfs:subClassOf :Actuator ;
+  rdfs:label "Imaging cabin"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Infrastructure
+:Infrastructure rdf:type owl:Class ;
+  rdfs:subClassOf :ExperimentalCondition ;
+  rdfs:label "Infrastructure"@en ,
+  "Infrastructure"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Installation
+:Installation rdf:type owl:Class ;
+  rdfs:subClassOf :Infrastructure ;
+  rdfs:comment "An INSTALLATION is the elementary level for data acquisition in a specific type of experiments. It stands for other frequently used terms such as ‘platform’, ‘facility’ or others."@en ;
+  rdfs:label "Installation"@en ,
+  "Installation"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#IrrigationSystem
+:IrrigationSystem rdf:type owl:Class ;
+  rdfs:subClassOf :Actuator ;
+  rdfs:label "Irrigation system"@en ,
+  "Système d'irrigation"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#LabBook
+:LabBook rdf:type owl:Class ;
+  rdfs:subClassOf :Document ;
+  rdfs:label "Cahier de laboratoire"@fr ,
+  "Lab book"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Leaf
+:Leaf rdf:type owl:Class ;
+  rdfs:subClassOf :ScientificObject ;
+  rdfs:comment "A phyllome vascular system (PO:0025206) that includes the totality of the portions of  vascular tissue in their specific arrangement in a vascular leaf  (PO:0009025). [database_cross_reference:  POC:Ramona_Walls]"@en ;
+  rdfs:isDefinedBy "skos:closeMatch http://www.ontobee.org/ontology/rdf/PO?iri=http://purl.obolibrary.org/obo/PO_0000036" ;
+  rdfs:label "Feuille"@fr ,
+  "Leaf"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#LevelMeasurementRainGauge
+:LevelMeasurementRainGauge rdf:type owl:Class ;
+  rdfs:subClassOf :PrecipitationSensor ;
+  rdfs:comment "Measuring the water level in a tube" ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#LevelMeasurementRainGauge" ;
+  rdfs:label "Level measurement rain gauge"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Lightning
+:Lightning rdf:type owl:Class ;
+  rdfs:subClassOf :Actuator ;
+  rdfs:label "Eclairage"@fr ,
+  "Lightning"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#LocalInfrastructure
+:LocalInfrastructure rdf:type owl:Class ;
+  rdfs:subClassOf :Infrastructure ;
+  rdfs:comment "A LOCAL INFRASTRUCTURE is a group of installations located in one site depending on one institution (or more), which share governance committees, a common (or at least highly interoperable) information system, common principles for cost calculation and pricing and a common tool for user access."@en ;
+  rdfs:label "Infrastructure locale"@fr ,
+  "Local infrastructure"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Method
+:Method rdf:type owl:Class ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.org/ppeo/PPEO.owl#PPEO_000011" ;
+  rdfs:label "Method"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Multimedia
+:Multimedia rdf:type owl:Class ;
+  rdfs:subClassOf :Document ;
+  rdfs:label "Multimedia"@en ,
+  "Multimedia"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#NationalInfrastructure
+:NationalInfrastructure rdf:type owl:Class ;
+  rdfs:subClassOf :Infrastructure ;
+  rdfs:comment "A NATIONAL INFRASTRUCTURE is an organized group of local infrastructures with governance recognised by national authorities (e.g. respective ministry or national structures)."@en ;
+  rdfs:label "Infrastructure nationale"@fr ,
+  "National infrastructure"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#NetRadiometerOrNetPyrradiometerOrNetExchangeRadiometerOrBalancemeter
+:NetRadiometerOrNetPyrradiometerOrNetExchangeRadiometerOrBalancemeter rdf:type owl:Class ;
+  rdfs:subClassOf :RadiationSensor ;
+  rdfs:comment "Net all-wave radiation (net flux of downward and upward total radiation i.e. solar, terrestrial and atmospheric)" ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#NetRadiometerOrNetPyrradiometerOrNetExchangeRadiometerOrBalancemeter" ;
+  rdfs:label "Net radiometer or net pyrradiometer or net exchange radiometer or balancemeter"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#NylonUnits
+:NylonUnits rdf:type owl:Class ;
+  rdfs:subClassOf :ElectricalResistanceBlock ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#NylonUnits" ;
+  rdfs:label "Nylon units"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Observation
+:Observation rdf:type owl:Class ;
+  rdfs:subClassOf [ rdf:type owl:Restriction ;
+    owl:onProperty :hasVariable ;
+    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+    owl:onClass :ObservationVariable
+  ] ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.org/ppeo/PPEO.owl#PPEO_000006" ;
+  rdfs:label "Observation"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#ObservationVariable
+:ObservationVariable rdf:type owl:Class ;
+  rdfs:subClassOf [ rdf:type owl:Restriction ;
+    owl:onProperty :hasMethod ;
+    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+    owl:onClass :Method
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty :hasQuality ;
+    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+    owl:onClass :Quality
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty :hasUnit ;
+    owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ;
+    owl:onClass :Unit
+  ] ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.org/ppeo/PPEO.owl#PPEO_000007" ;
+  rdfs:label "Observation variable"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#PassiveSpectroradiometer
+:PassiveSpectroradiometer rdf:type owl:Class ;
+  rdfs:subClassOf :Spectroradiometer ;
+  dc:source "https://earthobservatory.nasa.gov/Features/RemoteSensing/remote_08.php"@en ;
+  rdfs:comment "Passive instruments detect natural energy that is reflected or emitted from the observed scene. Passive instruments sense only radiation emitted by the object being viewed or reflected by the object from a source other than the instrument. Reflected sunlight is the most common external source of radiation sensed by passive instruments. Scientists use a variety of passive remote sensors."@en ;
+  rdfs:label "Passive spectroradiometer"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Plant
+:Plant rdf:type owl:Class ;
+  rdfs:subClassOf :ScientificObject ;
+  rdfs:comment "the continuous organism originating from a single seed, callus, rhizome or any other propagation mean"@en ;
+  rdfs:isDefinedBy "skos:closeMatch http://www.ontobee.org/ontology/rdf/PO?iri=http://purl.obolibrary.org/obo/PO_0000003" ;
+  rdfs:label "Plant"@en ,
+  "Plante"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#PlantGroup
+:PlantGroup rdf:type owl:Class ;
+  rdfs:subClassOf :ScientificObject ;
+  rdfs:label "Groupe de plantes"@fr ,
+  "Plant group"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Plot
+:Plot rdf:type owl:Class ;
+  rdfs:subClassOf :ScientificObject ;
+  rdfs:comment "A community of plants located on a defined area of a field."@en ;
+  rdfs:label "Parcelle"@fr ,
+  "Plot"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Pot
+:Pot rdf:type owl:Class ;
+  rdfs:subClassOf :Vector ;
+  rdfs:comment "Pot de la plante"@fr ;
+  rdfs:label "Pot"@en ,
+  "Pot"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#PrecipitationSensor
+:PrecipitationSensor rdf:type owl:Class ;
+  rdfs:subClassOf :SensingDevice ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#PrecipitationSensor" ;
+  rdfs:label "Capteur de précipitation"@fr ,
+  "Precipitation sensor"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Project
+:Project rdf:type owl:Class ;
+  rdfs:subClassOf :ExperimentalCondition ;
+  rdfs:comment "PROJECT (e.g. EU or national projects) involves partners that are in charge of experiments performed in one or more local infrastructures."@en ;
+  rdfs:label "Project"@en ,
+  "Projet"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#PropellerAnemometer
+:PropellerAnemometer rdf:type owl:Class ;
+  rdfs:subClassOf :WindSensor ;
+  rdfs:comment "The angular velocity of the propeller rotor is directly proportional to the component of the wind speed parallel to the axis of rotation."@en ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#PropellerAnemometer" ;
+  rdfs:label "Propeller anemometer"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#ProtectiveStructure
+:ProtectiveStructure rdf:type owl:Class ;
+  rdfs:subClassOf :Equipement ;
+  rdfs:label "Protective structure"@en ,
+  "Structure protectrice"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Provider
+:Provider rdf:type owl:Class ;
+  rdfs:comment "An organized group of people who perform experiments, usually together with users, handle equipment and uses a dedicated set of pipelines and procedures for the analysis of the data originating from the installation"@en ;
+  rdfs:label "Provider"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Pyranometer
+:Pyranometer rdf:type owl:Class ;
+  rdfs:subClassOf :RadiationSensor ;
+  rdfs:comment "Total solar irradiance on a horizontal surface" ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#Pyranometer" ;
+  rdfs:label "Pyranometer"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#PyranometerWithShadeRing
+:PyranometerWithShadeRing rdf:type owl:Class ;
+  rdfs:subClassOf :RadiationSensor ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#PyranometerWithShadeRing" ;
+  rdfs:label "Pyranometer with shade ring"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Quality
+:Quality rdf:type owl:Class ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.org/ppeo/PPEO.owl#PPEO_000008" ;
+  rdfs:label "Quality"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#QuantumSensor
+:QuantumSensor rdf:type owl:Class ;
+  rdfs:subClassOf :RadiationSensor ;
+  rdfs:comment "Measures the PAR directly in the range 0.4 to 0.7 micrometers" ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#QuantumSensor" ;
+  rdfs:label "Quantum sensor"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#RGBCamera
+:RGBCamera rdf:type owl:Class ;
+  rdfs:subClassOf :Camera ;
+  rdfs:label "Caméra RGB"@fr ,
+  "RGB camera"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#RadiationSensor
+:RadiationSensor rdf:type owl:Class ;
+  rdfs:subClassOf :SensingDevice ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#RadiationSensor" ;
+  rdfs:label "Capteur de rayonnement"@fr ,
+  "Radiation sensor"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Rootstock
+:Rootstock rdf:type owl:Class ;
+  rdfs:subClassOf :ScientificObject ;
+  rdfs:comment "Grape variety used as the underground portion of a grafted vine onto which the scion is grafted. Bred to provide pest resistance and/or adaptability to unfavorable soil or environmental conditions."@en ;
+  rdfs:label "Porte-greffe"@fr ,
+  "Rootstock"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Sample
+:Sample rdf:type owl:Class ;
+  rdfs:subClassOf :ScientificObject ;
+  rdfs:label "Sample"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#ScientificDocument
+:ScientificDocument rdf:type owl:Class ;
+  rdfs:subClassOf :Document ;
+  rdfs:label "Document scientifique"@fr ,
+  "Scientific document"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#ScientificObject
+:ScientificObject rdf:type owl:Class ;
+  rdfs:comment "Defined in MIAPPE, i.e. the level at which traits are measured, calculated and stored in the information system"@en ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.org/ppeo/PPEO.owl#PPEO_000005"@en ;
+  rdfs:label "Objet scientifique"@fr ,
+  "Scientific object"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Scion
+:Scion rdf:type owl:Class ;
+  rdfs:subClassOf :ScientificObject ;
+  rdfs:comment "Is the part of the vine, usually Vitis vinifera, that is grafted on the rootstock and from which wine grapes will be harvested from"@en ;
+  rdfs:label "Greffon"@fr ,
+  "Scion"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Seed
+:Seed rdf:type owl:Class ;
+  rdfs:subClassOf :ScientificObject ;
+  rdfs:comment "A multi-tissue plant  structure (PO:0025496) that develops from a plant ovule   (PO:0020003) and has as parts a plant embryo (PO:0009009)  enclosed in a seed coat (PO:0009088). [database_cross_reference: POC:curators]"@en ;
+  rdfs:isDefinedBy "skos:exactMatch http://www.ontobee.org/ontology/rdf/PO?iri=http://purl.obolibrary.org/obo/PO_0009010" ;
+  rdfs:label "Graine"@fr ,
+  "Seed"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#SeedLot
+:SeedLot rdf:type owl:Class ;
+  rdfs:subClassOf :GermplasmDescriptor ;
+  dc:source "skos:closeMatch http://www.cropontology.org/rdf/CO_020:0000089" ;
+  rdfs:label "Lot de graine"@fr ,
+  "Seed lot"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#SeedLotSample
+:SeedLotSample rdf:type owl:Class ;
+  rdfs:subClassOf :GermplasmDescriptor ;
+  rdfs:label "Echantillon de lot de graine"@fr ,
+  "Seed lot sample"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#SensingDevice
+:SensingDevice rdf:type owl:Class ;
+  rdfs:subClassOf :Device ;
+  rdfs:comment "Devices providing numerical data, e.g. environment sensors or cameras"@en ;
+  rdfs:label "Sensing device"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Shadows
+:Shadows rdf:type owl:Class ;
+  rdfs:subClassOf :Actuator ;
+  rdfs:label "Ombrières"@fr ,
+  "Shadows"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Silk
+:Silk rdf:type owl:Class ;
+  rdfs:subClassOf :ScientificObject ;
+  rdfs:comment "A collective organ part   structure (PO:0025269) that has as parts an elongated stigma (PO:0009073) with stigma papilla (GO:0090397), and an elongated   style (PO:0009074). [database_cross_reference: MID:21345919][database_cross_reference: POC:Laurel_Cooper]"@en ;
+  rdfs:isDefinedBy "skos:exactMatch http://www.ontobee.org/ontology/rdf/PO?iri=http://purl.obolibrary.org/obo/PO_0006488" ;
+  rdfs:label "Silk"@fr ,
+  "Soie"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Species
+:Species rdf:type owl:Class ;
+  rdfs:subClassOf :GermplasmDescriptor ;
+  rdfs:isDefinedBy "skos:exactMatch http://www.cropontology.org/terms/CO_020:0000006/species" ;
+  rdfs:label "Espèce"@fr ,
+  "Species"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Spectroradiometer
+:Spectroradiometer rdf:type owl:Class ;
+  rdfs:subClassOf :SensingDevice ;
+  dc:source "https://earthobservatory.nasa.gov/Features/RemoteSensing/remote_08.php"@en ;
+  rdfs:comment "A radiometer that can measure the intensity of radiation in multiple wavelength bands (i.e., multispectral). Oftentimes the bands are of a high spectral resolution—designed for the remote sensing of specific parameters such as sea surface temperature, cloud characteristics, ocean color, vegetation, trace chemical species in the atmosphere, etc."@en ;
+  rdfs:label "Spectroradiometer"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#SubProject
+:SubProject rdf:type owl:Class ;
+  rdfs:subClassOf :Project ;
+  rdfs:label "Sous-projet"@fr ,
+  "Sub-project"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#SurfaceTemperatureRadiometer
+:SurfaceTemperatureRadiometer rdf:type owl:Class ;
+  rdfs:subClassOf :RadiationSensor ;
+  rdfs:comment "Measurements of infra-red radiation emitted from near or remote surfaces" ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#SurfaceTemperatureRadiometer" ;
+  rdfs:label "Surface temperature radiometer"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#TechnicalDocument
+:TechnicalDocument rdf:type owl:Class ;
+  rdfs:subClassOf :Document ;
+  rdfs:label "Document technique"@fr ,
+  "Technical document"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#TemperatureSensor
+:TemperatureSensor rdf:type owl:Class ;
+  rdfs:subClassOf :SensingDevice ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#TemperatureSensor" ;
+  rdfs:label "Capteur de température"@fr ,
+  "Temperature sensor"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Tensiometer
+:Tensiometer rdf:type owl:Class ;
+  rdfs:subClassOf :HumiditySensor ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#Tensiometer" ;
+  rdfs:label "Tensiometer"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Thermistor
+:Thermistor rdf:type owl:Class ;
+  rdfs:subClassOf :TemperatureSensor ;
+  rdfs:comment "Based on the variation of resistance of a semiconductor with a relatively large temperature coefficient of resistance, either positive (PTC) or negative (NTC) depending upon the actual material" ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#Thermistor" ;
+  rdfs:label "Thermistor"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Thermocouple
+:Thermocouple rdf:type owl:Class ;
+  rdfs:subClassOf :TemperatureSensor ;
+  rdfs:comment "Based on the generation of an electromotive force at the junction between two metals in contact, which is function of the temperature of the two metals" ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#Thermocouple" ;
+  rdfs:label "Thermocouple"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Trait
+:Trait rdf:type owl:Class ;
+  rdfs:subClassOf :Quality ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.org/ppeo/PPEO.owl#PPEO_000009" ;
+  rdfs:label "Trait"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Treatment
+:Treatment rdf:type owl:Class ;
+  rdfs:subClassOf :ExperimentalCondition ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.org/ppeo/PPEO.owl#PPEO_000018" ;
+  rdfs:label "Traitement"@fr ,
+  "Treatment"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#UAV
+:UAV rdf:type owl:Class ;
+  rdfs:subClassOf :Vector ;
+  rdfs:comment "Unmanned Aerial Vehicle (UAV), commonly known as a drone"@en ;
+  rdfs:label "Drône"@fr ,
+  "Unmanned Aerial Vehicle"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#UltrasonicWindSensor
+:UltrasonicWindSensor rdf:type owl:Class ;
+  rdfs:subClassOf :WindSensor ;
+  rdfs:comment "A sonic signal is emitted by sensor transducers" ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#SonicRanging" ;
+  rdfs:label "Ultrasonic wind sensor"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Unit
+:Unit rdf:type owl:Class ;
+  rdfs:isDefinedBy "http://purl.org/ppeo/PPEO.owl#PPEO_000012" ;
+  rdfs:label "Unit"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Variety
+:Variety rdf:type owl:Class ;
+  rdfs:subClassOf :GermplasmDescriptor ;
+  rdfs:isDefinedBy "skos:closeMatch http://aims.fao.org/aos/agrovoc/c_1423211760123.rdf" ;
+  rdfs:label "Variety"@en ,
+  "Variété"@fr .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#Vector
+:Vector rdf:type owl:Class ;
+  rdfs:subClassOf :Device ;
+  rdfs:comment "Devices that either transport plants to a given site for phenotyping, or carry sensors in a greenhouse (e.g. conveyor belt, gripping arm, robot) or in the field (e.g. UAV, gantry, field robot). By extension, a vector can also be a group of persons producing manual observations."@en ;
+  rdfs:label "Vecteur"@fr ,
+  "Vector"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#WeighingScale
+:WeighingScale rdf:type owl:Class ;
+  rdfs:subClassOf :SensingDevice ;
+  rdfs:label "Balance"@fr ,
+  "Weighing scale"@en .
+
+
+###  http://www.phenome-fppn.fr/vocabulary/2018/oepo#WindSensor
+:WindSensor rdf:type owl:Class ;
+  rdfs:subClassOf :SensingDevice ;
+  rdfs:isDefinedBy "skos:exactMatch http://purl.oclc.org/NET/ssnx/meteo/aws#WindSensor" ;
+  rdfs:label "Anémomètre"@fr ,
+  "Wind sensor"@en .
+
+
+###  http://xmlns.com/foaf/0.1/Agent
+foaf:Agent rdf:type owl:Class ;
+  rdfs:label "Agent"@en .
+
+
+#################################################################
+#    Annotations
+#################################################################
+
+<http://bioportal.bioontology.org/ontologies/versionSubject> owl:versionInfo "releases/2017-12-12" .
+
+
+###  Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi

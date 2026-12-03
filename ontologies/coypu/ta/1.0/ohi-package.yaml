@@ -16,6 +16,7 @@ publishers:
     link: "https://coypu.org/"
 description: "An ontology for modeling trade agreements."
 keywords: ["coypu", "economics", "ontology"]
+domains: [commerce-and-trade]
 originalSources: ["https://gitlab.com/coypu-project/coy-ontology", "https://schema.coypu.org/ta/1.0"]
 sources:
   - url: https://gitlab.com/coypu-project/coy-ontology/-/raw/main/ontology/events/rta.ttl

@@ -23,6 +23,7 @@ contributors:
     link: "https://orcid.org/0000-0002-0799-1527"
 description: "Ontology of structural patterns in documents, such as blocks, inlines and containers."
 keywords: ["documents", "markup", "structure"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/po"]
 publications:
   - title: "Di Iorio, A., Peroni, S., Poggi, F., Vitali, F. (2012). Aﬁrst approach to the automatic recognition ofstructural patterns in XML documents. In Proceedingsof the 2012 ACM symposium on Document Engineering(DocEng 2012): 85-94. DOI: 10.1145/2361354.2361374"

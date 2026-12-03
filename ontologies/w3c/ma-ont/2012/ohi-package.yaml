@@ -25,6 +25,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "W3C ontology of core metadata properties for media resources on the web."
 keywords: ["media", "multimedia", "metadata"]
+domains: [media-and-entertainment]
 originalSources: ["https://www.w3.org/TR/mediaont-10"]
 sources:
   - url: https://www.w3.org/ns/ma-ont.ttl

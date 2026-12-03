@@ -15,6 +15,7 @@ publishers:
     link: "https://www.inria.fr/"
 description: "PRISSMA (Presentation of Resources for Interoperable Semantic and Shareable Mobile Adaptability) is a domain-independent vocabulary for displaying Web of Data resources in mobile environments."
 keywords: ["API"]
+domains: [software-and-computing]
 originalSources: ["http://ns.inria.fr/prissma/v1/prissma_v1.html"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/prissma/versions/2012-03-20.n3

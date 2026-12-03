@@ -16,6 +16,7 @@ publishers:
     link: "https://togoid.dbcls.jp/"
 description: "TogoID is an ID conversion service implementing unique features with an intuitive web interface and an API for programmatic access."
 keywords: ["ontology", "registry"]
+domains: [data-and-metadata, molecular-and-cell-biology]
 originalSources: ["https://github.com/togoid/togoid-config", "https://togoid.dbcls.jp/ontology"]
 publications:
   - title: "TogoID: an exploratory ID converter to bridge biological datasets"

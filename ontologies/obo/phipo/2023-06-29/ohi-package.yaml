@@ -15,6 +15,7 @@ publishers:
     link: "http://www.phi-base.org/"
 description: "PHIPO is a formal ontology of species-neutral phenotypes observed in pathogen-host interactions."
 keywords: ["phenotype", "OBO"]
+domains: [organisms-and-anatomy, health-and-medicine]
 originalSources: ["https://github.com/PHI-base/phipo"]
 publications:
   - title: "PHI-base in 2022: a multi-species phenotype database for Pathogen-Host Interactions"

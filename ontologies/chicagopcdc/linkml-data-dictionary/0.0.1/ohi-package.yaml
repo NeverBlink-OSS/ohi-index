@@ -16,6 +16,7 @@ publishers:
     link: "https://commons.cri.uchicago.edu/"
 description: "Define the data dictionary using LinkML for data validation and reusable artifacts."
 keywords: ["Computer Science"]
+domains: [health-and-medicine, data-and-metadata]
 originalSources: ["https://github.com/chicagopcdc/linkml-data-dictionary"]
 sources:
   - url: https://github.com/chicagopcdc/linkml-data-dictionary/blob/077b1368396a9934e9e6f0e5ffee5f14077a4277/linkml_data_dictionary/model/schema/sample_model.yaml

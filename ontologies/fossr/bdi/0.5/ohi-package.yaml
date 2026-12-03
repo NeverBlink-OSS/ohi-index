@@ -32,6 +32,7 @@ publishers:
     link: "https://w3id.org/italia/data/organization/support-unit/cnr-Z6HZEH/stlab"
 description: "The BDI Ontology provides a formal framework to model the Belief-Desire-Intention (BDI) architecture for rational agents."
 keywords: ["API", "Events"]
+domains: [artificial-intelligence]
 originalSources: ["https://github.com/fossr-project/ontology"]
 sources:
   - url: https://raw.githubusercontent.com/fossr-project/ontology/refs/heads/main/bdi/bdi.ttl

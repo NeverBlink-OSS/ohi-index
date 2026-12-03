@@ -16,6 +16,7 @@ publishers:
     link: "http://geneontology.org"
 description: "This meta-ontology is self-describing."
 keywords: ["ontology"]
+domains: [knowledge-representation]
 originalSources: ["https://github.com/geneontology/go-ontology"]
 sources:
   - url: https://github.com/geneontology/go-ontology/blob/939abfae5a06a9dbb20d931465707e5e61a7c537/contrib/oboInOwl.owl

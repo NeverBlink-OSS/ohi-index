@@ -28,6 +28,7 @@ publishers:
     contact: "josej.astrain@unavarra.es"
 description: "An ontology that describes the management of the traffic in a straight road with two lanes, both in the same direction."
 keywords: ["Industry"]
+domains: [mobility-and-transport]
 originalSources: ["http://here.com/traffic"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/traffic/versions/2014-05-16.n3

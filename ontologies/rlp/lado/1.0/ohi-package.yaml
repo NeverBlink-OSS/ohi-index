@@ -16,6 +16,7 @@ publishers:
     link: "https://www.leiza.de/"
 description: "A linked ontology for archaeological data."
 keywords: ["ontology"]
+domains: [cultural-heritage]
 originalSources: ["https://wissit.pages.gitlab.rlp.net/lado/index-en.html"]
 sources:
   - url: https://wissit.pages.gitlab.rlp.net/lado/ontology.ttl

@@ -16,6 +16,7 @@ publishers:
     link: "https://biolink.github.io/"
 description: "The information resource registry is a listing of data sources present in the NCATS Data Translator system."
 keywords: ["Infrastructure"]
+domains: [data-and-metadata]
 originalSources: ["https://github.com/biolink/information-resource-registry"]
 sources:
   - url: https://github.com/biolink/information-resource-registry/blob/v1.1.0/src/information_resource_registry/schema/information_resource_registry.yaml

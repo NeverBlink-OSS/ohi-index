@@ -16,6 +16,7 @@ publishers:
     link: "https://www.unica.it/"
 description: "An ontology that represents object-oriented programming languages."
 keywords: ["engineering", "nfdi4ing", "ontology"]
+domains: [software-and-computing]
 originalSources: ["https://github.com/codeontology/parser", "http://codeontology.org"]
 publications:
   - title: "CodeOntology: RDF-ization of Source Code"

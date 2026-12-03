@@ -21,6 +21,7 @@ contributors:
     contact: "rtroncy@eurecom.fr"
 description: "Dvia is an RDF vocabulary designed to facilitate interoperability between visualization applications published on the Web."
 keywords: ["API"]
+domains: [software-and-computing]
 originalSources: ["http://data.eurecom.fr/ontology/dvia"]
 sources:
   - url: https://linkedvocabs.org/onto/dvia/dvia.ttl

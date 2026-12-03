@@ -21,6 +21,7 @@ contributors:
   - name: "Pete Rivett"
 description: "Ontology for representing exceptions to reporting of parents, for entities registered with a Legal Entity Identifier."
 keywords: ["Events"]
+domains: [economy-and-finance]
 originalSources: ["https://www.gleif.org/ontology/ReportingException"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/gleif-repex/versions/2019-02-01.n3

@@ -19,6 +19,7 @@ publishers:
     link: "https://rgd.mcw.edu/"
 description: "Conditions under which physiological and morphological measurements are made both in the clinic and in studies involving humans or model organisms."
 keywords: ["health", "clinical", "OBO"]
+domains: [health-and-medicine]
 originalSources: ["https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=XCO:0000000", "https://github.com/rat-genome-database/XCO-experimental-condition-ontology"]
 publications:
   - title: "Three ontologies to define phenotype measurement data."

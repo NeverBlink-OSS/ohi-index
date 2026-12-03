@@ -16,6 +16,7 @@ publishers:
     link: "https://www.ebi.ac.uk/spot/"
 description: "The Human Ancestry Ontology (HANCESTRO) provides a systematic description of the ancestry concepts used in the NHGRI-EBI Catalog of published genome-wide association studies."
 keywords: ["organisms", "ancestry", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/EBISPOT/hancestro", "https://ebispot.github.io/hancestro"]
 publications:
   - title: "A standardized framework for representation of ancestry data in genomics studies, with application to the NHGRI-EBI GWAS Catalog"

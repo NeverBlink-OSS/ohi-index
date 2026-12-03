@@ -32,6 +32,7 @@ contributors:
     link: "http://www.asahi-net.or.jp/~ax2s-kmtn/"
 description: "W3C vocabulary for describing datasets and data services in catalogs."
 keywords: ["data catalogs", "datasets", "metadata"]
+domains: [data-and-metadata]
 originalSources: ["https://www.w3.org/TR/vocab-dcat"]
 sources:
   - url: https://www.w3.org/ns/dcat2014.ttl

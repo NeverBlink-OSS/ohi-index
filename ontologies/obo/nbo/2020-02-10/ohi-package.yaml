@@ -17,6 +17,7 @@ publishers:
     link: "https://github.com/obo-behavior"
 description: "An ontology of human and animal behaviours and behavioural phenotypes."
 keywords: ["biological systems", "behavior", "OBO"]
+domains: [organisms-and-anatomy, psychology-and-cognitive-science]
 originalSources: ["https://github.com/obo-behavior/behavior-ontology"]
 publications:
   - title: "Analyzing gene expression data in mice with the Neuro Behavior Ontology"

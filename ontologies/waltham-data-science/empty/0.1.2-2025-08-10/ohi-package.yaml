@@ -16,6 +16,7 @@ publishers:
     link: "https://github.com/Waltham-Data-Science"
 description: "The Experimental Measurements, Purposes, and Treatments ontologY (EMPTY) is a structured vocabulary designed to capture and standardize the scientific reasoning behind experimental measurements."
 keywords: ["ontology"]
+domains: [science-and-research]
 originalSources: ["https://github.com/Waltham-Data-Science/empty-ontology"]
 sources:
   - url: https://github.com/Waltham-Data-Science/empty-ontology/blob/v0.1.2-2025-08-10/empty.owl

@@ -26,6 +26,7 @@ publishers:
     link: "https://www.inf.unibz.it/~tpsales/"
 description: "The objective of gUFO is to provide a lightweight implementation of the Unified Foundational Ontology (UFO) [1-5] suitable for Semantic Web OWL 2 DL applications."
 keywords: ["Events", "General & Upper"]
+domains: [foundational-ontologies]
 originalSources: ["https://github.com/nemo-ufes/gufo"]
 sources:
   - url: https://nemo-ufes.github.io/gufo/gufo.ttl

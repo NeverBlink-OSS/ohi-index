@@ -1,0 +1,27 @@
+namespace: dsmz
+name: miso
+version: "0.3"
+language: owl
+syntax: turtle
+roots: [miso.ttl]
+licenses: ["GPL-3.0-only"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Microbial Isolation Source Ontology (MISO)"
+authors:
+  - name: "Julia Koblitz"
+publishers:
+  - name: "Leibniz Institute DSMZ"
+    link: "https://www.dsmz.de/"
+contributors:
+  - name: "Andrey Yurkov"
+  - name: "Lorenz Christian Reimer"
+  - name: "Sabine Gronow"
+description: "This ontology aims to classify and tag microbial isolation sources, which are often only provided as free-text commentaries, to improve their accessibility and usability."
+keywords: []
+domains: [molecular-and-cell-biology, ecology-and-biodiversity]
+originalSources: ["https://github.com/LeibnizDSMZ/D3O", "https://bioportal.bioontology.org/ontologies/MISO"]
+sources:
+  - url: https://github.com/LeibnizDSMZ/D3O/blob/2724c1b7c6f3d3598d2564fa0074006d2b0a1ee5/LICENSE
+    sha256: "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    size: 35149

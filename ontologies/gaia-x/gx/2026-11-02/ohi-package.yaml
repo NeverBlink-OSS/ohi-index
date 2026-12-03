@@ -16,6 +16,7 @@ publishers:
     link: "https://gaia-x.eu/"
 description: "The Gaia-X ontology defines classes and properties for describing participants, service offerings, resources, and compliance credentials within the Gaia-X federated data infrastructure ecosystem."
 keywords: ["cloud", "compliance", "data infrastructure", "gaia-x", "ontology", "trust framework", "verifiable credentials"]
+domains: [data-and-metadata, software-and-computing]
 originalSources: ["https://gitlab.com/gaia-x/technical-committee/service-characteristics-working-group/service-characteristics"]
 sources:
   - url: https://registry.lab.gaia-x.eu/development/owl/development

@@ -70,6 +70,7 @@ publishers:
     link: "http://obi-ontology.org"
 description: "An integrated ontology for the description of life-science and clinical investigations."
 keywords: ["investigations", "OBO"]
+domains: [science-and-research, health-and-medicine]
 originalSources: ["https://github.com/obi-ontology/obi", "http://obi-ontology.org"]
 publications:
   - title: "The Ontology for Biomedical Investigations"

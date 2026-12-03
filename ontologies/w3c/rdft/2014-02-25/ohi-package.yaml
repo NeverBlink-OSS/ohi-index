@@ -16,6 +16,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "This is a vocabulary document and is used to define classes and properties used in RDF 1.1 Test Cases and associated test manifests."
 keywords: ["RDF", "W3C Rec"]
+domains: [knowledge-representation]
 originalSources: ["https://www.w3.org/TR/rdf11-testcases"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/rdft/versions/2014-02-25.n3

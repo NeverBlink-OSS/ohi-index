@@ -1,0 +1,31 @@
+namespace: pollinatorhub
+name: polon
+version: "1.4"
+language: owl
+syntax: turtle
+roots: [polon.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Pollinator Ontology"
+authors:
+  - name: "Gregor Zavec"
+  - name: "Michael Rubinigg"
+publishers:
+  - name: "Gregor Zavec"
+  - name: "Michael Rubinigg"
+contributors:
+  - name: "Noa Simon Delso"
+    link: "https://orcid.org/0000-0003-1729-890X"
+  - name: "Gilles San Martin"
+  - name: "Jordan Benrezkallah"
+    link: "https://orcid.org/0009-0000-9385-7190"
+  - name: "Awad Hassan"
+description: "The Pollinator Ontology (PolOn), a subset of the EU Pollinator Hub Controlled Vocabulary (EUPH-CV), is an ontology for information and data on pollinators and their interactions with the abiotic and biotic environment, particularly humans."
+keywords: ["agriculture", "pollinator", "beekeeping", "honey bee", "physical sciences", "social sciences"]
+domains: [ecology-and-biodiversity, agriculture-and-food]
+originalSources: ["https://app.pollinatorhub.eu/vocabulary", "https://gitlab.com/bee-life/controlled-vocabulary", "https://ecoportal.lifewatch.eu/ontologies/POLON"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

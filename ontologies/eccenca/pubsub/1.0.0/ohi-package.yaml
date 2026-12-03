@@ -18,6 +18,7 @@ publishers:
     link: "https://eccenca.com/"
 description: "The eccenca Publish-Subscribe Vocabulary defines concepts and relations to create statements about publishers, subscribers and their subscriptions in a Publish-Subscribe environment based on the PubSubHubbub Core 0.4 specification."
 keywords: ["API", "Services"]
+domains: [software-and-computing]
 originalSources: ["https://github.com/eccenca/eccpubsub-vocab"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/pubsub/versions/2016-07-12.n3

@@ -18,6 +18,7 @@ publishers:
     link: "http://omnibenchmark.org/"
 description: "Data model for omnibenchmark."
 keywords: ["Schema"]
+domains: [software-and-computing]
 originalSources: ["https://github.com/omnibenchmark/omni-schema"]
 sources:
   - url: https://github.com/omnibenchmark/omni-schema/blob/0.0.6/src/omni_schema/schema/omni_schema.yaml

@@ -9,10 +9,14 @@ licenseFiles: [legalcode.txt]
 dependencies: []
 title: "The State of Alaska's Salmon and People Ontology"
 authors:
-  - name: "https://orcid.org/0000-0002-5300-3075"
-  - name: "https://orcid.org/0000-0002-0381-3766"
-  - name: "https://orcid.org/0000-0003-0632-7576"
-  - name: "https://orcid.org/0000-0003-0077-4738"
+  - name: "Samantha Shanny-Csik"
+    link: "https://orcid.org/0000-0002-5300-3075"
+  - name: "Bryce Mecum"
+    link: "https://orcid.org/0000-0002-0381-3766"
+  - name: "Mark Schildhauer"
+    link: "https://orcid.org/0000-0003-0632-7576"
+  - name: "Matthew Jones"
+    link: "https://orcid.org/0000-0003-0077-4738"
 publishers:
   - name: "DataONE"
     link: "https://dataone.org"

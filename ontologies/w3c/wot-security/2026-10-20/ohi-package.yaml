@@ -19,6 +19,7 @@ contributors:
     link: "https://vcharpenay.link/"
 description: "Web of Things ontology for the security schemes that protect access to things."
 keywords: ["Web of Things", "IoT", "security"]
+domains: [sensors-and-devices, cybersecurity]
 originalSources: ["https://github.com/w3c/wot-thing-description"]
 sources:
   - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt

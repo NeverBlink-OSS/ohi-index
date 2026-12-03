@@ -15,6 +15,7 @@ publishers:
     link: "https://www.tdwg.org/"
 description: "The base ontology of the ABCD Standard."
 keywords: ["ess", "fair data spaces", "life sciences, biology", "ontology", "tdwg"]
+domains: [organisms-and-anatomy, ecology-and-biodiversity]
 originalSources: ["https://github.com/tdwg/abcd", "https://www.tdwg.org/standards/abcd"]
 sources:
   - url: https://github.com/tdwg/abcd/blob/0b88b04685cbe27e3c3d13574e2ac23fe766b4eb/ontology/abcd_concepts.owl

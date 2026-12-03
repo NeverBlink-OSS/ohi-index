@@ -16,6 +16,7 @@ publishers:
     link: "https://netmode.gitlab.io/sustaingraph-ontology/"
 description: "The SustainGraph ontology is developed to track the United Nations Sustainable Development Goals(SDGs) at national and regional level, their evolution accross time and inter-connectedness with existing and emerging policies and directives at European Union (EU) and global level."
 keywords: ["miscellaneous", "ontology"]
+domains: [international-affairs, earth-and-environment]
 originalSources: ["https://netmode.gitlab.io/sustaingraph-ontology"]
 sources:
   - url: https://netmode.gitlab.io/sustaingraph-ontology/ontology.ttl

@@ -16,6 +16,7 @@ publishers:
     link: "https://www.omg.org/"
 description: "Annotation properties shared by the OMG Commons and FIBO ontologies."
 keywords: ["annotations", "metadata"]
+domains: [knowledge-representation]
 originalSources: ["https://www.omg.org/spec/Commons"]
 sources:
   - url: https://www.omg.org/spec/Commons/20250801/AnnotationVocabulary.rdf

@@ -1,0 +1,426 @@
+@prefix : <https://opendata.inrae.fr/fcu-def#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix pav: <http://purl.org/pav/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix fcuo: <https://opendata.inrae.fr/fcu-def#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+@prefix vann: <http://purl.org/vocab/vann/> .
+@prefix terms: <http://purl.org/dc/terms/> .
+@base <https://opendata.inrae.fr/fcu-def> .
+
+<https://opendata.inrae.fr/fcu-def> rdf:type owl:Ontology ;
+  owl:versionIRI <https://opendata.inrae.fr/fcu-def/1.1> ;
+  owl:imports <http://www.w3.org/2004/02/skos/core> ;
+  terms:bibliographicCitation <https://doi.org/10.3389/frai.2023.1188036> ,
+  "Florence Amardeilh, Sophie Aubin, Stephan Bernard, Catherine Faron, Sonia Bravo, Sonia Bravo, Robert Bossy, Franck Michel, Juliette Raphel, Catherine Roussey. Combining different points of view on plant descriptions: mapping agricultural plant roles and biological taxa. Frontiers in Artificial Intelligence, 2023, Frontiers in Artificial Intelligence, 6, pp.118803. ⟨https://doi.org/10.3389/frai.2023.1188036⟩. ⟨https://hal.science/hal-04289970⟩" ;
+  terms:contributor <https://orcid.org/0000-0001-9694-1443> ,
+  <https://orcid.org/0000-0002-6306-4437> ,
+  "Florence AMARDEILH, ELZEARD, (https://orcid.org/0000-0002-6306-4437)" ,
+  "Stephan BERNARD, LISC, INRAE (https://orcid.org/0000-0001-9694-1443)" ;
+  terms:creator <https://orcid.org/0000-0002-3076-5499> ,
+  "Catherine ROUSSEY, MISTEA, INRAE (https://orcid.org/0000-0002-3076-5499)"@fr ;
+  terms:description "ontologie associée au thésaurus Usage des plantes cultivées en France et définissant des relations d'alignements entre les usgaes des plantes définies dans ce thésaurus et les  taxonomies scientifiques comme NCBI taxon ou TAXREF-LD."@fr ,
+  "ontology related to the thesaurus French Crop Usage. This ontology defines  mapping relations between FCU thesaurus and scientific taxonomies like TAXREF-LD or NCBI taxon."@en ;
+  terms:issued "2023-09-27T00:00:00Z"^^xsd:dateTime ;
+  terms:license <https://creativecommons.org/licenses/by/4.0/> ;
+  terms:modified "2024-02-23T00:00:00Z"^^xsd:dateTime ;
+  terms:publisher "INRAE (https://www.inrae.fr/)" ;
+  terms:rightsHolder "Catherine ROUSSEY, MISTEA, INRAE (https://orcid.org/0000-0002-3076-5499)"@fr ;
+  terms:title "French Crop Usage Ontology (FCUO)"@en ,
+  "Ontologie sur les Usages des Cultures en France (FCUO)"@fr ;
+  vann:preferredNamespacePrefix "fcuo" ;
+  vann:preferredNamespaceUri <https://opendata.inrae.fr/fcu-def> ;
+  owl:versionInfo 1.1 .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/terms/bibliographicCitation
+terms:bibliographicCitation rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/contributor
+terms:contributor rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/coverage
+terms:coverage rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/created
+terms:created rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/creator
+terms:creator rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/description
+terms:description rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/issued
+terms:issued rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/license
+terms:license rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/modified
+terms:modified rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/publisher
+terms:publisher rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/relation
+terms:relation rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/rightsHolder
+terms:rightsHolder rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/source
+terms:source rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/title
+terms:title rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/pav/curatedBy
+pav:curatedBy rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespacePrefix
+vann:preferredNamespacePrefix rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/vocab/vann/preferredNamespaceUri
+vann:preferredNamespaceUri rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2002/07/owl#priorInfo
+owl:priorInfo rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2004/02/skos/core#definition
+skos:definition rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2004/02/skos/core#prefLabel
+skos:prefLabel rdf:type owl:AnnotationProperty .
+
+
+###  http://xmlns.com/foaf/0.1/familyName
+foaf:familyName rdf:type owl:AnnotationProperty .
+
+
+###  http://xmlns.com/foaf/0.1/firstName
+foaf:firstName rdf:type owl:AnnotationProperty .
+
+
+###  http://xmlns.com/foaf/0.1/givenName
+foaf:givenName rdf:type owl:AnnotationProperty .
+
+
+###  http://xmlns.com/foaf/0.1/homepage
+foaf:homepage rdf:type owl:AnnotationProperty .
+
+
+###  http://xmlns.com/foaf/0.1/lastName
+foaf:lastName rdf:type owl:AnnotationProperty .
+
+
+###  http://xmlns.com/foaf/0.1/name
+foaf:name rdf:type owl:AnnotationProperty .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasGenericTaxon
+fcuo:hasGenericTaxon rdf:type owl:AnnotationProperty ;
+  rdfs:label "a pour taxon générique"@fr ,
+  "has generic taxon"@en ;
+  skos:definition "relation d'un usage de plante cultivée vers un taxon. Cette relation indique que l’un des descendants du taxon est le taxon de référence pour remplir cet usage de plante cultivée. Malheureusement ce descendant n'est pas déclaré dans la taxonomie (e.g. TAXREF). Par exemple, un descendant de la variété Cichorium intybus var. Foliosum est le taxon de référence pour la chicorée pain de sucre."@fr ,
+  "relation from a plant usage to a taxon. This relation indicates that one of the descendants of the taxon is the reference taxon to fulfill the plant usage. Unfortunately the descendant is not defined in the taxonomy source (e.g. TAXREF). For example, a descendant of the varietas Cichorium intybus var. Foliosum is the reference taxon of sugarloaf chicory."@en ;
+  rdfs:subPropertyOf fcuo:hasTaxon .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasGenericUsage
+fcuo:hasGenericUsage rdf:type owl:AnnotationProperty ;
+  rdfs:label "a pour usage générique"@fr ,
+  "has generic usage"@en ;
+  skos:definition "relation d'un taxon vers un usage de plante cultivée. Cette relation indique que l’un des descendants de la plante cultivée est l'usage de référence pour le taxon. Malheureusement ce descendant n’est pas déclaré dans le thésaurus French Crop Usage. Par exemple, tomate cerise, une variété de tomate n'est pas déclarée dans FCU. Donc tomate a pour specific taxon Solanum lycopersicum var. cerasiforme et pour taxon de référence  Solanum lycopersicum."@fr ,
+  "relation from a taxon to a plant usage. This relation indicates that one of the descendants of the plant usage is the reference usage of the taxon. Unfortunately the descendant plant usage is not defined in the thesaurus French Crop Usage. For example, cherry tomato is not defined in FCU which is a variety of tomato. Thus tomato has for specific taxon Solanum lycopersicum var. cerasiforme and for reference taxon Solanum lycopersicum."@en ;
+  rdfs:subPropertyOf fcuo:hasUsage ;
+  rdfs:range fcuo:Crop .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasInvalidTaxon
+fcuo:hasInvalidTaxon rdf:type owl:AnnotationProperty ;
+  rdfs:label "a pour taxon invalide"@fr ,
+  "has invalid taxon"@en ;
+  skos:definition "relation d'un usage de plante cultivée vers un taxon. Cette relation indique que le taxon n’est pas utilisé pour remplir cet usage de plante cultivée. Par exemple, la sous-espèce Daucus carota subsp. gadecaei n' est pas une plante cultivée et ne peut donc pas être utilisée comme carotte potagère."@fr ,
+  "relation from a plant usage to a taxon. This relation indicates that the taxon can not be used to fulfill the plant usage. For example, the subspecie Daucus carota subsp. gadecaei is not a crop and can not be used as vegetable carrot."@en .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasInvalidUsage
+fcuo:hasInvalidUsage rdf:type owl:AnnotationProperty ;
+  rdfs:label "a pour usage invalide"@fr ,
+  "has invalid usage"@en ;
+  skos:definition "relation d'un usage de plante cultivée vers un taxon. Cette relation indique que la plante cultivée n’est pas un  usage possible du taxon. Par exemple, la sous-espèce Daucus carota subsp. gadecaei n'est pas une plante cultivée et ne peut donc pas être utilisée comme carotte potagère."@fr ,
+  "relation from a plant usage to a taxon. This relation indicates that the cultivated plant is not an usage of the taxon. For example, the subspecie Daucus carota subsp. gadecaei is not a crop and can not be used as vegetable carrot."@en .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasReferenceTaxon
+fcuo:hasReferenceTaxon rdf:type owl:AnnotationProperty ;
+  rdfs:label "a pour taxon de référence"@fr ,
+  "has reference taxon"@en ;
+  skos:definition "relation d'un usage de plante cultivée vers un taxon. Cette relation indique que le taxon est la référence pour remplir cet usage de plante cultivée. Par exemple, l'espèce Daucus Carota est le taxon de référence pour les carottes potagères. La sous-espèce Daucus carota subsp. sativus est un autre taxon de référence pour les carottes potagères."@fr ,
+  "relation from a plant usage to a taxon. This relation indicates that the taxon is the reference known to fulfill the plant usage. For example, the species Daucus Carota is one of the reference taxon used as vegetable carrot. The subspecies Daucus carota subsp. sativus is another reference taxon to be used as vegetable carrot."@en ;
+  rdfs:subPropertyOf fcuo:hasTaxon .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasReferenceUsage
+fcuo:hasReferenceUsage rdf:type owl:AnnotationProperty ;
+  rdfs:label "a pour usage de référence"@fr ,
+  "has reference usage"@en ;
+  skos:definition "relation d'un taxon vers un usage de plante cultivée. Cette relation indique que la plante cultivée est un usage de référence du taxon. Par exemple, les carottes potagères et les carottes fourragères sont des usages de référence de l'espèce Daucus Carota."@fr ,
+  "relation from a taxon to a plant usage. This relation indicates that the cultivated plant is the reference usage of the taxon. For example, vegetable carrot is the reference usage of the species Daucus Carota. Fodder carrot is also the reference usage of the species Daucus Carota."@en ;
+  rdfs:subPropertyOf fcuo:hasUsage ;
+  rdfs:range fcuo:Crop .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasSpecificTaxon
+fcuo:hasSpecificTaxon rdf:type owl:AnnotationProperty ;
+  rdfs:label "a pour taxon spécifique"@fr ,
+  "has specific taxon"@en ;
+  skos:definition "relation d'un usage de plante cultivée vers un taxon. Cette relation indique que l’un des descendants de la plante cultivée est l'usage de référence pour le taxon. Malheureusement ce descendant n’est pas déclaré dans le thésaurus French Crop Usage. Par exemple, tomate cerise, une variété de tomate n'est pas déclarée dans FCU. Donc tomate a pour specific taxon Solanum lycopersicum var. cerasiforme et pour taxon de référence  Solanum lycopersicum."@fr ,
+  "relation from a plant usage to a taxon. This relation indicates that one of the descendants of the plant usage is the reference usage of the taxon. Unfortunately the descendant plant usage is not defined in the thesaurus French Crop Usage. For example, cherry tomato is not defined in FCU which is a variety of tomato. Thus tomato has for specific taxon Solanum lycopersicum var. cerasiforme and for reference taxon Solanum lycopersicum."@en ;
+  rdfs:subPropertyOf fcuo:hasTaxon .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasSpecificUsage
+fcuo:hasSpecificUsage rdf:type owl:AnnotationProperty ;
+  rdfs:label "a pour usage spécifique"@fr ,
+  "has specific usage"@en ;
+  skos:definition "relation d'un taxon vers un usage de plante cultivée. Cette relation indique que la plante cultivée est l’usage de référence d’un des descendants du taxon. Malheureusement ce descendant n'est pas déclaré dans la taxonomie (e.g. TAXREF). Par exemple, la chicorée pain de sucre est l’usage de référence d’un des descendants de la variété Cichorium intybus var. Foliosum."@fr ,
+  "relation from a taxon to a plant usage. This relation indicates that the cultivated plant is the reference usage of one of the descendants of the taxon. Unfortunately the descendant is not defined in taxonomy (e.g. TAXREF). For example, sugarloaf chicory is the reference usage of one descendant of the varietas Cichorium intybus var. Foliosum."@en ;
+  rdfs:subPropertyOf fcuo:hasUsage ;
+  rdfs:range fcuo:Crop .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasTaxon
+fcuo:hasTaxon rdf:type owl:AnnotationProperty ;
+  rdfs:label "a pour taxon"@fr ,
+  "has taxon"@en ;
+  skos:definition "relation d'un usage de plante cultivée vers un taxon. Cette relation indique que le taxon peut être utilisé pour remplir cet usage de plante cultivée. Par exemple, l' espèce Daucus Carota peut être utilisée comme carotte fourragère."@fr ,
+  "relation from a plant usage to a taxon. This relation indicates that the taxon can be used to fulfill the plant usage. For example, the specie Daucus Carota can be used as fodder carrot"@en ;
+  rdfs:domain fcuo:Crop .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasUsage
+fcuo:hasUsage rdf:type owl:AnnotationProperty ;
+  rdfs:label "a pour usage"@fr ,
+  "has usage"@en ;
+  skos:definition "relation d'un taxon vers un usage de plante cultivée. Cette relation indique que la plante cultivée est un usage possible du taxon. Par exemple, les carottes fourragères sont un usage de l'espèce Daucus Carota."@fr ,
+  "relation from a taxon to a plant usage. This relation indicates that the cultivated plant can be a possible usage of the taxon. For example, fodder carrot can be the usage of the species Daucus Carota"@en ;
+  rdfs:range fcuo:Crop .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://www.w3.org/2004/02/skos/core#inScheme
+skos:inScheme rdf:type owl:ObjectProperty .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasGenericScientificName
+fcuo:hasGenericScientificName rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf fcuo:hasScientificName ;
+  owl:inverseOf fcuo:hasSpecificVernacularName ;
+  rdfs:label "a pour nom scientifique générique"@fr ,
+  "has generic scientific name"@en ;
+  skos:definition "relation d'un nom d'usage de plante cultivée vers un nom de taxon. Chacun des noms est représenté par une instance de skos:Concept. Cette relation indique que l’un des descendants du nom du taxon est le nom scientifique de référence du nom d'usage de plante cultivée. Malheureusement ce descendant n'est pas déclaré dans la taxonomie (e.g. TAXREF). Par exemple, un descendant de la variété \"Cichorium intybus var. Foliosum\" est le nom scientifique de référence pour la \"chicorée pain de sucre\". Donc, \"chicorée pain de sucre\" a pour nom scientifique générique \"Cichorium intybus var. Foliosum\". Noter que l’usage de la plante cultivée et le taxon devrait aussi être liée par la propriété d’annotation hasGenericTaxon."@fr ,
+  "relation from a plant usage label to a taxon label. Each label can be represented by a skos:Concept. This relation indicates that one of the descendants of the taxon name is the reference scientific name of the plant usage name. Unfortunately the descendant is not defined in the taxonomy (e.g. TAXREF). For example, a descendant of the varietas \"Cichorium intybus var. Foliosum\" is the reference scientific name of \"sugarloaf chicory\". Thus, \"sugarloaf chicory\" has for generic scientific name \"Cichorium intybus var. Foliosum\". Note that the taxon and the plant usage should also be linked by the annotation property hasGenericTaxon."@en .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasGenericVernacularName
+fcuo:hasGenericVernacularName rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf fcuo:hasVernacularName ;
+  owl:inverseOf fcuo:hasSpecificScientificName ;
+  rdfs:label "a pour nom vernaculaire générique"@fr ,
+  "has generic vernacular name"@en ;
+  skos:definition "relation d'un nom de taxon vers un nom d'usage de plante cultivée. Chacun des noms est représenté par une instance de skos:Concept. Cette relation indique que l’un des descendants de la plante cultivée est le nom vernaculaire de référence pour le nom de taxon. Malheureusement ce descendant n’est pas déclaré dans le thésaurus French Crop Usage. Par exemple, tomate cerise, une variété de tomate n'est pas déclarée dans FCU. Donc, \"Solanum lycopersicum var. cerasiforme\" a pour nom vernaculaire générique \"tomate\". Noter que le taxon et l’usage de la plante cultivée devrait aussi être liée par la propriété d’annotation hasGenericUsage."@fr ,
+  "relation from a taxon label to a plant usage label. Each label can be represented by a skos:Concept. This relation indicates that one of the descendants of the plant usage is the reference vernacular name of the taxon. Unfortunately the descendant plant usage is not defined in the thesaurus French Crop Usage. For example, cherry tomato is not defined in FCU, which is a variety of tomato. Thus, \"Solanum lycopersicum var. cerasiforme\" has for generic vernacular name \"tomato\". Note that the taxon and the plant usage should also be linked by the annotation property hasGenericUsage."@en .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasInvalidScientificName
+fcuo:hasInvalidScientificName rdf:type owl:ObjectProperty ;
+  owl:inverseOf fcuo:hasInvalidVernacularName ;
+  rdfs:label "has invalid scientific name"@en ,
+  "nom scientific invalide"@fr ;
+  skos:definition "relation d'un nom d'usage de plante cultivée vers un nom de taxon. Chacun des noms est représenté par une instance de skos:Concept. Cette relation indique que le nom de taxon n’est pas le nom scientifique associé au nom d'usage de plante cultivée. Par exemple, la sous-espèce Daucus carota subsp. gadecaei n' est pas une plante cultivée. Par conséquent, \"Daucus carota subsp. gadecaei\"   n'est pas le nom scientifique de \"carotte potagère\". Noter que l’usage de la plante cultivée et le taxon devrait aussi être liée par la propriété d’annotation hasInvalidTaxon."@fr ,
+  "relation from a plant usage label to a taxon label. Each label can be represented by a skos:Concept. This relation indicates that the taxon name can not be the scientific name of the plant usage name. For example, the subspecie Daucus carota subsp. gadecaei is not a crop. Thus, \"Daucus carota subsp. gadecaei\" is not the scientific name of \"vegetable carrot\". Note that the taxon and the plant usage should also be linked by the annotation property hasInvalidTaxon."@en .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasInvalidVernacularName
+fcuo:hasInvalidVernacularName rdf:type owl:ObjectProperty ;
+  rdfs:label "has invalid vernacular name"@en ,
+  "nom vernaculaire invalide"@fr ;
+  skos:definition "relation d'un nom de taxon vers un nom d'usage de plante cultivée. Chacun des noms est représenté par une instance de skos:Concept. Cette relation indique que la plante cultivée n’est pas un  nom vernaculaire possible pour le nom de taxon. Par exemple, la sous-espèce Daucus carota subsp. gadecaei n'est pas une plante cultivée. Par conséquent, \"carotte potagère\" n'est pas un nom vernaculaire de \"Daucus carota subsp. gadecaei\". Noter que le taxon et l’usage de la plante cultivée devrait aussi être liée par la propriété d’annotation hasInvalidUsage."@fr ,
+  "relation from a taxon label to a plant usage label. Each label can be represented by a skos:Concept. This relation indicates that the cultivated plant name is not a vernacular name for the taxon name. For example, the subspecie Daucus carota subsp. gadecaei is not a crop. Thus,  \"vegetable carrot\" is not a vernacular name for \"Daucus carota subsp. gadecaei\". Note that the taxon and the plant usage should also be linked by the annotation property hasUsage."@en .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasReferenceScientificName
+fcuo:hasReferenceScientificName rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf fcuo:hasScientificName ;
+  owl:inverseOf fcuo:hasReferenceVernacularName ;
+  rdfs:label "a pour nom scientific de référence"@fr ,
+  "has reference scientific name"@en ;
+  skos:definition "relation d'un nom d'usage de plante cultivée vers un nom de taxon. Chacun des noms est représenté par une instance de skos:Concept. Cette relation indique que le nom du taxon est le nom scientifique de référence du nom d'usage de plante cultivée. Par exemple, \"Daucus Carota\" est le nom scientifique de référence de \"carotte fourragère\". Noter que l’usage de la plante cultivée et le taxon devrait aussi être liée par la propriété d’annotation hasReferenceTaxon."@fr ,
+  "relation from a plant usage label to a taxon label. Each label can be represented by a skos:Concept. This relation indicates that the taxon label is the reference scientific name of the plant usage label. For example, \"Daucus Carota\" is the reference scientific name of \"fodder carrot\". Note that the plant usage and the taxon should also be linked by the annotation property hasReferenceTaxon."@en .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasReferenceVernacularName
+fcuo:hasReferenceVernacularName rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf fcuo:hasVernacularName ;
+  rdfs:label "a pour nom vernaculaire de référence"@fr ,
+  "has reference vernacular name"@en ;
+  skos:definition "relation d'un nom de taxon vers un nom d'usage de plante cultivée. Chacun des noms est représenté par une instance de skos:Concept. Cette relation indique que le nom d'usage de plante cultivée est le nom vernaculaire de référence du nom de taxon. Par exemple, \"carotte fourragère\" est le nom vernaculaire de référence de \"Daucus Carota\". Noter que le taxon et l’usage de la plante cultivée devrait aussi être liée par la propriété d’annotation hasReferenceUsage."@en ,
+  "relation from a taxon label to a plant usage label. Each label can be represented by a skos:Concept. This relation indicates that the cultivated plant label is the reference vernacular name of the taxon label. For example, \"fodder carrot\" is the reference vernacular name of \"Daucus Carota\". Note that the taxon and the plant usage should also be linked by the annotation property hasReferenceUsage."@en .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasScientificName
+fcuo:hasScientificName rdf:type owl:ObjectProperty ;
+  owl:inverseOf fcuo:hasVernacularName ;
+  rdfs:label "a pour nom scientifique"@fr ,
+  "has scientific name"@en ;
+  skos:definition "relation d'un nom d'usage de plante cultivée vers un nom de taxon. Chacun des noms est représenté par une instance de skos:Concept. Cette relation indique que le nom du taxon est le nom scientifique du nom d'usage de plante cultivée. Par exemple, \"Daucus Carota\" est le nom scientifique de \"carotte fourragère\". Noter que l’usage de la plante cultivée et le taxon devrait aussi être liée par la propriété d’annotation hasTaxon."@fr ,
+  "relation from a plant usage label to a taxon label. Each label can be represented by a skos:Concept. This relation indicates that the taxon label is the scientific name of the plant usage label. For example, \"Daucus Carota\" is the scientific name of \"fodder carrot\". Note that the taxon and the plant usage should also be linked by the annotation property hasTaxon."@en .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasSpecificScientificName
+fcuo:hasSpecificScientificName rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf fcuo:hasScientificName ;
+  rdfs:label "a pour nom scientifique spécifique"@fr ,
+  "has specific scientific name"@en ;
+  skos:definition "relation d'un nom d'usage de plante cultivée vers un nom de taxon. Chacun des noms est représenté par une instance de skos:Concept. Cette relation indique que l’un des descendants de la plante cultivée est le nom vernaculaire de référence pour le nom de taxon. Malheureusement ce descendant n’est pas déclaré dans le thésaurus French Crop Usage. Par exemple, tomate cerise, une variété de tomate n'est pas déclarée dans FCU. Donc, \"tomate\" a pour nom scientifique spécifique \"Solanum lycopersicum var. cerasiforme\".  Noter que l’usage de la plante cultivée et le taxon devrait aussi être liée par la propriété d’annotation hasSpecificTaxon."@fr ,
+  "relation from a plant usage label to a taxon label. Each label can be represented by a skos:Concept. This relation indicates that one of the descendants of the plant usage is the reference vernacular name of the taxon. Unfortunately the descendant plant usage is not defined in the thesaurus French Crop Usage. For example, cherry tomato is not defined in FCU, which is a variety of tomato. Thus, \"tomato\" has for specific scientific name \"Solanum lycopersicum var. cerasiforme\".  Note that the taxon and the plant usage should also be linked by the annotation property hasSpecificTaxon."@en .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasSpecificVernacularName
+fcuo:hasSpecificVernacularName rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf fcuo:hasVernacularName ;
+  rdfs:label "a pour nom vernaculaire spécifique"@fr ,
+  "has specific vernacular name"@en ;
+  skos:definition "relation d'un nom de taxon vers un nom d'usage de plante cultivée. Chacun des noms est représenté par une instance de skos:Concept. Cette relation indique que le nom de plante cultivée est le nom vernaculaire de référence d’un des descendants du taxon. Malheureusement ce descendant n'est pas déclaré dans la taxonomie (e.g. TAXREF). Par exemple, la chicorée pain de sucre est l’usage de référence d’un des descendants de la variété \"Cichorium intybus var. Foliosum\". Donc, \"Cichorium intybus var. Foliosum\" a pour nom vernaculaire spécifique \"chicorée pain de sucre\". Noter que le taxon et l’usage de la plante cultivée devrait aussi être liée par la propriété d’annotation hasSpecificUsage."@fr ,
+  "relation from a taxon label to a plant usage label. Each label can be represented by a skos:Concept. This relation indicates that the name of cultivated plant is the reference vernacular name of one of the descendants of the taxon name. Unfortunately the descendant is not defined in the taxonomy (e.g. TAXREF). For example, sugarloaf chicory is the reference vernacular name of one descendant of the varietas \"Cichorium intybus var. Foliosum\". Thus, \"Cichorium intybus var. Foliosum\" has for specific vernacular name \"sugarloaf chicory\". Note that the taxon and the plant usage should also be linked by the annotation property hasSpecificUsage."@en .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasSynonymousScientificName
+fcuo:hasSynonymousScientificName rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf fcuo:hasScientificName ;
+  rdfs:label "a pour nom scientifique synonyme"@fr ,
+  "has synonymous scientific name"@en ;
+  skos:definition "relation d'un nom d'usage de plante cultivée vers un nom de taxon. Chacun des noms est représenté par une instance de skos:Concept. Cette relation indique que le nom du taxon n'est pas le nom scientifique de référence du nom d'usage de plante cultivée, mais l'un de ses synonymes. Par exemple, \"Daucus Carota\" est le nom scientifique de référence de \"carotte fourragère\" et \"Daucus communis\" est un  nom scientifique synonyme de \"carotte fourragère\"."@fr ,
+  "relation from a plant usage label to a taxon label. Each label can be represented by a skos:Concept. This relation indicates that the taxon label is the scientific name of the plant usage label. For example, \"Daucus Carota\" is the reference scientific name of \"fodder carrot\" and \"Daucus communis\" is the synonymous scientific name of  \"fodder carrot\"."@en .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasSynonymousVernacularName
+fcuo:hasSynonymousVernacularName rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf fcuo:hasVernacularName ;
+  rdfs:label "a pour nom vernaculaire synonyme"@fr ,
+  "has synonymous vernacular name"@en ;
+  skos:definition "relation d'un nom de taxon vers un nom d'usage de plante cultivée. Chacun des noms est représenté par une instance de skos:Concept. Cette relation indique que le nom d'usage de plante cultivée est un nom vernaculaire synonyme du nom de taxon. Par exemple, \"carotte jardinière\" est le nom vernaculaire synonyme de \"Daucus Carota\"."@fr ,
+  "relation from a taxon label to a plant usage label. Each label can be represented by a skos:Concept. This relation indicates that the cultivated plant label is the synonymous vernacular name of the taxon label. For example, \"garden carrot\" is the synonymous vernacular name of \"Daucus Carota\"."@en .
+
+
+###  https://opendata.inrae.fr/fcu-def#hasVernacularName
+fcuo:hasVernacularName rdf:type owl:ObjectProperty ;
+  rdfs:label "a pour nom vernaculaire"@fr ,
+  "has vernacular name"@en ;
+  skos:definition "relation d'un nom de taxon vers un nom d'usage de plante cultivée. Chacun des noms est représenté par une instance de skos:Concept. Cette relation indique que le nom d'usage de plante cultivée est le nom vernaculaire du nom de taxon. Par exemple, \"carotte fourragère\" est le nom vernaculaire de \"Daucus Carota\". Noter que le taxon et l’usage de la plante cultivée devrait aussi être liée par la propriété d’annotation hasUsage."@fr ,
+  "relation from a taxon label to a plant usage label. Each label can be represented by a skos:Concept. This relation indicates that the cultivated plant label is the vernacular name of the taxon label. For example, \"fodder carrot\" is the vernacular name of \"Daucus Carota\". Note that the taxon and the plant usage should also be linked by the annotation property hasUsage."@en .
+
+
+###  https://opendata.inrae.fr/fcu-def#relatedCrop
+fcuo:relatedCrop rdf:type owl:ObjectProperty ;
+  rdfs:label "culture associée"@fr ,
+  "related crop"@en ;
+  skos:definition "la propriété lie une Chose (quelle qu'elle soit) à un usage de plante cultivée (une culture)  défini comme une instance skos:Concept dans le thesaurus des usages des plantes cultivées en France (French Crop Usage FCU)"@fr ,
+  "the property links a Thing (whatever it is) to a crop defined as a skos:Concept instance in the thesaurus French Crop Usage"@en .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://www.w3.org/2004/02/skos/core#notation
+skos:notation rdf:type owl:DatatypeProperty .
+
+
+###  https://opendata.inrae.fr/fcu-def#eppo_code
+fcuo:eppo_code rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf skos:notation ;
+  rdfs:label "code EPPO"@fr ;
+  skos:definition "identification code in the EPPO global database"@en .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://www.w3.org/1999/02/22-rdf-syntax-ns#List
+rdf:List rdf:type owl:Class .
+
+
+###  http://www.w3.org/2004/02/skos/core#Concept
+skos:Concept rdf:type owl:Class .
+
+
+###  http://www.w3.org/2004/02/skos/core#ConceptScheme
+skos:ConceptScheme rdf:type owl:Class .
+
+
+###  http://xmlns.com/foaf/0.1/Person
+foaf:Person rdf:type owl:Class .
+
+
+###  https://opendata.inrae.fr/fcu-def#Crop
+fcuo:Crop rdf:type owl:Class ;
+  owl:equivalentClass [ owl:intersectionOf ( skos:Concept
+      [ rdf:type owl:Restriction ;
+        owl:onProperty skos:inScheme ;
+        owl:hasValue fcuo:thesaurus_FrenchCropUsage
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  rdfs:subClassOf skos:Concept ;
+  skos:definition "Cette classe définie contient toutes les instances de skos:Concept qui appartiennent au schema frenchcropusage par la propriété skos:inScheme. Cette classe permet de retrouver à l'aide d'un moteur d'inférence comme Hermit l'ensemble des instances de skos:Concept qui représente des plantes cultivées."@fr ,
+  "This defined class  contains all the instances of skos:Concept which are linked to the individual frenchcropusage by the property skos:inScheme. This class enables to classify all the instances of skos:Concept that reprent a cultivated plant using a reasoner like Hermit."@en ;
+  skos:prefLabel "Crop"@en ,
+  "Culture"@fr .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  https://opendata.inrae.fr/fcu-def#thesaurus_FrenchCropUsage
+fcuo:thesaurus_FrenchCropUsage rdf:type owl:NamedIndividual ,
+  skos:ConceptScheme ;
+  skos:prefLabel "French Crop Usage thesaurus (FCU)"@en ,
+  "thesaurus des Usage des plantes Cultivées en France (FCU)"@fr .
+
+
+###  Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi

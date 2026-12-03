@@ -19,6 +19,7 @@ publishers:
     link: "http://marimba.obs-vlfr.fr/home"
 description: "An ontology for the development and anatomy of the different species of the phylum Echinodermata (NCBITaxon:7586)."
 keywords: ["anatomy and development", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/echinoderm-ontology/ecao_ontology"]
 sources:
   - url: https://github.com/echinoderm-ontology/ecao_ontology/blob/65546ea62ede9b8aa2ce76b4c3f6099cea4e7853/ecao.owl

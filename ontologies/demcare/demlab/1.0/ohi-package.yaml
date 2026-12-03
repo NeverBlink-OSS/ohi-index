@@ -16,6 +16,7 @@ publishers:
     link: "http://www.demcare.eu/"
 description: "The ontology has been developed in the framework of the Dem@Care project for representing the experimentation protocol towards diagnostic support and assessment of Dementia in a controlled environment."
 keywords: ["Health"]
+domains: [health-and-medicine]
 originalSources: ["http://www.demcare.eu/ontologies/demlab.html"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/demlab/versions/2014-09-02.n3

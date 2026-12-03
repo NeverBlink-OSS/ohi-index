@@ -16,6 +16,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "The vocabulary of the OWL 2 Web Ontology Language."
 keywords: ["OWL", "semantic web", "ontology language"]
+domains: [knowledge-representation]
 originalSources: ["https://www.w3.org/TR/owl2-overview"]
 sources:
   - url: https://www.w3.org/2002/07/owl

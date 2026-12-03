@@ -16,4 +16,5 @@ publishers:
     link: "http://ontologydesignpatterns.org/"
 description: "Ontology design pattern for agents and the roles they play."
 keywords: ["ontology design patterns", "agents", "roles"]
+domains: [knowledge-representation]
 originalSources: ["http://ontologydesignpatterns.org"]

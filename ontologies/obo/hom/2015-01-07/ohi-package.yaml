@@ -16,6 +16,7 @@ publishers:
     link: "https://www.bgee.org/"
 description: "This ontology represents concepts related to homology, as well as other concepts used to describe similarity and non-homology."
 keywords: ["anatomy and development", "OBO"]
+domains: [organisms-and-anatomy, molecular-and-cell-biology]
 originalSources: ["https://github.com/BgeeDB/homology-ontology"]
 publications:
   - title: "An ontology to clarify homology-related concepts"

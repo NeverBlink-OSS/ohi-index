@@ -39,6 +39,7 @@ contributors:
     link: "http://eubusinessgraph.eu/partners/"
 description: "The euBusinessGraph (`ebg:`) ontology represents companies, type/status/economic classification, addresses, identifiers, company officers (e.g., directors and CEOs), and dataset offerings."
 keywords: ["eBusiness"]
+domains: [economy-and-finance]
 originalSources: ["http://businessgraph.io"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/ebg/versions/2020-02-11.n3

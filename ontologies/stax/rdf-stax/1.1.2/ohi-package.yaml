@@ -19,6 +19,7 @@ contributors:
     link: "https://orcid.org/0000-0003-0869-3836"
 description: "RDF Stream Taxonomy: a taxonomy of the types of RDF streams."
 keywords: ["RDF streams", "streaming", "taxonomies"]
+domains: [software-and-computing]
 originalSources: ["https://github.com/RDF-STaX/rdf-stax.github.io"]
 sources:
   - url: https://github.com/RDF-STaX/rdf-stax.github.io/blob/v1.1.2/LICENSE

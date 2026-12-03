@@ -23,6 +23,7 @@ contributors:
     link: "https://orcid.org/0009-0002-7282-0836"
 description: "The Emotion Response Ontology represents emotions as behavioral responses."
 keywords: ["health", "OBO"]
+domains: [psychology-and-cognitive-science]
 originalSources: ["https://github.com/uflcod/emotion-response-ontology"]
 sources:
   - url: https://github.com/uflcod/emotion-response-ontology/blob/v2026-04-10/emro.owl

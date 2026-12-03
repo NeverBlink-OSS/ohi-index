@@ -20,6 +20,7 @@ publishers:
     link: "https://theworldavatar.io"
 description: "This is a simple ontology that provides the core vocabulary for capturing service properties."
 keywords: ["ontology", "worldavatar"]
+domains: [software-and-computing]
 originalSources: ["https://github.com/TheWorldAvatar/ontology", "https://theworldavatar.io"]
 sources:
   - url: https://github.com/TheWorldAvatar/ontology/blob/ec488b26e34d444fbf624833fe6c2660e0ce1b29/ontology/ontoagent/MSM.owl

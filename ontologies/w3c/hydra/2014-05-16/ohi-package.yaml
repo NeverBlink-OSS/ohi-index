@@ -15,6 +15,7 @@ publishers:
     link: "https://www.w3.org/community/hydra/"
 description: "A lightweight vocabulary for hypermedia-driven Web APIs."
 keywords: ["RDF"]
+domains: [software-and-computing]
 originalSources: ["http://www.w3.org/ns/hydra/spec/latest/core"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/hydra/versions/2014-05-16.n3

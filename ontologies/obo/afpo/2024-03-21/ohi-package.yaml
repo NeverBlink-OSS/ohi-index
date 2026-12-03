@@ -45,6 +45,7 @@ contributors:
     link: "https://orcid.org/0000-0003-4905-0941"
 description: "AfPO is an ontology that can be used in the study of diverse populations across Africa."
 keywords: ["organisms", "ancestry", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/h3abionet/afpo"]
 sources:
   - url: https://github.com/h3abionet/afpo/blob/bb917a2c1c33af61e2988e175aeef12e430ed3db/afpo.owl

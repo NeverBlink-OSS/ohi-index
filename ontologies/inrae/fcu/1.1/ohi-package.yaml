@@ -1,0 +1,29 @@
+namespace: inrae
+name: fcu
+version: "1.1"
+language: owl
+syntax: turtle
+roots: [fcu.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["w3c/skos-owl1-dl@2009"]
+title: "French Crop Usage Ontology (FCUO)"
+authors:
+  - name: "Catherine Roussey"
+    link: "https://orcid.org/0000-0002-3076-5499"
+publishers:
+  - name: "INRAE"
+    link: "https://www.inrae.fr/"
+contributors:
+  - name: "Florence Amardeilh"
+    link: "https://orcid.org/0000-0002-6306-4437"
+  - name: "Stephan Bernard"
+    link: "https://orcid.org/0000-0001-9694-1443"
+description: "Ontology related to the thesaurus French Crop Usage. This ontology defines mapping relations between FCU thesaurus and scientific taxonomies like TAXREF-LD or NCBI taxon."
+keywords: []
+domains: [agriculture-and-food]
+originalSources: ["https://forgemia.inra.fr/bsv/frenchcropusage", "https://agroportal.eu/ontologies/FCUO"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

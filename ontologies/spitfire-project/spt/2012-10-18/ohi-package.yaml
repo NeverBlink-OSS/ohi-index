@@ -17,6 +17,7 @@ publishers:
     link: "http://spitfire-project.eu/"
 description: "TheSPITFIRE Ontology (spt) is based on the alignment among Dolce+DnS Ultralite(dul), the W3C Semantic Sensor Network ontology (ssn) and the Event Model-F ontology (event)."
 keywords: ["IoT", "Methods"]
+domains: [sensors-and-devices]
 originalSources: ["http://spitfire-project.eu/incontextsensing/ontology.php"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/spt/versions/2012-10-18.n3

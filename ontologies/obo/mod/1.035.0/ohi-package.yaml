@@ -16,6 +16,7 @@ publishers:
     link: "http://www.psidev.info/"
 description: "PSI-MOD is an ontology consisting of terms that describe protein chemical modifications."
 keywords: ["chemistry and biochemistry", "proteins", "OBO"]
+domains: [molecular-and-cell-biology, chemistry]
 originalSources: ["https://github.com/HUPO-PSI/psi-mod-CV", "http://www.psidev.info/MOD"]
 publications:
   - title: "The PSI-MOD community standard for representation of protein modification data"

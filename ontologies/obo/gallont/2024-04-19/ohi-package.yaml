@@ -16,6 +16,7 @@ publishers:
     link: "https://github.com/adeans"
 description: "Ontology of plant gall phenotypes."
 keywords: ["phenotype", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/adeans/gallont", "https://adeans.github.io/gallont"]
 sources:
   - url: https://github.com/adeans/gallont/blob/50a3bc3095a8c38f5955876b990fad3fa1e0742e/gallont.owl

@@ -1,0 +1,35 @@
+namespace: inrae
+name: transformon
+version: "2.3"
+language: owl
+syntax: turtle
+roots: [transformon.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["w3c/time@2016"]
+title: "TransformON"
+authors:
+  - name: "Panfeng Tu"
+    link: "https://orcid.org/0000-0003-2803-3018"
+publishers:
+  - name: "INRAE"
+contributors:
+  - name: "Joe Raad"
+    link: "https://orcid.org/0000-0002-7891-7738"
+  - name: "Mariano Fernández-López"
+  - name: "Juliette Dibie"
+    link: "https://orcid.org/0000-0003-0395-1306"
+  - name: "Magalie Weber"
+    link: "https://orcid.org/0000-0001-6573-4070"
+  - name: "Patrice Buche"
+    link: "https://orcid.org/0000-0002-9134-5404"
+  - name: "Stéphane Dervaux"
+    link: "https://orcid.org/0000-0002-9825-3756"
+description: "Ontologie de domaine sur les procédés alimentaires et non alimentaires de transformation et de caractérisation de la biomasse (aliments et bioproduits)."
+keywords: []
+domains: [agriculture-and-food, manufacturing-and-engineering]
+originalSources: ["https://agroportal.eu/ontologies/TRANSFORMON"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

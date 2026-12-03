@@ -16,6 +16,7 @@ publishers:
     link: "http://www.psidev.info/"
 description: "A structured controlled vocabulary for cross-linking reagents used with proteomics mass spectrometry."
 keywords: ["chemistry and biochemistry", "MS cross-linker reagents", "OBO"]
+domains: [chemistry]
 originalSources: ["https://github.com/HUPO-PSI/xlmod-CV", "http://www.psidev.info/groups/controlled-vocabularies"]
 sources:
   - url: https://github.com/HUPO-PSI/xlmod-CV/blob/7b83030f521b4530d0445c474520d00704696f77/XLMOD.owl

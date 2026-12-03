@@ -25,6 +25,7 @@ contributors:
     link: "https://orcid.org/0000-0003-4676-5263"
 description: "Ontology of the DataCite metadata schema for describing research data and its identifiers."
 keywords: ["research data", "identifiers", "DataCite"]
+domains: [publishing-and-scholarly-communication, data-and-metadata]
 originalSources: ["https://github.com/SPAROntologies/datacite"]
 sources:
   - url: https://sparontologies.github.io/datacite/2025-09-22/datacite.xml

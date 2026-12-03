@@ -27,6 +27,7 @@ contributors:
     link: "https://orcid.org/0000-0003-0836-1364"
 description: "The AISM contains terms used in insect biodiversity research for describing structures of the exoskeleton and the skeletomuscular system."
 keywords: ["anatomy and development", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/insect-morphology/aism"]
 sources:
   - url: https://github.com/insect-morphology/aism/blob/v2024-05-11/aism.owl

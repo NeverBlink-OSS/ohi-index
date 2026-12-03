@@ -43,6 +43,7 @@ contributors:
   - name: "Natalia Villanueva-Rosales"
 description: "The semanticscience integrated ontology (SIO) provides a simple, integrated ontology (types, relations) for objects, processes and their attributes."
 keywords: ["Biology"]
+domains: [foundational-ontologies, molecular-and-cell-biology]
 originalSources: ["http://semanticscience.org", "https://github.com/MaastrichtU-IDS/semanticscience"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/sio/versions/2015-01-11.n3

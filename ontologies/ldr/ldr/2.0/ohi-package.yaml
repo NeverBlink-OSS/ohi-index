@@ -21,6 +21,7 @@ contributors:
   - name: "Asuncion Gomez-Perez"
 description: "The Linked Data Rights ontology provides the vocabulary for creating rights expressions for Linked Data resources."
 keywords: ["Contracts"]
+domains: [law-and-regulation]
 originalSources: ["http://oeg-dev.dia.fi.upm.es/licensius/static/ldr"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/ldr/versions/2014-08-30.n3

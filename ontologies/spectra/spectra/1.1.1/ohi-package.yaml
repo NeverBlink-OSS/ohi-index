@@ -16,6 +16,7 @@ publishers:
     link: "https://github.com/spectra-ontology/spec-trace"
 description: "OWL 2 ontology modeling the 3GPP RAN standardization document lifecycle (Tdoc, Resolution, CR, LS, Section, Spec, TechnicalReport, TRImpact, Meeting, Company, WorkingGroup)."
 keywords: ["Industry", "Metadata"]
+domains: [telecommunications]
 originalSources: ["https://github.com/spectra-ontology/spec-trace", "https://spectra-ontology.github.io/spec-trace/"]
 sources:
   - url: https://spectra-ontology.github.io/spec-trace/spectra.ttl

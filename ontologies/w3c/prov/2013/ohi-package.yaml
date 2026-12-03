@@ -17,6 +17,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "The whole W3C PROV namespace in one file: PROV-O with PROV-AQ, PROV-DC, PROV-Dictionary, PROV-Links and the inverse properties."
 keywords: ["provenance"]
+domains: [data-and-metadata]
 originalSources: ["https://www.w3.org/TR/prov-overview"]
 sources:
   - url: https://www.w3.org/ns/prov.ttl

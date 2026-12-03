@@ -50,6 +50,7 @@ contributors:
   - name: "Matthew H. Brush"
 description: "The semanticscience integrated ontology (SIO) provides a simple, integrated ontology (types, relations) for objects, processes and their attributes."
 keywords: ["Biology"]
+domains: [foundational-ontologies, molecular-and-cell-biology]
 originalSources: ["http://semanticscience.org", "https://github.com/MaastrichtU-IDS/semanticscience"]
 sources:
   - url: https://raw.githubusercontent.com/micheldumontier/semanticscience/master/ontology/sio/release/sio-release.owl

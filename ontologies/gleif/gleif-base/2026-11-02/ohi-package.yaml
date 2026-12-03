@@ -21,6 +21,7 @@ contributors:
     link: "http://www.workingontologist.com"
 description: "Ontology defining generic concepts for reuse by other Global Legal Entity Identifier Foundation (GLEIF) ontologies."
 keywords: ["Geography", "People"]
+domains: [economy-and-finance]
 originalSources: ["https://www.gleif.org/ontology/Base"]
 sources:
   - url: https://www.gleif.org/ontology/v1.0/Base/ontology.ttl

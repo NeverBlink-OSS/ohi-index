@@ -16,6 +16,7 @@ publishers:
     link: "https://theworldavatar.io"
 description: "OntoClassSchedule is designed to represent and manage class schedules in an educational setting."
 keywords: ["ontology", "worldavatar"]
+domains: [education]
 originalSources: ["https://github.com/TheWorldAvatar/ontology", "https://theworldavatar.io"]
 sources:
   - url: https://github.com/TheWorldAvatar/ontology/blob/ec488b26e34d444fbf624833fe6c2660e0ce1b29/ontology/ontoclassschedule/OntoClassSchedule.owl

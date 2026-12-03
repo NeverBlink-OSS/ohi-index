@@ -16,6 +16,7 @@ publishers:
     link: "http://dumontierlab.com"
 description: "The Simplified Upper Level Ontology (SULO) is ontology with a minimal set of classes and relations to guide the development of a personal health knowledge graph."
 keywords: ["Health"]
+domains: [foundational-ontologies, health-and-medicine]
 originalSources: ["https://github.com/AIDAVA-DEV/sulo"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/sulo/versions/2025-07-11.n3

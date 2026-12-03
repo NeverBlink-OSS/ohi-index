@@ -16,6 +16,7 @@ publishers:
     link: "https://www.semanticarts.com/"
 description: "Minimal upper ontology for business concepts by Semantic Arts."
 keywords: ["upper ontology", "business"]
+domains: [foundational-ontologies, economy-and-finance]
 originalSources: ["https://github.com/semanticarts/gist"]
 sources:
   - url: https://github.com/semanticarts/gist/blob/v12.0.1/gistCore.ttl

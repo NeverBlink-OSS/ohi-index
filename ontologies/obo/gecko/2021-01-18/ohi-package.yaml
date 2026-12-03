@@ -16,6 +16,7 @@ publishers:
     link: "https://ihcc.g2mc.org/"
 description: "An ontology to represent genomics cohort attributes."
 keywords: ["organisms", "cohort studies", "OBO"]
+domains: [health-and-medicine, science-and-research]
 originalSources: ["https://github.com/IHCC-cohorts/GECKO"]
 sources:
   - url: https://github.com/IHCC-cohorts/GECKO/blob/2feeb6ada050351e476cadb5e5fd8f9d6490b7ee/gecko.owl

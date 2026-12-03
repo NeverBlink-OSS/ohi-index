@@ -1,0 +1,1451 @@
+@prefix : <https://w3id.org/bfpo#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix mod: <http://www.isibang.ac.in/ns/mod#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix po2: <https://quantum.mia-ps.inrae.fr/PO2/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ncbi: <http://purl.obolibrary.org/obo/NCBITaxon_> .
+@prefix ofpe: <http://purl.org/net/ofpe#> .
+@prefix pato: <http://purl.obolibrary.org/obo/PATO_> .
+@prefix prov: <http://www.w3.org/ns/prov#> .
+@prefix qudt: <http://qudt.org/schema/qudt/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sosa: <http://www.w3.org/ns/sosa/> .
+@prefix chebi: <http://purl.obolibrary.org/obo/CHEBI_> .
+@prefix saref: <https://saref.etsi.org/core/> .
+@prefix prefer: <https://www.ebi.ac.uk/ols4/ontologies/prefer#> .
+@prefix s4inma: <https://saref.etsi.org/saref4inma/> .
+@prefix iot-lite: <http://purl.oclc.org/NET/UNIS/fiware/iot-lite#> .
+@base <https://w3id.org/bfpo> .
+
+<https://w3id.org/bfpo> rdf:type owl:Ontology ;
+  dc:creator "Karen Viviana Muñoz Portilla" ;
+  dc:date "2026-04" ;
+  dc:description "Ontología de dominio que formaliza el conocimiento del bioproceso de fermentación en biorreactor. Desarrollada como parte del proyecto CDT+KG en la Universidad del Cauca. Caso de uso: fermentación de café de especialidad."@es ;
+  dc:language "es" ;
+  dc:publisher "Universidad del Cauca" ;
+  dc:rights "CC BY 4.0" ;
+  dc:title "Bioreactor Fermentation Process Ontology" ;
+  mod:acronym "BFPO" ;
+  mod:formalityLevel "OWL 2 DL" ;
+  mod:naturalLanguage "es (etiquetas) , en (identificadores técnicos)" ;
+  mod:noOfClasses 73 ;
+  mod:noOfProperties 83 ;
+  mod:ontologyType "Domain Ontology" ;
+  mod:status "stable" ;
+  rdfs:comment "Bioreactor Fermentation Process Ontology - Ontología del bioproceso de fermentación en biorreactor"@es .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/elements/1.1/creator
+dc:creator rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/date
+dc:date rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/description
+dc:description rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/language
+dc:language rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/publisher
+dc:publisher rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/rights
+dc:rights rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/title
+dc:title rdf:type owl:AnnotationProperty .
+
+
+###  http://www.isibang.ac.in/ns/mod#acronym
+mod:acronym rdf:type owl:AnnotationProperty .
+
+
+###  http://www.isibang.ac.in/ns/mod#formalityLevel
+mod:formalityLevel rdf:type owl:AnnotationProperty .
+
+
+###  http://www.isibang.ac.in/ns/mod#naturalLanguage
+mod:naturalLanguage rdf:type owl:AnnotationProperty .
+
+
+###  http://www.isibang.ac.in/ns/mod#noOfClasses
+mod:noOfClasses rdf:type owl:AnnotationProperty .
+
+
+###  http://www.isibang.ac.in/ns/mod#noOfProperties
+mod:noOfProperties rdf:type owl:AnnotationProperty .
+
+
+###  http://www.isibang.ac.in/ns/mod#ontologyType
+mod:ontologyType rdf:type owl:AnnotationProperty .
+
+
+###  http://www.isibang.ac.in/ns/mod#status
+mod:status rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  https://w3id.org/bfpo#conditions
+:conditions rdf:type owl:ObjectProperty ;
+  rdfs:domain owl:Thing ;
+  rdfs:range owl:Thing ;
+  rdfs:comment "Relación de condicionamiento entre dos conceptos del bioproceso."@es ;
+  rdfs:label "Conditions"@en ;
+  rdfs:seeAlso :conditions .
+
+
+###  https://w3id.org/bfpo#hasObservation
+:hasObservation rdf:type owl:ObjectProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range owl:Thing ;
+  rdfs:comment "Vincula el biorreactor con las observaciones registradas por los sensores del sistema."@es ;
+  rdfs:label "Has observation"@en ;
+  rdfs:seeAlso sosa:hasObservation ,
+  saref:Observation .
+
+
+###  https://w3id.org/bfpo#hasPart
+:hasPart rdf:type owl:ObjectProperty ;
+  owl:inverseOf :isPartOf ;
+  rdfs:domain owl:Thing ;
+  rdfs:range owl:Thing ;
+  rdfs:comment "Indica que un concepto contiene a otro como componente."@es ;
+  rdfs:label "Has part"@en ;
+  rdfs:seeAlso <http://www.w3.org/ns/prov#hadMember%20> ,
+  :hasPart .
+
+
+###  https://w3id.org/bfpo#hasQualityClassification
+:hasQualityClassification rdf:type owl:ObjectProperty ;
+  rdfs:domain :SCAScore ;
+  rdfs:range :QualityClassification ;
+  rdfs:comment "Vincula el puntaje SCA con su categoría de calidad correspondiente."@es ;
+  rdfs:label "Has quality classification"@en ;
+  rdfs:seeAlso :hasQualityClassification .
+
+
+###  https://w3id.org/bfpo#hosts
+:hosts rdf:type owl:ObjectProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range :FermentationSystemConfiguration ;
+  rdfs:comment "Vincula el biorreactor con la configuración del proceso que aloja."@es ;
+  rdfs:label "Hosts"@en ;
+  rdfs:seeAlso :hosts .
+
+
+###  https://w3id.org/bfpo#influences
+:influences rdf:type owl:ObjectProperty ;
+  rdfs:domain owl:Thing ;
+  rdfs:range owl:Thing ;
+  rdfs:comment "Relación causal directa entre dos conceptos del bioproceso de fermentación."@es ;
+  rdfs:label "Influences"@en ;
+  rdfs:seeAlso :influences ,
+  <https://www.ebi.ac.uk/ols4/ontologies/prefer#influences%20> .
+
+
+###  https://w3id.org/bfpo#isPartOf
+:isPartOf rdf:type owl:ObjectProperty ;
+  rdfs:domain owl:Thing ;
+  rdfs:range owl:Thing ;
+  rdfs:comment "Relación mereológica. Indica que un concepto es componente de otro."@es ;
+  rdfs:label "Is part of"@en ;
+  rdfs:seeAlso prov:hadMember ,
+  :isPartOf .
+
+
+###  https://w3id.org/bfpo#participatesIn
+:participatesIn rdf:type owl:ObjectProperty ;
+  rdfs:domain :Microorganism ;
+  rdfs:range :Bioreactor ;
+  rdfs:comment "Indica que un microorganismo participa activamente en el bioproceso de fermentación."@es ;
+  rdfs:label "Participates in"@en ;
+  rdfs:seeAlso :participatesIn .
+
+
+###  https://w3id.org/bfpo#producedBy
+:producedBy rdf:type owl:ObjectProperty ;
+  rdfs:domain :ChemicalCompound ;
+  rdfs:range :Microorganism ;
+  rdfs:comment "Indica qué microorganismo produce un compuesto químico durante el bioproceso."@es ;
+  rdfs:label "Produced by"@en ;
+  rdfs:seeAlso :producedBy .
+
+
+###  https://w3id.org/bfpo#wasGeneratedBy
+:wasGeneratedBy rdf:type owl:ObjectProperty ;
+  rdfs:domain :ChemicalCompound ;
+  rdfs:range :Bioreactor ;
+  rdfs:comment "Trazabilidad del compuesto químico. Indica en qué biorreactor fue generado."@es ;
+  rdfs:label "Was generated by"@en ;
+  rdfs:seeAlso prov:wasGeneratedBy ,
+  :wasGeneratedBy .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  https://w3id.org/bfpo#hasAcidityQuality
+:hasAcidityQuality rdf:type owl:DatatypeProperty ;
+  rdfs:domain :SensoryAcidity ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Calidad percibida de la acidez del producto."@es ;
+  rdfs:label "Has acidity quality"@en ;
+  rdfs:seeAlso :hasAcidityQuality .
+
+
+###  https://w3id.org/bfpo#hasAftertasteDuration
+:hasAftertasteDuration rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Aftertaste ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Duración del sabor residual post-deglución."@es ;
+  rdfs:label "Has aftertaste duration"@en ;
+  rdfs:seeAlso :hasAftertasteDuration .
+
+
+###  https://w3id.org/bfpo#hasAftertasteQuality
+:hasAftertasteQuality rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Aftertaste ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Calidad del retrogusto percibido."@es ;
+  rdfs:label "Has aftertaste quality"@en ;
+  rdfs:seeAlso :hasAftertasteQuality .
+
+
+###  https://w3id.org/bfpo#hasAgitationFrequency
+:hasAgitationFrequency rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Descripción de la frecuencia de agitación aplicada al biorreactor."@es ;
+  rdfs:label "Has agitation frequency"@en ;
+  rdfs:seeAlso :hasAgitationFrequency .
+
+
+###  https://w3id.org/bfpo#hasAgitationSpeed
+:hasAgitationSpeed rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Velocidad de agitación mecánica del biorreactor expresada en rpm."@es ;
+  rdfs:label "Has agitation speed"@en ;
+  rdfs:seeAlso sosa:ObservableProperty .
+
+
+###  https://w3id.org/bfpo#hasAgitationType
+:hasAgitationType rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Patrón de agitación del biorreactor."@es ;
+  rdfs:label "Has agitation type"@en ;
+  rdfs:seeAlso :hasAgitationType .
+
+
+###  https://w3id.org/bfpo#hasAirFlow
+:hasAirFlow rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Flujo de aire suministrado al biorreactor"@es ;
+  rdfs:label "Has air flow"@en ;
+  rdfs:seeAlso sosa:ObservableProperty .
+
+
+###  https://w3id.org/bfpo#hasAltitude
+:hasAltitude rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Altura sobre el nivel del mar donde se ubica el biorreactor. En metros."@es ;
+  rdfs:label "Has altitude"@en ;
+  rdfs:seeAlso qudt:altitude .
+
+
+###  https://w3id.org/bfpo#hasAmbientHumidity
+:hasAmbientHumidity rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Humedad relativa del ambiente externo al biorreactor expresada en porcentaje."@es ;
+  rdfs:label "Has ambient humidity"@en ;
+  rdfs:seeAlso sosa:ObservableProperty .
+
+
+###  https://w3id.org/bfpo#hasAmbientTemperature
+:hasAmbientTemperature rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Temperatura del entorno externo al biorreactor."@es ;
+  rdfs:label "Has ambient temperature"@en ;
+  rdfs:seeAlso sosa:ObservableProperty .
+
+
+###  https://w3id.org/bfpo#hasAnaerobicThreshold
+:hasAnaerobicThreshold rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Valor de oxígeno disuelto por debajo del cual se considera condición anaeróbica."@es ;
+  rdfs:label "Has anaerobic threshold"@en ;
+  rdfs:seeAlso :hasAnaerobicThreshold .
+
+
+###  https://w3id.org/bfpo#hasAromaticIntensity
+:hasAromaticIntensity rdf:type owl:DatatypeProperty ;
+  rdfs:domain :AromaticProfile ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Fuerza del perfil aromático percibido en el producto."@es ;
+  rdfs:label "Has aromatic intensity"@en ;
+  rdfs:seeAlso :hasAromaticIntensity .
+
+
+###  https://w3id.org/bfpo#hasBalanceQuality
+:hasBalanceQuality rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Balance ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Calidad de la armonía entre los atributos sensoriales."@es ;
+  rdfs:label "Has balance quality"@en ;
+  rdfs:seeAlso :hasBalanceQuality .
+
+
+###  https://w3id.org/bfpo#hasBitternessQuality
+:hasBitternessQuality rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bitterness ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Calidad del amargor percibido en el producto."@es ;
+  rdfs:label "Has bitterness quality"@en ;
+  rdfs:seeAlso :hasBitternessQuality .
+
+
+###  https://w3id.org/bfpo#hasBrixDegree
+:hasBrixDegree rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Sólidos solubles totales del sustrato. Indicador de azúcares disponibles para fermentación."@es ;
+  rdfs:label "Has Brix degree"@en ;
+  rdfs:seeAlso <http://www.w3.org/ns/sosa/ObservableProperty%20> .
+
+
+###  https://w3id.org/bfpo#hasChocolateType
+:hasChocolateType rdf:type owl:DatatypeProperty ;
+  rdfs:domain :ChocolateNote ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Subcategoría de la nota chocolate."@es ;
+  rdfs:label "Has chocolate type"@en ;
+  rdfs:seeAlso :hasChocolateType .
+
+
+###  https://w3id.org/bfpo#hasConcentration
+:hasConcentration rdf:type owl:DatatypeProperty ;
+  rdfs:domain :ChemicalCompound ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Concentración de un compuesto químico en el medio fermentativo expresada en g/L."@es ;
+  rdfs:label "Has concentration"@en ;
+  rdfs:seeAlso <http://qudt.org/schema/qudt/QuantityKind%20> .
+
+
+###  https://w3id.org/bfpo#hasCupProfile
+:hasCupProfile rdf:type owl:DatatypeProperty ;
+  rdfs:domain :SensoryAnalysis ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Conjunto de características organolépticas del producto evaluado en taza."@es ;
+  rdfs:label "Has cup profile"@en ;
+  rdfs:seeAlso :hasCupProfile .
+
+
+###  https://w3id.org/bfpo#hasDefectIntensity
+:hasDefectIntensity rdf:type owl:DatatypeProperty ;
+  rdfs:domain :SensoryDefect ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Intensidad del defecto sensorial detectado."@es ;
+  rdfs:label "Has defect intensity"@en ;
+  rdfs:seeAlso :hasDefectIntensity .
+
+
+###  https://w3id.org/bfpo#hasDefectPresence
+:hasDefectPresence rdf:type owl:DatatypeProperty ;
+  rdfs:domain :SensoryDefect ;
+  rdfs:range xsd:boolean ;
+  rdfs:comment "ndica si un defecto sensorial específico está presente en el producto evaluado."@es ;
+  rdfs:label "Has defect presence"@en ;
+  rdfs:seeAlso :hasDefectPresence .
+
+
+###  https://w3id.org/bfpo#hasDefectThreshold
+:hasDefectThreshold rdf:type owl:DatatypeProperty ;
+  rdfs:domain :AceticAcid ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Nivel crítico de concentración de ácido acético a partir del cual se genera defecto avinado."@es ;
+  rdfs:label "Has defect threshold"@en ;
+  rdfs:seeAlso :hasDefectThreshold .
+
+
+###  https://w3id.org/bfpo#hasDissolvedOxygen
+:hasDissolvedOxygen rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Concentración de oxígeno en solución."@es ;
+  rdfs:label "Has dissolved oxygen"@en ;
+  rdfs:seeAlso <http://www.w3.org/ns/sosa/ObservableProperty%20> .
+
+
+###  https://w3id.org/bfpo#hasDominantAcidType
+:hasDominantAcidType rdf:type owl:DatatypeProperty ;
+  rdfs:domain :SensoryAcidity ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Tipo de ácido que domina la percepción de acidez."@es ;
+  rdfs:label "Has dominant acid type"@en ;
+  rdfs:seeAlso :hasDominantAcidType .
+
+
+###  https://w3id.org/bfpo#hasDryBeansRatio
+:hasDryBeansRatio rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Porcentaje de sustrato sin defectos físicos visibles."@es ;
+  rdfs:label "Has dry beans ratio"@en ;
+  rdfs:seeAlso :hasDryBeansRatio .
+
+
+###  https://w3id.org/bfpo#hasDryMatterContent
+:hasDryMatterContent rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Porcentaje de sólidos totales en el sustrato fermentativo."@es ;
+  rdfs:label "Has dry matter content"@en ;
+  rdfs:seeAlso :hasDryMatterContent .
+
+
+###  https://w3id.org/bfpo#hasEnzymeType
+:hasEnzymeType rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Tipo de enzima producida por microorganismos durante el proceso."@es ;
+  rdfs:label "Has enzyme type"@en ;
+  rdfs:seeAlso :hasEnzymeType .
+
+
+###  https://w3id.org/bfpo#hasFermentationDuration
+:hasFermentationDuration rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Duración total del proceso fermentativo expresada en horas."@es ;
+  rdfs:label "Has fermentation duration"@en ;
+  rdfs:seeAlso qudt:QuantityKind .
+
+
+###  https://w3id.org/bfpo#hasFermentationTemperature
+:hasFermentationTemperature rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Temperatura dentro de la masa fermentativa. Sensor DS18B20 disponible en el biorreactor."@es ;
+  rdfs:label "Has fermentation temperature"@en ;
+  rdfs:seeAlso <http://www.w3.org/ns/sosa/ObservableProperty%20> .
+
+
+###  https://w3id.org/bfpo#hasFermentativeCapacity
+:hasFermentativeCapacity rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Yeast ;
+  rdfs:range xsd:boolean ;
+  rdfs:comment "Indica si la levadura produce etanol y CO2 durante la fermentación."@es ;
+  rdfs:label "Has fermentative capacity"@en ;
+  rdfs:seeAlso :hasFermentativeCapacity .
+
+
+###  https://w3id.org/bfpo#hasFinalMoistureContent
+:hasFinalMoistureContent rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Humedad del sustrato al finalizar la fermentación y antes del secado."@es ;
+  rdfs:label "Has final moisture content"@en ;
+  rdfs:seeAlso :hasFinalMoistureContent .
+
+
+###  https://w3id.org/bfpo#hasFlavorNoteDevelopment
+:hasFlavorNoteDevelopment rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Aparición y evolución de características aromáticas específicas durante la fermentación."@es ;
+  rdfs:label "Has flavor note development"@en ;
+  rdfs:seeAlso :hasFlavorNoteDevelopment .
+
+
+###  https://w3id.org/bfpo#hasFlowerType
+:hasFlowerType rdf:type owl:DatatypeProperty ;
+  rdfs:domain :FloralNote ;
+  rdfs:range xsd:short ;
+  rdfs:comment "Subcategoría de la nota floral."@es ;
+  rdfs:label "Has flower type"@en ;
+  rdfs:seeAlso :hasFlowerType .
+
+
+###  https://w3id.org/bfpo#hasFruitType
+:hasFruitType rdf:type owl:DatatypeProperty ;
+  rdfs:domain :FruityNote ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Subcategoría de la nota frutal."@es ;
+  rdfs:label "Has fruit type"@en ;
+  rdfs:seeAlso :hasFruitType .
+
+
+###  https://w3id.org/bfpo#hasGramType
+:hasGramType rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bacterium ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Clasificación bacteriana por tinción de Gram."@es ;
+  rdfs:label "Has Gram type"@en ;
+  rdfs:seeAlso :hasGramType .
+
+
+###  https://w3id.org/bfpo#hasInitialState
+:hasInitialState rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Estado del sustrato al inicio del proceso."@es ;
+  rdfs:label "Has initial state"@en ;
+  rdfs:seeAlso :hasInitialState .
+
+
+###  https://w3id.org/bfpo#hasMaxScore
+:hasMaxScore rdf:type owl:DatatypeProperty ;
+  rdfs:domain :QualityClassification ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Puntaje máximo de la categoría de calidad en la escala SCA."@es ;
+  rdfs:label "Has maximum score"@en ;
+  rdfs:seeAlso :hasMaxScore .
+
+
+###  https://w3id.org/bfpo#hasMeasuredActivity
+:hasMeasuredActivity rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Actividad enzimática específica expresada en unidades por mililitro."@es ;
+  rdfs:label "Has measured activity"@en ;
+  rdfs:seeAlso sosa:ObservableProperty .
+
+
+###  https://w3id.org/bfpo#hasMeasuredValue
+:hasMeasuredValue rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Valor numérico medido por sensor en un momento específico del proceso."@es ;
+  rdfs:label "Has measured value"@en ;
+  rdfs:seeAlso <http://www.w3.org/ns/sosa/hasSimpleResult%20> ,
+  <https://saref.etsi.org/core/Measurement%20> .
+
+
+###  https://w3id.org/bfpo#hasMicrobialConcentration
+:hasMicrobialConcentration rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Microorganism ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Concentración de microorganismos expresada en unidades formadoras de colonia por mililitro."@es ;
+  rdfs:label "Has microbial concentration"@en ;
+  rdfs:seeAlso sosa:ObservableProperty .
+
+
+###  https://w3id.org/bfpo#hasMinScore
+:hasMinScore rdf:type owl:DatatypeProperty ;
+  rdfs:domain :QualityClassification ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Puntaje mínimo de la categoría de calidad en la escala SCA."@es ;
+  rdfs:label "Has minimum score"@en ;
+  rdfs:seeAlso :hasMinScore .
+
+
+###  https://w3id.org/bfpo#hasMinimumRequiredScore
+:hasMinimumRequiredScore rdf:type owl:DatatypeProperty ;
+  rdfs:domain :HighQuality ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Puntaje mínimo para clasificar un producto como alta calidad según el protocolo SCA."@es ;
+  rdfs:label "Has minimum required score"@en ;
+  rdfs:seeAlso :hasMinimumRequiredScore .
+
+
+###  https://w3id.org/bfpo#hasMucilagePercentage
+:hasMucilagePercentage rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Porcentaje de mucílago retenido en el sustrato al inicio del proceso."@es ;
+  rdfs:label "Has mucilage percentage"@en ;
+  rdfs:seeAlso :hasMucilagePercentage .
+
+
+###  https://w3id.org/bfpo#hasNoteCount
+:hasNoteCount rdf:type owl:DatatypeProperty ;
+  rdfs:domain :AromaticComplexity ;
+  rdfs:range xsd:integer ;
+  rdfs:comment "Número de notas aromáticas identificadas en el perfil del producto evaluado."@es ;
+  rdfs:label "Has note count"@en ;
+  rdfs:seeAlso :hasNoteCount .
+
+
+###  https://w3id.org/bfpo#hasNoteIntensity
+:hasNoteIntensity rdf:type owl:DatatypeProperty ;
+  rdfs:domain :AromaticNote ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Intensidad de una nota aromática específica."@es ;
+  rdfs:label "Has note intensity"@en ;
+  rdfs:seeAlso :hasNoteIntensity .
+
+
+###  https://w3id.org/bfpo#hasNotePresence
+:hasNotePresence rdf:type owl:DatatypeProperty ;
+  rdfs:domain :AromaticNote ;
+  rdfs:range xsd:boolean ;
+  rdfs:comment "Indica si una nota aromática específica está presente en el perfil del producto."@es ;
+  rdfs:label "Has note presence"@en ;
+  rdfs:seeAlso :hasNotePresence .
+
+
+###  https://w3id.org/bfpo#hasOptimalPH
+:hasOptimalPH rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Microorganism ;
+  rdfs:range xsd:float ;
+  rdfs:comment "pH óptimo de crecimiento de la especie microbiológica."@es ;
+  rdfs:label "Has optimal pH"@en ;
+  rdfs:seeAlso :hasOptimalPH .
+
+
+###  https://w3id.org/bfpo#hasOptimalRangeMax
+:hasOptimalRangeMax rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Límite superior del rango óptimo de la variable en el proceso de fermentación."@es ;
+  rdfs:label "Has optimal range maximum"@en ;
+  rdfs:seeAlso <http://www.w3.org/ns/sosa/ObservableProperty%20> .
+
+
+###  https://w3id.org/bfpo#hasOptimalRangeMin
+:hasOptimalRangeMin rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Límite inferior del rango óptimo de la variable en el proceso de fermentación."@es ;
+  rdfs:label "Has optimal range minimum"@en ;
+  rdfs:seeAlso sosa:ObservableProperty .
+
+
+###  https://w3id.org/bfpo#hasOptimalTemperature
+:hasOptimalTemperature rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Microorganism ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Temperatura óptima de crecimiento de la especie microbiológica."@es ;
+  rdfs:label "Has optimal temperature"@en ;
+  rdfs:seeAlso :hasOptimalTemperature .
+
+
+###  https://w3id.org/bfpo#hasOrganicAcidProfile
+:hasOrganicAcidProfile rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Análisis completo de ácidos orgánicos presentes en el producto final de la fermentación."@es ;
+  rdfs:label "Has organic acid profile"@en ;
+  rdfs:seeAlso :hasOrganicAcidProfile ,
+  <https://www.ebi.ac.uk/ols4/ontologies/prefer> .
+
+
+###  https://w3id.org/bfpo#hasOxygenTolerance
+:hasOxygenTolerance rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bacterium ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Requerimiento de oxígeno para el crecimiento."@es ;
+  rdfs:label "Has oxygen tolerance"@en ;
+  rdfs:seeAlso :hasOxygenTolerance .
+
+
+###  https://w3id.org/bfpo#hasPH
+:hasPH rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Potencial de hidrógeno del medio fermentativo."@es ;
+  rdfs:label "Has pH"@en ;
+  rdfs:seeAlso <http://www.w3.org/ns/sosa/ObservableProperty%20> .
+
+
+###  https://w3id.org/bfpo#hasPerceivedIntensity
+:hasPerceivedIntensity rdf:type owl:DatatypeProperty ;
+  rdfs:domain :SensoryAttribute ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Intensidad de percepción de un atributo sensorial."@es ;
+  rdfs:label "Has perceived intensity"@en ;
+  rdfs:seeAlso :hasPerceivedIntensity .
+
+
+###  https://w3id.org/bfpo#hasPerceivedWeight
+:hasPerceivedWeight rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Body ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Sensación de peso del producto en boca."@es ;
+  rdfs:label "Has perceived weight"@en ;
+  rdfs:seeAlso :hasPerceivedWeight .
+
+
+###  https://w3id.org/bfpo#hasProbableCause
+:hasProbableCause rdf:type owl:DatatypeProperty ;
+  rdfs:domain :SensoryDefect ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Causa probable del defecto sensorial identificado en la evaluación."@es ;
+  rdfs:label "Has probable cause"@en ;
+  rdfs:seeAlso :hasProbableCause .
+
+
+###  https://w3id.org/bfpo#hasRedoxPotential
+:hasRedoxPotential rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Potencial de oxidorreducción del medio"@es ;
+  rdfs:label "Has redox potential"@en ;
+  rdfs:seeAlso sosa:ObservableProperty .
+
+
+###  https://w3id.org/bfpo#hasResidualSugarContent
+:hasResidualSugarContent rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Azúcares no consumidos por los microorganismos al finalizar la fermentación"@es ;
+  rdfs:label "Has residual sugar content"@en ;
+  rdfs:seeAlso :hasResidualSugarContent ,
+  <https://www.ebi.ac.uk/ols4/ontologies/prefer%20> .
+
+
+###  https://w3id.org/bfpo#hasRipenessLevel
+:hasRipenessLevel rdf:type owl:DatatypeProperty ;
+  rdfs:domain :RipenessState ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Estado de maduración del sustrato al inicio del proceso."@es ;
+  rdfs:label "Has ripeness level"@en ;
+  rdfs:seeAlso :hasRipenessLevel .
+
+
+###  https://w3id.org/bfpo#hasSCAAttributeScore
+:hasSCAAttributeScore rdf:type owl:DatatypeProperty ;
+  rdfs:domain :SensoryAttribute ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Puntaje individual de cada atributo sensorial en escala 0-10."@es ;
+  rdfs:label "Has SCA attribute score"@en ;
+  rdfs:seeAlso :hasSCAAttributeScore .
+
+
+###  https://w3id.org/bfpo#hasSCAScore
+:hasSCAScore rdf:type owl:DatatypeProperty ;
+  rdfs:domain :SCAScore ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Puntuación total del protocolo SCA en escala 0-100."@es ;
+  rdfs:label "Has SCA score"@en ;
+  rdfs:seeAlso :hasSCAScore ,
+  <https://www.ebi.ac.uk/ols4/ontologies/prefer%20> .
+
+
+###  https://w3id.org/bfpo#hasSanitaryLevel
+:hasSanitaryLevel rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Estado sanitario inicial del sustrato."@es ;
+  rdfs:label "Has sanitary level"@en ;
+  rdfs:seeAlso :hasSanitaryLevel .
+
+
+###  https://w3id.org/bfpo#hasScientificName
+:hasScientificName rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Microorganism ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Nombre científico binomial de la especie microbiológica según nomenclatura ICBN/ICNB."@es ;
+  rdfs:label "Has scientific name"@en ;
+  rdfs:seeAlso :hasScientificName .
+
+
+###  https://w3id.org/bfpo#hasShannonIndex
+:hasShannonIndex rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Índice de diversidad de especies microbianas presentes en el bioproceso."@es ;
+  rdfs:label "Has Shannon index"@en ;
+  rdfs:seeAlso :hasShannonIndex .
+
+
+###  https://w3id.org/bfpo#hasSpecies
+:hasSpecies rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Variety ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Especie botánica de la variedad del sustrato." ;
+  rdfs:label "Has species"@en ;
+  rdfs:seeAlso :hasSpecies .
+
+
+###  https://w3id.org/bfpo#hasSpiceType
+:hasSpiceType rdf:type owl:DatatypeProperty ;
+  rdfs:domain :SpicyNote ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Subcategoría de la nota especiada."@es ;
+  rdfs:label "Has spice type"@en ;
+  rdfs:seeAlso :hasSpiceType .
+
+
+###  https://w3id.org/bfpo#hasSubstrateHumidity
+:hasSubstrateHumidity rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Contenido de agua en el sustrato durante la fermentación expresado en porcentaje."@es ;
+  rdfs:label "Has substrate humidity"@en ;
+  rdfs:seeAlso sosa:ObservableProperty .
+
+
+###  https://w3id.org/bfpo#hasSubstrateVolume
+:hasSubstrateVolume rdf:type owl:DatatypeProperty ;
+  rdfs:comment "Volumen en litros del sustrato fermentativo en el biorreactor."@es ;
+  rdfs:label "Has substrate volume"@en ;
+  rdfs:seeAlso sosa:ObservableProperty .
+
+
+###  https://w3id.org/bfpo#hasTexture
+:hasTexture rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Body ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Textura percibida del producto en boca."@es ;
+  rdfs:label "Has texture"@en ;
+  rdfs:seeAlso :hasTexture .
+
+
+###  https://w3id.org/bfpo#hasTotalMicrobialPopulation
+:hasTotalMicrobialPopulation rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Suma de UFC/mL de todos los microorganismos presentes en el proceso."@es ;
+  rdfs:label "Has total microbial population"@en ;
+  rdfs:seeAlso sosa:ObservableProperty .
+
+
+###  https://w3id.org/bfpo#hasTotalTritrableAcidity
+:hasTotalTritrableAcidity rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Bioreactor ;
+  rdfs:range xsd:float ;
+  rdfs:comment "Acidez acumulada en el producto fermentado."@es ;
+  rdfs:label "Has total titratable acidity"@en ;
+  rdfs:seeAlso :hasTotalTritrableAcidity ,
+  <https://www.ebi.ac.uk/ols4/ontologies/prefer%20> .
+
+
+###  https://w3id.org/bfpo#hasVarietyName
+:hasVarietyName rdf:type owl:DatatypeProperty ;
+  rdfs:domain :Variety ;
+  rdfs:range xsd:string ;
+  rdfs:comment "Nombre de la variedad botánica del sustrato procesado en la fermentación."@es ;
+  rdfs:label "Has variety name"@en ;
+  rdfs:seeAlso :hasVarietyName .
+
+
+###  https://w3id.org/bfpo#meetsCriteria
+:meetsCriteria rdf:type owl:DatatypeProperty ;
+  rdfs:domain :HighQuality ;
+  rdfs:range xsd:boolean ;
+  rdfs:comment "Indica si el producto cumple el criterio de alta calidad según el protocolo SCA."@es ;
+  rdfs:label "Meets criteria"@en ;
+  rdfs:seeAlso :meetsCriteria .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  https://w3id.org/bfpo#AceticAcid
+:AceticAcid rdf:type owl:Class ;
+  rdfs:subClassOf :OrganicAcid ;
+  rdfs:comment "Ácido etanoico. Indicador de sobrefermentación cuando excede el umbral."@es ;
+  rdfs:label "Acetic acid"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/CHEBI_15366> .
+
+
+###  https://w3id.org/bfpo#AceticDefect
+:AceticDefect rdf:type owl:Class ;
+  rdfs:subClassOf :SensoryDefect ;
+  rdfs:comment "Sabor a vinagre por producción excesiva de ácido acético durante la fermentación."@es ;
+  rdfs:label "Acetic defect"@en ;
+  rdfs:seeAlso :AceticDefect .
+
+
+###  https://w3id.org/bfpo#Aftertaste
+:Aftertaste rdf:type owl:Class ;
+  rdfs:subClassOf :SensoryAttribute ;
+  rdfs:comment "Sabor residual percibido después de deglutir el producto evaluado."@es ;
+  rdfs:label "Aftertaste"@en ;
+  rdfs:seeAlso :Aftertaste .
+
+
+###  https://w3id.org/bfpo#Aldehyde
+:Aldehyde rdf:type owl:Class ;
+  rdfs:subClassOf :VolatileCompound ;
+  rdfs:comment "Compuestos con grupo funcional –CHO. Generan aromas florales y frutales en el producto."@es ;
+  rdfs:label "Aldehyde"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/CHEBI_17478> .
+
+
+###  https://w3id.org/bfpo#Alkaloid
+:Alkaloid rdf:type owl:Class ;
+  rdfs:subClassOf :ChemicalCompound ;
+  rdfs:comment "Compuestos nitrogenados bioactivos."@es ;
+  rdfs:label "Alkaloid"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/CHEBI_22315> .
+
+
+###  https://w3id.org/bfpo#AnaerobicFermentationType
+:AnaerobicFermentationType rdf:type owl:Class ;
+  rdfs:subClassOf :ClosedSystem ;
+  rdfs:comment "Clasificación de fermentaciones sin oxígeno."@es ;
+  rdfs:label "Anaerobic fermentation type"@en ;
+  rdfs:seeAlso ofpe:BiologicalOperation ,
+  <https://www.ebi.ac.uk/ols4/ontologies/prefer> .
+
+
+###  https://w3id.org/bfpo#Aroma
+:Aroma rdf:type owl:Class ;
+  rdfs:subClassOf :SensoryAttribute ;
+  rdfs:comment "Percepción aromática del producto fermentado evaluada en el protocolo SCA."@es ;
+  rdfs:label "Aroma"@en ;
+  rdfs:seeAlso :Aroma .
+
+
+###  https://w3id.org/bfpo#AromaticComplexity
+:AromaticComplexity rdf:type owl:Class ;
+  rdfs:subClassOf :SensoryAttribute ;
+  rdfs:comment "Diversidad de notas aromáticas perceptibles simultáneamente en el producto evaluado."@es ;
+  rdfs:label "Aromatic complexity"@en ;
+  rdfs:seeAlso :AromaticComplexity .
+
+
+###  https://w3id.org/bfpo#AromaticNote
+:AromaticNote rdf:type owl:Class ;
+  rdfs:comment "Clase raíz de todas las notas específicas del perfil organoléptico del producto fermentado según el SCA Flavor Wheel 2016."@es ;
+  rdfs:label "Aromatic note"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/PATO_0000001> ,
+  :AromaticNote .
+
+
+###  https://w3id.org/bfpo#AromaticProfile
+:AromaticProfile rdf:type owl:Class ;
+  rdfs:subClassOf :SensoryAttribute ;
+  rdfs:comment "Conjunto integrado de aromas percibidos en el producto fermentado."@es ;
+  rdfs:label "Aromatic profile"@en ;
+  rdfs:seeAlso :AromaticProfile .
+
+
+###  https://w3id.org/bfpo#Bacterium
+:Bacterium rdf:type owl:Class ;
+  rdfs:subClassOf :Microorganism ;
+  rdfs:comment "Microorganismos procarióticos del bioproceso."@es ;
+  rdfs:label "Bacterium"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/NCBITaxon_2> .
+
+
+###  https://w3id.org/bfpo#Balance
+:Balance rdf:type owl:Class ;
+  rdfs:subClassOf :SensoryAttribute ;
+  rdfs:comment <https://w3id.org/bfpo> ;
+  rdfs:label "Balance"@en .
+
+
+###  https://w3id.org/bfpo#Bioreactor
+:Bioreactor rdf:type owl:Class ;
+  rdfs:comment "Instrumento físico donde ocurre el bioproceso de fermentación. Objeto de interés observado por los sensores del sistema."@es ;
+  rdfs:label "Bioreactor"@en ;
+  rdfs:seeAlso iot-lite:Device ,
+  sosa:FeatureOfInterest ,
+  po2: ,
+  saref:Device ,
+  s4inma:ProductionEquipment .
+
+
+###  https://w3id.org/bfpo#Bitterness
+:Bitterness rdf:type owl:Class ;
+  rdfs:subClassOf :SensoryAttribute ;
+  rdfs:comment "Percepción amarga asociada a compuestos fenólicos y alcaloides del producto."@es ;
+  rdfs:label "Bitterness"@en ;
+  rdfs:seeAlso :Bitterness .
+
+
+###  https://w3id.org/bfpo#Body
+:Body rdf:type owl:Class ;
+  rdfs:subClassOf :SensoryAttribute ;
+  rdfs:comment "Sensación táctil de peso y textura del producto fermentado en boca."@es ;
+  rdfs:label "Body"@en ;
+  rdfs:seeAlso :Body .
+
+
+###  https://w3id.org/bfpo#CaramelNote
+:CaramelNote rdf:type owl:Class ;
+  rdfs:subClassOf :AromaticNote ;
+  rdfs:comment "Notas de caramelo, miel y panela en el perfil aromático."@es ;
+  rdfs:label "Caramel note"@en ;
+  rdfs:seeAlso :CaramelNote .
+
+
+###  https://w3id.org/bfpo#CarbonDioxide
+:CarbonDioxide rdf:type owl:Class ;
+  rdfs:subClassOf :ChemicalCompound ;
+  rdfs:comment "CO2 producido por microorganismos durante la fermentación. Indicador de actividad metabólica."@es ;
+  rdfs:label "Carbon dioxide"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/CHEBI_16526> .
+
+
+###  https://w3id.org/bfpo#CarbonicMaceration
+:CarbonicMaceration rdf:type owl:Class ;
+  rdfs:subClassOf :AnaerobicFermentationType ;
+  rdfs:comment "Fermentación con CO2 exógeno. Término enológico adoptado en café de especialidad."@es ;
+  rdfs:label "Carbonic maceration"@en ;
+  rdfs:seeAlso :CarbonicMaceration .
+
+
+###  https://w3id.org/bfpo#ChemicalCompound
+:ChemicalCompound rdf:type owl:Class ;
+  rdfs:comment "Clase raíz de todas las sustancias químicas presentes o producidas durante el bioproceso de fermentación."@es ;
+  rdfs:label "Chemical compound"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/CHEBI_24431> ,
+  <https://www.ebi.ac.uk/ols4/ontologies/prefer> .
+
+
+###  https://w3id.org/bfpo#ChlorogenicAcid
+:ChlorogenicAcid rdf:type owl:Class ;
+  rdfs:subClassOf :PhenolicCompound ;
+  rdfs:comment "Principales antioxidantes del sustrato. Ésteres del ácido quínico."@es ;
+  rdfs:label "Chlorogenic acid"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/CHEBI_16110> .
+
+
+###  https://w3id.org/bfpo#ChocolateNote
+:ChocolateNote rdf:type owl:Class ;
+  rdfs:subClassOf :AromaticNote ;
+  rdfs:comment "Notas de chocolate y cacao en el perfil aromático."@es ;
+  rdfs:label "Chocolate note"@en ;
+  rdfs:seeAlso :ChocolateNote .
+
+
+###  https://w3id.org/bfpo#CitricAcid
+:CitricAcid rdf:type owl:Class ;
+  rdfs:subClassOf :OrganicAcid ;
+  rdfs:comment "Ácido 2-hidroxipropano-1,2,3-tricarboxílico. Ácido natural del sustrato fermentativo."@es ;
+  rdfs:label "Citric acid"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/CHEBI_30769> .
+
+
+###  https://w3id.org/bfpo#ClosedSystem
+:ClosedSystem rdf:type owl:Class ;
+  rdfs:subClassOf :FermentationSystemConfiguration ;
+  rdfs:comment "istema sellado sin contacto con el ambiente. Acumula CO2."@es ;
+  rdfs:label "Closed system"@en ;
+  rdfs:seeAlso :ClosedSystem .
+
+
+###  https://w3id.org/bfpo#CupClarity
+:CupClarity rdf:type owl:Class ;
+  rdfs:subClassOf :SensoryAttribute ;
+  rdfs:comment "Ausencia de sabores extraños o defectos en el producto evaluado."@es ;
+  rdfs:label "Cup clarity"@es ;
+  rdfs:seeAlso :CupClarity .
+
+
+###  https://w3id.org/bfpo#Ester
+:Ester rdf:type owl:Class ;
+  rdfs:subClassOf :VolatileCompound ;
+  rdfs:comment "Compuestos de esterificación entre ácidos y alcoholes. Responsables de aromas frutales."@es ;
+  rdfs:label "Ester"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/CHEBI_35701> .
+
+
+###  https://w3id.org/bfpo#Ethanol
+:Ethanol rdf:type owl:Class ;
+  rdfs:subClassOf :ChemicalCompound ;
+  rdfs:comment "Alcohol etílico C2H5OH. Producto de la fermentación alcohólica de azúcares."@es ;
+  rdfs:label "Ethanol"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/CHEBI_16236> .
+
+
+###  https://w3id.org/bfpo#FermentationMediumType
+:FermentationMediumType rdf:type owl:Class ;
+  rdfs:comment "Clasificación por presencia o ausencia de agua en el medio fermentativo."@es ;
+  rdfs:label "Fermentation medium type"@en ;
+  rdfs:seeAlso ofpe:Operation ,
+  <https://www.ebi.ac.uk/ols4/ontologies/prefer> .
+
+
+###  https://w3id.org/bfpo#FermentationSystemConfiguration
+:FermentationSystemConfiguration rdf:type owl:Class ;
+  rdfs:comment "Tipo de sistema de fermentación por grado de apertura. Determina disponibilidad de oxígeno en el proceso."@es ;
+  rdfs:label "Fermentation system configuration"@en ;
+  rdfs:seeAlso ofpe:Operation ,
+  <https://www.ebi.ac.uk/ols4/ontologies/prefer> .
+
+
+###  https://w3id.org/bfpo#FilamentousFungus
+:FilamentousFungus rdf:type owl:Class ;
+  rdfs:subClassOf :Microorganism ;
+  rdfs:comment "Hongos eucarióticos filamentosos distintos de levaduras. Pueden generar defectos sensoriales."@es ;
+  rdfs:label "Filamentous fungus"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/NCBITaxon_4751> .
+
+
+###  https://w3id.org/bfpo#Flavor
+:Flavor rdf:type owl:Class ;
+  rdfs:subClassOf :SensoryAttribute ;
+  rdfs:comment "Percepción gustativa integrada. Incluye componentes gustativos y retronasal."@es ;
+  rdfs:label "Flavor"@en ;
+  rdfs:seeAlso :Flavor .
+
+
+###  https://w3id.org/bfpo#FloralNote
+:FloralNote rdf:type owl:Class ;
+  rdfs:subClassOf :AromaticNote ;
+  rdfs:comment "Notas florales en el perfil aromático. Jazmín, rosa, lavanda."@es ;
+  rdfs:label "Floral note"@en ;
+  rdfs:seeAlso :FloralNote .
+
+
+###  https://w3id.org/bfpo#Fructose
+:Fructose rdf:type owl:Class ;
+  rdfs:subClassOf :SimpleSugar ;
+  rdfs:comment "Monosacárido consumido por microorganismos fermentadores."@es ;
+  rdfs:label "Fructose"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/CHEBI_15824> .
+
+
+###  https://w3id.org/bfpo#FruityNote
+:FruityNote rdf:type owl:Class ;
+  rdfs:subClassOf :AromaticNote ;
+  rdfs:comment "Notas de frutas en el perfil aromático."@es ;
+  rdfs:label "Fruity note"@en ;
+  rdfs:seeAlso :FruityNote .
+
+
+###  https://w3id.org/bfpo#Glucose
+:Glucose rdf:type owl:Class ;
+  rdfs:subClassOf :SimpleSugar ;
+  rdfs:comment "Monosacárido. Principal azúcar consumido por microorganismos durante la fermentación."@es ;
+  rdfs:label "Glucose"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/CHEBI_17234> .
+
+
+###  https://w3id.org/bfpo#HerbalNote
+:HerbalNote rdf:type owl:Class ;
+  rdfs:subClassOf :AromaticNote ;
+  rdfs:comment "Notas herbales de té y plantas en el perfil aromático."@es ;
+  rdfs:label "Herbal note"@en ;
+  rdfs:seeAlso :HerbalNote .
+
+
+###  https://w3id.org/bfpo#HighQuality
+:HighQuality rdf:type owl:Class ;
+  rdfs:subClassOf :QualityClassification ;
+  rdfs:comment "Puntaje SCA igual o mayor a 80."@es ;
+  rdfs:label "High quality"@en ;
+  rdfs:seeAlso :HighQuality .
+
+
+###  https://w3id.org/bfpo#LacticAcid
+:LacticAcid rdf:type owl:Class ;
+  rdfs:subClassOf :OrganicAcid ;
+  rdfs:comment "Principal producto de la fermentación láctica."@es ;
+  rdfs:label "Lactic acid"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/CHEBI_28358> .
+
+
+###  https://w3id.org/bfpo#MalicAcid
+:MalicAcid rdf:type owl:Class ;
+  rdfs:subClassOf :OrganicAcid ;
+  rdfs:comment "Ácido hidroxibutanodioico. Componente del perfil de acidez del producto."@es ;
+  rdfs:label "Malic acid"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/CHEBI_6650> .
+
+
+###  https://w3id.org/bfpo#MediumQuality
+:MediumQuality rdf:type owl:Class ;
+  rdfs:subClassOf :QualityClassification ;
+  rdfs:comment "Puntaje SCA entre 75 y 79."@es ;
+  rdfs:label "Medium quality"@en ;
+  rdfs:seeAlso :MediumQuality .
+
+
+###  https://w3id.org/bfpo#Microorganism
+:Microorganism rdf:type owl:Class ;
+  rdfs:comment "Clase raíz de todos los microorganismos que participan en el bioproceso de fermentación."@es ;
+  rdfs:label "Microorganism"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/NCBITaxon_1> ,
+  <https://www.ebi.ac.uk/ols4/ontologies/prefer> .
+
+
+###  https://w3id.org/bfpo#NuttyNote
+:NuttyNote rdf:type owl:Class ;
+  rdfs:subClassOf :AromaticNote ;
+  rdfs:comment "Notas de nueces y almendras en el perfil aromático."@es ;
+  rdfs:label "Nutty note"@en ;
+  rdfs:seeAlso :NuttyNote .
+
+
+###  https://w3id.org/bfpo#OpenSystem
+:OpenSystem rdf:type owl:Class ;
+  rdfs:subClassOf :FermentationSystemConfiguration ;
+  rdfs:comment "Sistema de fermentación en contacto con el ambiente. Permite intercambio de O2 y CO2."@es ;
+  rdfs:label "Open system"@en ;
+  rdfs:seeAlso :OpenSystem .
+
+
+###  https://w3id.org/bfpo#OrganicAcid
+:OrganicAcid rdf:type owl:Class ;
+  rdfs:subClassOf :ChemicalCompound ;
+  rdfs:comment "Clase padre de los ácidos producidos durante la fermentación."@es ;
+  rdfs:label "Organic acid"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/CHEBI_33575> .
+
+
+###  https://w3id.org/bfpo#OverfermentedDefect
+:OverfermentedDefect rdf:type owl:Class ;
+  rdfs:subClassOf :SensoryDefect ;
+  rdfs:comment "Defecto causado por tiempo o temperatura de fermentación excesivos."@es ;
+  rdfs:label "Overfermented defect"@en ;
+  rdfs:seeAlso :OverfermentedDefect .
+
+
+###  https://w3id.org/bfpo#OverripeState
+:OverripeState rdf:type owl:Class ;
+  rdfs:subClassOf :RipenessState ;
+  rdfs:comment "Sustrato pasado del punto óptimo. Riesgo de defectos por fermentación previa al proceso."@es ;
+  rdfs:label "Overripe state"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/PATO_0000001> ,
+  :OverripeState .
+
+
+###  https://w3id.org/bfpo#PhenolicCompound
+:PhenolicCompound rdf:type owl:Class ;
+  rdfs:subClassOf :ChemicalCompound ;
+  rdfs:comment "Antioxidantes y polifenoles del sustrato fermentativo."@es ;
+  rdfs:label "Phenolic compound"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/CHEBI_26195> .
+
+
+###  https://w3id.org/bfpo#ProcessingMethod
+:ProcessingMethod rdf:type owl:Class ;
+  rdfs:comment "Método de preparación del sustrato antes o durante la fermentación."@es ;
+  rdfs:label "Processing method"@en ;
+  rdfs:seeAlso ofpe:Operation .
+
+
+###  https://w3id.org/bfpo#QualityClassification
+:QualityClassification rdf:type owl:Class ;
+  rdfs:subClassOf :QualityEvaluation ;
+  rdfs:comment "Sistema de categorización del producto fermentado por rango de puntaje SCA."@es ;
+  rdfs:label "Quality classification"@en ;
+  rdfs:seeAlso <https://www.ebi.ac.uk/ols4/ontologies/prefer> ;
+  owl:priorVersion :QualityClassification .
+
+
+###  https://w3id.org/bfpo#QualityDescriptor
+:QualityDescriptor rdf:type owl:Class ;
+  rdfs:comment "Agrupa descriptores cualitativos positivos y defectos sensoriales del producto fermentado evaluado."@es ;
+  rdfs:label "Quality descriptor"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/PATO_0000001> ,
+  :QualityDescriptor .
+
+
+###  https://w3id.org/bfpo#QualityEvaluation
+:QualityEvaluation rdf:type owl:Class ;
+  rdfs:comment "Proceso formal de valoración de calidad del producto fermentado."@es ;
+  rdfs:label "Quality evaluation"@en ;
+  rdfs:seeAlso ofpe:Observation ,
+  po2: .
+
+
+###  https://w3id.org/bfpo#RipeState
+:RipeState rdf:type owl:Class ;
+  rdfs:subClassOf :RipenessState ;
+  rdfs:comment "Sustrato en punto óptimo de madurez. Mayor contenido de azúcares y aromas precursores."@es ;
+  rdfs:label "Ripe state"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/PATO_0000001> ,
+  :RipeState .
+
+
+###  https://w3id.org/bfpo#RipenessState
+:RipenessState rdf:type owl:Class ;
+  rdfs:comment "Nivel de madurez del sustrato al inicio del proceso. Determina la composición química inicial."@es ;
+  rdfs:label "Ripeness state"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/PATO_0000001> ,
+  :RipenessState .
+
+
+###  https://w3id.org/bfpo#SCAScore
+:SCAScore rdf:type owl:Class ;
+  rdfs:subClassOf :QualityEvaluation ;
+  rdfs:comment "Puntuación total SCA en escala 0-100."@es ;
+  rdfs:label "SCA score"@en ;
+  rdfs:seeAlso :SCAScore ,
+  <https://www.ebi.ac.uk/ols4/ontologies/prefer> .
+
+
+###  https://w3id.org/bfpo#SensoryAcidity
+:SensoryAcidity rdf:type owl:Class ;
+  rdfs:subClassOf :SensoryAttribute ;
+  rdfs:comment "Percepción vibrante de acidez en taza. Distinta del pH que es una medición química."@es ;
+  rdfs:label "Sensory acidity"@en ;
+  rdfs:seeAlso :SensoryAcidity .
+
+
+###  https://w3id.org/bfpo#SensoryAnalysis
+:SensoryAnalysis rdf:type owl:Class ;
+  rdfs:subClassOf :QualityEvaluation ;
+  rdfs:comment "Evaluación sensorial formal del producto fermentado mediante el protocolo SCA de catación."@es ;
+  rdfs:label "Sensory analysis"@en ;
+  rdfs:seeAlso ofpe:Observation .
+
+
+###  https://w3id.org/bfpo#SensoryAttribute
+:SensoryAttribute rdf:type owl:Class ;
+  rdfs:comment "Clase raíz de todos los atributos evaluados en el análisis sensorial del producto fermentado según el protocolo SCA Cupping 2015."@es ;
+  rdfs:label "Sensory attribute"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/PATO_0000001> ,
+  :SensoryAttribute .
+
+
+###  https://w3id.org/bfpo#SensoryDefect
+:SensoryDefect rdf:type owl:Class ;
+  rdfs:subClassOf :QualityDescriptor ;
+  rdfs:comment "Sabor indeseable detectable en la evaluación sensorial."@es ;
+  rdfs:label "Sensory defect"@en ;
+  rdfs:seeAlso :SensoryDefect .
+
+
+###  https://w3id.org/bfpo#SimpleSugar
+:SimpleSugar rdf:type owl:Class ;
+  rdfs:subClassOf :ChemicalCompound ;
+  rdfs:comment "Monosacáridos del sustrato fermentativo. Sustratos primarios consumidos por los microorganismos."@es ;
+  rdfs:label "Simple sugar"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/CHEBI_35381> .
+
+
+###  https://w3id.org/bfpo#SolidStateFermentation
+:SolidStateFermentation rdf:type owl:Class ;
+  rdfs:subClassOf :FermentationMediumType ;
+  rdfs:comment "Fermentación sin agua añadida. Menor actividad de agua y proceso más lento."@es ;
+  rdfs:label "Solid state fermentation"@en ;
+  rdfs:seeAlso :SolidStateFermentation ,
+  <https://www.ebi.ac.uk/ols4/ontologies/prefer> .
+
+
+###  https://w3id.org/bfpo#SpicyNote
+:SpicyNote rdf:type owl:Class ;
+  rdfs:subClassOf :AromaticNote ;
+  rdfs:comment "Notas de especias en el perfil aromático. Canela, clavo, pimienta."@es ;
+  rdfs:label "Spicy note"@en ;
+  rdfs:seeAlso <https://w3id.org/bfpo#SpicyNote%20> .
+
+
+###  https://w3id.org/bfpo#StandardAnaerobicFermentation
+:StandardAnaerobicFermentation rdf:type owl:Class ;
+  rdfs:subClassOf :AnaerobicFermentationType ;
+  rdfs:comment "Fermentación en tanques sellados sin O2. Sin modificaciones adicionales al proceso anaeróbico."@es ;
+  rdfs:label "Standard anaerobic fermentation"@en ;
+  rdfs:seeAlso :StandardAnaerobicFermentation .
+
+
+###  https://w3id.org/bfpo#StandardQuality
+:StandardQuality rdf:type owl:Class ;
+  rdfs:subClassOf :QualityClassification ;
+  rdfs:comment "Puntaje SCA menor a 75."@es ;
+  rdfs:label "Standard quality"@en ;
+  rdfs:seeAlso :StandardQuality .
+
+
+###  https://w3id.org/bfpo#SubmergedFermentation
+:SubmergedFermentation rdf:type owl:Class ;
+  rdfs:subClassOf :FermentationMediumType ;
+  rdfs:comment "ermentación con sustrato bajo agua. Garantiza anaerobiosis total desde el inicio del proceso."@es ;
+  rdfs:label "Submerged fermentation"@en ;
+  rdfs:seeAlso :SubmergedFermentation ,
+  <https://www.ebi.ac.uk/ols4/ontologies/prefer> .
+
+
+###  https://w3id.org/bfpo#SuccinicAcid
+:SuccinicAcid rdf:type owl:Class ;
+  rdfs:subClassOf :OrganicAcid ;
+  rdfs:comment "Ácido butanodioico. Metabolito producido durante la fermentación."@es ;
+  rdfs:label "Succinic acid"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/CHEBI_15741> .
+
+
+###  https://w3id.org/bfpo#Sucrose
+:Sucrose rdf:type owl:Class ;
+  rdfs:subClassOf :SimpleSugar ;
+  rdfs:comment "Disacárido. Precursor de glucosa y fructosa. Principal azúcar de reserva del sustrato."@es ;
+  rdfs:label "Sucrose"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/CHEBI_17992> .
+
+
+###  https://w3id.org/bfpo#Sweetness
+:Sweetness rdf:type owl:Class ;
+  rdfs:subClassOf :SensoryAttribute ;
+  rdfs:comment "Percepción de dulzura natural del producto. Distinto del contenido de azúcares residuales."@es ;
+  rdfs:label "Sweetness"@en ;
+  rdfs:seeAlso :Sweetness .
+
+
+###  https://w3id.org/bfpo#Uniformity
+:Uniformity rdf:type owl:Class ;
+  rdfs:subClassOf :SensoryAttribute ;
+  rdfs:comment "Consistencia percibida entre múltiples tazas del mismo lote evaluado."@es ;
+  rdfs:label "Uniformity"@en ;
+  rdfs:seeAlso :Uniformity .
+
+
+###  https://w3id.org/bfpo#UnripeState
+:UnripeState rdf:type owl:Class ;
+  rdfs:subClassOf :RipenessState ;
+  rdfs:comment "Sustrato inmaduro. Menor contenido de azúcares y compuestos precursores aromáticos"@es ;
+  rdfs:label "Unripe state"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/PATO_0000001> ,
+  :UnripeState .
+
+
+###  https://w3id.org/bfpo#Variety
+:Variety rdf:type owl:Class ;
+  rdfs:comment "Variedad botánica del sustrato procesado en la fermentación."@es ;
+  rdfs:label "Variety"@en ;
+  rdfs:seeAlso :Variety .
+
+
+###  https://w3id.org/bfpo#VolatileCompound
+:VolatileCompound rdf:type owl:Class ;
+  rdfs:subClassOf :ChemicalCompound ;
+  rdfs:comment "Moléculas aromáticas de alta presión de vapor. Determinan el perfil organoléptico del producto fermentado."@es ;
+  rdfs:label "Volatile compound"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/CHEBI_134179> .
+
+
+###  https://w3id.org/bfpo#WinyDefect
+:WinyDefect rdf:type owl:Class ;
+  rdfs:subClassOf :SensoryDefect ;
+  rdfs:comment "Sabor a vino o vinagre por exceso de ácido acético en el producto fermentado."@es ;
+  rdfs:label "Winy defect"@en ;
+  rdfs:seeAlso <https://w3id.org/bfpo#WinyDefect%20> .
+
+
+###  https://w3id.org/bfpo#WinyNote
+:WinyNote rdf:type owl:Class ;
+  rdfs:subClassOf :AromaticNote ;
+  rdfs:comment :WinyNote ,
+  "Notas fermentadas con carácter vinoso en el perfil aromático."@es ;
+  rdfs:label "Winy note"@en .
+
+
+###  https://w3id.org/bfpo#Yeast
+:Yeast rdf:type owl:Class ;
+  rdfs:subClassOf :Microorganism ;
+  rdfs:comment "Hongos unicelulares fermentadores. Producen etanol, CO2 y compuestos volátiles."@es ;
+  rdfs:label "Yeast"@en ;
+  rdfs:seeAlso <http://purl.obolibrary.org/obo/NCBITaxon_4932> .
+
+
+###  Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi

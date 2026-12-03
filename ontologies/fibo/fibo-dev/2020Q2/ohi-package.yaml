@@ -16,6 +16,7 @@ publishers:
     link: "https://edmcouncil.org/"
 description: "All FIBO production and development ontologies with the OMG Commons and LCC modules they use, merged into one file."
 keywords: ["finance", "FIBO", "financial industry"]
+domains: [economy-and-finance]
 originalSources: ["https://spec.edmcouncil.org/fibo", "https://github.com/edmcouncil/fibo"]
 sources:
   - url: https://spec.edmcouncil.org/fibo/ontology/master/2020Q2/dev.fibo-quickstart.ttl

@@ -21,6 +21,7 @@ contributors:
     link: "https://orcid.org/0000-0002-0799-1527"
 description: "Ontology of the status of documents in publishing, such as submitted, accepted or published."
 keywords: ["publishing", "status", "workflows"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/pso"]
 publications:
   - title: "Peroni, S., Shotton, D., Vitali, F. (2012). Scholarly publishing and Linked Data: describing roles, statuses, temporal and contextual extents. In Sack, H., Pellegrini, T. (Eds.), Proceedings of the 8th International Conference on Semantic Systems (i-Semantics 2012): 9-16. New York, New York, USA: ACM. https://doi.org/10.1145/2362499.2362502. Open Access at: http://speroni.web.cs.unibo.it/publications/peroni-2012-scholarly-publishing-linked.pdf"

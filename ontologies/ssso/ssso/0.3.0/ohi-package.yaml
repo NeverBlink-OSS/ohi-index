@@ -14,6 +14,7 @@ publishers:
   - name: "Jakob Voß"
 description: "An event-based RDF ontology for typical status in fulfillment of a service."
 keywords: ["Services"]
+domains: [commerce-and-trade]
 originalSources: ["https://github.com/gbv/ssso"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/ssso/versions/2014-07-02.n3

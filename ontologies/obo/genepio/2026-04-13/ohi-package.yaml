@@ -17,6 +17,7 @@ publishers:
     link: "http://genepio.org/"
 description: "The Genomic Epidemiology Ontology (GenEpiO) covers vocabulary necessary to identify, document and research foodborne pathogens and associated outbreaks."
 keywords: ["health", "OBO"]
+domains: [health-and-medicine, molecular-and-cell-biology]
 originalSources: ["https://github.com/GenEpiO/genepio", "http://genepio.org"]
 sources:
   - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt

@@ -16,6 +16,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "W3C vocabulary for activities, actors and objects in social web applications."
 keywords: ["social web", "activities"]
+domains: [social-sciences, software-and-computing]
 originalSources: ["https://www.w3.org/TR/activitystreams-vocabulary"]
 sources:
   - url: https://www.w3.org/ns/activitystreams-owl

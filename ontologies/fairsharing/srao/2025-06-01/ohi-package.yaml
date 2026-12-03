@@ -16,6 +16,7 @@ publishers:
     link: "https://fairsharing.org/"
 description: "The FAIRsharing Subject Ontology (SRAO) is an application ontology for the categorization of research disciplines across all research domains, from the humanities to the natural sciences."
 keywords: ["agriculture", "biomedical science", "classification", "computer science", "earth science", "environmental science", "fair", "fairsharing"]
+domains: [science-and-research]
 originalSources: ["https://github.com/FAIRsharing/subject-ontology"]
 sources:
   - url: https://github.com/FAIRsharing/subject-ontology/blob/e43435808588d03a449005096b12c38612f6b9bf/SRAO.owl

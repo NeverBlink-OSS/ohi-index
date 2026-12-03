@@ -22,6 +22,7 @@ contributors:
   - name: "Bénédicte Bucher"
 description: "An ontology for describing the shape and the location of topographic entities."
 keywords: ["Geometry"]
+domains: [geography-and-places]
 originalSources: ["https://data.ign.fr/def/geometrie"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/geom/versions/2014-08-22.n3

@@ -51,6 +51,7 @@ publishers:
     link: "https://github.com/information-artifact-ontology"
 description: "An ontology of information entities."
 keywords: ["information", "OBO"]
+domains: [data-and-metadata]
 originalSources: ["https://github.com/information-artifact-ontology/IAO"]
 sources:
   - url: https://github.com/information-artifact-ontology/IAO/blob/2009-01-23/iao.owl

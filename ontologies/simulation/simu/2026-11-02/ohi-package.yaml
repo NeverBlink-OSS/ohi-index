@@ -17,6 +17,7 @@ contributors:
   - name: "Marieke van Erp"
 description: "This ontology was designed to conceptualize symbolic meanings following Baudrillard's Simulacra and Simulation theory."
 keywords: ["General & Upper"]
+domains: [philosophy-and-religion]
 originalSources: ["https://github.com/br0ast/simulationontology"]
 sources:
   - url: https://raw.githubusercontent.com/br0ast/simulationontology/main/Ontology/simulationontology.owl

@@ -33,6 +33,7 @@ contributors:
     link: "https://ivozandhuis.nl/"
 description: "RiC-O (Records in Contexts-Ontology) is an OWL ontology for describing archival record resources."
 keywords: ["Catalogs", "Multimedia"]
+domains: [cultural-heritage]
 originalSources: ["https://www.ica.org/standards/RiC/RiC-O_v0-2.html"]
 sources:
   - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt

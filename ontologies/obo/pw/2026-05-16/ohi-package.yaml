@@ -16,6 +16,7 @@ publishers:
     link: "https://rgd.mcw.edu/"
 description: "A controlled vocabulary for annotating gene products to pathways."
 keywords: ["biological systems", "biological process", "OBO"]
+domains: [molecular-and-cell-biology]
 originalSources: ["http://rgd.mcw.edu/rgdweb/ontology/search.html", "https://github.com/rat-genome-database/PW-Pathway-Ontology"]
 publications:
   - title: "The Rat Genome Database pathway portal."

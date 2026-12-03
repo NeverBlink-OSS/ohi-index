@@ -1,0 +1,23 @@
+namespace: mmlab
+name: folio
+version: "1.0.0"
+language: owl
+syntax: turtle
+roots: [folio.ttl]
+licenses: ["Apache-2.0"]
+licenseFiles: [LICENSE]
+dependencies: ["w3c/ssn@2017"]
+title: "Failure mode and effect analysis combined with anomaly ontology"
+authors:
+  - name: "Bram Steenwinckel"
+publishers:
+  - name: "IDLab"
+    link: "https://github.com/idlab-discover"
+description: "The Failure Mode and Effect Analysis combined with Anomaly Ontology."
+keywords: []
+domains: [manufacturing-and-engineering, sensors-and-devices]
+originalSources: ["https://github.com/IBCNServices/Folio-Ontology", "https://technoportal.hevs.ch/ontologies/FOLIO"]
+sources:
+  - url: https://github.com/IBCNServices/Folio-Ontology/blob/fd49c730a0f853df0ae513a90348c72535df8518/LICENSE
+    sha256: "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    size: 11357

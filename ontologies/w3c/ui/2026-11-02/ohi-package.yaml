@@ -16,6 +16,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "An ontology suitable for describing forms, sequences in widgets."
 keywords: ["Support"]
+domains: [software-and-computing]
 originalSources: ["https://www.w3.org/ns/ui"]
 sources:
   - url: https://www.w3.org/ns/ui

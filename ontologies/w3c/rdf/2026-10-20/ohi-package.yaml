@@ -16,6 +16,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "The core vocabulary of RDF: types, properties, statements, lists and containers."
 keywords: ["RDF", "semantic web"]
+domains: [knowledge-representation]
 originalSources: ["https://www.w3.org/TR/rdf11-concepts"]
 sources:
   - url: https://www.w3.org/1999/02/22-rdf-syntax-ns

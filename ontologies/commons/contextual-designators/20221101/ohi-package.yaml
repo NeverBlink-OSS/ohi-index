@@ -20,6 +20,7 @@ contributors:
   - name: "Pete Rivett"
 description: "Designators that apply in a context or for a period of time."
 keywords: ["OMG Commons", "names", "identifiers"]
+domains: [data-and-metadata]
 originalSources: ["https://www.omg.org/spec/Commons"]
 sources:
   - url: https://www.omg.org/spec/Commons/20221101/ContextualDesignators.rdf

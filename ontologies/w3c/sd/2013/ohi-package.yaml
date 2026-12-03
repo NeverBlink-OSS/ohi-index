@@ -15,6 +15,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "W3C vocabulary for describing SPARQL endpoints, their features and datasets."
 keywords: ["SPARQL", "services", "endpoints"]
+domains: [data-and-metadata, software-and-computing]
 originalSources: ["https://www.w3.org/TR/sparql11-service-description"]
 sources:
   - url: https://www.w3.org/ns/sparql-service-description.ttl

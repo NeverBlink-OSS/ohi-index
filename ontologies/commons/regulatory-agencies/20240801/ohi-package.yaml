@@ -16,6 +16,7 @@ publishers:
     link: "https://www.omg.org/"
 description: "Regulatory agencies and the regulations and registrations they oversee."
 keywords: ["OMG Commons", "regulation", "government"]
+domains: [government-and-public-sector, law-and-regulation]
 originalSources: ["https://www.omg.org/spec/Commons"]
 sources:
   - url: https://www.omg.org/spec/Commons/20240801/RegulatoryAgencies.rdf

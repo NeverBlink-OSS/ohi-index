@@ -44,6 +44,7 @@ publishers:
     link: "http://basic-formal-ontology.org/"
 description: "Top-level ontology of the general categories of things, processes and qualities."
 keywords: ["upper ontology", "ISO 21838-2"]
+domains: [foundational-ontologies]
 originalSources: ["https://github.com/BFO-ontology/BFO-2020"]
 sources:
   - url: https://raw.githubusercontent.com/BFO-ontology/BFO-2020/release-2024-01-29/src/owl/bfo-core.ttl

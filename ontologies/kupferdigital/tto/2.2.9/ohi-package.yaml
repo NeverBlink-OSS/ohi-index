@@ -9,13 +9,15 @@ licenseFiles: [legalcode.txt]
 dependencies: []
 title: "Tensile Test Ontology (TTO)"
 authors:
-  - name: "Beygi Nasrabadi, Hossein (www.orcid.org/0000-0002-3092-0532)"
-  - name: "Hanke, Thomas"
-  - name: "Skrotzki, Birgit"
+  - name: "Hossein Beygi Nasrabadi"
+    link: "https://orcid.org/0000-0002-3092-0532"
+  - name: "Thomas Hanke"
+  - name: "Birgit Skrotzki"
 publishers:
-  - name: "Beygi Nasrabadi, Hossein (www.orcid.org/0000-0002-3092-0532)"
-  - name: "Hanke, Thomas"
-  - name: "Skrotzki, Birgit"
+  - name: "Hossein Beygi Nasrabadi"
+    link: "https://orcid.org/0000-0002-3092-0532"
+  - name: "Thomas Hanke"
+  - name: "Birgit Skrotzki"
 description: "KupferDigital project (www.materialdigital.de/project/1)."
 keywords: []
 domains: [materials, manufacturing-and-engineering]

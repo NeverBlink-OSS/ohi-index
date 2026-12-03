@@ -21,6 +21,7 @@ contributors:
     link: "https://orcid.org/0000-0002-0799-1527"
 description: "Ontology of the structural and rhetorical components of documents, such as sections, paragraphs and figures."
 keywords: ["documents", "structure", "scholarly publications"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/doco"]
 publications:
   - title: "Constantin, A., Peroni, S., Pettifer, S., Shotton, D., Vitali, F. (2016). The Document Components Ontology (DoCO). In Semantic Web, 7 (2): 167-181. DOI: http://doi.org/10.3233/SW-150177"

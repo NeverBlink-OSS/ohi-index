@@ -24,6 +24,7 @@ contributors:
   - name: "Alejandra Gonzalez-Beltran"
 description: "An application ontology for supporting description and annotation of mass-spectrometry and nmr-spectroscopy based metabolomics experiments and fluxomics studies."
 keywords: ["annotation", "data analysis", "dataplant", "experimental measurement", "functional magnetic resonance imaging", "life sciences, biology", "mass spectrum", "metabolomics"]
+domains: [chemistry, molecular-and-cell-biology]
 originalSources: ["https://github.com/MSI-Metabolomics-Standards-Initiative/MSIO"]
 publications:
   - title: "Metabolomics standards initiative: ontology working group work in progress"

@@ -1,0 +1,32 @@
+namespace: helmholtz-metadaten
+name: mwo
+version: "1.0.0"
+language: owl
+syntax: turtle
+roots: [mwo.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "The MatWerk ontology"
+authors:
+  - name: "Said Fathalla"
+    link: "https://orcid.org/0000-0002-2818-5890"
+  - name: "Ahmad Zainul Ihsan"
+    link: "https://orcid.org/0000-0002-1008-4530"
+  - name: "Abril Azócar Guzmán"
+    link: "https://orcid.org/0000-0001-7564-7990"
+publishers:
+  - name: "Said Fathalla"
+    link: "https://orcid.org/0000-0002-2818-5890"
+  - name: "Ahmad Zainul Ihsan"
+    link: "https://orcid.org/0000-0002-1008-4530"
+  - name: "Abril Azócar Guzmán"
+    link: "https://orcid.org/0000-0001-7564-7990"
+description: "The MatWerk ontology represents research data and related activities of the MSE community."
+keywords: []
+domains: [materials, science-and-research]
+originalSources: ["https://nfdi-matwerk.pages.rwth-aachen.de/ta-oms/mwo/doc/index.html#", "https://matportal.org/ontologies/MWO"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

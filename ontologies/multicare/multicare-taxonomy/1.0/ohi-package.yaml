@@ -1,0 +1,26 @@
+namespace: multicare
+name: multicare-taxonomy
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [multicare-taxonomy.rdf]
+licenses: ["CC0-1.0"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "MultiCaRe Taxonomy"
+authors:
+  - name: "Mauro Nievas Offidani"
+publishers:
+  - name: "Mauro Nievas Offidani"
+description: "The MultiCaRe Taxonomy contains the class structure used for medical image classification in the MultiCaRe dataset (v2)."
+keywords: []
+domains: [health-and-medicine, artificial-intelligence]
+originalSources: ["https://github.com/mauro-nievoff/MultiCaRe_Dataset", "https://bioportal.bioontology.org/ontologies/MCR_TX"]
+sources:
+  - url: https://raw.githubusercontent.com/mauro-nievoff/MultiCaRe_Dataset/v3.0.0/MultiCaRe_Taxonomy/GT_MCR_TX.owx
+    name: multicare-taxonomy.rdf
+    sha256: "536eae8302bc8a44899ab61c2626c9b5e4531cad5cedcd41d81676c25f0f788b"
+    size: 199963
+  - url: https://github.com/mauro-nievoff/MultiCaRe_Dataset/blob/v3.0.0/LICENSE
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

@@ -1,0 +1,1680 @@
+@prefix : <http://purl.obolibrary.org/obo/carolio.owl#> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix Link: <http://www.semanticweb.org/julieslezak/ontologies/2021/4/untitled-ontology-5> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix terms: <http://purl.org/dc/terms/> .
+@prefix oboInOwl: <http://www.geneontology.org/formats/oboInOwl#> .
+@prefix untitled-ontology-5: <http://www.semanticweb.org/julieslezak/ontologies/2021/4/untitled-ontology-5#> .
+@base <http://purl.obolibrary.org/obo/carolio.owl> .
+
+<http://purl.obolibrary.org/obo/carolio.owl> rdf:type owl:Ontology ;
+  owl:versionIRI <http://purl.obolibrary.org/obo/2023-12-12/carolio.owl> ;
+  dc:contributor "Julie Slezak" ,
+  "Steve J. Scaglione" ,
+  "https://orcid.org/0009-0002-8031-4669" ;
+  dc:creator "https://orcid.org/0000-0001-7235-4914" ;
+  dc:description "Caroli Ontology is an Ontology desined for describing the symptoms, treatment, and outcomes of Caroli disease and syndrome. This ontology uses relation ontology (RO), Symptom Ontology and Human Disease Ontology as upper level ontologies." ;
+  dc:title "Caroli Ontology" ;
+  terms:license "http://creativecommons.org/licenses/by/4.0/" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  rdfs:comment """CAROLIO is licensed under CC BY 4.0. You are free to share (copy and redistribute
+the material in any medium or format) and adapt (remix, transform, and
+build upon the material) for any purpose, even commercially. for any
+purpose, even commercially. The licensor cannot revoke these freedoms as
+long as you follow the license terms. You must give appropriate credit
+(by using the original ontology IRI for the whole ontology and original
+term IRIs for individual terms), provide a link to the license, and
+indicate if any changes were made. You may do so in any reasonable
+manner, but not in any way that suggests the licensor endorses you or
+your use.""" ;
+  owl:versionInfo 2.2 .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.obolibrary.org/obo/IAO_0000115
+obo:IAO_0000115 rdf:type owl:AnnotationProperty ;
+  obo:IAO_0000115 "The official definition, explaining the meaning of a class or property. Shall be Aristotelian, formalized and normalized. Can be augmented with colloquial definitions." ;
+  rdfs:isDefinedBy "Information Artifact Ontology" ;
+  rdfs:label "definition" .
+
+
+###  http://purl.obolibrary.org/obo/IAO_0000119
+obo:IAO_0000119 rdf:type owl:AnnotationProperty ;
+  obo:IAO_0000115 "Formal citation, e.g. identifier in external database to indicate / attribute source(s) for the definition. Free text indicate / attribute source(s) for the definition. EXAMPLE: Author Name, URI, MeSH Term C04, PUBMED ID, Wiki uri on 31.01.2007" ;
+  rdfs:isDefinedBy "Information Artifact Ontology" ;
+  rdfs:label "definition source" .
+
+
+###  http://purl.org/dc/elements/1.1/contributor
+dc:contributor rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/creator
+dc:creator rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/description
+dc:description rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/title
+dc:title rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/license
+terms:license rdf:type owl:AnnotationProperty .
+
+
+###  http://www.geneontology.org/formats/oboInOwl#hasAlternativeId
+oboInOwl:hasAlternativeId rdf:type owl:AnnotationProperty ;
+  rdfs:label "has alternative id" ,
+  "has_alternative_id" .
+
+
+###  http://www.geneontology.org/formats/oboInOwl#hasDbXref
+oboInOwl:hasDbXref rdf:type owl:AnnotationProperty ;
+  obo:IAO_0000115 "A property representing a reference to an identical or very similar object in another database." ;
+  rdfs:label "database cross reference" ,
+  "database_cross_reference" .
+
+
+###  http://www.geneontology.org/formats/oboInOwl#hasOBOFormatVersion
+oboInOwl:hasOBOFormatVersion rdf:type owl:AnnotationProperty ;
+  rdfs:label "has_obo_format_version"@en .
+
+
+###  http://www.geneontology.org/formats/oboInOwl#hasOBONamespace
+oboInOwl:hasOBONamespace rdf:type owl:AnnotationProperty ;
+  rdfs:label "has_obo_namespace" .
+
+
+###  http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym
+oboInOwl:hasRelatedSynonym rdf:type owl:AnnotationProperty ;
+  rdfs:label "has_related_synonym" .
+
+
+###  http://www.geneontology.org/formats/oboInOwl#id
+oboInOwl:id rdf:type owl:AnnotationProperty ;
+  rdfs:label "id" .
+
+
+###  http://www.w3.org/2000/01/rdf-schema#label
+rdfs:label rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0000222
+obo:CAROLIO_0000222 rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf obo:RO_0002200 ;
+  owl:inverseOf obo:CAROLIO_0000227 ;
+  rdf:type owl:TransitiveProperty ,
+  owl:ReflexiveProperty ;
+  obo:IAO_0000115 "A relation that hold between a disease and a sign. Signs are objective findings observed or measured by a healthcare professional." ;
+  obo:IAO_0000119 "Caroli Ontology" ;
+  oboInOwl:id "CAROLIO:0000222" ;
+  rdfs:label "has sign" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0000224
+obo:CAROLIO_0000224 rdf:type owl:ObjectProperty ;
+  owl:inverseOf obo:CAROLIO_0000226 ;
+  rdf:type owl:FunctionalProperty ;
+  obo:IAO_0000115 "Is an Object Property that assign a level from class:PainScale to class:Pain." ;
+  oboInOwl:id "CAROLIO:0000224" ;
+  rdfs:label "has painscale" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0000226
+obo:CAROLIO_0000226 rdf:type owl:ObjectProperty ;
+  rdfs:domain obo:CAROLIO_0000410 ;
+  obo:IAO_0000115 "Is an inverse property for ObjectProperty:'has painscale'" ;
+  oboInOwl:id "CAROLIO:0000226" ;
+  rdfs:label "is painscale of" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0000227
+obo:CAROLIO_0000227 rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf obo:RO_0002201 ;
+  rdf:type owl:TransitiveProperty ,
+  owl:ReflexiveProperty ;
+  obo:IAO_0000115 "Is an inverse property for ObjectProperty:'has sign'" ;
+  oboInOwl:id "CAROLIO:0000227" ;
+  rdfs:label "is sign of" .
+
+
+###  http://purl.obolibrary.org/obo/RO_0002200
+obo:RO_0002200 rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf obo:RO_0016001 ;
+  owl:inverseOf obo:RO_0002201 ;
+  obo:IAO_0000115 "A relationship that holds between a biological entity and a phenotype. Here a phenotype is construed broadly as any kind of quality of an organism part, a collection of these qualities, or a change in quality or qualities (e.g. abnormally increased temperature). The subject of this relationship can be an organism (where the organism has the phenotype, i.e. the qualities inhere in parts of this organism), a genomic entity such as a gene or genotype (if modifications of the gene or the genotype causes the phenotype), or a condition such as a disease (such that if the condition inheres in an organism, then the organism has the phenotype)." ;
+  obo:IAO_0000119 "Relatons Ontology" ;
+  oboInOwl:id "RO:0002200" ;
+  rdfs:label "has phenotype" .
+
+
+###  http://purl.obolibrary.org/obo/RO_0002201
+obo:RO_0002201 rdf:type owl:ObjectProperty ;
+  obo:IAO_0000119 "Relations Ontology" ;
+  oboInOwl:id "RO:0002201" ;
+  rdfs:label "phenotype of" .
+
+
+###  http://purl.obolibrary.org/obo/RO_0002452
+obo:RO_0002452 rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf obo:RO_0002200 ;
+  rdf:type owl:TransitiveProperty ;
+  obo:IAO_0000115 "A relation that holds between a disease or an organism and a symptom. Symptom(s) associated with a disease." ;
+  oboInOwl:hasOBONamespace "disease_ontology" ;
+  oboInOwl:id "RO:0002452" ;
+  rdfs:label "has symptom" .
+
+
+###  http://purl.obolibrary.org/obo/RO_0004019
+obo:RO_0004019 rdf:type owl:ObjectProperty ;
+  obo:IAO_0000119 "Relations Ontology" ;
+  oboInOwl:id "RO:0004019" ;
+  rdfs:label "disease has basis in" .
+
+
+###  http://purl.obolibrary.org/obo/RO_0004022
+obo:RO_0004022 rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf obo:RO_0004019 ;
+  rdf:type owl:TransitiveProperty ;
+  obo:IAO_0000115 "A relation that holds between the disease and a feature (a phenotype or other disease) where the physical basis of the disease is the feature." ;
+  obo:IAO_0000119 "Relations Ontology" ;
+  oboInOwl:id "RO:0004022" ;
+  rdfs:label "disease has basis in feature" .
+
+
+###  http://purl.obolibrary.org/obo/RO_0016001
+obo:RO_0016001 rdf:type owl:ObjectProperty ;
+  obo:IAO_0000119 "Relations Ontology" ;
+  oboInOwl:id "RO:0016001" ;
+  rdfs:label "has phenotype or disease" .
+
+
+###  http://purl.obolibrary.org/obo/SCDO_1000018
+obo:SCDO_1000018 rdf:type owl:ObjectProperty ;
+  rdfs:domain obo:OGMS_0000090 ;
+  obo:IAO_0000115 "A relation between a type of treatment or a specific treatment and a condition (phenotype or disease), where the type of treatment or specific treatment treat the condition." ;
+  obo:IAO_0000119 "Sickle Cell Disease Ontology" ;
+  oboInOwl:id "SCDO:1000018" ;
+  rdfs:label "treats" .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0004111
+obo:CAROLIO_0004111 rdf:type owl:DatatypeProperty ,
+  owl:FunctionalProperty ;
+  obo:IAO_0000115 "Is a data property that connects a pain scale to its value." ;
+  oboInOwl:id "CAROLIO:0004111" ;
+  rdfs:label "has pain scale value" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0004222
+obo:CAROLIO_0004222 rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf owl:topDataProperty ;
+  rdf:type owl:FunctionalProperty ;
+  obo:IAO_0000115 "Is a data property that connects a symtpom or a deciease to its recurrency value." ;
+  oboInOwl:id "CAROLIO:0004222" ;
+  rdfs:label "has recurrent value" .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0000400
+obo:CAROLIO_0000400 rdf:type owl:Class ;
+  obo:IAO_0000115 "is a class for values when it is partitioned by a group of subclasses if a) the subclasses are mutually exclusive, i.e. pairwise disjoint; and b) the subclasses completely cover the parent class, i.e. that the union of the subclasses is equal to the parent class." ;
+  obo:IAO_0000119 "Rector, A., Representing Specified Values in OWL: \"value partitions\" and \"value sets\". W3C Working Group Note, 2005." ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0000400" ;
+  rdfs:label "value partition" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0000410
+obo:CAROLIO_0000410 rdf:type owl:Class ;
+  owl:equivalentClass [ rdf:type owl:Class ;
+    owl:unionOf ( obo:CAROLIO_0000411
+      obo:CAROLIO_0000412
+      obo:CAROLIO_0000413
+      obo:CAROLIO_0000414
+    )
+  ] ;
+  rdfs:subClassOf obo:CAROLIO_0000400 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:CAROLIO_0004111 ;
+    owl:someValuesFrom xsd:integer
+  ] ;
+  obo:IAO_0000115 "is a level of pain that is further separated into 'mild pain', 'moderate pain', 'no pain', or 'severe pain' based on the realted Data Property:has recurrent value." ;
+  obo:IAO_0000119 "Pain scale:https://www.healthline.com/health/pain-scale#types" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0000410" ;
+  rdfs:label "pain scale" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0000411
+obo:CAROLIO_0000411 rdf:type owl:Class ;
+  owl:equivalentClass [ rdf:type owl:Restriction ;
+    owl:onProperty obo:CAROLIO_0004111 ;
+    owl:someValuesFrom [ rdf:type rdfs:Datatype ;
+      owl:intersectionOf ( [ rdf:type rdfs:Datatype ;
+          owl:onDatatype xsd:integer ;
+          owl:withRestrictions ( [ xsd:minInclusive 1
+            ]
+          )
+        ]
+        [ rdf:type rdfs:Datatype ;
+          owl:onDatatype xsd:integer ;
+          owl:withRestrictions ( [ xsd:maxInclusive 3
+            ]
+          )
+        ]
+      )
+    ]
+  ] ;
+  rdfs:subClassOf obo:CAROLIO_0000410 ;
+  obo:IAO_0000115 "is a pain scale that has pain scale value between 1 and 3." ;
+  obo:IAO_0000119 "https://www.healthline.com/health/pain-scale#types" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0000411" ;
+  rdfs:label "mild pain" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0000412
+obo:CAROLIO_0000412 rdf:type owl:Class ;
+  owl:equivalentClass [ rdf:type owl:Restriction ;
+    owl:onProperty obo:CAROLIO_0004111 ;
+    owl:someValuesFrom [ rdf:type rdfs:Datatype ;
+      owl:intersectionOf ( [ rdf:type rdfs:Datatype ;
+          owl:onDatatype xsd:integer ;
+          owl:withRestrictions ( [ xsd:minInclusive 4
+            ]
+          )
+        ]
+        [ rdf:type rdfs:Datatype ;
+          owl:onDatatype xsd:integer ;
+          owl:withRestrictions ( [ xsd:maxInclusive 6
+            ]
+          )
+        ]
+      )
+    ]
+  ] ;
+  rdfs:subClassOf obo:CAROLIO_0000410 ;
+  obo:IAO_0000115 "is a pain scale that has pain scale value between 4 and 6." ;
+  obo:IAO_0000119 "https://www.healthline.com/health/pain-scale#types" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0000412" ;
+  rdfs:label "moderate pain" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0000413
+obo:CAROLIO_0000413 rdf:type owl:Class ;
+  owl:equivalentClass [ rdf:type owl:Restriction ;
+    owl:onProperty obo:CAROLIO_0004111 ;
+    owl:someValuesFrom [ rdf:type rdfs:Datatype ;
+      owl:onDatatype xsd:integer ;
+      owl:withRestrictions ( [ xsd:maxInclusive 0
+        ]
+      )
+    ]
+  ] ;
+  rdfs:subClassOf obo:CAROLIO_0000410 ;
+  obo:IAO_0000115 "is a pain scale that has pain scale value of 0." ;
+  obo:IAO_0000119 "https://www.healthline.com/health/pain-scale#types" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0000413" ;
+  rdfs:label "no pain" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0000414
+obo:CAROLIO_0000414 rdf:type owl:Class ;
+  owl:equivalentClass [ rdf:type owl:Restriction ;
+    owl:onProperty obo:CAROLIO_0004111 ;
+    owl:someValuesFrom [ rdf:type rdfs:Datatype ;
+      owl:intersectionOf ( [ rdf:type rdfs:Datatype ;
+          owl:onDatatype xsd:integer ;
+          owl:withRestrictions ( [ xsd:minInclusive 7
+            ]
+          )
+        ]
+        [ rdf:type rdfs:Datatype ;
+          owl:onDatatype xsd:integer ;
+          owl:withRestrictions ( [ xsd:maxInclusive 10
+            ]
+          )
+        ]
+      )
+    ]
+  ] ;
+  rdfs:subClassOf obo:CAROLIO_0000410 ;
+  obo:IAO_0000115 "is a pain scale that has pain scale value between 7 and 10." ;
+  obo:IAO_0000119 "https://www.healthline.com/health/pain-scale#types" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0000414" ;
+  rdfs:label "severe pain" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0000420
+obo:CAROLIO_0000420 rdf:type owl:Class ;
+  owl:equivalentClass [ rdf:type owl:Class ;
+    owl:unionOf ( obo:CAROLIO_0000421
+      obo:CAROLIO_0000422
+    )
+  ] ;
+  rdfs:subClassOf obo:CAROLIO_0000400 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:CAROLIO_0004222 ;
+    owl:someValuesFrom xsd:integer
+  ] ;
+  obo:IAO_0000115 "is an object property that associates with a symptom as either recurrent or non-recurrent." ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0000420" ;
+  rdfs:label "symptom recurrence status" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0000421
+obo:CAROLIO_0000421 rdf:type owl:Class ;
+  owl:equivalentClass [ owl:intersectionOf ( obo:CAROLIO_0000420
+      [ rdf:type owl:Restriction ;
+        owl:onProperty obo:CAROLIO_0004222 ;
+        owl:someValuesFrom [ rdf:type rdfs:Datatype ;
+          owl:onDatatype xsd:integer ;
+          owl:withRestrictions ( [ xsd:maxInclusive 1
+            ]
+          )
+        ]
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  rdfs:subClassOf obo:CAROLIO_0000420 ;
+  owl:disjointWith obo:CAROLIO_0000422 ;
+  obo:IAO_0000115 "is a symptom status that is for a symptom which occurs only once." ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0000421" ;
+  rdfs:label "non-recurrent symptom status" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0000422
+obo:CAROLIO_0000422 rdf:type owl:Class ;
+  owl:equivalentClass [ owl:intersectionOf ( obo:CAROLIO_0000420
+      [ rdf:type owl:Restriction ;
+        owl:onProperty obo:CAROLIO_0004222 ;
+        owl:someValuesFrom [ rdf:type rdfs:Datatype ;
+          owl:onDatatype xsd:integer ;
+          owl:withRestrictions ( [ xsd:minInclusive 2
+            ]
+          )
+        ]
+      ]
+    ) ;
+    rdf:type owl:Class
+  ] ;
+  rdfs:subClassOf obo:CAROLIO_0000420 ;
+  obo:IAO_0000115 "is a symptom status that is for a symptom which occurs more than once." ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0000422" ;
+  rdfs:label "recurrent symptom status" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0001000
+obo:CAROLIO_0001000 rdf:type owl:Class ;
+  rdfs:subClassOf obo:DOID_4138 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:CAROLIO_0000222 ;
+    owl:someValuesFrom obo:SYMP_0000499
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0002452 ;
+    owl:someValuesFrom obo:CAROLIO_0002000
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0002452 ;
+    owl:someValuesFrom obo:SYMP_0000188
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0002452 ;
+    owl:someValuesFrom obo:SYMP_0000295
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0002452 ;
+    owl:someValuesFrom obo:SYMP_0000432
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0002452 ;
+    owl:someValuesFrom obo:SYMP_0000526
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0002452 ;
+    owl:someValuesFrom obo:SYMP_0000613
+  ] ;
+  obo:IAO_0000115 "is a bile duct disease that consists of Caroli’s disease and congenital hepatic fibrosis. It is characterized by multiple segmental cystic or saccular dilatations of intrahepatic bile ducts associated with congenital hepatic fibrosis." ;
+  obo:IAO_0000119 "Yonem O, Bayraktar Y. Clinical characteristics of Caroli's syndrome. World J Gastroenterol. 2007 Apr 7;13(13):1934-7. doi: 10.3748/wjg.v13.i13.1934. PMID: 17461493; PMCID: PMC4146969." ;
+  oboInOwl:hasDbXref "MONDO:0018808" ,
+  "Orphanet:480520" ,
+  "UMLS:CN776859" ;
+  oboInOwl:id "CAROLIO:0001000" ;
+  rdfs:label "caroli syndrome" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0002000
+obo:CAROLIO_0002000 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000867 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:CAROLIO_0000222 ;
+    owl:someValuesFrom obo:SYMP_0000323
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:CAROLIO_0000222 ;
+    owl:someValuesFrom obo:SYMP_0000421
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:CAROLIO_0000222 ;
+    owl:someValuesFrom obo:SYMP_0019147
+  ] ;
+  obo:IAO_0000115 "is a gastrointestinal bleeding symptom that implies on bleeding of varices found throughout the gastrointestinal tract, such as in the esophagus, stomach, and rectum" ;
+  obo:IAO_0000119 "https://www.uclahealth.org/medical-services/radiology/interventional-radiology/conditions-treated/variceal-bleeding" ;
+  oboInOwl:id "CAROLIO:0002000" ;
+  rdfs:label "variceal bleeding" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003100
+obo:CAROLIO_0003100 rdf:type owl:Class ;
+  rdfs:subClassOf obo:OGMS_0000090 ;
+  obo:IAO_0000115 "is a nonsurgical technique for treating conditions affecting any part of your digestive tract." ;
+  obo:IAO_0000119 "https://stanfordhealthcare.org/medical-treatments/e/endoscopy/treatments.html" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:hasRelatedSynonym "treatments using endoscopy" ;
+  oboInOwl:id "CAROLIO:0003100" ;
+  rdfs:label "endoscopic treatment" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003110
+obo:CAROLIO_0003110 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003100 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:CAROLIO_0002000
+  ] ;
+  obo:IAO_0000115 "is a procedure that uses elastic bands to treat enlarged veins, or varices, in your esophagus. These abnormal veins develop in the esophagus and have thin walls with high blood pressure running through them." ;
+  obo:IAO_0000119 "https://www.providence.org/treatments/endoscopic-variceal-ligation-banding" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:hasRelatedSynonym "endoscopic variceal ligation" ;
+  oboInOwl:id "CAROLIO:0003110" ;
+  rdfs:label "endoscopic band ligation" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003120
+obo:CAROLIO_0003120 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003100 ;
+  obo:IAO_0000115 "is a procedure that combines upper gastrointestinal (GI) endoscopy and x-rays to treat problems of the bile and pancreatic ducts." ;
+  obo:IAO_0000119 "https://www.niddk.nih.gov/health-information/diagnostic-tests/endoscopic-retrograde-cholangiopancreatography" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:hasRelatedSynonym "ERCP" ;
+  oboInOwl:id "CAROLIO:0003120" ;
+  rdfs:label "endoscopic retrograde cholangiopancreatography" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003121
+obo:CAROLIO_0003121 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003120 ;
+  obo:IAO_0000115 "is a treatment procedure that helps drain extra bile. This treatment is used when there is too much bile in the bile ducts." ;
+  obo:IAO_0000119 "https://my.clevelandclinic.org/health/treatments?q=bil&dFR[type][0]=Treatments" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0003121" ;
+  rdfs:label "biliary drainage" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003122
+obo:CAROLIO_0003122 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003121 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:DOID_9446
+  ] ;
+  obo:IAO_0000115 "is a procedure to stretch bile ducts that are too narrow." ;
+  obo:IAO_0000119 "https://www.stanfordchildrens.org/en/topic/default?id=biliary-dilatation-22-biliarydilatation" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:hasRelatedSynonym "dilation" ;
+  oboInOwl:id "CAROLIO:0003122" ;
+  rdfs:label "biliary dilatation" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003123
+obo:CAROLIO_0003123 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003121 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:DOID_9446
+  ] ;
+  obo:IAO_0000115 "is an endoscopic treatment procedure that is performed to open a blocked bile duct. A stent is a small tube made of plastic or metal. The stent helps widen your bile duct and keeps it open." ;
+  obo:IAO_0000119 "https://www.drugs.com/cg/endoscopic-biliary-stent-placement.html" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0003123" ;
+  rdfs:label "biliary stent placement" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003124
+obo:CAROLIO_0003124 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003121 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:DOID_9446
+  ] ;
+  obo:IAO_0000115 "is an endoscopic retrograde cholangio-pancreatography (ERCP) treatment to remove gallstones." ;
+  obo:IAO_0000119 "https://www.niddk.nih.gov/health-information/digestive-diseases/gallstones/treatment" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0003124" ;
+  rdfs:label "gallstones removal" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003200
+obo:CAROLIO_0003200 rdf:type owl:Class ;
+  rdfs:subClassOf obo:OGMS_0000090 ;
+  obo:IAO_0000115 "is a minimally invasive operation in which the surgeon is guided by real time imaging called scopy. Depending on the intervention, the scopy used can be fluoroscopy, scanner (X-rays), echography (ultrasound) or MRI (magnetic resonance) providing between 2 and 30 images per second." ;
+  obo:IAO_0000119 "Flores, J. Zegarra, and J. P. Radoux. \"Catheter tracking using a Convolutional Neural Network for decreasing Interventional Radiology X-ray exposure.\" IRBM 44.2 (2023): 100737." ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0003200" ;
+  rdfs:label "interventional radiology procedure" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003210
+obo:CAROLIO_0003210 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003200 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:DOID_4947
+  ] ;
+  obo:IAO_0000115 "is a minimally invasive therapeutic procedures. With the aid of ultrasound guidance, an antitumoral device, drug, or chemical is introduced directly into the tumor and causes tumor death." ;
+  obo:IAO_0000119 "Huo, TI. (2011). Locoregional Therapy. In: Schwab, M. (eds) Encyclopedia of Cancer. Springer, Berlin, Heidelberg. https://doi.org/10.1007/978-3-642-16483-5_3407" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0003210" ;
+  rdfs:label "locoregional therapy" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003220
+obo:CAROLIO_0003220 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003200 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:SYMP_0000526
+  ] ;
+  obo:IAO_0000115 "is a procedure that removes fluid (peritoneal fluid) from the abdomen through a slender needle." ;
+  obo:IAO_0000119 "https://www.osfhealthcare.org/locations/medical-group/services/general-surgery/procedures/abdomen-fluid-removal" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:hasRelatedSynonym "abdomen fluid removal" ;
+  oboInOwl:id "CAROLIO:0003220" ;
+  rdfs:label "paracentesis" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003230
+obo:CAROLIO_0003230 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003200 ;
+  obo:IAO_0000115 "is a treatment that often involves placing a drain or catheter percutaneously under imaging guidance." ;
+  obo:IAO_0000119 "Harclerode TP, Gnugnoli DM. Percutaneous Abscess Drainage. [Updated 2022 Oct 17]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2023 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK564356/" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0003230" ;
+  rdfs:label "percutaneous aspiration and drainage" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003240
+obo:CAROLIO_0003240 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003200 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:DOID_9446
+  ] ;
+  obo:IAO_0000115 "is a procedure performed for diagnostic and/or therapeutic purposes by first accessing the biliary tree with a needle and then usually shortly after that with a catheter (percutaneous biliary drainage or PBD)." ;
+  obo:IAO_0000119 "Young M, Mehta D. Percutaneous Transhepatic Cholangiogram. [Updated 2023 Jul 25]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2023 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK493190/" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0003240" ;
+  rdfs:label "percutaneous transhepatic cholangiogram" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003250
+obo:CAROLIO_0003250 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003200 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:CAROLIO_0002000
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:DOID_10762
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:SYMP_0000526
+  ] ;
+  obo:IAO_0000115 "is a procedure to create new connections between two blood vessels in the liver." ;
+  obo:IAO_0000119 "https://www.mountsinai.org/health-library/surgery/transjugular-intrahepatic-portosystemic-shunt-tips" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:hasRelatedSynonym "TIPS" ;
+  oboInOwl:id "CAROLIO:0003250" ;
+  rdfs:label "transjugular intrahepatic portosystemic shunt" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003300
+obo:CAROLIO_0003300 rdf:type owl:Class ;
+  rdfs:subClassOf obo:OGMS_0000090 ;
+  obo:IAO_0000115 "is a treatment of disease through the application of medications (drugs)." ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:hasRelatedSynonym "pharmaceutical therapy" ,
+  "pharmacological therapy" ,
+  "pharmacotherapy" ;
+  oboInOwl:id "CAROLIO:0003300" ;
+  rdfs:label "pharmaceutical treatment" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003310
+obo:CAROLIO_0003310 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003300 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:CAROLIO_0002000
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:DOID_9446
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:SYMP_0000295
+  ] ;
+  obo:IAO_0000115 "is a treatment that is used to treat or prevent some types of bacterial infection." ;
+  obo:IAO_0000119 "https://medlineplus.gov/antibiotics.html" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0003310" ;
+  rdfs:label "antibiotic treatment" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003320
+obo:CAROLIO_0003320 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003300 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:SYMP_0000458
+  ] ;
+  obo:IAO_0000115 "is a treatment that uses antimetic drugs to treat vomiting and nausea. Antiemetics are typically used to treat motion sickness and the side effects of opioid analgesics, general anaesthetics, and chemotherapy directed against cancer." ;
+  obo:IAO_0000119 "Flake ZA, Scalley RD, Bailey AG. Practical selection of antiemetics. Am Fam Physician. 2004 Mar 1;69(5):1169-74. PMID: 15023018." ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0003320" ;
+  rdfs:label "antiemetic treatment" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003330
+obo:CAROLIO_0003330 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003300 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:CAROLIO_0001000
+  ] ;
+  obo:IAO_0000115 "is an oral treatment to improve viscosity of bile." ;
+  obo:IAO_0000119 "Pavlović N, Goločorbin-Kon S, Ðanić M, Stanimirov B, Al-Salami H, Stankov K, Mikov M. Bile Acids and Their Derivatives as Potential Modifiers of Drug Release and Pharmacokinetic Profiles. Front Pharmacol. 2018 Nov 8;9:1283. doi: 10.3389/fphar.2018.01283. PMID: 30467479; PMCID: PMC6237018" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0003330" ;
+  rdfs:label "bile acid treatment" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003340
+obo:CAROLIO_0003340 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003300 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:DOID_4947
+  ] ;
+  obo:IAO_0000115 "is a pharmaceutical treatment that uses powerful chemicals to kill fast-growing cells in your body." ;
+  obo:IAO_0000119 "https://www.mayoclinic.org/tests-procedures/chemotherapy/about/pac-20385033" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0003340" ;
+  rdfs:label "chemotherapy" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003350
+obo:CAROLIO_0003350 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003300 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:SYMP_0000526
+  ] ;
+  obo:IAO_0000115 "is a therapeutic that uses diuretic medicines to help reduce fluid buildup in the body." ;
+  obo:IAO_0000119 "https://www.mayoclinic.org/diseases-conditions/high-blood-pressure/in-depth/diuretics/art-20048129" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0003350" ;
+  rdfs:label "diuretics treatment" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003360
+obo:CAROLIO_0003360 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003300 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:CAROLIO_0002000
+  ] ;
+  obo:IAO_0000115 "is a medication treatment used in the management and treatment of acromegaly and thyrotrophinomas." ;
+  obo:IAO_0000119 "Debnath D, Cheriyath P. Octreotide. [Updated 2023 May 1]. In: StatPearls [Internet]. Treasure Island (FL): StatPearls Publishing; 2023 Jan-. Available from: https://www.ncbi.nlm.nih.gov/books/NBK544333/" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0003360" ;
+  rdfs:label "octreotide treatment" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003370
+obo:CAROLIO_0003370 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003300 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:CAROLIO_0002000
+  ] ;
+  obo:IAO_0000115 "is a medication treatment that works by reducing the amount of stomach acid made by glands in the lining of your stomach." ;
+  obo:IAO_0000119 "https://medlineplus.gov/ency/patientinstructions/000381.htm" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0003370" ;
+  rdfs:label "proton pump inhibitor treatment" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003380
+obo:CAROLIO_0003380 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003300 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:CAROLIO_0001000
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:SYMP_0000432
+  ] ;
+  obo:IAO_0000115 "is a topical, oral, or other treatment (e.g., light therapy)  for systemic itching." ;
+  obo:IAO_0000119 "https://www.mayoclinic.org/diseases-conditions/itchy-skin/diagnosis-treatment/drc-20355010" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0003380" ;
+  rdfs:label "pruritus treatment" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003400
+obo:CAROLIO_0003400 rdf:type owl:Class ;
+  rdfs:subClassOf obo:OGMS_0000090 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:DOID_4947
+  ] ;
+  obo:IAO_0000115 "is a treatment that uses high doses of radiation to kill cancer cells and shrink tumors. At low doses, radiation is used in x-rays to see inside body, as with x-rays of your teeth or broken bones. At high doses, radiation therapy kills cancer cells or slows their growth by damaging their DNA." ;
+  obo:IAO_0000119 "https://www.cancer.gov/about-cancer/treatment/types/radiation-therapy" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:hasRelatedSynonym "radiotherapy" ;
+  oboInOwl:id "CAROLIO:0003400" ;
+  rdfs:label "radiation therapy" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003500
+obo:CAROLIO_0003500 rdf:type owl:Class ;
+  rdfs:subClassOf obo:OGMS_0000090 ;
+  obo:IAO_0000115 "is a medical procedure involving an incision with instruments; performed to repair damage or arrest disease in a living body." ;
+  obo:IAO_0000119 "https://www.vocabulary.com/dictionary/surgical%20procedure" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0003500" ;
+  rdfs:label "surgical treatment" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003510
+obo:CAROLIO_0003510 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003500 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:CAROLIO_0001000
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:DOID_10762
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:DOID_4947
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:DOID_9446
+  ] ;
+  obo:IAO_0000115 "is a procedure in which a functional, intact organ is transferred from one individual to another." ;
+  obo:IAO_0000119 "https://www.nature.com/subjects/organ-transplantation" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO:0003510" ;
+  rdfs:label "organ transplant" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003520
+obo:CAROLIO_0003520 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003500 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:CAROLIO_0001000
+  ] ;
+  obo:IAO_0000115 "is a type of weight-loss surgery that involves creating a small pouch from the stomach and connecting the newly created pouch directly to the small intestine." ;
+  obo:IAO_0000119 "https://www.mayoclinic.org/tests-procedures/gastric-bypass-surgery/about/pac-20385189" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:hasRelatedSynonym "gastric bypass" ;
+  oboInOwl:id "CAROLIO:0003520" ;
+  rdfs:label "roux-en-y" .
+
+
+###  http://purl.obolibrary.org/obo/CAROLIO_0003530
+obo:CAROLIO_0003530 rdf:type owl:Class ;
+  rdfs:subClassOf obo:CAROLIO_0003500 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:CAROLIO_0001000
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:DOID_4947
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:SCDO_1000018 ;
+    owl:someValuesFrom obo:SYMP_0000295
+  ] ;
+  obo:IAO_0000115 "is a procedure during which part or all of a certain tissue or an organ is removed. An organ or tissue may need to be removed for various reasons, including disease, damage, or trauma." ;
+  obo:IAO_0000119 "https://www.medstarhealth.org/services/resection" ;
+  oboInOwl:hasOBONamespace "carolio" ;
+  oboInOwl:id "CAROLIO_0003530" ;
+  rdfs:label "surgical resection" .
+
+
+###  http://purl.obolibrary.org/obo/DOID_0040085
+obo:DOID_0040085 rdf:type owl:Class ;
+  rdfs:subClassOf obo:DOID_104 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0004022 ;
+    owl:someValuesFrom obo:DOID_9446
+  ] ;
+  obo:IAO_0000115 "A bacterial infectious disease has_material_basis_in Bacteria" ;
+  obo:IAO_0000119 "Human Disease Ontology" ;
+  oboInOwl:hasDbXref "DOID:0040085" ,
+  "ICD9CM:995.91" ,
+  "SNOMEDCT_US_2020_03_01:10001005" ;
+  oboInOwl:hasOBONamespace "disease_ontology" ;
+  oboInOwl:id "DOID:0040085" ;
+  rdfs:comment "A serious condition resulting from the presence of harmful microorganisms in the blood or other tissues and the body’s response to their presence, potentially leading to the malfunctioning of various organs, shock, and death." ;
+  rdfs:label "bacterial sepsis" .
+
+
+###  http://purl.obolibrary.org/obo/DOID_0050876
+obo:DOID_0050876 rdf:type owl:Class ;
+  rdfs:subClassOf obo:DOID_4138 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:CAROLIO_0000222 ;
+    owl:someValuesFrom obo:SYMP_0000499
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0002452 ;
+    owl:someValuesFrom obo:SYMP_0000188
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0002452 ;
+    owl:someValuesFrom obo:SYMP_0000295
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0002452 ;
+    owl:someValuesFrom obo:SYMP_0000432
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0002452 ;
+    owl:someValuesFrom obo:SYMP_0000613
+  ] ;
+  obo:IAO_0000119 "A bile duct disease that is characterized by abnormal dilatation of the intrahepatic bile ducts." ,
+  "Human Disease Ontology" ;
+  oboInOwl:hasDbXref "MESH:D016767" ,
+  "SNOMEDCT_US_2020_09_01:717232005" ,
+  "UMLS_CUI:C0162510" ;
+  oboInOwl:hasOBONamespace "disease_ontology" ;
+  oboInOwl:id "DOID:0050876" ;
+  rdfs:label "Caroli disease" .
+
+
+###  http://purl.obolibrary.org/obo/DOID_0060262
+obo:DOID_0060262 rdf:type owl:Class ;
+  rdfs:subClassOf obo:DOID_77 ;
+  obo:IAO_0000115 "A gastrointestinal system disease that is located_in the gallbladder" ;
+  obo:IAO_0000119 "Human Disease Ontology" ;
+  oboInOwl:hasDbXref "ICD10CM:K82.9" ,
+  "ICD9CM:575.9" ,
+  "MESH:D005705" ,
+  "NCI:C34631" ,
+  "SNOMEDCT_US_2020_09_01:155807008" ;
+  oboInOwl:hasOBONamespace "disease_ontology" ;
+  oboInOwl:id "DOID:0060262" ;
+  rdfs:label "gallbladder disease" .
+
+
+###  http://purl.obolibrary.org/obo/DOID_10211
+obo:DOID_10211 rdf:type owl:Class ;
+  rdfs:subClassOf obo:DOID_0060262 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:CAROLIO_0000222 ;
+    owl:someValuesFrom obo:SYMP_0000499
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0004022 ;
+    owl:someValuesFrom obo:CAROLIO_0001000
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0004022 ;
+    owl:someValuesFrom obo:DOID_0050876
+  ] ;
+  obo:IAO_0000115 "The presence of calculi in the gallbladder." ;
+  obo:IAO_0000119 "Human Disaease Ontology" ;
+  oboInOwl:hasDbXref "ICD9CM:574.5" ,
+  "MONDO:12672" ,
+  "SNOMEDCT_US_2020_09_01:197397004" ,
+  "UMLS_CUI:C0006739" ;
+  oboInOwl:hasOBONamespace "disease_ontology" ;
+  oboInOwl:id "DOID:10211" ;
+  rdfs:label "cholelithiasis" .
+
+
+###  http://purl.obolibrary.org/obo/DOID_104
+obo:DOID_104 rdf:type owl:Class ;
+  rdfs:subClassOf obo:DOID_4 ;
+  obo:IAO_0000115 "A disease by infectious agent that results_in infection, has_material_basis_in Bacteria." ;
+  obo:IAO_0000119 "Human Disease Ontology" ;
+  oboInOwl:hasDbXref "ICD10CM:A49.9" ,
+  "MESH:D001424" ,
+  "NCI:C2890" ,
+  "SNOMEDCT_US_2020_09_01:87628006" ,
+  "UMLS_CUI:C0004623" ;
+  oboInOwl:hasOBONamespace "disease_ontology" ;
+  oboInOwl:id "DOID:104" ;
+  rdfs:label "bacterial infectious disease" .
+
+
+###  http://purl.obolibrary.org/obo/DOID_10762
+obo:DOID_10762 rdf:type owl:Class ;
+  rdfs:subClassOf obo:DOID_272 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0002452 ;
+    owl:someValuesFrom obo:SYMP_0000526
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0004022 ;
+    owl:someValuesFrom obo:CAROLIO_0001000
+  ] ;
+  obo:IAO_0000115 "Portal hypertension is abnormally increased portal venous pressure – blood pressure in the portal vein and its branches, that drain from most of the intestine to the liver." ;
+  obo:IAO_0000119 "Human Disease Ontology" ;
+  oboInOwl:hasDbXref "GARD:8229" ,
+  "ICD10CM:K76.6" ,
+  "ICD9CM:572.3" ,
+  "MESH:D006975" ,
+  "NCI:C3119" ,
+  "NOMEDCT_US_2020_09_01:155821005" ;
+  oboInOwl:hasOBONamespace "disease_ontology" ;
+  oboInOwl:id "DOID:10762" ;
+  rdfs:label "portal hypertension" .
+
+
+###  http://purl.obolibrary.org/obo/DOID_272
+obo:DOID_272 rdf:type owl:Class ;
+  rdfs:subClassOf obo:DOID_409 ;
+  obo:IAO_0000115 "A vascular disease that is located_in the liver." ;
+  obo:IAO_0000119 "Human Disease Ontology" ;
+  oboInOwl:hasDbXref "NCI:C35442" ,
+  "SNOMEDCT_US_2021_09_01:235878005" ,
+  "UMLS_CUI:C0400923" ;
+  oboInOwl:hasOBONamespace "disease_ontology" ;
+  oboInOwl:hasRelatedSynonym "vascular disorder of liver" ;
+  oboInOwl:id "DOID:272" ;
+  rdfs:label "hepatic vascular disease" .
+
+
+###  http://purl.obolibrary.org/obo/DOID_3118
+obo:DOID_3118 rdf:type owl:Class ;
+  rdfs:subClassOf obo:DOID_77 ;
+  obo:IAO_0000115 "A gastrointestinal system disease that is located_in the liver and/or biliary tract." ;
+  obo:IAO_0000119 "Human Disaease Ontology" ;
+  oboInOwl:hasDbXref "MESH:D004066" ,
+  "UMLS_CUI:C0267792" ;
+  oboInOwl:hasOBONamespace "disease_ontology" ;
+  oboInOwl:id "DOID:3118" ;
+  rdfs:label "hepatobiliary disease" .
+
+
+###  http://purl.obolibrary.org/obo/DOID_4
+obo:DOID_4 rdf:type owl:Class ;
+  rdfs:subClassOf owl:Thing ;
+  obo:IAO_0000115 "A disease is a disposition (i) to undergo pathological processes that (ii) exists in an organism because of one or more disorders in that organism." ;
+  obo:IAO_0000119 "Human Disease Ontology" ;
+  oboInOwl:hasDbXref "MONDO:0700096" ,
+  "OGMS:0000031" ;
+  oboInOwl:hasOBONamespace "disease_ontology" ;
+  oboInOwl:id "DOID:4" ;
+  rdfs:label "disease" .
+
+
+###  http://purl.obolibrary.org/obo/DOID_409
+obo:DOID_409 rdf:type owl:Class ;
+  rdfs:subClassOf obo:DOID_3118 ;
+  obo:IAO_0000115 "is a hepatobiliary disease that involves any of several conditions that can affect and damage the liver." ;
+  obo:IAO_0000119 "https://my.clevelandclinic.org/health/diseases/17179-liver-disease" ;
+  oboInOwl:hasAlternativeId "DOID: 2164" ,
+  "DOID: 2165" ,
+  "DOID:46" ;
+  oboInOwl:hasDbXref "ICD10CM:K76.9" ,
+  "ICD9CM:573.9" ,
+  "MESH:D008107" ,
+  "NCI:C3196" ,
+  "SNOMEDCT_US_2020_09_01:62857009" ,
+  "UMLS_CUI:C0023895" ;
+  oboInOwl:hasOBONamespace "disease_ontology" ;
+  oboInOwl:id "DOID:409" ;
+  rdfs:label "liver disease" .
+
+
+###  http://purl.obolibrary.org/obo/DOID_4138
+obo:DOID_4138 rdf:type owl:Class ;
+  rdfs:subClassOf obo:DOID_9741 ;
+  obo:IAO_0000115 "disease of the bile ducts" ;
+  obo:IAO_0000119 "Human Disaease Ontology" ;
+  oboInOwl:hasDbXref "DOID:4138" ,
+  "MESH:D001649" ,
+  "SNOMEDCT_US_2020_09_01:118926004" ,
+  "UMLS_CUI:C0005395" ;
+  oboInOwl:hasOBONamespace "disease_ontology" ;
+  oboInOwl:id "DOID:4138" ;
+  rdfs:label "bile duct disease" .
+
+
+###  http://purl.obolibrary.org/obo/DOID_4606
+obo:DOID_4606 rdf:type owl:Class ;
+  rdfs:subClassOf obo:DOID_4138 ;
+  obo:IAO_0000115 "A biliary tract cancer that is located_in the bile duct." ;
+  obo:IAO_0000119 "Human Disease Ontology" ;
+  oboInOwl:hasAlternativeId "DOID:10019" ;
+  oboInOwl:hasDbXref "ICD10CM:C24.0" ,
+  "MESH:D001650" ,
+  "NCI:C2898" ,
+  "NCI:C7483" ,
+  "SNOMEDCT_US_2020_09_01:93790004" ,
+  "UMLS_CUI:C0005396" ,
+  "UMLS_CUI:C0153453" ;
+  oboInOwl:hasOBONamespace "disease_ontology" ;
+  oboInOwl:id "DOID:4606" ;
+  rdfs:label "bile duct cancer" .
+
+
+###  http://purl.obolibrary.org/obo/DOID_4896
+obo:DOID_4896 rdf:type owl:Class ;
+  rdfs:subClassOf obo:DOID_4897 ;
+  obo:IAO_0000115 "A bile duct carcinoma that derives_from epithelial cells of glandular origin." ;
+  obo:IAO_0000119 "Human Disease Ontology" ;
+  oboInOwl:hasDbXref "NCI:C27813" ,
+  "SNOMEDCT_US_2021_09_01:70179006" ,
+  "UMLS_CUI:C1370800" ;
+  oboInOwl:hasOBONamespace "disease_ontology" ;
+  oboInOwl:id "DOID:4896" ;
+  rdfs:label "bile duct adenocarcinoma" .
+
+
+###  http://purl.obolibrary.org/obo/DOID_4897
+obo:DOID_4897 rdf:type owl:Class ;
+  rdfs:subClassOf obo:DOID_4606 ;
+  obo:IAO_0000115 "A bile duct cancer that has_material_basis_in abnormally proliferating cells derives_from epithelial cells." ;
+  obo:IAO_0000119 "Human Disease Ontology" ;
+  oboInOwl:hasDbXref "NCI:C27814" ,
+  "SNOMEDCT_US_2021_09_01:70179006" ,
+  "UMLS_CUI:C0740277" ;
+  oboInOwl:hasOBONamespace "disease_ontology" ;
+  oboInOwl:id "DOID:4897" ;
+  rdfs:label "bile duct carcinoma" .
+
+
+###  http://purl.obolibrary.org/obo/DOID_4947
+obo:DOID_4947 rdf:type owl:Class ;
+  rdfs:subClassOf obo:DOID_4896 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0004022 ;
+    owl:someValuesFrom obo:CAROLIO_0001000
+  ] ;
+  obo:IAO_0000115 "A bile duct adenocarcinoma that has_material_basis_in bile duct epithelial cells." ;
+  obo:IAO_0000119 "Human Disease Ontology" ;
+  oboInOwl:hasAlternativeId "DOID:5249" ;
+  oboInOwl:hasDbXref "ICD10CM:C22.1" ,
+  "MESH:D018281" ,
+  "NCI:C4436" ,
+  "NCI:C8265" ,
+  "SNOMEDCT_US_2020_09_01:70179006" ,
+  "UMLS_CUI:C0206698" ,
+  "UMLS_CUI:C0280725" ;
+  oboInOwl:hasOBONamespace "disease_ontology" ;
+  oboInOwl:id "DOID:4947" ;
+  rdfs:label "cholangiocarcinoma" .
+
+
+###  http://purl.obolibrary.org/obo/DOID_77
+obo:DOID_77 rdf:type owl:Class ;
+  rdfs:subClassOf obo:DOID_4 ;
+  obo:IAO_0000115 "A disease of anatomical entity that is located_in the gastrointestinal tract." ;
+  obo:IAO_0000119 "Human Disaease Ontology" ;
+  oboInOwl:hasAlternativeId "DOID:27" ,
+  "DOID:944" ;
+  oboInOwl:hasDbXref "ICD10CM:K92.9" ,
+  "MESH:D004066" ,
+  "SNOMEDCT_US_2020_09_01:53619000" ,
+  "UMLS_CUI:C0012242" ;
+  oboInOwl:hasOBONamespace "disease_ontology" ;
+  oboInOwl:id "DOID:77" ;
+  rdfs:label "gastrointestinal system disease" .
+
+
+###  http://purl.obolibrary.org/obo/DOID_899
+obo:DOID_899 rdf:type owl:Class ;
+  rdfs:subClassOf obo:DOID_4138 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0004022 ;
+    owl:someValuesFrom obo:CAROLIO_0001000
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0004022 ;
+    owl:someValuesFrom obo:DOID_0050876
+  ] ;
+  obo:IAO_0000115 "congenital anomaly of the duct (tube) that transports bile from the liver to the gall bladder and small intestine." ;
+  obo:IAO_0000119 "Human Disease Ontology" ;
+  oboInOwl:hasDbXref "ICD10CM:Q44.4" ,
+  "MESH:D015529" ,
+  "NCI:C2943" ,
+  "SNOMEDCT_US_2020_09_01:30533003" ,
+  "UMLS_CUI:C0008340" ;
+  oboInOwl:hasOBONamespace "disease_ontology" ;
+  oboInOwl:id "DOID:899" ;
+  rdfs:label "choledochal cyst" .
+
+
+###  http://purl.obolibrary.org/obo/DOID_9446
+obo:DOID_9446 rdf:type owl:Class ;
+  rdfs:subClassOf obo:DOID_4138 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0002452 ;
+    owl:someValuesFrom obo:SYMP_0000295
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0002452 ;
+    owl:someValuesFrom obo:SYMP_0000432
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0002452 ;
+    owl:someValuesFrom obo:SYMP_0000458
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0002452 ;
+    owl:someValuesFrom obo:SYMP_0000539
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0002452 ;
+    owl:someValuesFrom obo:SYMP_0000613
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0002452 ;
+    owl:someValuesFrom obo:SYMP_0000682
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0002452 ;
+    owl:someValuesFrom obo:SYMP_0000833
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0002452 ;
+    owl:someValuesFrom obo:SYMP_0000839
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0004022 ;
+    owl:someValuesFrom obo:CAROLIO_0001000
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0004022 ;
+    owl:someValuesFrom obo:DOID_0050876
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:RO_0004022 ;
+    owl:someValuesFrom obo:DOID_10211
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:CAROLIO_0004222 ;
+    owl:someValuesFrom xsd:integer
+  ] ;
+  obo:IAO_0000115 "A bile duct disease that is an inflammation of the bile duct." ;
+  obo:IAO_0000119 "Human Disease Ontology" ;
+  oboInOwl:hasDbXref "ICD10CM:K83.0" ,
+  "ICD9CM:576.1" ,
+  "MESH:D002761" ,
+  "MONDO:0004789" ,
+  "NCI:C26718" ,
+  "SNOMEDCT_US_2020_09_01:155831003" ,
+  "UMLS_CUI:C0008311" ;
+  oboInOwl:hasOBONamespace "disease_ontology" ;
+  oboInOwl:id "DOID:9446" ;
+  rdfs:label "cholangitis" .
+
+
+###  http://purl.obolibrary.org/obo/DOID_9741
+obo:DOID_9741 rdf:type owl:Class ;
+  rdfs:subClassOf obo:DOID_3118 ;
+  obo:IAO_0000115 "disease of the billary tract" ;
+  obo:IAO_0000119 "Human Disaease Ontology" ;
+  oboInOwl:hasDbXref "ICD10CM:K83.9" ,
+  "MESH:D001660" ,
+  "SNOMEDCT_US_2020_09_01:5235004" ,
+  "UMLS_CUI:C0005424" ;
+  oboInOwl:hasOBONamespace "disease_ontology" ;
+  oboInOwl:id "DOID:9741" ;
+  rdfs:label "biliary tract disease" .
+
+
+###  http://purl.obolibrary.org/obo/OGMS_0000090
+obo:OGMS_0000090 rdf:type owl:Class ;
+  rdfs:subClassOf owl:Thing ;
+  obo:IAO_0000115 "is a planned process whose completion is hypothesized by a health care provider to eliminate, prevent, or alleviate a disorder, the signs and symptoms of a disorder, or a pathological process." ;
+  obo:IAO_0000119 "ogms" ;
+  oboInOwl:hasOBONamespace "ogms" ;
+  oboInOwl:id "OGMS:0000090" ;
+  rdfs:label "treatment" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000099
+obo:SYMP_0000099 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000892 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:CAROLIO_0000224 ;
+    owl:someValuesFrom obo:CAROLIO_0000410
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:CAROLIO_0004111 ;
+    owl:someValuesFrom xsd:integer
+  ] ;
+  obo:IAO_0000115 "A sensation perception where there is an unpleasant sensation that usually indicates the body is threatened or damaged. The sensation may be sharp or dull, short-lived or chronic, intermittent or continual, confined to one area or spread over the entire body." ;
+  obo:IAO_0000119 "Symtom Ontology" ;
+  oboInOwl:hasDbXref "DIOD:0050876" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:id "SYMP:0000099" ;
+  rdfs:label "pain" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000146
+obo:SYMP_0000146 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000459 ;
+  obo:IAO_0000115 "is a symptom in feces and droppings" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:hasRelatedSynonym "fecal" ;
+  oboInOwl:id "SYMP:0000146" ;
+  rdfs:label "feces and droppings symptom" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000180
+obo:SYMP_0000180 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000459 ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:id "SYMP:0000180" ;
+  rdfs:label "liver symptom" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000188
+obo:SYMP_0000188 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000461 ;
+  obo:IAO_0000115 "is a discomfort symptom anywhere in the abdomen region" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:hasRelatedSynonym "abdomen pain" ,
+  "abdominal pain" ;
+  oboInOwl:id "SYMP:0000188" ;
+  rdfs:label "abdominal discomfort" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000295
+obo:SYMP_0000295 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000180 ;
+  obo:IAO_0000115 "A liver symptom that is defined as a pus-filled mass in the liver that can develop from injury to the liver or an intraabdominal infection disseminated from the portal circulation." ;
+  obo:IAO_0000119 "https://www.ncbi.nlm.nih.gov/books/NBK538230/#:~:text=A%20liver%20abscess%20is%20defined,caused%20by%20parasites%20and%20fungi." ;
+  oboInOwl:hasDbXref "SYMP:0000295" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:id "SYMP:0000295" ;
+  rdfs:label "hepatic abscess" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000323
+obo:SYMP_0000323 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000146 ;
+  obo:IAO_0000115 "is a feces and droppings symptom that is characterized by the passage of dark tarry stools containing decomposing blood that is usually an indication of bleeding in the upper part of the alimentary canal and especially the esophagus, stomach, and duodenum." ;
+  obo:IAO_0000119 "Symptom Ontology" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:hasRelatedSynonym "melaena" ;
+  oboInOwl:id "SYMP:0000323" ;
+  rdfs:label "melena" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000410
+obo:SYMP_0000410 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000462 ;
+  oboInOwl:hasDbXref "DIOD:0050876" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:id "SYMP:0000410" ;
+  rdfs:label "neurological and physiological symptom" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000421
+obo:SYMP_0000421 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000146 ;
+  obo:IAO_0000115 "a feces and droppings symptom that is the passage of fresh blood per anus, usually in or with stools." ;
+  obo:IAO_0000119 "https://www.ncbi.nlm.nih.gov/books/NBK201/" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:id "SYMP:0000421" ;
+  rdfs:label "hematochezia" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000432
+obo:SYMP_0000432 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000488 ;
+  obo:IAO_0000115 "\"Itching is a skin and integumentary tissue symptom characterized as an uneasy irritating sensation in the upper surface of the skin usually held to result from mild stimulation of pain receptors.\"^^xsd:string" ;
+  obo:IAO_0000119 "Symptom Ontology" ;
+  oboInOwl:hasDbXref "DIOD:0050876" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:hasRelatedSynonym "pruritus" ;
+  oboInOwl:id "SYMP:0000432" ;
+  rdfs:label "itching" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000458
+obo:SYMP_0000458 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000459 ;
+  obo:IAO_0000115 "Nausea is a digestive system symptom characterized by an uneasy or unsettled feeling in the stomach together with an urge to vomit." ;
+  obo:IAO_0000119 "Symptom Ontology" ;
+  oboInOwl:hasDbXref "DIOD:0050876" ,
+  "ICD9CM_2005:787.02" ,
+  "UMLS_CUI:C0375548" ,
+  "UMLS_ICD9CM_2005_AUI:A0750850" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:id "SYMP:0000458" ;
+  rdfs:label "nausea" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000459
+obo:SYMP_0000459 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000462 ;
+  obo:IAO_0000115 "Symptoms of the Digestive System" ;
+  oboInOwl:hasDbXref "DIOD:0050876" ,
+  "ICD9CM_2005:787" ,
+  "UMLS_CUI:C0159058" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:id "SYMP:0000459" ;
+  rdfs:label "digestive system symptom" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000461
+obo:SYMP_0000461 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000462 ;
+  obo:IAO_0000115 "symptoms in the abdomen" ,
+  "symptoms in the part of the body between the thorax and the pelvis with the exception of the back." ;
+  obo:IAO_0000119 "https://www.merriam-webster.com/dictionary/abdomen#medicalDictionary" ;
+  oboInOwl:hasDbXref "DIOD:005076" ,
+  "ICD9CM_2005:789" ,
+  "ICD9CM_2005:789.9" ,
+  "UMLS_CUI:C0159065" ,
+  "UMLS_ICD9CM_2005_AUI:A0284267" ,
+  "UMLS_ICD9CM_2005_AUI:A0284268" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:id "SYMP:0000461" ;
+  rdfs:label "abdominal symptom" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000462
+obo:SYMP_0000462 rdf:type owl:Class ;
+  rdfs:subClassOf owl:Thing ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:CAROLIO_0004222 ;
+    owl:someValuesFrom xsd:integer
+  ] ;
+  obo:IAO_0000115 "A process experienced by the patient, which can only be experienced by the patient, that is hypothesized to be clinically relevant." ;
+  obo:IAO_0000119 "ogms" ;
+  oboInOwl:hasDbXref "OGMS:0000020" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:id "SYMP:0000462" ;
+  rdfs:label "symptom" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000480
+obo:SYMP_0000480 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000462 ;
+  oboInOwl:hasDbXref "DIOD:0050876" ,
+  "UMLS_CUI:C0159033" ,
+  "UMLS_ICD9CM_2005_AUI:A0284131" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:id "SYMP:0000480" ;
+  rdfs:label "nervous system symptom" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000484
+obo:SYMP_0000484 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000461 ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty obo:CAROLIO_0000224 ;
+    owl:someValuesFrom obo:CAROLIO_0000410
+  ] ;
+  obo:IAO_0000115 "is a type of pain that someone experiences when they apply pressure to their abdomen." ;
+  obo:IAO_0000119 "https://www.medicalnewstoday.com/articles/325126" ;
+  oboInOwl:hasDbXref "DIOD:0050876" ,
+  "ICD9CM_2005:789.6" ,
+  "ICD9CM_2005:789.60" ,
+  "UMLS_CUI:C0232498" ,
+  "UMLS_ICD9CM_2005_AUI:A0387353" ,
+  "UMLS_ICD9CM_2005_AUI:A0637161" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:id "SYMP:0000484" ;
+  rdfs:label "abdominal tenderness" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000488
+obo:SYMP_0000488 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000462 ;
+  oboInOwl:hasDbXref "DIOD:0050876" ,
+  "ICD9CM_2005:782" ,
+  "ICD9CM_2005:782.9" ,
+  "UMLS_CUI:C0159037" ,
+  "UMLS_ICD9CM_2005_AUI:A0284146" ,
+  "UMLS_ICD9CM_2005_AUI:A0284161" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:id "SYMP:0000488" ;
+  rdfs:label "skin and integumentary tissue symptom" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000499
+obo:SYMP_0000499 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000484 ;
+  obo:IAO_0000115 "is a type of pain that someone experiences when they apply pressure to their upper quadrant abdominal area" ;
+  obo:IAO_0000119 "https://www.mountsinai.org/health-library/symptoms/point-tenderness-abdomen" ;
+  oboInOwl:hasDbXref "DIOD:0050876" ,
+  "ICD9CM_2005:789.61" ,
+  "UMLS_CUI:C0238571" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:id "SYMP:0000499" ;
+  rdfs:label "right upper quadrant abdominal tenderness" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000526
+obo:SYMP_0000526 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000461 ;
+  obo:IAO_0000115 "An abdominal symptom consisting of an abnormal accumulation of serous fluid in the spaces between tissues and organs in the cavity of the abdomen." ;
+  obo:IAO_0000119 "Symptom Ontology" ;
+  oboInOwl:hasDbXref "ICD9CM_2005:789.5" ,
+  "UMLS_CUI:C0003962" ,
+  "UMLS_ICD9CM_2005_AUI:A0026882" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:hasRelatedSynonym "hydroperitoneum" ;
+  oboInOwl:id "SYMP:0000526" ;
+  rdfs:label "ascites" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000539
+obo:SYMP_0000539 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000488 ;
+  obo:IAO_0000115 "\"Jaundice is a skin and integumentary tissue symptom characterized as a skin and integumentary symptom where a yellowish pigmentation of the skin, tissues, and certain body fluids is caused by the deposition of bile pigments that follows interference with normal production and discharge of bile (as in certain liver diseases) or excessive breakdown of red blood cells (as after internal hemorrhage or in various hemolytic states).\"^^xsd:string" ;
+  obo:IAO_0000119 "Symptom Ontology" ;
+  oboInOwl:hasDbXref "DIOD:0050876" ,
+  "ICD9CM_2005:782.4" ,
+  "UMLS_CUI:C0476232" ,
+  "UMLS_ICD9CM_2005_AUI:A0243785" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:hasRelatedSynonym "icteric" ,
+  "icterus" ;
+  oboInOwl:id "SYMP:0000539" ;
+  rdfs:label "jaundice" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000613
+obo:SYMP_0000613 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000410 ;
+  obo:IAO_0000115 "Fever is a neurological and physiological symptom characterized by a rise of body temperature above the normal whether a natural response (as to infection) or artificially induced for therapeutic reasons." ;
+  obo:IAO_0000119 "Symptom Ontology" ;
+  oboInOwl:hasDbXref "DIOD:0050876" ,
+  "ICD9CM_2005:780.6" ,
+  "UMLS_CUI:C0015967" ,
+  "UMLS_ICD9CM_2005_AUI:A0058972" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:hasRelatedSynonym "pyrexia" ;
+  oboInOwl:id "SYMP:0000613" ;
+  rdfs:label "fever" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000682
+obo:SYMP_0000682 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000480 ;
+  obo:IAO_0000115 "is a nervous system symptom that causes changes in consciousness and symptoms that can affect many organ systems. Many causes are treatable and don’t affect long-term well-being." ;
+  obo:IAO_0000119 "https://my.clevelandclinic.org/health/diseases/23159-altered-mental-status-ams#:~:text=Certain%20illnesses%2C%20chronic%20disorders%20and,long%2Dterm%20well%2Dbeing." ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:id "SYMP:0000682" ;
+  rdfs:label "altered mental status" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000833
+obo:SYMP_0000833 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000099 ;
+  obo:IAO_0000115 "Visceral pain is a pain originated from organ tissues of the thorax, abdomen, or pelvis, It characterizes as deep, vague, difficult to locate pain that radiates away from the affected organ." ;
+  obo:IAO_0000119 "Symptom Ontology" ;
+  oboInOwl:hasDbXref "DIOD:0050876" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:id "SYMP:0000833" ;
+  rdfs:comment "syn: pain in the truck area of the body, abdominal pain" ;
+  rdfs:label "visceral pain" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000839
+obo:SYMP_0000839 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000099 ;
+  obo:IAO_0000115 "Acute pain is a pain that is severe but lasts a relatively short time." ;
+  obo:IAO_0000119 "Symptom Ontology" ;
+  oboInOwl:hasDbXref "DIOD:0050876" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:id "SYMP:0000839" ;
+  rdfs:comment "pain of short duration, lt= 3month" ;
+  rdfs:label "acute pain" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000867
+obo:SYMP_0000867 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000459 ;
+  obo:IAO_0000115 "A digestive system symptom characterized by bleeding from one or more of the areas of the digestive or gastrointestinal (GI) tract that includes the espophagus, stomach, small intestine, large intestine or colon, rectum and anus." ,
+  "Symptom Ontology" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:id "SYMP:0000867" ;
+  rdfs:label "gastrointestinal bleeding" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000882
+obo:SYMP_0000882 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000613 ;
+  obo:IAO_0000115 "High fever is a fever that involved an elevated temperature." ;
+  obo:IAO_0000119 "Symptom Ontology" ;
+  oboInOwl:hasDbXref "DIOD:0050876" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:id "SYMP:0000882" ;
+  rdfs:label "high fever" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0000892
+obo:SYMP_0000892 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000480 ;
+  obo:IAO_0000115 "Sensation perception is a nervous system symptom where the information perceived by sensory receptors are interpreted." ;
+  obo:IAO_0000119 "Symptom Ontology" ;
+  oboInOwl:hasDbXref "DIOD:0050876" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:id "SYMP:0000892" ;
+  rdfs:label "sensation perception" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0019145
+obo:SYMP_0019145 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0000459 ;
+  obo:IAO_0000115 "Vomiting is a digestive system symptom characterized by throwing up the stomach contents." ;
+  obo:IAO_0000119 "Symptom Ontology" ;
+  oboInOwl:hasDbXref "DIOD:0050876" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:hasRelatedSynonym "emesis" ,
+  "throwing up" ;
+  oboInOwl:id "SYMP:0019145" ;
+  rdfs:label "vomiting" .
+
+
+###  http://purl.obolibrary.org/obo/SYMP_0019147
+obo:SYMP_0019147 rdf:type owl:Class ;
+  rdfs:subClassOf obo:SYMP_0019145 ;
+  obo:IAO_0000115 "A vomiting where there is vomiting of blood." ;
+  obo:IAO_0000119 "Symptom Ontology" ;
+  oboInOwl:hasOBONamespace "symptoms" ;
+  oboInOwl:hasRelatedSynonym "bloody vomit" ,
+  "haematemesis" ,
+  "vomiting blood" ;
+  oboInOwl:id "SYMP:0019147" ;
+  rdfs:label "hematemesis" .
+
+
+#################################################################
+#    General axioms
+#################################################################
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( obo:CAROLIO_0000411
+      obo:CAROLIO_0000412
+      obo:CAROLIO_0000413
+      obo:CAROLIO_0000414
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( obo:CAROLIO_0003100
+      obo:CAROLIO_0003200
+      obo:CAROLIO_0003300
+      obo:CAROLIO_0003400
+      obo:CAROLIO_0003500
+    )
+  ] .
+
+
+[ rdf:type owl:AllDisjointClasses ;
+    owl:members ( obo:SYMP_0000410
+      obo:SYMP_0000459
+      obo:SYMP_0000461
+      obo:SYMP_0000480
+      obo:SYMP_0000488
+    )
+  ] .
+
+
+###  Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi

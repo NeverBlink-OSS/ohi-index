@@ -17,8 +17,10 @@ publishers:
   - name: "evidencegraph"
     link: "https://github.com/evidencegraph"
 contributors:
-  - name: "https://github.com/jniestroy"
-  - name: "https://github.com/mlev71"
+  - name: "Justin Niestroy"
+    link: "https://github.com/jniestroy"
+  - name: "Max Levinson"
+    link: "https://github.com/mlev71"
 description: "The Evidence Graph ontology extends core concepts from the W3C Provenance Ontology PROV-O and Bioschemas' Profiles to describe evidence for correctness of findings in biomedical publications."
 keywords: []
 domains: [data-and-metadata, science-and-research]

@@ -27,6 +27,7 @@ contributors:
     link: "http://sergxf.wixsite.com/dungbeetles"
 description: "The Coleoptera Anatomy Ontology contains terms used for describing the anatomy and phenotype of beetles in biodiversity research."
 keywords: ["anatomy and development", "insect anatomy", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/insect-morphology/colao"]
 sources:
   - url: https://github.com/insect-morphology/colao/blob/4bb46b9502ad08208b0bbbe62ac66adfb45dcf6c/colao.owl

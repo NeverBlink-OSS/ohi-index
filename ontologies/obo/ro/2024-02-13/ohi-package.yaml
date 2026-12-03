@@ -17,6 +17,7 @@ publishers:
     link: "https://oborel.github.io/"
 description: "OBO relations between biological and other entities, such as part of and participates in, with the axioms of its imports merged in."
 keywords: ["relations", "biology", "OBO"]
+domains: [foundational-ontologies, molecular-and-cell-biology]
 originalSources: ["https://github.com/oborel/obo-relations", "https://oborel.github.io"]
 sources:
   - url: https://github.com/oborel/obo-relations/blob/v2024-02-13/ro.owl

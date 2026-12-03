@@ -16,6 +16,7 @@ publishers:
     link: "https://fairsharing.org/"
 description: "A project supporting the DRAO application ontology, a hierarchy of specific research domains and descriptors which imports subsets of terms from over 40 publicly-available terminologies."
 keywords: ["agriculture", "biomedical science", "classification", "computer science", "earth science", "environmental science", "fair", "fairsharing"]
+domains: [science-and-research]
 originalSources: ["https://github.com/FAIRsharing/domain-ontology"]
 sources:
   - url: https://github.com/FAIRsharing/domain-ontology/blob/8f2f84204506e70e929e7fd0a5f0370d08d671f9/DRAO.owl

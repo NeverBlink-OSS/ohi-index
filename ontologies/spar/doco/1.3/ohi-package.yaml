@@ -18,6 +18,7 @@ publishers:
     link: "https://opencitations.net/"
 description: "Ontology of the structural and rhetorical components of documents, such as sections, paragraphs and figures."
 keywords: ["documents", "structure", "scholarly publications"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/doco"]
 sources:
   - url: https://sparontologies.github.io/doco/2015-07-03/doco.xml

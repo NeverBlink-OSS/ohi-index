@@ -26,6 +26,7 @@ publishers:
     link: "https://www.fiz-karlsruhe.de/"
 description: "A mid-level ontology for representing metadata related to NFDI resources, including individuals, organizations, projects, data portals, and more."
 keywords: ["nfdi-matwerk", "ontology", "other subjects"]
+domains: [science-and-research]
 originalSources: ["https://github.com/ISE-FIZKarlsruhe/nfdicore", "https://ise-fizkarlsruhe.github.io/nfdicore"]
 sources:
   - url: https://github.com/ISE-FIZKarlsruhe/nfdicore/blob/v3.0.0/nfdicore.owl

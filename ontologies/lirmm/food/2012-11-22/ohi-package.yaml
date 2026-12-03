@@ -18,6 +18,7 @@ publishers:
     link: "https://www.lirmm.fr/"
 description: "This ontology models the Food domain."
 keywords: ["Food"]
+domains: [agriculture-and-food]
 originalSources: ["http://data.lirmm.fr/ontologies/food.html"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/food/versions/2012-11-22.n3

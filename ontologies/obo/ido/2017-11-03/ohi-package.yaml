@@ -24,6 +24,7 @@ contributors:
   - name: "Jie Zheng"
 description: "A set of interoperable ontologies that will together provide coverage of the infectious disease domain."
 keywords: ["health", "OBO"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/infectious-disease-ontology/infectious-disease-ontology", "http://www.bioontology.org/wiki/index.php/Infectious_Disease_Ontology"]
 publications:
   - title: "The Infectious Disease Ontology in the age of COVID-19"

@@ -29,6 +29,7 @@ contributors:
     link: "http://www.birukou.eu"
 description: "Ontology of bibliometric data with all its modules: research career categories, review measures and standard bibliometric measures."
 keywords: ["bibliometrics", "research evaluation"]
+domains: [publishing-and-scholarly-communication, science-and-research]
 originalSources: ["https://github.com/SPAROntologies/bido"]
 publications:
   - title: "Osborne, F., Peroni, S., Motta, E. (2014). Clustering Citation Distributions for Semantic Categorization and Citation Prediction. In Proceedings of the 4th Workshop on Linked Science (LISC 2014): 24–35. http://ceur-ws.org/Vol-1282/lisc2014_submission_9.pdf"

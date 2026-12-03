@@ -1,4 +1,4 @@
-Tensile Stress Relaxation Test Ontology (TSRTO), by Beygi Nasrabadi, Hossein (www.orcid.org/0000-0002-3092-0532). KupferDigital project (www.materialdigital.de/project/1). Ontology IRI: https://gitlab.com/kupferdigital/process-graphs/relaxation-test/
+Tensile Stress Relaxation Test Ontology (TSRTO), by Hossein Beygi Nasrabadi. KupferDigital project (www.materialdigital.de/project/1). Ontology IRI: https://gitlab.com/kupferdigital/process-graphs/relaxation-test/
 
 Depends on no other package.
 

@@ -16,6 +16,7 @@ publishers:
     link: "https://github.com/Radiobiology-Informatics-Consortium"
 description: "RBO is an ontology for the effects of radiation on biota in terrestrial and space environments."
 keywords: ["environment", "radiation biology", "OBO"]
+domains: [molecular-and-cell-biology, earth-and-environment]
 originalSources: ["https://github.com/Radiobiology-Informatics-Consortium/RBO"]
 sources:
   - url: https://github.com/Radiobiology-Informatics-Consortium/RBO/blob/v2026-03-12/rbo.owl

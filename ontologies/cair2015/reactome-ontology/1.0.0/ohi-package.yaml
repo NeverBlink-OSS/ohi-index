@@ -18,6 +18,7 @@ publishers:
     link: "https://www.linkedin.com/in/robin-cai-b852a4ab/"
 description: "Ontology-first LinkML schema for Reactome with generated Python models, ontology artifacts, mappings, and docs from one curated source."
 keywords: ["Computer Science"]
+domains: [molecular-and-cell-biology]
 originalSources: ["https://github.com/cair2015/reactome-ontology"]
 sources:
   - url: https://github.com/cair2015/reactome-ontology/blob/eaacb0dcc61e64f23429d7ae3bb9d41a3cc2ad3a/src/reactome_ontology/schema/reactome_ontology.yaml

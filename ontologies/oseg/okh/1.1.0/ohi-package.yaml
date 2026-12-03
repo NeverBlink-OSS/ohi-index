@@ -16,6 +16,7 @@ publishers:
     link: "https://www.internetofproduction.org/"
 description: "Used for indexing, searching and comparing Open Source Hardware projects."
 keywords: ["Methods"]
+domains: [manufacturing-and-engineering]
 originalSources: ["https://github.com/iop-alliance/OpenKnowHow"]
 sources:
   - url: https://ontprox.dev.opensourceecology.de/?uri=https://raw.githubusercontent.com/iop-alliance/OpenKnowHow/master/src/spec/okh.ttl&file-ext=ttl

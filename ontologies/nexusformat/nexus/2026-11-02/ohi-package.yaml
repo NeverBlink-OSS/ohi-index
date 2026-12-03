@@ -16,6 +16,7 @@ publishers:
     link: "https://www.nexusformat.org/"
 description: "NeXus is a common data format for neutron, x-ray, and muon experimental data."
 keywords: ["fairmat", "muon", "neutron", "nfdi-matwerk", "ontology", "physics", "x-ray"]
+domains: [physics-and-astronomy, data-and-metadata]
 originalSources: ["https://github.com/nexusformat/NeXusOntology"]
 sources:
   - url: https://github.com/nexusformat/NeXusOntology/blob/28894d5d6afc11d1624687a4706c50563b5e34f2/ontology/NeXusOntology.owl

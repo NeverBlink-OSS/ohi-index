@@ -16,6 +16,7 @@ publishers:
     link: "https://www.fundacionctic.org/"
 description: "This vocabulary is used for modelling catalogs of datasets and its relationships with the datasets."
 keywords: ["Catalogs"]
+domains: [data-and-metadata]
 originalSources: ["http://data.fundacionctic.org/vocab/catalog/datasets.html"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/ds/versions/2011-11-05.n3

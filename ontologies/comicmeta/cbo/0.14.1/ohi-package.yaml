@@ -14,6 +14,7 @@ publishers:
   - name: "Sean Petiya"
 description: "A metadata vocabulary for describing comic books and comic book collections."
 keywords: ["Image", "Metadata"]
+domains: [media-and-entertainment, publishing-and-scholarly-communication]
 originalSources: ["https://github.com/comicmeta/ComicBookOntology"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/cbo/versions/2015-12-05.n3

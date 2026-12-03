@@ -16,6 +16,7 @@ publishers:
     link: "https://www.hl7.org/"
 description: "Classes of the FHIR W5 categorization (who, what, when, where, why) of FHIR resources and their elements."
 keywords: ["FHIR", "HL7", "health care"]
+domains: [health-and-medicine]
 originalSources: ["https://hl7.org/fhir/w5.html"]
 sources:
   - url: https://hl7.org/fhir/STU3/w5.ttl

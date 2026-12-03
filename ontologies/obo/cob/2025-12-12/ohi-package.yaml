@@ -51,6 +51,7 @@ contributors:
     link: "https://orcid.org/0009-0009-4008-3801"
 description: "COB brings together key terms from a wide range of OBO projects to improve interoperability."
 keywords: ["upper", "OBO"]
+domains: [foundational-ontologies]
 originalSources: ["https://github.com/OBOFoundry/COB", "https://obofoundry.org/COB"]
 sources:
   - url: https://github.com/OBOFoundry/COB/blob/v2025-12-12/cob.owl

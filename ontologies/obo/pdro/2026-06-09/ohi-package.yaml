@@ -18,6 +18,7 @@ publishers:
     link: "https://griis.ca"
 description: "An ontology to describe entities related to prescription of drugs."
 keywords: ["information", "clinical documentation", "OBO"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/OpenLHS/PDRO"]
 publications:
   - title: "The Prescription of Drug Ontology 2.0 (PDRO): More Than the Sum of Its Parts"

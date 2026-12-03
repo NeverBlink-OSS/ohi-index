@@ -17,6 +17,7 @@ publishers:
     link: "https://www.igs.umaryland.edu/"
 description: "An ontology of disease symptoms, with symptoms encompasing perceived changes in function, sensations or appearance reported by a patient indicative of a disease."
 keywords: ["health", "disease", "OBO"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/DiseaseOntology/SymptomOntology"]
 publications:
   - title: "GeMInA, Genomic Metadata for Infectious Agents, a geospatial surveillance pathogen database"

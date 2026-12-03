@@ -22,6 +22,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "Vocabulary for organizations with a legal status in a formal register, such as a business register."
 keywords: ["organizations", "business registers", "government"]
+domains: [economy-and-finance, government-and-public-sector]
 originalSources: ["https://www.w3.org/TR/vocab-regorg"]
 sources:
   - url: https://www.w3.org/ns/regorg

@@ -20,6 +20,7 @@ contributors:
   - name: "Pete Rivett"
 description: "Identifiers and the identification schemes that define them."
 keywords: ["OMG Commons", "identifiers"]
+domains: [data-and-metadata]
 originalSources: ["https://www.omg.org/spec/Commons"]
 sources:
   - url: https://www.omg.org/spec/Commons/20250801/Identifiers.rdf

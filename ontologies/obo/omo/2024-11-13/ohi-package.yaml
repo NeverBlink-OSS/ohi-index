@@ -51,6 +51,7 @@ publishers:
     link: "https://github.com/information-artifact-ontology"
 description: "An ontology specifies terms that are used to annotate ontology terms for all OBO ontologies."
 keywords: ["information", "ontology term annotation", "OBO"]
+domains: [knowledge-representation]
 originalSources: ["https://github.com/information-artifact-ontology/ontology-metadata"]
 sources:
   - url: https://github.com/information-artifact-ontology/ontology-metadata/blob/v2024-11-13/omo.owl

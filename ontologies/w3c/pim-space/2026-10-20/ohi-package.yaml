@@ -17,6 +17,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "Vocabulary for personal information management workspaces and storage, as used by Solid."
 keywords: ["Solid", "storage", "workspaces"]
+domains: [software-and-computing]
 originalSources: ["https://www.w3.org/ns/pim/space"]
 sources:
   - url: https://www.w3.org/ns/pim/space

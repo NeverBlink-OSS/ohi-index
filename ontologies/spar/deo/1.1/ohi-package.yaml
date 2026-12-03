@@ -18,6 +18,7 @@ publishers:
     link: "https://opencitations.net/"
 description: "Ontology of the rhetorical parts of a document, such as introduction, methods and conclusion."
 keywords: ["documents", "rhetoric", "scholarly publications"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/deo"]
 sources:
   - url: https://sparontologies.github.io/deo/2015-07-03/deo.xml

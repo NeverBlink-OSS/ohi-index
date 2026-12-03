@@ -17,6 +17,7 @@ publishers:
     link: "https://www.earthcube.org/resource_registry"
 description: "The Semantic Resource Types Vocabulary was created for NSF's EarthCube Program's Resource Repository."
 keywords: ["ontology", "semantic resource"]
+domains: [data-and-metadata]
 originalSources: ["https://github.com/earthcubearchitecture-ecresourcereg/srt", "http://cor.esipfed.org/ont/earthcube/srt"]
 sources:
   - url: https://github.com/earthcubearchitecture-ecresourcereg/srt/blob/f286fac5c885b6d9ebc0429b7f67ba05d47dc86c/srt.ttl

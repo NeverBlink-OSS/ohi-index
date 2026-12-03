@@ -1,0 +1,26 @@
+namespace: opensilex
+name: oepo
+version: "2018-06-06"
+language: owl
+syntax: turtle
+roots: [oepo.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "OpenSILEX - Ontology for Experimental Phenotypic Objects (OEPO)"
+authors:
+  - name: "Anne Tireau"
+  - name: "Llorenç Cabrera-Bosquet"
+  - name: "Pascal Neveu"
+publishers:
+  - name: "Anne Tireau"
+  - name: "Llorenç Cabrera-Bosquet"
+  - name: "Pascal Neveu"
+description: "The Ontology for Experimental Phenotypic Objects (OEPO), allows assigning types (e.g. Experimental organization and context, Environment type, Germplasm, Physical Object) to objects involved in phenotyping experiments and defining specialization hierarchy between them according to the specificities of the installations and experiments."
+keywords: []
+domains: [agriculture-and-food, science-and-research]
+originalSources: ["https://agroportal.eu/ontologies/OEPO"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

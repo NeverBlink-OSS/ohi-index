@@ -17,6 +17,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "W3C vocabulary for HTTP requests, responses and headers."
 keywords: ["HTTP", "web"]
+domains: [software-and-computing]
 originalSources: ["https://www.w3.org/TR/HTTP-in-RDF10"]
 sources:
   - url: https://www.w3.org/2011/http

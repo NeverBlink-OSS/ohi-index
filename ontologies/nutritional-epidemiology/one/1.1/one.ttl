@@ -1,0 +1,708 @@
+@prefix : <http://one.ugent.be/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix one: <http://one.ugent.be/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sio: <http://semanticscience.org/resource/> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix mesh: <http://purl.bioontology.org/ontology/MESH/> .
+@prefix ncit: <http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix topic: <http://edamontology.org/> .
+@base <http://one.ugent.be/> .
+
+<http://one.ugent.be/> rdf:type owl:Ontology ;
+  dc:creator "Chen Yang" ;
+  dc:title "Ontology for Nutritional Epidemiology" ;
+  owl:versionInfo "V1.1"@en .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.obolibrary.org/obo/IAO_0000115
+obo:IAO_0000115 rdf:type owl:AnnotationProperty ;
+  rdfs:label "definition"@en .
+
+
+###  http://purl.obolibrary.org/obo/IAO_0000119
+obo:IAO_0000119 rdf:type owl:AnnotationProperty ;
+  rdfs:label "definition source"@en .
+
+
+###  http://purl.org/dc/elements/1.1/creator
+dc:creator rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/title
+dc:title rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://one.ugent.be/NEcharacteristics
+one:NEcharacteristics rdf:type owl:ObjectProperty ;
+  rdfs:label "characteristics of Nutritional Epidemiological studies"@en .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C137684
+ncit:C137684 rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00066> ;
+  rdfs:label "Weekend"@en .
+
+
+###  http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C17048
+ncit:C17048 rdf:type owl:Class ;
+  rdfs:label "Questionnaire"@en .
+
+
+###  http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C25409
+ncit:C25409 rdf:type owl:Class ;
+  rdfs:label "Administration"@en .
+
+
+###  http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C48045
+ncit:C48045 rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00050> ;
+  rdfs:label "Precision"@en .
+
+
+###  http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C78688
+ncit:C78688 rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00047> ;
+  rdfs:label "Inter-rater reliability"@en .
+
+
+###  http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C78690
+ncit:C78690 rdf:type owl:Class ;
+  rdfs:label "Content Validity"@en .
+
+
+###  http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl#C86936
+ncit:C86936 rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00066> ;
+  rdfs:label "Weekday"@en .
+
+
+###  http://one.ugent.be/00001
+<http://one.ugent.be/00001> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00041> ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "Dietary assessment method"@en .
+
+
+###  http://one.ugent.be/00002
+<http://one.ugent.be/00002> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00001> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "Dietary records"@en .
+
+
+###  http://one.ugent.be/00003
+<http://one.ugent.be/00003> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00001> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "24-Hour recall"@en .
+
+
+###  http://one.ugent.be/00004
+<http://one.ugent.be/00004> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00001> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "Screener"@en .
+
+
+###  http://one.ugent.be/00005
+<http://one.ugent.be/00005> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00001> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "Food frequency questionnaire"@en .
+
+
+###  http://one.ugent.be/00006
+<http://one.ugent.be/00006> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00001> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "Diet history"@en .
+
+
+###  http://one.ugent.be/00007
+<http://one.ugent.be/00007> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00002> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "Dietary records:PDA-technologies"@en .
+
+
+###  http://one.ugent.be/00008
+<http://one.ugent.be/00008> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00002> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "Dietary records:Mobile phone-based technologies"@en .
+
+
+###  http://one.ugent.be/00009
+<http://one.ugent.be/00009> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00002> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "Dietary records:Camera-recorder-based technologies"@en .
+
+
+###  http://one.ugent.be/00010
+<http://one.ugent.be/00010> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00002> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "Dietary records:Tape-recorder-based technologies"@en .
+
+
+###  http://one.ugent.be/00011
+<http://one.ugent.be/00011> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00003> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "24-Hour Recall:Interactive computer-based technologies"@en .
+
+
+###  http://one.ugent.be/00012
+<http://one.ugent.be/00012> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00003> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "24-Hour Recall:Interactive web-based technologies"@en .
+
+
+###  http://one.ugent.be/00013
+<http://one.ugent.be/00013> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00004> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "Screener:Interactive computer-based technologies"@en .
+
+
+###  http://one.ugent.be/00014
+<http://one.ugent.be/00014> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00004> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "Screener:Interactive web-based technologies"@en .
+
+
+###  http://one.ugent.be/00015
+<http://one.ugent.be/00015> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00004> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "Screener:qualitative(only frequency)"@en .
+
+
+###  http://one.ugent.be/00016
+<http://one.ugent.be/00016> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00004> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "Screener:semi-quantitative"@en .
+
+
+###  http://one.ugent.be/00017
+<http://one.ugent.be/00017> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00004> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "Screener:quantitative"@en .
+
+
+###  http://one.ugent.be/00018
+<http://one.ugent.be/00018> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00005> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "FFQ:Interactive computer-based technologies"@en .
+
+
+###  http://one.ugent.be/00019
+<http://one.ugent.be/00019> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00005> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "FFQ:Interactive web-based technologies"@en .
+
+
+###  http://one.ugent.be/00020
+<http://one.ugent.be/00020> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00005> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "FFQ:qualitative"@en .
+
+
+###  http://one.ugent.be/00021
+<http://one.ugent.be/00021> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00005> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "FFQ:semi-quantitative"@en .
+
+
+###  http://one.ugent.be/00022
+<http://one.ugent.be/00022> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00005> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "FFQ:quantitative"@en .
+
+
+###  http://one.ugent.be/00023
+<http://one.ugent.be/00023> rdf:type owl:Class ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "Dietary intake data"@en .
+
+
+###  http://one.ugent.be/00024
+<http://one.ugent.be/00024> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00023> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "Unadjusted data"@en .
+
+
+###  http://one.ugent.be/00025
+<http://one.ugent.be/00025> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00023> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "Adjusted data for total energy intake using density method"@en .
+
+
+###  http://one.ugent.be/00026
+<http://one.ugent.be/00026> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00023> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "Adjusted data for total energy intake using residual method"@en .
+
+
+###  http://one.ugent.be/00027
+<http://one.ugent.be/00027> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00023> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "Estimates of usual intake from short-term measurements"@en .
+
+
+###  http://one.ugent.be/00028
+<http://one.ugent.be/00028> rdf:type owl:Class ;
+  rdfs:subClassOf ncit:C25409 ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Dietary assessment administration"@en .
+
+
+###  http://one.ugent.be/00029
+<http://one.ugent.be/00029> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00028> ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Proxy-administered"@en .
+
+
+###  http://one.ugent.be/00030
+<http://one.ugent.be/00030> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00028> ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Self-administered not verified by interviewer"@en .
+
+
+###  http://one.ugent.be/00031
+<http://one.ugent.be/00031> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00028> ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Self-administered and checked by interviewer"@en .
+
+
+###  http://one.ugent.be/00032
+<http://one.ugent.be/00032> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00028> ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Interview-administered"@en .
+
+
+###  http://one.ugent.be/00033
+<http://one.ugent.be/00033> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00028> ;
+  obo:IAO_0000115 "AMPM (Automated multiple-pass method): Computerized method for collecting interviewer-administered 24-h dietary recalls either in person or by telephone."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "Raper N et al. (2004). An overview of USDA's dietary intake data system. J Food Compos Anal 17:545-55."@en ;
+  rdfs:label "Interview-administered using AMPM"@en .
+
+
+###  http://one.ugent.be/00034
+<http://one.ugent.be/00034> rdf:type owl:Class ;
+  rdfs:subClassOf ncit:C17048 ;
+  obo:IAO_0000115 "Questionnaires: A predetermined set of questions used to collect data-clinical data, social status, occupational group, etc. This term is often applied to a seft-completed survey instrument, as contrasted with an interview schedule."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "Porta M. A dictionary of epidemiology. 6th ed. [internet]."@en ;
+  rdfs:label "Dietary assessment questionnaire"@en .
+
+
+###  http://one.ugent.be/00035
+<http://one.ugent.be/00035> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00034> ;
+  obo:IAO_0000115 "Questionnaires: A predetermined set of questions used to collect data-clinical data, social status, occupational group, etc. This term is often applied to a seft-completed survey instrument, as contrasted with an interview schedule."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "Porta M. A dictionary of epidemiology. 6th ed. [internet]."@en ;
+  rdfs:label "Self-developed questionnaires"@en .
+
+
+###  http://one.ugent.be/00036
+<http://one.ugent.be/00036> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00034> ;
+  obo:IAO_0000115 "Questionnaires: A predetermined set of questions used to collect data-clinical data, social status, occupational group, etc. This term is often applied to a seft-completed survey instrument, as contrasted with an interview schedule."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "Porta M. A dictionary of epidemiology. 6th ed. [internet]."@en ;
+  rdfs:label "Use of standardized questionnaire"@en .
+
+
+###  http://one.ugent.be/00037
+<http://one.ugent.be/00037> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00034> ;
+  obo:IAO_0000115 "Questionnaires: A predetermined set of questions used to collect data-clinical data, social status, occupational group, etc. This term is often applied to a seft-completed survey instrument, as contrasted with an interview schedule."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "Porta M. A dictionary of epidemiology. 6th ed. [internet]."@en ;
+  rdfs:label "Adopted other questionnaires"@en .
+
+
+###  http://one.ugent.be/00038
+<http://one.ugent.be/00038> rdf:type owl:Class ;
+  rdfs:subClassOf ncit:C78690 ;
+  obo:IAO_0000115 "Content validity: The extent to which the measurement incorporates the domain of the phenomenon under study. For example, a measurement of functional health status should embrace activities of daily living (occupational, family, and social functioning, etc.)."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "Porta M. A dictionary of epidemiology. 6th ed. [internet]."@en ;
+  rdfs:label "Content validity of dietary assessment questionnaire"@en .
+
+
+###  http://one.ugent.be/00039
+<http://one.ugent.be/00039> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00038> ;
+  obo:IAO_0000115 "Content validity: The extent to which the measurement incorporates the domain of the phenomenon under study. For example, a measurement of functional health status should embrace activities of daily living (occupational, family, and social functioning, etc.)."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "Porta M. A dictionary of epidemiology. 6th ed. [internet]."@en ;
+  rdfs:label "Verified content validity in another population"@en .
+
+
+###  http://one.ugent.be/00040
+<http://one.ugent.be/00040> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00038> ;
+  obo:IAO_0000115 "Content validity: The extent to which the measurement incorporates the domain of the phenomenon under study. For example, a measurement of functional health status should embrace activities of daily living (occupational, family, and social functioning, etc.)."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "Porta M. A dictionary of epidemiology. 6th ed. [internet]."@en ;
+  rdfs:label "Verified content validity in a comparable population in terms of both age and dietary habits"@en .
+
+
+###  http://one.ugent.be/00041
+<http://one.ugent.be/00041> rdf:type owl:Class ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Reference of dietary assessment questionnaire validation"@en .
+
+
+###  http://one.ugent.be/00042
+<http://one.ugent.be/00042> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00002> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "Dietary records: short term"@en .
+
+
+###  http://one.ugent.be/00043
+<http://one.ugent.be/00043> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00002> ;
+  obo:IAO_0000119 "Mariona Pinart et al. (2018). Joint Data Analysis in Nutritional Epidemiology: Identification of Observational Studies and Minimal Requirements. The Journal of Nutrition:148(2):285-297."@en ;
+  rdfs:label "Dietary records: long term weighted(>7 days)"@en .
+
+
+###  http://one.ugent.be/00044
+<http://one.ugent.be/00044> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00041> ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Objective method"@en .
+
+
+###  http://one.ugent.be/00045
+<http://one.ugent.be/00045> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00044> ;
+  obo:IAO_0000115 "Biomarker: A substance, structure, or process that can be measured in biological specimens or media and may be associated with health outcomes or biological effects. A cellular, biochemical, or molecular indicator of exposure; of biological, subclinical, or clinical effects; or of possible susceptibility. A biological indicator of internal dose, biologically effective dose, early biological response, altered structure, or altered function."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "Porta M. A dictionary of epidemiology. 6th ed. [internet]."@en ;
+  rdfs:label "Biomarker of dietary intake"@en .
+
+
+###  http://one.ugent.be/00046
+<http://one.ugent.be/00046> rdf:type owl:Class ;
+  rdfs:subClassOf obo:OBI_0302838 ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Validated information of dietary assessment questionnaire"@en .
+
+
+###  http://one.ugent.be/00047
+<http://one.ugent.be/00047> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00046> ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Properties of dietary assessment questionnaire"@en .
+
+
+###  http://one.ugent.be/00048
+<http://one.ugent.be/00048> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00046> ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Frequency options to identify between-person variations"@en .
+
+
+###  http://one.ugent.be/00049
+<http://one.ugent.be/00049> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00046> ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Food items lead to underestimated target nutrients intake"@en .
+
+
+###  http://one.ugent.be/00050
+<http://one.ugent.be/00050> rdf:type owl:Class ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Validation type for dietary assessment questionnaire"@en .
+
+
+###  http://one.ugent.be/00051
+<http://one.ugent.be/00051> rdf:type owl:Class ;
+  obo:IAO_0000115 "Portion size: The amount of a particular food one chooses to eat at a single meal."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "http://purl.bioontology.org/ontology/MESH/D064787"@en ;
+  rdfs:label "Quantification of portion sizes"@en .
+
+
+###  http://one.ugent.be/00052
+<http://one.ugent.be/00052> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00051> ;
+  obo:IAO_0000115 "Portion size: The amount of a particular food one chooses to eat at a single meal."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "http://purl.bioontology.org/ontology/MESH/D064787"@en ;
+  rdfs:label "Not quantified portion sizes"@en .
+
+
+###  http://one.ugent.be/00053
+<http://one.ugent.be/00053> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00051> ;
+  obo:IAO_0000115 "Portion size: The amount of a particular food one chooses to eat at a single meal."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "http://purl.bioontology.org/ontology/MESH/D064787"@en ;
+  rdfs:label "Standard portion sizes without aids"@en .
+
+
+###  http://one.ugent.be/00054
+<http://one.ugent.be/00054> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00051> ;
+  obo:IAO_0000115 "Portion size: The amount of a particular food one chooses to eat at a single meal."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "http://purl.bioontology.org/ontology/MESH/D064787"@en ;
+  rdfs:label "Standard portion sizes with aids"@en .
+
+
+###  http://one.ugent.be/00055
+<http://one.ugent.be/00055> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00051> ;
+  obo:IAO_0000115 "Portion size: The amount of a particular food one chooses to eat at a single meal."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "http://purl.bioontology.org/ontology/MESH/D064787"@en ;
+  rdfs:label "Portion sizes are assessed digitally but not verified by trained staff"@en .
+
+
+###  http://one.ugent.be/00056
+<http://one.ugent.be/00056> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00051> ;
+  obo:IAO_0000115 "Portion size: The amount of a particular food one chooses to eat at a single meal."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "http://purl.bioontology.org/ontology/MESH/D064787"@en ;
+  rdfs:label "Portion sizes are assessed digitally and verified by trained staff (or packaging)"@en .
+
+
+###  http://one.ugent.be/00057
+<http://one.ugent.be/00057> rdf:type owl:Class ;
+  obo:IAO_0000115 "Portion size: The amount of a particular food one chooses to eat at a single meal."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "http://purl.bioontology.org/ontology/MESH/D064787"@en ;
+  rdfs:label "Portion size of dietary intake data"@en .
+
+
+###  http://one.ugent.be/00058
+<http://one.ugent.be/00058> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00057> ;
+  obo:IAO_0000115 "Portion size: The amount of a particular food one chooses to eat at a single meal."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "http://purl.bioontology.org/ontology/MESH/D064787"@en ;
+  rdfs:label "Directly expressed portion size"@en .
+
+
+###  http://one.ugent.be/00059
+<http://one.ugent.be/00059> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00057> ;
+  obo:IAO_0000115 "Portion size: The amount of a particular food one chooses to eat at a single meal."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "http://purl.bioontology.org/ontology/MESH/D064787"@en ;
+  rdfs:label "Converted portion size"@en .
+
+
+###  http://one.ugent.be/00060
+<http://one.ugent.be/00060> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00057> ;
+  obo:IAO_0000115 "Portion size: The amount of a particular food one chooses to eat at a single meal."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "http://purl.bioontology.org/ontology/MESH/D064787"@en ;
+  rdfs:label "Unconverted portion size"@en .
+
+
+###  http://one.ugent.be/00061
+<http://one.ugent.be/00061> rdf:type owl:Class ;
+  obo:IAO_0000115 "Food matching links food consumption data with food composition data and affects the quality of the dietary assessment and accuracy of findings. High-quality matching is desirable but it often not achievable due to lack of food composition data or information on food consumed."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Matched consumed food to referred food composition data"@en .
+
+
+###  http://one.ugent.be/00062
+<http://one.ugent.be/00062> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00061> ;
+  obo:IAO_0000115 "Exact match: if food description reported in 24-h recall matched exactly with the description in food consumption data."@en ,
+  "Food matching links food consumption data with food composition data and affects the quality of the dietary assessment and accuracy of findings. High-quality matching is desirable but it often not achievable due to lack of food composition data or information on food consumed."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "FAO/INFOODS Guidelines for food matching. Version 1.2. Rome (Italy): FAO; 2012."@en ;
+  rdfs:label "Exact matching"@en .
+
+
+###  http://one.ugent.be/00063
+<http://one.ugent.be/00063> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00061> ;
+  obo:IAO_0000115 "Food matching links food consumption data with food composition data and affects the quality of the dietary assessment and accuracy of findings. High-quality matching is desirable but it often not achievable due to lack of food composition data or information on food consumed."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Matched to means of min. 3 food items"@en .
+
+
+###  http://one.ugent.be/00064
+<http://one.ugent.be/00064> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00061> ;
+  obo:IAO_0000115 "Food matching links food consumption data with food composition data and affects the quality of the dietary assessment and accuracy of findings. High-quality matching is desirable but it often not achievable due to lack of food composition data or information on food consumed."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Matched to same food items with similar moisture content"@en .
+
+
+###  http://one.ugent.be/00065
+<http://one.ugent.be/00065> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00061> ;
+  obo:IAO_0000115 "Food matching links food consumption data with food composition data and affects the quality of the dietary assessment and accuracy of findings. High-quality matching is desirable but it often not achievable due to lack of food composition data or information on food consumed."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Matched to a different food"@en .
+
+
+###  http://one.ugent.be/00066
+<http://one.ugent.be/00066> rdf:type owl:Class ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Representativeness of the week/weekend days"@en .
+
+
+###  http://one.ugent.be/00067
+<http://one.ugent.be/00067> rdf:type owl:Class ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Number of recall/measurement days per individual"@en .
+
+
+###  http://one.ugent.be/00068
+<http://one.ugent.be/00068> rdf:type owl:Class ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Selection of recall/measurement days"@en .
+
+
+###  http://one.ugent.be/00069
+<http://one.ugent.be/00069> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00068> ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Convenience selection"@en .
+
+
+###  http://one.ugent.be/00070
+<http://one.ugent.be/00070> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00068> ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Consecutive days"@en .
+
+
+###  http://one.ugent.be/00071
+<http://one.ugent.be/00071> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00068> ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Non-consecutive, non-random days"@en .
+
+
+###  http://one.ugent.be/00072
+<http://one.ugent.be/00072> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00068> ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ;
+  rdfs:label "Randomly over the week"@en .
+
+
+###  http://one.ugent.be/00073
+<http://one.ugent.be/00073> rdf:type owl:Class ;
+  obo:IAO_0000115 "Diet records: Records of nutrient intake over a specific period of time, usually kept by the patient."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "http://purl.bioontology.org/ontology/MESH/D015930"@en ;
+  rdfs:label "The time of diet records"@en .
+
+
+###  http://one.ugent.be/00074
+<http://one.ugent.be/00074> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00073> ;
+  obo:IAO_0000115 "Diet records: Records of nutrient intake over a specific period of time, usually kept by the patient."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "http://purl.bioontology.org/ontology/MESH/D015930"@en ;
+  rdfs:label "Not during eating occasions nor immediately after"@en .
+
+
+###  http://one.ugent.be/00075
+<http://one.ugent.be/00075> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00073> ;
+  obo:IAO_0000115 "Diet records: Records of nutrient intake over a specific period of time, usually kept by the patient."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "http://purl.bioontology.org/ontology/MESH/D015930"@en ;
+  rdfs:label "Immediately after eating occasion"@en .
+
+
+###  http://one.ugent.be/00076
+<http://one.ugent.be/00076> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00073> ;
+  obo:IAO_0000115 "Diet records: Records of nutrient intake over a specific period of time, usually kept by the patient."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "http://purl.bioontology.org/ontology/MESH/D015930"@en ;
+  rdfs:label "During eating occasion"@en .
+
+
+###  http://one.ugent.be/00077
+<http://one.ugent.be/00077> rdf:type owl:Class ;
+  obo:IAO_0000115 "Population groups: Individuals classified according to their sex, racial origin, religion, common place of living, financial or social status, or some other cultural or behavioral attribute."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "http://purl.bioontology.org/ontology/MESH/D044382"@en ;
+  rdfs:label "Food quantification method"@en .
+
+
+###  http://one.ugent.be/00078
+<http://one.ugent.be/00078> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00077> ;
+  obo:IAO_0000115 "Population groups: Individuals classified according to their sex, racial origin, religion, common place of living, financial or social status, or some other cultural or behavioral attribute."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "http://purl.bioontology.org/ontology/MESH/D044382"@en ;
+  rdfs:label "Food quantification method tailored to the characteristics of the population"@en .
+
+
+###  http://one.ugent.be/00079
+<http://one.ugent.be/00079> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00077> ;
+  obo:IAO_0000115 "Population groups: Individuals classified according to their sex, racial origin, religion, common place of living, financial or social status, or some other cultural or behavioral attribute."@en ;
+  obo:IAO_0000119 "Chen Yang et al. (2017). Perspective: Essential Study Quality Descriptors for Data from Nutritional Epidemiologic Research. Advances in Nutrition:8(5):639-51."@en ,
+  "http://purl.bioontology.org/ontology/MESH/D044382"@en ;
+  rdfs:label "Food quantification method not specifically tailored to the characteristics of the population"@en .
+
+
+###  http://purl.obolibrary.org/obo/OBCS_0000160
+obo:OBCS_0000160 rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00050> ;
+  rdfs:label "concurrent validity"@en .
+
+
+###  http://purl.obolibrary.org/obo/OBI_0302838
+obo:OBI_0302838 rdf:type owl:Class ;
+  rdfs:label "Validated information"@en .
+
+
+###  Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi

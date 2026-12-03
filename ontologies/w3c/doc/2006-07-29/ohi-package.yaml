@@ -15,6 +15,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "Defines properties and relationships between works."
 keywords: ["Catalogs"]
+domains: [law-and-regulation]
 originalSources: ["https://www.w3.org/2000/10/swap/pim/doc"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/doc/versions/2006-07-29.n3

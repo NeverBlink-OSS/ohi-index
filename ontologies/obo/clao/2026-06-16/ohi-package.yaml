@@ -16,6 +16,7 @@ publishers:
     link: "https://orcid.org/0000-0002-9136-9932"
 description: "CLAO is an ontology of anatomical terms employed in morphological descriptions for the Class Collembola (Arthropoda: Hexapoda)."
 keywords: ["anatomy and development", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/luis-gonzalez-m/Collembola"]
 sources:
   - url: https://github.com/luis-gonzalez-m/Collembola/blob/c014cab28e9a628cd2e708e1ef7a7a367b2a5278/clao.owl

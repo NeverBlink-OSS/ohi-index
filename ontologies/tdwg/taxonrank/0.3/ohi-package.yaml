@@ -15,6 +15,7 @@ publishers:
     link: "https://www.tdwg.org/"
 description: "Ontology describing a controlled vocabulary for taxon ranks."
 keywords: ["ontology", "taxon rank", "tdwg"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/tdwg/ontology"]
 sources:
   - url: https://tdwg.github.io/ontology/ontology/voc/TaxonRank.rdf

@@ -26,6 +26,7 @@ publishers:
     link: "https://tib.eu/auer"
 description: "The Databugger ontology describes concepts used in Databugger, a test driven data-debugging framework that can run automatically generated (based on a schema) and manually generated test cases against an endpoint."
 keywords: ["Quality"]
+domains: [data-and-metadata]
 originalSources: ["http://aksw.org/Projects/RDFUnit.html"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/ruto/versions/2014-01-10.n3

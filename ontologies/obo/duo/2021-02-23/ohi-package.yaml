@@ -15,6 +15,7 @@ publishers:
     link: "https://www.ebi.ac.uk/spot/"
 description: "DUO is an ontology which represent data use conditions."
 keywords: ["information", "OBO"]
+domains: [data-and-metadata, law-and-regulation]
 originalSources: ["https://github.com/EBISPOT/DUO"]
 sources:
   - url: https://github.com/EBISPOT/DUO/blob/81f5c3d9cc5a3e13614fdeaed53ace2496d7c095/duo.owl

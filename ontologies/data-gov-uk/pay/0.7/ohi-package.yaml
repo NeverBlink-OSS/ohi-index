@@ -20,6 +20,7 @@ publishers:
     contact: "dave@epimorphics.com"
 description: "Vocabulary for representing payments, such as government expenditures, using the data cube representation."
 keywords: ["Contracts"]
+domains: [government-and-public-sector, economy-and-finance]
 originalSources: ["http://data.gov.uk/resources/payments"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/pay/versions/2010-11-16.n3

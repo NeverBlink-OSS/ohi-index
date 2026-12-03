@@ -17,6 +17,7 @@ publishers:
     link: "https://github.com/PlantPhenoOntology"
 description: "An ontology for describing the phenology of individual plants and populations of plants, and for integrating plant phenological data across sources and scales."
 keywords: ["phenotype", "plant phenotypes", "OBO"]
+domains: [organisms-and-anatomy, ecology-and-biodiversity]
 originalSources: ["https://github.com/PlantPhenoOntology/ppo"]
 sources:
   - url: https://github.com/PlantPhenoOntology/ppo/blob/v2025-03-13/ppo.owl

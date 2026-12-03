@@ -17,6 +17,7 @@ publishers:
     link: "https://www.igs.umaryland.edu/"
 description: "Ontology for drivers and triggers of human diseases, built to classify ExO ontology exposure stressors."
 keywords: ["health", "disease", "OBO"]
+domains: [health-and-medicine, earth-and-environment]
 originalSources: ["https://github.com/DiseaseOntology/DiseaseDriversOntology", "https://disease-ontology.org"]
 sources:
   - url: https://github.com/DiseaseOntology/DiseaseDriversOntology/blob/v2021-09-29/src/ontology/disdriv.owl

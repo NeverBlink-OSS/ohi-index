@@ -15,6 +15,7 @@ publishers:
     link: "https://www.dublincore.org/"
 description: "The Learning Resource Metadata Innovation (LRMI) specification is a collection of classes and properties for markup and description of educational resources."
 keywords: ["education", "educational resource", "open educational resources"]
+domains: [education]
 originalSources: ["https://www.dublincore.org/specifications/lrmi/lrmi_terms/2022-06-14"]
 sources:
   - url: https://www.dublincore.org/specifications/lrmi/lrmi_terms/2022-06-14/lrmi-terms.ttl

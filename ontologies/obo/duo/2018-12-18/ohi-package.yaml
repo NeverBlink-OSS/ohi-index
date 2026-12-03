@@ -24,6 +24,7 @@ contributors:
   - name: "Stephanie Dyke"
 description: "DUO is an ontology which represent data use conditions."
 keywords: ["information", "OBO"]
+domains: [data-and-metadata, law-and-regulation]
 originalSources: ["https://github.com/EBISPOT/DUO"]
 sources:
   - url: https://github.com/EBISPOT/DUO/blob/v2018-12-18/duo.owl

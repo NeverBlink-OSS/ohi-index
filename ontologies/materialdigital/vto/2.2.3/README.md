@@ -1,4 +1,4 @@
-Vickers Test Ontology (VTO), by Beygi Nasrabadi, Hossein (www.orcid.org/0000-0002-3092-0532). KupferDigital project (www.materialdigital.de/project/1). Ontology IRI: https://gitlab.com/kupferdigital/process-graphs/vickers-hardness-test/
+Vickers Test Ontology (VTO), by Hossein Beygi Nasrabadi. KupferDigital project (www.materialdigital.de/project/1). Ontology IRI: https://gitlab.com/kupferdigital/process-graphs/vickers-hardness-test/
 
 Depends on no other package.
 

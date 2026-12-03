@@ -21,6 +21,7 @@ contributors:
     link: "https://orcid.org/0000-0002-0799-1527"
 description: "Ontology of the Toulmin argument model: claims, evidence, warrants and rebuttals."
 keywords: ["argumentation", "rhetoric"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/amo"]
 publications:
   - title: "Peroni, S., Tomasi, F., Vitali, F., & Zingoni, J. (2013, January). Semantic lenses as exploration method for scholarly articles. In Italian Research Conference on Digital Libraries (pp. 118-129). Berlin, Heidelberg: Springer Berlin Heidelberg. DOI: https://doi.org/10.1007/978-3-642-54347-0_13."

@@ -28,6 +28,7 @@ contributors:
   - name: "Aimee Stewart"
 description: "The ELSEWeb Data ontology provides simple classes for describing datasets."
 keywords: ["Metadata"]
+domains: [earth-and-environment, data-and-metadata]
 originalSources: ["http://elseweb.cybershare.utep.edu/ontologies"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/lsweb/versions/2015-09-24.n3

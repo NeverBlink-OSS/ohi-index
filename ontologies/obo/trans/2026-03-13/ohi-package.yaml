@@ -17,6 +17,7 @@ publishers:
     link: "https://www.igs.umaryland.edu/"
 description: "An ontology representing the disease transmission process during which the pathogen is transmitted directly or indirectly from its natural reservoir, a susceptible host or source to a new host."
 keywords: ["health", "disease", "OBO"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/DiseaseOntology/PathogenTransmissionOntology"]
 publications:
   - title: "GeMInA, Genomic Metadata for Infectious Agents, a geospatial surveillance pathogen database"

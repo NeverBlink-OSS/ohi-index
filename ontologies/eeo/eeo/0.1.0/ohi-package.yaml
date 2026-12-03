@@ -16,6 +16,7 @@ publishers:
     link: "https://www.cmre.nato.int/"
 description: "An ontology to describe experiments, evaluations and their relation."
 keywords: ["Methods"]
+domains: [science-and-research]
 originalSources: ["https://c4i.gmu.edu/CMRE/eeo/0.1.0/index.htm"]
 sources:
   - url: https://c4i.gmu.edu/CMRE/eeo/0.1.0/eeo.ttl

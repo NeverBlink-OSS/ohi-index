@@ -15,8 +15,10 @@ publishers:
   - name: "Olga Giraldo"
     link: "http://oxgiraldo.wordpress.com/"
 contributors:
-  - name: "http://www.alexandergarcia.name/"
-  - name: "http://www.dia.fi.upm.es/index.php?page=oscar-corcho/"
+  - name: "Alexander Garcia"
+    link: "http://www.alexandergarcia.name/"
+  - name: "Oscar Corcho"
+    link: "http://www.dia.fi.upm.es/index.php?page=oscar-corcho/"
 description: "The SMART Protocols ontology represents the document and workflow aspects of a experimental protocol in life sciences."
 keywords: []
 domains: [science-and-research, molecular-and-cell-biology]

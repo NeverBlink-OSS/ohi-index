@@ -16,6 +16,7 @@ publishers:
     link: "https://github.com/incf-nidash"
 description: "Schema describing the structure of NIDM (Neuroimaging Data Model) RDF graphs."
 keywords: ["Schema"]
+domains: [health-and-medicine, science-and-research]
 originalSources: ["https://github.com/incf-nidash/PyNIDM"]
 sources:
   - url: https://github.com/incf-nidash/PyNIDM/blob/v4.3.1/src/nidm/experiment/schema/nidm_schema.yaml

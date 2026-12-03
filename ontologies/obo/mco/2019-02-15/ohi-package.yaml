@@ -21,6 +21,7 @@ publishers:
     link: "https://github.com/microbial-conditions-ontology"
 description: "Microbial Conditions Ontology is an ontology..."
 keywords: ["investigations", "experimental conditions", "OBO"]
+domains: [molecular-and-cell-biology]
 originalSources: ["https://github.com/microbial-conditions-ontology/microbial-conditions-ontology"]
 sources:
   - url: https://github.com/microbial-conditions-ontology/microbial-conditions-ontology/blob/v2019-02-15/mco.owl

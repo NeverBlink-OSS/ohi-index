@@ -16,6 +16,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "OWL definition of the RDF Concrete Syntax for the Semantic Web Rule Language."
 keywords: ["Vocabularies"]
+domains: [knowledge-representation]
 originalSources: ["https://www.w3.org/submissions/SWRL"]
 sources:
   - url: https://www.w3.org/submissions/2004/SUBM-SWRL-20040521/swrl.owl

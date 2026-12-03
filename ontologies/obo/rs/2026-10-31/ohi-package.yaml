@@ -17,6 +17,7 @@ publishers:
     link: "https://rgd.mcw.edu/"
 description: "Ontology of rat strains."
 keywords: ["organisms", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["http://rgd.mcw.edu/rgdweb/search/strains.html", "https://github.com/rat-genome-database/RS-Rat-Strain-Ontology"]
 publications:
   - title: "Rat Strain Ontology: structured controlled vocabulary designed to facilitate access to strain data at RGD."

@@ -18,6 +18,7 @@ contributors:
   - name: "Lars G. Svensson"
 description: "The ontology of agent relationships, AgRelOn, defines relations of persons to other persons and to organisations."
 keywords: ["People"]
+domains: [people-and-organizations, cultural-heritage]
 originalSources: ["https://d-nb.info/standards/elementset/agrelon"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/agrelon/versions/2018-10-16.n3

@@ -19,6 +19,7 @@ contributors:
   - name: "Ramon S. Schwartz"
 description: "SAREF extension for the automotive domain: vehicles, platooning and parking."
 keywords: ["automotive", "IoT", "vehicles"]
+domains: [sensors-and-devices, mobility-and-transport]
 originalSources: ["https://saref.etsi.org/saref4auto"]
 sources:
   - url: https://saref.etsi.org/saref4auto/v1.1.1/saref4auto.ttl

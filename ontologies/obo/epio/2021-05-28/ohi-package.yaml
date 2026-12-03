@@ -23,6 +23,7 @@ contributors:
   - name: "Satya S. Sahoo"
 description: "A application driven Epilepsy Ontology with official terms from the ILAE."
 keywords: ["health", "disease", "OBO"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/SCAI-BIO/EpilepsyOntology"]
 sources:
   - url: https://github.com/SCAI-BIO/EpilepsyOntology/blob/dc9f9b1062dd53ec8b388e6449f91d0a74ffc105/release/EPIO_merged.owl

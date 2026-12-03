@@ -1,0 +1,22 @@
+namespace: sustainability
+name: sco
+version: "1.0.0"
+language: owl
+syntax: turtle
+roots: [sco.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["bfo/bfo-temporalized-relations@2024-01-29"]
+title: "Sustainability Core Ontology (SCO)"
+authors:
+  - name: "Giorgio A. Ubbiali"
+publishers:
+  - name: "Giorgio A. Ubbiali"
+description: "SCO is a middle-level ontology, representing the major theoretical challenges to sustainability: 1) The polysemy of the term sustainability. 2) The relationship between sustainability and sustainable development. 3) The complexity underlying sustainability. SCO aims to play a pivotal role in harmonizing and integrating top-level and domain ontologies regarding sustainability."
+keywords: []
+domains: [earth-and-environment, foundational-ontologies]
+originalSources: ["https://github.com/gioUbbiali/Sustainability-Core-Ontology", "https://bioportal.bioontology.org/ontologies/SCO_V1"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -17,6 +17,7 @@ publishers:
     link: "https://www.ogc.org/"
 description: "W3C/OGC OWL ontology for sensors and observations, built on SOSA."
 keywords: ["sensors", "observations", "IoT"]
+domains: [sensors-and-devices, units-and-measurement]
 originalSources: ["https://www.w3.org/TR/vocab-ssn"]
 sources:
   - url: https://www.w3.org/ns/ssn/ssn.ttl

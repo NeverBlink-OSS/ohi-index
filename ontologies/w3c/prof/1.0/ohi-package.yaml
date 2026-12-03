@@ -21,6 +21,7 @@ contributors:
   - name: "Alejandra Gonzalez-Beltran"
 description: "W3C vocabulary for profiles of standards and the resources that describe them."
 keywords: ["profiles", "standards", "conformance"]
+domains: [data-and-metadata]
 originalSources: ["https://www.w3.org/TR/dx-prof"]
 sources:
   - url: https://www.w3.org/ns/dx/prof/profilesont.ttl

@@ -17,6 +17,7 @@ publishers:
     link: "https://www.w3.org/community/solid/"
 description: "The OpenID Connect vocabulary used by the Solid-OIDC authentication specification."
 keywords: ["ontology"]
+domains: [cybersecurity]
 originalSources: ["https://solidproject.org/TR/oidc"]
 sources:
   - url: https://www.w3.org/ns/solid/oidc

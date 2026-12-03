@@ -16,6 +16,7 @@ publishers:
     link: "https://www.omg.org/"
 description: "Languages and the code sets that identify them."
 keywords: ["OMG LCC", "languages"]
+domains: [linguistics-and-language]
 originalSources: ["https://www.omg.org/spec/LCC"]
 sources:
   - url: https://www.omg.org/spec/LCC/20211101/Languages/LanguageRepresentation.rdf

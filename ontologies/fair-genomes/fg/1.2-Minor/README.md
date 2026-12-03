@@ -1,0 +1,30 @@
+FAIR Genomes metadata schema, by XiaoFeng Liao. The FAIR Genomes semantic metadata schema to power reuse of NGS data in research and healthcare. Ontology IRI: https://w3id.org/fair-genomes/ontology/
+
+Depends on no other package.
+
+Package created (its files downloaded or sources' hashes created) on 2026-12-01.
+The ontology file is from https://data.bioontology.org/ontologies/FG/submissions/4/download.
+That is the file BioPortal keeps as submission 4 of FG, https://bioportal.bioontology.org/ontologies/FG, of 2022-02-28.
+It was uploaded to the portal.
+BioPortal serves its files only with an API key.
+The file is stored in this folder, because it was changed, see below.
+
+Notes:
+
+- 9 classes, 149 properties in its own namespace, https://w3id.org/fair-genomes/ontology/.
+- The version is the one the file states.
+- BioPortal acronym `FG`.
+
+# Copyright
+
+Licensed under CC BY 4.0: https://creativecommons.org/licenses/by/4.0/ (as stated in the file itself).
+
+# Changes
+
+- Converted from OWL/XML to Turtle with ROBOT, as the index takes no OWL/XML. The file as published is `fair-genomes-1.2.owl` (147,774 bytes, sha256 `50cd2c4bb1f1387050a728f6d7204ddc260acf61c15c31ed74a0d6d5c1250036`). Both hold the same axioms.
+
+Nothing else changed.
+
+# License file
+
+`legalcode.txt`: The plain-text legal code of the license, https://creativecommons.org/licenses/by/4.0/legalcode.txt. A source of the package, not kept in the folder.

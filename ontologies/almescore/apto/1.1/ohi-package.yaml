@@ -1,0 +1,41 @@
+namespace: almescore
+name: apto
+version: "1.1"
+language: owl
+syntax: turtle
+roots: [apto.ttl]
+licenses: ["GPL-3.0-only"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Agriculture Product Types Ontology"
+authors:
+  - name: "Filipi Miranda Soares"
+    link: "https://orcid.org/0000-0002-0674-7960"
+publishers:
+  - name: "AlmesCore"
+    link: "https://github.com/AlmesCore"
+contributors:
+  - name: "Alexandre Cláudio Botazzo Delbem"
+    link: "https://orcid.org/0000-0003-1810-1742"
+  - name: "Antonio Mauro Saraiva"
+    link: "https://orcid.org/0000-0003-2283-1123"
+  - name: "Luís Ferreira Pires"
+    link: "https://orcid.org/0000-0001-7432-7653"
+  - name: "Luiz Olavo Bonino da Silva Santos"
+    link: "https://orcid.org/0000-0002-1164-1351"
+  - name: "Fernando Elias Corrêa"
+    link: "https://orcid.org/0000-0002-2744-6104"
+  - name: "Dilvan de Abreu Moreira"
+    link: "https://orcid.org/0000-0002-4801-2225"
+  - name: "Debora Pignatari Drucker"
+    link: "https://orcid.org/0000-0003-4177-1322"
+  - name: "Kelly Rosa Braghetto"
+    link: "https://orcid.org/0000-0001-6218-6849"
+description: "The Agriculture Product Types Ontology (APTO) is an ontology of types, meaning it does not contain individuals and is intended as a classification system for agricultural commodities price index databases in Brazil."
+keywords: []
+domains: [agriculture-and-food, commerce-and-trade]
+originalSources: ["https://github.com/AlmesCore/APTO/blob/main/README.md", "https://github.com/AlmesCore/APTO", "https://github.com/AlmesCore/APTO/tree/main", "https://agroportal.eu/ontologies/APTO"]
+sources:
+  - url: https://github.com/AlmesCore/APTO/blob/06b73b434fee92e0a6de49253e24f6fd949bd55c/LICENSE
+    sha256: "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+    size: 35149

@@ -16,6 +16,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "W3C vocabulary for test results and conformance reports."
 keywords: ["testing", "conformance", "accessibility"]
+domains: [software-and-computing]
 originalSources: ["https://www.w3.org/TR/EARL10-Schema"]
 sources:
   - url: https://www.w3.org/ns/earl.rdf

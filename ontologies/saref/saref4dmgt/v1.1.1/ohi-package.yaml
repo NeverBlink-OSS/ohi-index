@@ -22,6 +22,7 @@ publishers:
     link: "https://www.etsi.org/"
 description: "SAREF extension for device management: commands, states and the lifecycle of devices."
 keywords: ["device management", "IoT"]
+domains: [sensors-and-devices]
 originalSources: ["https://saref.etsi.org/saref4dmgt"]
 sources:
   - url: https://saref.etsi.org/saref4dmgt/v1.1.1/saref4dmgt.ttl

@@ -31,6 +31,7 @@ contributors:
     link: "https://orcid.org/0009-0006-7251-3026"
 description: "An ontology that formalizes IASP's definition of pain as both an unpleasant physical and emotional experience, and it provides terms and axioms to represent the multidimensional aspects of pain, such as temporality, quality, extent, biological mechanism, and anatomical location."
 keywords: ["health", "OBO"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/uflcod/pain-ontology"]
 sources:
   - url: https://github.com/uflcod/pain-ontology/blob/v2026-04-10/pain.owl

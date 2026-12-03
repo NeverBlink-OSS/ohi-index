@@ -16,6 +16,7 @@ publishers:
     link: "https://scdontology.h3abionet.org/"
 description: "An ontology for the standardization of terminology and integration of knowledge about Sickle Cell Disease."
 keywords: ["health", "disease", "OBO"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/scdodev/scdo-ontology", "https://scdontology.h3abionet.org"]
 publications:
   - title: "The Sickle Cell Disease Ontology: recent development and expansion of the universal sickle cell knowledge representation."

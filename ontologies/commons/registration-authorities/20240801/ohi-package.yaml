@@ -16,6 +16,7 @@ publishers:
     link: "https://www.omg.org/"
 description: "Registration authorities, registrars and the identifiers they register."
 keywords: ["OMG Commons", "registries", "identifiers"]
+domains: [data-and-metadata]
 originalSources: ["https://www.omg.org/spec/Commons"]
 sources:
   - url: https://www.omg.org/spec/Commons/20240801/RegistrationAuthorities.rdf

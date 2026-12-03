@@ -21,6 +21,7 @@ contributors:
   - name: "Pete Rivett"
 description: "Ontology defining concepts for Geocoding of addresses."
 keywords: ["Geography"]
+domains: [economy-and-finance, geography-and-places]
 originalSources: ["https://www.gleif.org/ontology/Geocoding"]
 sources:
   - url: https://www.gleif.org/ontology/v1.0/Geocoding/ontology.ttl

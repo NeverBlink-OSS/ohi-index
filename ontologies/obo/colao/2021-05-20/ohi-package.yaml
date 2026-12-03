@@ -23,6 +23,7 @@ contributors:
     link: "https://orcid.org/0000-0002-3958-7596"
 description: "The Coleoptera Anatomy Ontology contains terms used for describing the anatomy and phenotype of beetles in biodiversity research."
 keywords: ["anatomy and development", "insect anatomy", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/insect-morphology/colao"]
 sources:
   - url: https://github.com/insect-morphology/colao/blob/v2021-05-19/colao.owl

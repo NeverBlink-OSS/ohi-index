@@ -22,6 +22,7 @@ contributors:
   - name: "Pierre Grenon"
 description: "The Reagent Ontology (ReO) adheres to OBO Foundry principles (obofoundry.org) to model the domain of biomedical research reagents, considered broadly to include materials applied “chemically” in scientific techniques to facilitate generation of data and research materials."
 keywords: ["ontology"]
+domains: [molecular-and-cell-biology]
 originalSources: ["https://github.com/tis-lab/reagent-ontology"]
 sources:
   - url: https://github.com/tis-lab/reagent-ontology/blob/319e223067248ee937790858de2635412391682f/reo/ontology_files/reo_pre-merged_or_reasoned_files/reo_reasoned_9-6-12.owl

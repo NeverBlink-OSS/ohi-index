@@ -19,6 +19,7 @@ publishers:
     link: "https://commission.europa.eu/"
 description: "The Person Core Vocabulary provides a minimum set of classes and properties for describing a natural person."
 keywords: ["People"]
+domains: [people-and-organizations]
 originalSources: ["https://www.w3.org/ns/person"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/person/versions/2013-12-21.n3

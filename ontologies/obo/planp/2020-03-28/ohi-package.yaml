@@ -16,6 +16,7 @@ publishers:
     link: "https://www.stowers.org/"
 description: "Planarian Phenotype Ontology is an ontology of phenotypes observed in the planarian Schmidtea mediterranea."
 keywords: ["phenotype", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/obophenotype/planarian-phenotype-ontology"]
 sources:
   - url: https://github.com/obophenotype/planarian-phenotype-ontology/blob/4bb5451cb5a63667cb34334fbb11a59eed915ec4/planp.owl

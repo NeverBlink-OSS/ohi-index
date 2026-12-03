@@ -19,6 +19,7 @@ publishers:
     link: "https://rgd.mcw.edu/"
 description: "A representation of the variety of methods used to make clinical and phenotype measurements."
 keywords: ["health", "clinical", "OBO"]
+domains: [health-and-medicine, units-and-measurement]
 originalSources: ["https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=MMO:0000000", "https://github.com/rat-genome-database/MMO-Measurement-Method-Ontology"]
 publications:
   - title: "Three ontologies to define phenotype measurement data."

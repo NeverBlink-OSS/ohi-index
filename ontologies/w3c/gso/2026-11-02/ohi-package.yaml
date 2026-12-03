@@ -16,6 +16,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "Ontology for Relating Generic and Specific Information Resources."
 keywords: ["Support"]
+domains: [data-and-metadata]
 originalSources: ["https://www.w3.org/DesignIssues/Generic"]
 sources:
   - url: https://www.w3.org/2006/gen/ont

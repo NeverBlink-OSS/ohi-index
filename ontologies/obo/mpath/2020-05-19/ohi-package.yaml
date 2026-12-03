@@ -16,6 +16,7 @@ publishers:
     link: "https://orcid.org/0000-0002-5111-7263"
 description: "A structured controlled vocabulary of mutant and transgenic mouse pathology phenotypes."
 keywords: ["health", "OBO"]
+domains: [health-and-medicine, organisms-and-anatomy]
 originalSources: ["https://github.com/PaulNSchofield/mpath", "http://www.pathbase.net"]
 sources:
   - url: https://github.com/PaulNSchofield/mpath/blob/edfc3b48f2e9727612d789395c105841e3c8f6c1/mpath.owl

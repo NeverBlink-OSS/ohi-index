@@ -15,6 +15,7 @@ publishers:
     link: "https://github.com/airs-linked-data"
 description: "The AIRS Linked Open Vocabulary is a way to describe human services information and referral (I&R) concepts."
 keywords: ["Services"]
+domains: [government-and-public-sector]
 originalSources: ["https://github.com/airsalliance/lov"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/airs/versions/2014-08-12.n3

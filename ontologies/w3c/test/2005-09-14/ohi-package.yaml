@@ -15,6 +15,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "This ontology aims at defining the Quality Assurance Framework by collecting the test development experience of W3C Working Groups and summarizing the work done about tests and metadata."
 keywords: ["Quality"]
+domains: [software-and-computing]
 originalSources: ["http://www.w3.org/TR/test-metadata"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/test/versions/2005-09-14.n3

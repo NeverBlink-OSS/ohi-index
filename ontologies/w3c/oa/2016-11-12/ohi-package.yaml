@@ -17,6 +17,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "W3C vocabulary for annotations on web resources, their bodies, targets and selectors."
 keywords: ["annotations", "web"]
+domains: [data-and-metadata]
 originalSources: ["https://www.w3.org/TR/annotation-vocab"]
 sources:
   - url: https://www.w3.org/ns/oa.ttl

@@ -1,0 +1,53 @@
+namespace: raras
+name: rdao
+version: "3.0"
+language: owl
+syntax: turtle
+roots: [rdao.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Rare Diseases Awareness Ontology"
+authors:
+  - name: "Diego Yamada"
+publishers:
+  - name: "Diego Yamada"
+contributors:
+  - name: "Alan Ruttenberg"
+  - name: "Albert Goldfain"
+  - name: "Barry Smith"
+  - name: "Bill Duncan"
+  - name: "Bjoern Peters"
+  - name: "Chris Mungall"
+  - name: "David Osumi-Sutherland"
+  - name: "Diego Bettiol Yamada"
+  - name: "Domingos Alves"
+  - name: "Fabian Neuhaus"
+  - name: "Holger Stenzhorn"
+  - name: "James A. Overton"
+  - name: "Janna Hastings"
+  - name: "Jie Zheng"
+  - name: "Jonathan Bona"
+  - name: "Larry Hunter"
+  - name: "Leonard Jacuzzo"
+  - name: "Ludger Jansen"
+  - name: "Mark Ressler"
+  - name: "Mathias Brochhausen"
+  - name: "Mauricio Almeida"
+  - name: "Melanie Courtot"
+  - name: "Pierre Grenon"
+  - name: "Randall Dipert"
+  - name: "Ron Rudnicki"
+  - name: "Selja Seppälä"
+  - name: "Stefan Schulz"
+  - name: "Thomas Bittner"
+  - name: "Werner Ceusters"
+  - name: "Yongqun \"Oliver\" He"
+description: "The Rare Diseases Awareness Ontology was developed using the Basic Formal Ontology (BFO) framework to support education and awareness processes about rare diseases."
+keywords: []
+domains: [health-and-medicine, education]
+originalSources: ["https://bioportal.bioontology.org/ontologies/RDAO"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

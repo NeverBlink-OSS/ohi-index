@@ -20,6 +20,7 @@ contributors:
     link: "http://www.w3.org/People/Ivan/"
 description: "W3C vocabulary for mappings from relational databases to RDF."
 keywords: ["mapping", "relational databases"]
+domains: [knowledge-representation]
 originalSources: ["https://www.w3.org/TR/r2rml"]
 sources:
   - url: https://www.w3.org/ns/r2rml.ttl

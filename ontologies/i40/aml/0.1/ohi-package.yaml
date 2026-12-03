@@ -20,6 +20,7 @@ publishers:
     link: "http://eis.iai.uni-bonn.de/Irlan"
 description: "A vocabulary to represent the AutomationML Standard - IEC 62714."
 keywords: ["Industry", "Support"]
+domains: [manufacturing-and-engineering]
 originalSources: ["https://github.com/i40-Tools/AutomationMLOntology"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/aml/versions/2016-03-23.n3

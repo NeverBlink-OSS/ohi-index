@@ -29,6 +29,7 @@ publishers:
     link: "https://github.com/OGMS"
 description: "An ontology for representing treatment of disease and diagnosis and on carcinomas and other pathological entities."
 keywords: ["health", "medicine", "OBO"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/OGMS/ogms"]
 publications:
   - title: "Toward an ontological treatment of disease and diagnosis"
