@@ -1,0 +1,1322 @@
+@prefix : <https://w3id.org/fair-genomes/ontology/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix fg: <https://w3id.org/fair-genomes/ontology/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sio: <https://semanticscience.org/resource/> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix ordo: <http://www.orpha.net/ORDO/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <https://w3id.org/fair-genomes/ontology/> .
+
+<https://w3id.org/fair-genomes/ontology/> rdf:type owl:Ontology ;
+  dc:contributor <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-anatomicalsources.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-ancestry.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-biospecimentypes.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-countries.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-dataformats.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-datausemodifiers.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-datausepermissions.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-dcmitypes.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-diseases.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-drugs.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-familymembers.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-genes.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-genomeaccessions.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-genotypicsex.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-inclusioncriteria.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-inclusionstatus.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-institutes.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-medicalhistory.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-ngskits.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-pathologicalstate.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-phenotypes.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-phenotypicsex.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-recontacting.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-representedby.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-sequencinginstrumentmodels.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-sequencingmethods.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-sequencingplatform.ttl> ,
+  <https://fairgenomes.github.io/fairgenomes-semantic-model/generated/ontology/fair-genomes-storageconditions.ttl> ;
+  dc:creator <https://orcid.org/0000-0002-0934-8375> ,
+  <https://orcid.org/0000-0002-0979-3401> ,
+  <https://orcid.org/0000-0002-1073-0539> ,
+  <https://orcid.org/0000-0002-1215-167X> ,
+  <https://orcid.org/0000-0002-2440-3993> ,
+  <https://orcid.org/0000-0002-4706-1084> ,
+  <https://orcid.org/0000-0002-7160-5942> ,
+  <https://orcid.org/0000-0003-1301-5204> ,
+  <https://orcid.org/0000-0003-1615-4197> ,
+  <https://orcid.org/0000-0003-4450-3112> ,
+  "Daphne Stemkens <d.stemkens@vsop.nl>" ,
+  "Esther van Enckevort <e.j.van.enckevort@rug.nl>" ,
+  "FAIR Genomes Consortium" ,
+  "Gurnoor Singh <gurnoor1990@gmail.com>" ,
+  "Jeroen A.M. Beliën <jam.belien@amsterdamumc.nl>" ,
+  "K. Joeri van der Velde <k.j.van.der.velde@umcg.nl>" ,
+  "Mariëlle E. van Gijn <m.e.van.gijn@umcg.nl>" ,
+  "Morris A. Swertz <m.a.swertz@umcg.nl>" ,
+  "Peter A.C. 't Hoen <peter-bram.thoen@radboudumc.nl>" ,
+  "Rajaram Kaliyaperumal <R.Kaliyaperumal@lumc.nl>" ,
+  "XiaoFeng Liao <XiaoFeng.Liao@radboudumc.nl>" ;
+  dc:date "2021-07-20" ;
+  dc:description "The FAIR Genomes semantic metadata schema to power reuse of NGS data in research and healthcare." ;
+  dc:language "en" ;
+  dc:publisher <https://github.com/fairgenomes/fairgenomes-semantic-model> ;
+  dc:rights "This ontology is distributed under a Attribution 4.0 International (CC BY 4.0) License - https://creativecommons.org/licenses/by/4.0/. Copyright: University Medical Center Groningen (2019-2021)." ;
+  dc:title "FAIR Genomes metadata schema" ;
+  <http://purl.org/dc/terms/LicenseDocument> <https://creativecommons.org/licenses/by/4.0/> ;
+  <http://purl.org/dc/terms/license> "Attribution 4.0 International (CC BY 4.0)" ;
+  owl:versionInfo "1.1-Minor" .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/elements/1.1/contributor
+dc:contributor rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/creator
+dc:creator rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/date
+dc:date rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/description
+dc:description rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/language
+dc:language rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/publisher
+dc:publisher rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/rights
+dc:rights rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/title
+dc:title rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/LicenseDocument
+<http://purl.org/dc/terms/LicenseDocument> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/license
+<http://purl.org/dc/terms/license> rdf:type owl:AnnotationProperty .
+
+
+###  https://w3id.org/fair-genomes/ontology/Analysis_Data_formats_stored
+fg:Analysis_Data_formats_stored rdf:type owl:AnnotationProperty ;
+  rdfs:range <http://edamontology.org/format_1915> .
+
+
+###  https://w3id.org/fair-genomes/ontology/Analysis_Reference_genome_used
+fg:Analysis_Reference_genome_used rdf:type owl:AnnotationProperty ;
+  rdfs:range <http://edamontology.org/data_2787> .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Clinical_diagnosis
+fg:Clinical_Clinical_diagnosis rdf:type owl:AnnotationProperty ;
+  rdfs:range <http://edamontology.org/data_3667> .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Family_members_affected
+fg:Clinical_Family_members_affected rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:NCIT_C71384 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Family_members_sequenced
+fg:Clinical_Family_members_sequenced rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:NCIT_C71384 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Medical_history
+fg:Clinical_Medical_history rdf:type owl:AnnotationProperty ;
+  rdfs:range <http://scdontology.h3abionet.org/ontology/SCDO_1000093> .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Medication
+fg:Clinical_Medication rdf:type owl:AnnotationProperty ;
+  rdfs:range <http://edamontology.org/data_3103> .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Molecular_diagnosis_gene
+fg:Clinical_Molecular_diagnosis_gene rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:NCIT_C16612 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Phenotype
+fg:Clinical_Phenotype rdf:type owl:AnnotationProperty ;
+  rdfs:range <https://www.wikidata.org/wiki/Property:P3841> .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Phenotypic_data_available
+fg:Clinical_Phenotypic_data_available rdf:type owl:AnnotationProperty ;
+  rdfs:range <http://purl.org/dc/terms/DCMIType> .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Unobserved_phenotype
+fg:Clinical_Unobserved_phenotype rdf:type owl:AnnotationProperty ;
+  rdfs:range <https://www.wikidata.org/wiki/Property:P3841> .
+
+
+###  https://w3id.org/fair-genomes/ontology/Individual_consent_Allow_recontacting
+fg:Individual_consent_Allow_recontacting rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:NCIT_C176244 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Individual_consent_Collected_by
+fg:Individual_consent_Collected_by rdf:type owl:AnnotationProperty ;
+  rdfs:range <http://semanticscience.org/resource/SIO_000688> .
+
+
+###  https://w3id.org/fair-genomes/ontology/Individual_consent_Data_use_modifiers
+fg:Individual_consent_Data_use_modifiers rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:DUO_0000017 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Individual_consent_Data_use_permissions
+fg:Individual_consent_Data_use_permissions rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:DUO_0000001 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Individual_consent_Represented_by
+fg:Individual_consent_Represented_by rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:BFO_0000023 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Leaflet_and_consent_form_Consent_form_creator
+fg:Leaflet_and_consent_form_Consent_form_creator rdf:type owl:AnnotationProperty ;
+  rdfs:range <http://semanticscience.org/resource/SIO_000688> .
+
+
+###  https://w3id.org/fair-genomes/ontology/Material_Anatomical_source
+fg:Material_Anatomical_source rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:UBERON_0001062 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Material_Biospecimen_type
+fg:Material_Biospecimen_type rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:NCIT_C70699 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Material_Pathological_state
+fg:Material_Pathological_state rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:NCIT_C164617 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Material_Storage_conditions
+fg:Material_Storage_conditions rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:NCIT_C96145 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Personal_Ancestry
+fg:Personal_Ancestry rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:HANCESTRO_0004 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Personal_Country_of_birth
+fg:Personal_Country_of_birth rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:GENEPIO_0001830 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Personal_Country_of_residence
+fg:Personal_Country_of_residence rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:GENEPIO_0001830 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Personal_Genotypic_sex
+fg:Personal_Genotypic_sex rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:NCIT_C168871 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Personal_Inclusion_status
+fg:Personal_Inclusion_status rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:NCIT_C19332 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Personal_Phenotypic_sex
+fg:Personal_Phenotypic_sex rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:PATO_0001894 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Personal_Primary_affiliated_institute
+fg:Personal_Primary_affiliated_institute rdf:type owl:AnnotationProperty ;
+  rdfs:range <http://semanticscience.org/resource/SIO_000688> .
+
+
+###  https://w3id.org/fair-genomes/ontology/Personal_Resources_in_other_institutes
+fg:Personal_Resources_in_other_institutes rdf:type owl:AnnotationProperty ;
+  rdfs:range <http://semanticscience.org/resource/SIO_000688> .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sample_preparation_Library_preparation_kit
+fg:Sample_preparation_Library_preparation_kit rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:GENEPIO_0000081 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sample_preparation_Target_enrichment_kit
+fg:Sample_preparation_Target_enrichment_kit rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:GENEPIO_0000081 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sequencing_Sequencing_instrument_model
+fg:Sequencing_Sequencing_instrument_model rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:GENEPIO_0001921 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sequencing_Sequencing_method
+fg:Sequencing_Sequencing_method rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:NCIT_C17565 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sequencing_Sequencing_platform
+fg:Sequencing_Sequencing_platform rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:GENEPIO_0000071 .
+
+
+###  https://w3id.org/fair-genomes/ontology/Study_Inclusion_criteria
+fg:Study_Inclusion_criteria rdf:type owl:AnnotationProperty ;
+  rdfs:range obo:OBI_0500027 .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  https://w3id.org/fair-genomes/ontology/Analysis_Belongs_to_sequencing
+fg:Analysis_Belongs_to_sequencing rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Analysis ;
+  dc:description "Reference to the sequencing that was performed, i.e. the source on which this analysis was based." ;
+  rdfs:isDefinedBy obo:NCIT_C25683 ;
+  rdfs:label "Belongs to sequencing" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Analysis_Data_formats_stored
+fg:Analysis_Data_formats_stored rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Analysis .
+
+
+###  https://w3id.org/fair-genomes/ontology/Analysis_Reference_genome_used
+fg:Analysis_Reference_genome_used rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Analysis .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Belongs_to_person
+fg:Clinical_Belongs_to_person rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Clinical ;
+  dc:description "Reference to the person whom this clinical information is about." ;
+  rdfs:isDefinedBy obo:IAO_0000136 ;
+  rdfs:label "Belongs to person" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Clinical_diagnosis
+fg:Clinical_Clinical_diagnosis rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Clinical .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Family_members_affected
+fg:Clinical_Family_members_affected rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Clinical .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Family_members_sequenced
+fg:Clinical_Family_members_sequenced rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Clinical .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Medical_history
+fg:Clinical_Medical_history rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Clinical .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Medication
+fg:Clinical_Medication rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Clinical .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Molecular_diagnosis_gene
+fg:Clinical_Molecular_diagnosis_gene rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Clinical .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Phenotype
+fg:Clinical_Phenotype rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Clinical .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Phenotypic_data_available
+fg:Clinical_Phenotypic_data_available rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Clinical .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Unobserved_phenotype
+fg:Clinical_Unobserved_phenotype rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Clinical .
+
+
+###  https://w3id.org/fair-genomes/ontology/Individual_consent_Allow_recontacting
+fg:Individual_consent_Allow_recontacting rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Individual_consent .
+
+
+###  https://w3id.org/fair-genomes/ontology/Individual_consent_Collected_by
+fg:Individual_consent_Collected_by rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Individual_consent .
+
+
+###  https://w3id.org/fair-genomes/ontology/Individual_consent_Consent_form_used
+fg:Individual_consent_Consent_form_used rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Individual_consent ;
+  dc:description "Reference to the informed consent form that was signed. Points to a particular instance of leaflet and consent form that usually exists as a record (i.e. a row) within the same database as this individual consent." ;
+  rdfs:isDefinedBy obo:IAO_0000136 ;
+  rdfs:label "Consent form used" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Individual_consent_Data_use_modifiers
+fg:Individual_consent_Data_use_modifiers rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Individual_consent .
+
+
+###  https://w3id.org/fair-genomes/ontology/Individual_consent_Data_use_permissions
+fg:Individual_consent_Data_use_permissions rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Individual_consent .
+
+
+###  https://w3id.org/fair-genomes/ontology/Individual_consent_Person_consenting
+fg:Individual_consent_Person_consenting rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Individual_consent ;
+  dc:description "Reference to the person (i.e. subject) to whom this individual consent applies." ;
+  rdfs:isDefinedBy obo:IAO_0000136 ;
+  rdfs:label "Person consenting" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Individual_consent_Represented_by
+fg:Individual_consent_Represented_by rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Individual_consent .
+
+
+###  https://w3id.org/fair-genomes/ontology/Leaflet_and_consent_form_Consent_form_creator
+fg:Leaflet_and_consent_form_Consent_form_creator rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Leaflet_and_consent_form .
+
+
+###  https://w3id.org/fair-genomes/ontology/Material_Anatomical_source
+fg:Material_Anatomical_source rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Material .
+
+
+###  https://w3id.org/fair-genomes/ontology/Material_Belongs_to_diagnosis
+fg:Material_Belongs_to_diagnosis rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Material ;
+  dc:description "Reference to a diagnosis c.q. clinical examination of which this material may be a part of. There can be multiple diagnoses when a non-tumor material is reused as reference." ;
+  rdfs:isDefinedBy <http://semanticscience.org/resource/SIO_000068> ;
+  rdfs:label "Belongs to diagnosis" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Material_Biospecimen_type
+fg:Material_Biospecimen_type rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Material .
+
+
+###  https://w3id.org/fair-genomes/ontology/Material_Collected_from_person
+fg:Material_Collected_from_person rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Material ;
+  dc:description "Reference to the person from whom this material was collected." ;
+  rdfs:isDefinedBy <http://semanticscience.org/resource/SIO_000244> ;
+  rdfs:label "Collected from person" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Material_Pathological_state
+fg:Material_Pathological_state rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Material .
+
+
+###  https://w3id.org/fair-genomes/ontology/Material_Storage_conditions
+fg:Material_Storage_conditions rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Material .
+
+
+###  https://w3id.org/fair-genomes/ontology/Personal_Ancestry
+fg:Personal_Ancestry rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Personal .
+
+
+###  https://w3id.org/fair-genomes/ontology/Personal_Country_of_birth
+fg:Personal_Country_of_birth rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Personal .
+
+
+###  https://w3id.org/fair-genomes/ontology/Personal_Country_of_residence
+fg:Personal_Country_of_residence rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Personal .
+
+
+###  https://w3id.org/fair-genomes/ontology/Personal_Genotypic_sex
+fg:Personal_Genotypic_sex rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Personal .
+
+
+###  https://w3id.org/fair-genomes/ontology/Personal_Inclusion_status
+fg:Personal_Inclusion_status rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Personal .
+
+
+###  https://w3id.org/fair-genomes/ontology/Personal_Participates_in_study
+fg:Personal_Participates_in_study rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Personal ;
+  dc:description "Reference to the study or studies in which this person participates." ;
+  rdfs:isDefinedBy obo:RO_0000056 ;
+  rdfs:label "Participates in study" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Personal_Phenotypic_sex
+fg:Personal_Phenotypic_sex rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Personal .
+
+
+###  https://w3id.org/fair-genomes/ontology/Personal_Primary_affiliated_institute
+fg:Personal_Primary_affiliated_institute rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Personal .
+
+
+###  https://w3id.org/fair-genomes/ontology/Personal_Resources_in_other_institutes
+fg:Personal_Resources_in_other_institutes rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Personal .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sample_preparation_Belongs_to_material
+fg:Sample_preparation_Belongs_to_material rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Sample_preparation ;
+  dc:description "Reference to the source material from which this sample was prepared." ;
+  rdfs:isDefinedBy obo:NCIT_C25683 ;
+  rdfs:label "Belongs to material" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sample_preparation_Library_preparation_kit
+fg:Sample_preparation_Library_preparation_kit rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Sample_preparation .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sample_preparation_Target_enrichment_kit
+fg:Sample_preparation_Target_enrichment_kit rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Sample_preparation .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sequencing_Belongs_to_sample
+fg:Sequencing_Belongs_to_sample rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Sequencing ;
+  dc:description "Reference to the prepared sample, i.e. the source that was sequenced." ;
+  rdfs:isDefinedBy obo:NCIT_C25683 ;
+  rdfs:label "Belongs to sample" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sequencing_Sequencing_instrument_model
+fg:Sequencing_Sequencing_instrument_model rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Sequencing .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sequencing_Sequencing_method
+fg:Sequencing_Sequencing_method rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Sequencing .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sequencing_Sequencing_platform
+fg:Sequencing_Sequencing_platform rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Sequencing .
+
+
+###  https://w3id.org/fair-genomes/ontology/Study_Inclusion_criteria
+fg:Study_Inclusion_criteria rdf:type owl:ObjectProperty ;
+  rdfs:domain fg:Study .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  https://w3id.org/fair-genomes/ontology/Analysis_Abstract_data_location
+fg:Analysis_Abstract_data_location rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Analysis ;
+  dc:description "The file location of the data, or a copy of the data, on an electronically accessible device for preservation (either in plain-text or encrypted format)." ;
+  rdfs:isDefinedBy obo:NCIT_C142494 ;
+  rdfs:label "Abstract data location" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Analysis_Algorithms_used
+fg:Analysis_Algorithms_used rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Analysis ;
+  dc:description "Any used problem-solving procedures implemented in software to be executed by a computer." ;
+  rdfs:isDefinedBy obo:NCIT_C16275 ;
+  rdfs:label "Algorithms used" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Analysis_Analysis_identifier
+fg:Analysis_Analysis_identifier rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Analysis ;
+  dc:description "A unique proper name or character sequence that identifies this particular analysis." ;
+  rdfs:isDefinedBy <http://purl.allotrope.org/ontologies/result#AFR_0001979> ;
+  rdfs:label "Analysis identifier" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Analysis_Bioinformatic_protocol_deviation
+fg:Analysis_Bioinformatic_protocol_deviation rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Analysis ;
+  dc:description "A variation from processes or procedures defined in the bioinformatic protocol. Deviations usually do not preclude the overall evaluability of subject data for either efficacy or safety, and are often acknowledged and accepted in advance by the sponsor." ;
+  rdfs:isDefinedBy obo:NCIT_C50996 ;
+  rdfs:label "Bioinformatic protocol deviation" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Analysis_Bioinformatic_protocol_used
+fg:Analysis_Bioinformatic_protocol_used rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Analysis ;
+  dc:description "A human-readable collection of information about about how a scientific experiment or analysis was carried out that results in a specific set of data or results used for further analysis or to test a specific hypothesis." ;
+  rdfs:isDefinedBy <http://edamontology.org/data_2531> ;
+  rdfs:label "Bioinformatic protocol used" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Analysis_Physical_data_location
+fg:Analysis_Physical_data_location rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Analysis ;
+  dc:description "A place on the Earth where the data is located, by its name or by its geographical location. This definition is intentionally vague to allow reuse locally (e.g. which computer), for contacting (e.g. which institute), broadly for logistical or legal reasons (e.g. city, country or continent)." ;
+  rdfs:isDefinedBy obo:GAZ_00000448 ;
+  rdfs:label "Physical data location" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Analysis_Reason_for_bioinformatic_protocol_deviation
+fg:Analysis_Reason_for_bioinformatic_protocol_deviation rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Analysis ;
+  dc:description "The rationale for why a deviation from the bioinformatic protocol has occurred." ;
+  rdfs:isDefinedBy obo:NCIT_C93529 ;
+  rdfs:label "Reason for bioinformatic protocol deviation" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Analysis_WGS_guideline_followed
+fg:Analysis_WGS_guideline_followed rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Analysis ;
+  dc:description "Any followed systematic statement of policy rules or principles. Guidelines may be developed by government agencies at any level, institutions, professional societies, governing boards, or by convening expert panels." ;
+  rdfs:isDefinedBy obo:NCIT_C17564 ;
+  rdfs:label "WGS guideline followed" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Age_at_diagnosis
+fg:Clinical_Age_at_diagnosis rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Clinical ;
+  dc:description "The age, measured from some defined time point (e.g. birth) at which a patient is diagnosed with a disease." ;
+  rdfs:isDefinedBy <http://purl.bioontology.org/ontology/SNOMEDCT/423493009> ;
+  rdfs:label "Age at diagnosis" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Age_at_last_screening
+fg:Clinical_Age_at_last_screening rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Clinical ;
+  dc:description "Age of the patient at the moment of the most recent screening." ;
+  rdfs:isDefinedBy obo:NCIT_C81258 ;
+  rdfs:label "Age at last screening" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Age_of_onset
+fg:Clinical_Age_of_onset rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Clinical ;
+  dc:description "Age of onset of clinical manifestations related to the disease of the patient." ;
+  rdfs:isDefinedBy ordo:Orphanet_C023 ;
+  rdfs:label "Age of onset" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Clinical_identifier
+fg:Clinical_Clinical_identifier rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Clinical ;
+  dc:description "A unique proper name or character sequence that identifies this particular clinical examination." ;
+  rdfs:isDefinedBy obo:NCIT_C87853 ;
+  rdfs:label "Clinical identifier" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Consanguinity
+fg:Clinical_Consanguinity rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Clinical ;
+  dc:description "Information on whether the patient is a child from two family members who are second cousins or closer." ;
+  rdfs:isDefinedBy obo:GSSO_007578 ;
+  rdfs:label "Consanguinity" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Drug_regimen
+fg:Clinical_Drug_regimen rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Clinical ;
+  dc:description "The specific way a therapeutic drug is to be taken, including formulation, route of administration, dose, dosing interval, and treatment duration." ;
+  rdfs:isDefinedBy obo:NCIT_C142516 ;
+  rdfs:label "Drug regimen" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_First_contact
+fg:Clinical_First_contact rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Clinical ;
+  dc:description "First contact of the patient with a specialised center in context of disease or study inclusion." ;
+  rdfs:isDefinedBy <http://purl.bioontology.org/ontology/LNC/MTHU048806> ;
+  rdfs:label "First contact" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Functioning
+fg:Clinical_Functioning rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Clinical ;
+  dc:description "Patient's classification of functioning i.e. disability profile according to International Classification of Functioning and Disability (ICF)." ;
+  rdfs:isDefinedBy obo:NCIT_C21007 ;
+  rdfs:label "Functioning" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Material_used_in_diagnosis
+fg:Clinical_Material_used_in_diagnosis rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Clinical ;
+  dc:description "This diagnosis c.q. clinical examination is based on one or more sampled materials." ;
+  rdfs:isDefinedBy <http://semanticscience.org/resource/SIO_000641> ;
+  rdfs:label "Material used in diagnosis" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical_Molecular_diagnosis_other
+fg:Clinical_Molecular_diagnosis_other rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Clinical ;
+  dc:description "Causal variant in HGVS notation with optional classification or free text explaining any other molecular mechanisms involved." ;
+  rdfs:isDefinedBy obo:NCIT_C20826 ;
+  rdfs:label "Molecular diagnosis other" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Individual_consent_Data_use_specification
+fg:Individual_consent_Data_use_specification rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Individual_consent ;
+  dc:description "Further specification of applied data use permissions and modifiers. For example, a list of countries in case of geographic restrictions or a list of diseases when restricted to disease-specific research." ;
+  rdfs:isDefinedBy <http://semanticscience.org/resource/SIO_000090> ;
+  rdfs:label "Data use specification" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Individual_consent_Individual_consent_identifier
+fg:Individual_consent_Individual_consent_identifier rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Individual_consent ;
+  dc:description "A unique proper name or character sequence that identifies this particular signed individual consent." ;
+  rdfs:isDefinedBy obo:ICO_0000044 ;
+  rdfs:label "Individual consent identifier" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Individual_consent_Signing_date
+fg:Individual_consent_Signing_date rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Individual_consent ;
+  dc:description "A date specification that designates when this individual consent form was signed." ;
+  rdfs:isDefinedBy obo:ICO_0000036 ;
+  rdfs:label "Signing date" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Individual_consent_Valid_from
+fg:Individual_consent_Valid_from rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Individual_consent ;
+  dc:description "Starting date of the validity of this individual consent." ;
+  rdfs:isDefinedBy <http://purl.org/dc/terms/valid> ;
+  rdfs:label "Valid from" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Individual_consent_Valid_until
+fg:Individual_consent_Valid_until rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Individual_consent ;
+  dc:description "End date of the validity of this individual consent." ;
+  rdfs:isDefinedBy <http://purl.org/dc/terms/valid> ;
+  rdfs:label "Valid until" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Leaflet_and_consent_form_Consent_form_accepted_date
+fg:Leaflet_and_consent_form_Consent_form_accepted_date rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Leaflet_and_consent_form ;
+  dc:description "Date of acceptance of this consent form." ;
+  rdfs:isDefinedBy <http://purl.org/dc/terms/dateAccepted> ;
+  rdfs:label "Consent form accepted date" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Leaflet_and_consent_form_Consent_form_identifier
+fg:Leaflet_and_consent_form_Consent_form_identifier rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Leaflet_and_consent_form ;
+  dc:description "A unique proper name or character sequence that identifies this particular leaflet and consent form combination used in signing individual consent. Using a DOI would be optimal. Using any resolvable URL is suboptimal but still preferable over using a plain text value." ;
+  rdfs:isDefinedBy <http://purl.org/dc/terms/identifier> ;
+  rdfs:label "Consent form identifier" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Leaflet_and_consent_form_Consent_form_title
+fg:Leaflet_and_consent_form_Consent_form_title rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Leaflet_and_consent_form ;
+  dc:description "A title or name given to this consent form." ;
+  rdfs:isDefinedBy <http://purl.org/dc/terms/title> ;
+  rdfs:label "Consent form title" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Leaflet_and_consent_form_Consent_form_valid_until
+fg:Leaflet_and_consent_form_Consent_form_valid_until rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Leaflet_and_consent_form ;
+  dc:description "End date of the validity of this consent form." ;
+  rdfs:isDefinedBy <http://purl.org/dc/terms/valid> ;
+  rdfs:label "Consent form valid until" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Leaflet_and_consent_form_Consent_form_version
+fg:Leaflet_and_consent_form_Consent_form_version rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Leaflet_and_consent_form ;
+  dc:description "The version, edition, or adaptation of this consent form." ;
+  rdfs:isDefinedBy <http://purl.org/dc/terms/hasVersion> ;
+  rdfs:label "Consent form version" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Leaflet_and_consent_form_Leaflet_date
+fg:Leaflet_and_consent_form_Leaflet_date rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Leaflet_and_consent_form ;
+  dc:description "A point or period of time associated with the publication of this leaflet that belongs to this consent form." ;
+  rdfs:isDefinedBy <http://purl.org/dc/terms/date> ;
+  rdfs:label "Leaflet date" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Leaflet_and_consent_form_Leaflet_title
+fg:Leaflet_and_consent_form_Leaflet_title rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Leaflet_and_consent_form ;
+  dc:description "A title or name given to the leaflet that belongs to this consent form." ;
+  rdfs:isDefinedBy <http://purl.org/dc/terms/title> ;
+  rdfs:label "Leaflet title" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Leaflet_and_consent_form_Leaflet_version
+fg:Leaflet_and_consent_form_Leaflet_version rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Leaflet_and_consent_form ;
+  dc:description "The version, edition, or adaptation of this leaflet that belongs to this consent form." ;
+  rdfs:isDefinedBy <http://purl.org/dc/terms/hasVersion> ;
+  rdfs:label "Leaflet version" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Material_Derived_from
+fg:Material_Derived_from rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Material ;
+  dc:description "Indicate if this material was produced from or related to another." ;
+  rdfs:isDefinedBy obo:NCIT_C28355 ;
+  rdfs:label "Derived from" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Material_Expiration_date
+fg:Material_Expiration_date rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Material ;
+  dc:description "The date beyond which this material is no longer regarded as fit for use." ;
+  rdfs:isDefinedBy obo:NCIT_C164516 ;
+  rdfs:label "Expiration date" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Material_Material_identifier
+fg:Material_Material_identifier rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Material ;
+  dc:description "A unique proper name or character sequence that identifies this particular material." ;
+  rdfs:isDefinedBy obo:NCIT_C93400 ;
+  rdfs:label "Material identifier" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Material_Percentage_tumor_cells
+fg:Material_Percentage_tumor_cells rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Material ;
+  dc:description "The percentage of tumor cells compared to total cells present in this material." ;
+  rdfs:isDefinedBy obo:NCIT_C127771 ;
+  rdfs:label "Percentage tumor cells" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Material_Physical_location
+fg:Material_Physical_location rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Material ;
+  dc:description "A place on the Earth where this material is located, by its name or by its geographical location. This definition is intentionally vague to allow reuse locally (e.g. which freezer), for contacting (e.g. which institute), broadly for logistical or legal reasons (e.g. city, country or continent)." ;
+  rdfs:isDefinedBy obo:GAZ_00000448 ;
+  rdfs:label "Physical location" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Material_Reason_for_sampling_protocol_deviation
+fg:Material_Reason_for_sampling_protocol_deviation rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Material ;
+  dc:description "The rationale for why a deviation from the sampling protocol has occurred." ;
+  rdfs:isDefinedBy obo:NCIT_C93529 ;
+  rdfs:label "Reason for sampling protocol deviation" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Material_Registration_timestamp
+fg:Material_Registration_timestamp rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Material ;
+  dc:description "Date and time at which this material was listed or recorded officially, i.e. officially qualified or enrolled." ;
+  rdfs:isDefinedBy obo:NCIT_C25646 ;
+  rdfs:label "Registration timestamp" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Material_Sampling_protocol
+fg:Material_Sampling_protocol rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Material ;
+  dc:description "The procedure whereby this material was sampled for an analysis." ;
+  rdfs:isDefinedBy <http://www.ebi.ac.uk/efo/EFO_0005518> ;
+  rdfs:label "Sampling protocol" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Material_Sampling_protocol_deviation
+fg:Material_Sampling_protocol_deviation rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Material ;
+  dc:description "A variation from processes or procedures defined in the sampling protocol. Deviations usually do not preclude the overall evaluability of subject data for either efficacy or safety, and are often acknowledged and accepted in advance by the sponsor." ;
+  rdfs:isDefinedBy obo:NCIT_C50996 ;
+  rdfs:label "Sampling protocol deviation" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Material_Sampling_timestamp
+fg:Material_Sampling_timestamp rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Material ;
+  dc:description "Date and time at which this material was collected." ;
+  rdfs:isDefinedBy <http://www.ebi.ac.uk/efo/EFO_0000689> ;
+  rdfs:label "Sampling timestamp" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Personal_Age_at_death
+fg:Personal_Age_at_death rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Personal ;
+  dc:description "The age at which death occurred." ;
+  rdfs:isDefinedBy obo:NCIT_C135383 ;
+  rdfs:label "Age at death" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Personal_Personal_identifier
+fg:Personal_Personal_identifier rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Personal ;
+  dc:description "A unique proper name or character sequence that identifies this particular person." ;
+  rdfs:isDefinedBy obo:NCIT_C164337 ;
+  rdfs:label "Personal identifier" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Personal_Year_of_birth
+fg:Personal_Year_of_birth rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Personal ;
+  dc:description "The year in which this person was born." ;
+  rdfs:isDefinedBy obo:NCIT_C83164 ;
+  rdfs:label "Year of birth" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sample_preparation_Input_amount
+fg:Sample_preparation_Input_amount rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Sample_preparation ;
+  dc:description "Amount of input material in nanogram (ng)." ;
+  rdfs:isDefinedBy <http://purl.allotrope.org/ontologies/role#AFRL_0000010> ;
+  rdfs:label "Input amount" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sample_preparation_Intended_insert_size
+fg:Sample_preparation_Intended_insert_size rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Sample_preparation ;
+  dc:description "In paired-end sequencing, the DNA between the adapter sequences is the insert. The length of this sequence is known as the insert size, not to be confused with the inner distance between reads. So, fragment length equals read adapter length (2x) plus insert size, and insert size equals read lenght (2x) plus inner distance." ;
+  rdfs:isDefinedBy <https://w3id.org/fair-genomes/resource/FG_0000001> ;
+  rdfs:label "Intended insert size" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sample_preparation_Intended_read_length
+fg:Sample_preparation_Intended_read_length rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Sample_preparation ;
+  dc:description "The number of nucleotides intended to be ordered from each side of a nucleic acid fragment obtained after the completion of a sequencing process." ;
+  rdfs:isDefinedBy obo:NCIT_C153362 ;
+  rdfs:label "Intended read length" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sample_preparation_PCR_free
+fg:Sample_preparation_PCR_free rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Sample_preparation ;
+  dc:description "Indicates whether a polymerase chain reaction (PCR) was used to prepare this sample. PCR is a method for amplifying a DNA base sequence using multiple rounds of heat denaturation of the DNA and annealing of oligonucleotide primers complementary to flanking regions in the presence of a heat-stable polymerase." ;
+  rdfs:isDefinedBy obo:NCIT_C17003 ;
+  rdfs:label "PCR free" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sample_preparation_Sampleprep_identifier
+fg:Sample_preparation_Sampleprep_identifier rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Sample_preparation ;
+  dc:description "A unique proper name or character sequence that identifies this particular sample preparation." ;
+  rdfs:isDefinedBy obo:NCIT_C132299 ;
+  rdfs:label "Sampleprep identifier" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sample_preparation_UMIs_present
+fg:Sample_preparation_UMIs_present rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Sample_preparation ;
+  dc:description "Indicates whether any unique molecular identifiers (UMIs) are present. An UMI barcode is a short nucleotide sequence that is used to identify reads originating from an individual mRNA molecule." ;
+  rdfs:isDefinedBy <http://www.ebi.ac.uk/efo/EFO_0010199> ;
+  rdfs:label "UMIs present" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sequencing_Average_read_depth
+fg:Sequencing_Average_read_depth rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Sequencing ;
+  dc:description "The average number of times a particular locus (site, nucleotide, amplicon, region) was sequenced." ;
+  rdfs:isDefinedBy obo:NCIT_C155320 ;
+  rdfs:label "Average read depth" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sequencing_Observed_insert_size
+fg:Sequencing_Observed_insert_size rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Sequencing ;
+  dc:description "In paired-end sequencing, the DNA between the adapter sequences is the insert. The length of this sequence is known as the insert size, not to be confused with the inner distance between reads. So, fragment length equals read adapter length (2x) plus insert size, and insert size equals read lenght (2x) plus inner distance." ;
+  rdfs:isDefinedBy <https://w3id.org/fair-genomes/resource/FG_0000002> ;
+  rdfs:label "Observed insert size" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sequencing_Observed_read_length
+fg:Sequencing_Observed_read_length rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Sequencing ;
+  dc:description "The number of nucleotides successfully ordered from each side of a nucleic acid fragment obtained after the completion of a sequencing process." ;
+  rdfs:isDefinedBy obo:NCIT_C153362 ;
+  rdfs:label "Observed read length" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sequencing_Other_quality_metrics
+fg:Sequencing_Other_quality_metrics rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Sequencing ;
+  dc:description "Other NGS quality control metrics, including but not limited to (i) sequencer metrics such as yield, error rate, density (K/mm2), cluster PF (%) and phas/prephas (%), (ii) alignment metrics such as QM insert size, GC content, QM duplicated reads (%), QM error rate, uniformity/evenness of coverage and maternal cell contamination, and (iii) variant call metrics such as number of SNVs/CNVs/SVs called, number of missense/nonsense variants, common variants (%), unique variants (%), gender match and trio inheritance check." ;
+  rdfs:isDefinedBy <http://edamontology.org/data_3914> ;
+  rdfs:label "Other quality metrics" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sequencing_Percentage_Q30
+fg:Sequencing_Percentage_Q30 rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Sequencing ;
+  dc:description "Percentage of reads with a Phred quality score over 30, which indicates less than a 1/1000 chance that the base was called incorrectly." ;
+  rdfs:isDefinedBy obo:GENEPIO_0000089 ;
+  rdfs:label "Percentage Q30" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sequencing_Percentage_TR20
+fg:Sequencing_Percentage_TR20 rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Sequencing ;
+  dc:description "Percentage of the target sequence on which 20 or more unique reads were successfully mapped." ;
+  rdfs:isDefinedBy <https://w3id.org/fair-genomes/resource/FG_0000003> ;
+  rdfs:label "Percentage TR20" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sequencing_Sequencing_date
+fg:Sequencing_Sequencing_date rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Sequencing ;
+  dc:description "Date on which this sequencing assay was performed." ;
+  rdfs:isDefinedBy obo:GENEPIO_0000069 ;
+  rdfs:label "Sequencing date" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sequencing_Sequencing_identifier
+fg:Sequencing_Sequencing_identifier rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Sequencing ;
+  dc:description "A unique proper name or character sequence that identifies this particular nucleic acid sequencing assay." ;
+  rdfs:isDefinedBy obo:NCIT_C171337 ;
+  rdfs:label "Sequencing identifier" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Study_Completion_date
+fg:Study_Completion_date rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Study ;
+  dc:description "The date on which the concluding information for this study is completed. Usually, this is when the last subject has a final visit, or the main analysis has finished, or any other protocol-defined completion date." ;
+  rdfs:isDefinedBy obo:NCIT_C142702 ;
+  rdfs:label "Completion date" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Study_Contact_information
+fg:Study_Contact_information rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Study ;
+  dc:description "An email address for the purpose of contacting the study contact person." ;
+  rdfs:isDefinedBy obo:OMIABIS_0000035 ;
+  rdfs:label "Contact information" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Study_Description
+fg:Study_Description rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Study ;
+  dc:description "A statement or piece of writing that provides details on this study." ;
+  rdfs:isDefinedBy obo:OMIABIS_0000036 ;
+  rdfs:label "Description" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Study_Identifier
+fg:Study_Identifier rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Study ;
+  dc:description "A unique proper name or character sequence that identifies this particular study." ;
+  rdfs:isDefinedBy obo:OMIABIS_0000006 ;
+  rdfs:label "Identifier" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Study_Name
+fg:Study_Name rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Study ;
+  dc:description "A name that designates this study." ;
+  rdfs:isDefinedBy obo:OMIABIS_0000037 ;
+  rdfs:label "Name" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Study_Principal_investigator
+fg:Study_Principal_investigator rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Study ;
+  dc:description "The principle investigator or responsible person for this study." ;
+  rdfs:isDefinedBy obo:OMIABIS_0000100 ;
+  rdfs:label "Principal investigator" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Study_Start_date
+fg:Study_Start_date rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Study ;
+  dc:description "The date on which this study began." ;
+  rdfs:isDefinedBy obo:NCIT_C69208 ;
+  rdfs:label "Start date" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Study_Study_design
+fg:Study_Study_design rdf:type owl:DatatypeProperty ;
+  rdfs:domain fg:Study ;
+  dc:description "A plan specification comprised of protocols (which may specify how and what kinds of data will be gathered) that are executed as part of this study." ;
+  rdfs:isDefinedBy obo:OBI_0500000 ;
+  rdfs:label "Study design" .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  https://w3id.org/fair-genomes/ontology/Analysis
+fg:Analysis rdf:type owl:Class ;
+  dc:description "An analysis applies analytical (often computational) methods to existing data of a specific type to produce some desired output." ;
+  rdfs:isDefinedBy <http://edamontology.org/operation_2945> ;
+  rdfs:label "Analysis" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Clinical
+fg:Clinical rdf:type owl:Class ;
+  dc:description "Findings and circumstances relating to the examination and treatment of a patient." ;
+  rdfs:isDefinedBy obo:NCIT_C25398 ;
+  rdfs:label "Clinical" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Individual_consent
+fg:Individual_consent rdf:type owl:Class ;
+  dc:description "Consent given by a patient to a surgical or medical procedure or participation in a study, examination or analysis after achieving an understanding of the relevant medical facts and the risks involved." ;
+  rdfs:isDefinedBy obo:NCIT_C16735 ;
+  rdfs:label "Individual consent" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Leaflet_and_consent_form
+fg:Leaflet_and_consent_form rdf:type owl:Class ;
+  dc:description "A document explaining all the relevant information to assist an individual in understanding the expectations and risks in making a decision about a procedure. This document is presented to and signed by the individual or guardian." ;
+  rdfs:isDefinedBy obo:NCIT_C16468 ;
+  rdfs:label "Leaflet and consent form" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Material
+fg:Material rdf:type owl:Class ;
+  dc:description "A natural substance derived from living organisms such as cells, tissues, proteins, and DNA." ;
+  rdfs:isDefinedBy obo:NCIT_C43376 ;
+  rdfs:label "Material" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Personal
+fg:Personal rdf:type owl:Class ;
+  dc:description "Data, facts or figures about an individual; the set of relevant items would depend on the use case." ;
+  rdfs:isDefinedBy obo:NCIT_C90492 ;
+  rdfs:label "Personal" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sample_preparation
+fg:Sample_preparation rdf:type owl:Class ;
+  dc:description "A sample preparation for a nucleic acids sequencing assay." ;
+  rdfs:isDefinedBy obo:OBI_0001902 ;
+  rdfs:label "Sample preparation" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Sequencing
+fg:Sequencing rdf:type owl:Class ;
+  dc:description "The determination of complete (typically nucleotide) sequences, including those of genomes (full genome sequencing, de novo sequencing and resequencing), amplicons and transcriptomes." ;
+  rdfs:isDefinedBy <http://edamontology.org/topic_3168> ;
+  rdfs:label "Sequencing" .
+
+
+###  https://w3id.org/fair-genomes/ontology/Study
+fg:Study rdf:type owl:Class ;
+  dc:description "A detailed examination, analysis, or critical inspection of one or multiple subjects designed to discover facts." ;
+  rdfs:isDefinedBy obo:NCIT_C63536 ;
+  rdfs:label "Study" .
+
+
+#################################################################
+#    Annotations
+#################################################################
+
+fg:Analysis_Data_formats_stored dc:description "Which data file formats (i.e. defined ways or layouts of representing and structuring data in a computer file, blob, string, message, or elsewhere) are stored and potentially available." ;
+  rdfs:isDefinedBy obo:NCIT_C142494 ;
+  rdfs:label "Data formats stored" .
+
+
+fg:Analysis_Reference_genome_used dc:description "The specific build of the human genome used as reference for sequence alignment and variant calling." ;
+  rdfs:isDefinedBy <http://edamontology.org/data_2340> ;
+  rdfs:label "Reference genome used" .
+
+
+fg:Clinical_Clinical_diagnosis dc:description "A diagnosis made from a study of the signs and symptoms of a disease." ;
+  rdfs:isDefinedBy obo:NCIT_C15607 ;
+  rdfs:label "Clinical diagnosis" .
+
+
+fg:Clinical_Family_members_affected dc:description "Family members related by descent rather than by marriage or law who were diagnosed with the same condition as the individual who is the primary focus of investigation (i.e. the proband)." ;
+  rdfs:isDefinedBy obo:HP_0032320 ;
+  rdfs:label "Family members affected" .
+
+
+fg:Clinical_Family_members_sequenced dc:description "Family members related by descent rather than by marriage or law who were also tested by next-generation sequencing." ;
+  rdfs:isDefinedBy obo:NCIT_C79916 ;
+  rdfs:label "Family members sequenced" .
+
+
+fg:Clinical_Medical_history dc:description "A record of a person's background regarding health, occurrence of disease events and surgical procedures." ;
+  rdfs:isDefinedBy obo:NCIT_C18772 ;
+  rdfs:label "Medical history" .
+
+
+fg:Clinical_Medication dc:description "A drug product that contains one or more active and/or inactive ingredients used by the patient intended to treat, prevent or alleviate the symptoms of disease." ;
+  rdfs:isDefinedBy obo:NCIT_C459 ;
+  rdfs:label "Medication" .
+
+
+fg:Clinical_Molecular_diagnosis_gene dc:description "Gene affected by pathogenic variation that is causal for disease of the patient." ;
+  rdfs:isDefinedBy obo:NCIT_C20826 ;
+  rdfs:label "Molecular diagnosis gene" .
+
+
+fg:Clinical_Phenotype dc:description "The outward appearance of the individual. In medical context, these are often the symptoms caused by a disease." ;
+  rdfs:isDefinedBy obo:NCIT_C16977 ;
+  rdfs:label "Phenotype" .
+
+
+fg:Clinical_Phenotypic_data_available dc:description "Types of phenotypic data collected in a clinical setting that is potentially available upon request." ;
+  rdfs:isDefinedBy obo:NCIT_C15783 ;
+  rdfs:label "Phenotypic data available" .
+
+
+fg:Clinical_Unobserved_phenotype dc:description "Phenotypes or symptoms that were looked for but not observed, which may help in differential diagnosis or establish incomplete penetrance." ;
+  rdfs:isDefinedBy <http://purl.bioontology.org/ontology/HL7/C0442737> ;
+  rdfs:label "Unobserved phenotype" .
+
+
+fg:Individual_consent_Allow_recontacting dc:description "The procedure of recontacting the patient for specified reasons. This means the patient agrees to be re-identifiable under those circumstances." ;
+  rdfs:isDefinedBy obo:NCIT_C25737 ;
+  rdfs:label "Allow recontacting" .
+
+
+fg:Individual_consent_Collected_by dc:description "Indicates the institute who performed the collection act." ;
+  rdfs:isDefinedBy obo:NCIT_C45262 ;
+  rdfs:label "Collected by" .
+
+
+fg:Individual_consent_Data_use_modifiers dc:description "Data use modifiers indicate additional conditions for use. For instance, a dataset is restricted to investigations into specific diseases or performed at specific geographical locations." ;
+  rdfs:isDefinedBy obo:DUO_0000017 ;
+  rdfs:label "Data use modifiers" .
+
+
+fg:Individual_consent_Data_use_permissions dc:description "A data item that is used to indicate consent permissions for datasets and/or materials, and relates to the purposes for which datasets and/or material might be used." ;
+  rdfs:isDefinedBy obo:DUO_0000001 ;
+  rdfs:label "Data use permissions" .
+
+
+fg:Individual_consent_Represented_by dc:description "An individual who is authorized under applicable State or local law to consent on behalf of a child or incapable person to general medical care including participation in clinical research." ;
+  rdfs:isDefinedBy obo:NCIT_C142600 ;
+  rdfs:label "Represented by" .
+
+
+fg:Leaflet_and_consent_form_Consent_form_creator dc:description "Indicates the authoritative body who brought this consent form into existence." ;
+  rdfs:isDefinedBy obo:NCIT_C42628 ;
+  rdfs:label "Consent form creator" .
+
+
+fg:Material_Anatomical_source dc:description "Biological entity that constitutes the structural organization of an individual member of a biological species from which this material was taken." ;
+  rdfs:isDefinedBy obo:NCIT_C103264 ;
+  rdfs:label "Anatomical source" .
+
+
+fg:Material_Biospecimen_type dc:description "The type of material taken from a biological entity for testing, diagnostic, propagation, treatment or research purposes." ;
+  rdfs:isDefinedBy obo:NCIT_C70713 ;
+  rdfs:label "Biospecimen type" .
+
+
+fg:Material_Pathological_state dc:description "The pathological state of the tissue from which this material was derived." ;
+  rdfs:isDefinedBy obo:GO_0001894 ;
+  rdfs:label "Pathological state" .
+
+
+fg:Material_Storage_conditions dc:description "The conditions under which this biological material was stored." ;
+  rdfs:isDefinedBy obo:NCIT_C96145 ;
+  rdfs:label "Storage conditions" .
+
+
+fg:Personal_Ancestry dc:description "Population category defined using ancestry informative markers (AIMs) based on genetic/genomic data." ;
+  rdfs:isDefinedBy obo:NCIT_C176763 ;
+  rdfs:label "Ancestry" .
+
+
+fg:Personal_Country_of_birth dc:description "The country that this person was born in." ;
+  rdfs:isDefinedBy obo:GENEPIO_0001094 ;
+  rdfs:label "Country of birth" .
+
+
+fg:Personal_Country_of_residence dc:description "Country of residence at enrollment." ;
+  rdfs:isDefinedBy obo:NCIT_C171105 ;
+  rdfs:label "Country of residence" .
+
+
+fg:Personal_Genotypic_sex dc:description "A biological sex quality inhering in an individual based upon genotypic composition of sex chromosomes." ;
+  rdfs:isDefinedBy obo:PATO_0020000 ;
+  rdfs:label "Genotypic sex" .
+
+
+fg:Personal_Inclusion_status dc:description "An indicator that provides information on the current health status of this person." ;
+  rdfs:isDefinedBy obo:NCIT_C166244 ;
+  rdfs:label "Inclusion status" .
+
+
+fg:Personal_Phenotypic_sex dc:description "An organismal quality inhering in a bearer by virtue of the bearer's physical expression of sexual characteristics." ;
+  rdfs:isDefinedBy obo:PATO_0001894 ;
+  rdfs:label "Phenotypic sex" .
+
+
+fg:Personal_Primary_affiliated_institute dc:description "The most significant institute for medical consultation and/or study inclusion in context of the genetic disease of this person." ;
+  rdfs:isDefinedBy obo:NCIT_C25412 ;
+  rdfs:label "Primary affiliated institute" .
+
+
+fg:Personal_Resources_in_other_institutes dc:description "Material or data related to this person that is not captured by this system though known to be available in other institutes such as biobanks or hospitals." ;
+  rdfs:isDefinedBy obo:NCIT_C19012 ;
+  rdfs:label "Resources in other institutes" .
+
+
+fg:Sample_preparation_Library_preparation_kit dc:description "Pre-filled, ready-to-use reagent cartridges intented to improve chemistry, cluster density and read length as well as improve quality (Q) scores for this sample. Reagent components are encoded to interact with the sequencing system to validate compatibility with user-defined applications." ;
+  rdfs:isDefinedBy obo:GENEPIO_0000085 ;
+  rdfs:label "Library preparation kit" .
+
+
+fg:Sample_preparation_Target_enrichment_kit dc:description "Indicates which target enrichment kit was used to prepare this sample. Target enrichment is a pre-sequencing DNA preparation step where DNA sequences are either directly amplified (amplicon or multiplex PCR-based) or captured (hybrid capture-based) in order to only focus on specific regions of a genome or DNA sample." ;
+  rdfs:isDefinedBy obo:NCIT_C154307 ;
+  rdfs:label "Target enrichment kit" .
+
+
+fg:Sequencing_Sequencing_instrument_model dc:description "The used product name and model number of a manufacturer's genomic (dna) sequencer." ;
+  rdfs:isDefinedBy obo:GENEPIO_0001921 ;
+  rdfs:label "Sequencing instrument model" .
+
+
+fg:Sequencing_Sequencing_method dc:description "Method used to determine the order of bases in a nucleic acid sequence." ;
+  rdfs:isDefinedBy obo:FIX_0000704 ;
+  rdfs:label "Sequencing method" .
+
+
+fg:Sequencing_Sequencing_platform dc:description "The used sequencing platform (i.e. brand, name of a company that produces sequencer equipment)." ;
+  rdfs:isDefinedBy obo:GENEPIO_0000071 ;
+  rdfs:label "Sequencing platform" .
+
+
+fg:Study_Inclusion_criteria dc:description "The conditions which, if met, make an person eligible for participation in this study." ;
+  rdfs:isDefinedBy obo:OBI_0500027 ;
+  rdfs:label "Inclusion criteria" .
+
+
+###  Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi

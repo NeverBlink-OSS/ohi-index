@@ -1,0 +1,29 @@
+namespace: obo
+name: ido-covid-19
+version: "2020-07-21"
+language: owl
+syntax: turtle
+roots: [ido-covid-19.ttl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "The COVID-19 Infectious Disease Ontology"
+authors:
+  - name: "Barry Smith"
+  - name: "John Beverley"
+publishers:
+  - name: "Barry Smith"
+  - name: "John Beverley"
+contributors:
+  - name: "Gustavo Carvalho"
+  - name: "Regina Hurley"
+  - name: "Sebastian Deusing"
+  - name: "Shane Babcock"
+description: "The COVID-19 Infectious Disease Ontology (IDO-COVID-19) is an extension of the Infectious Disease Ontology (IDO) and the Virus Infectious Disease Ontology (VIDO)."
+keywords: []
+domains: [health-and-medicine, organisms-and-anatomy]
+originalSources: ["https://github.com/infectious-disease-ontology-extensions/ido-covid-19", "https://bioportal.bioontology.org/ontologies/IDO-COVID-19"]
+sources:
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

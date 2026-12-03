@@ -1,0 +1,29 @@
+namespace: obo
+name: carolio
+version: "2023-12-12"
+language: owl
+syntax: turtle
+roots: [carolio.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Caroli Ontology"
+authors:
+  - name: "Samie Tootooni"
+    link: "https://orcid.org/0000-0001-7235-4914"
+publishers:
+  - name: "TootooniLab"
+    link: "https://github.com/TootooniLab"
+contributors:
+  - name: "Julie Slezak"
+  - name: "Steve J. Scaglione"
+  - name: "Michael T. Saban"
+    link: "https://orcid.org/0009-0002-8031-4669"
+description: "Caroli Ontology is an Ontology desined for describing the symptoms, treatment, and outcomes of Caroli disease and syndrome."
+keywords: []
+domains: [health-and-medicine]
+originalSources: ["https://github.com/TootooniLab/CaroliO", "https://bioportal.bioontology.org/ontologies/CAROLIO"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

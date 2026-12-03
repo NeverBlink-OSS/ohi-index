@@ -9,14 +9,18 @@ licenseFiles: [legalcode.txt]
 dependencies: []
 title: "OSDi"
 authors:
-  - name: "David Prieto González (https://orcid.org/0000-0003-1411-129X)"
-  - name: "Evelio J. González González (https://orcid.org/0000-0002-2203-3757)"
-  - name: "Iván Castilla Rodríguez (http://orcid.org/0000-0003-3933-2582)"
+  - name: "David Prieto González"
+    link: "https://orcid.org/0000-0003-1411-129X"
+  - name: "Evelio J. González González"
+    link: "https://orcid.org/0000-0002-2203-3757"
+  - name: "Iván Castilla Rodríguez"
+    link: "https://orcid.org/0000-0003-3933-2582"
 publishers:
   - name: "Ontologies from the University of La Laguna"
     link: "https://github.com/ontologies-ull"
 contributors:
-  - name: "María Luz Couce Pico (https://orcid.org/0000-0003-4861-9905)"
+  - name: "María Luz Couce Pico"
+    link: "https://orcid.org/0000-0003-4861-9905"
 description: "Ontology designed for collecting and inferring the parameters required to create a simulation-based Health Technology Assesment."
 keywords: []
 domains: [health-and-medicine, economy-and-finance]

@@ -1,0 +1,25 @@
+namespace: hlaszny
+name: ocs
+version: "2025-10-14"
+language: owl
+syntax: turtle
+roots: [ocs.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["bfo/bfo-temporalized-relations@2024-01-29"]
+title: "OCS -- Ontology for Computational Sociology"
+authors:
+  - name: "Dr Edit Hlaszny"
+publishers:
+  - name: "Dr Hlaszny Biosystems Engineering"
+contributors:
+  - name: "Dr Henriette Harmse"
+  - name: "Dr Marie Keet"
+description: "The ontology contains 701 classes (BFO-2020: 36, domain: 665) describing essential concepts of sociology."
+keywords: ["general sociology"]
+domains: [social-sciences, foundational-ontologies]
+originalSources: ["https://www.edithlaszny.eu/", "https://bioportal.bioontology.org/ontologies/OCS"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

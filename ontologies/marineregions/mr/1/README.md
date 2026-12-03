@@ -3,8 +3,10 @@ The Marine Regions Gazetteer Ontology, by Flanders Marine Institute. The Marine 
 Depends on no other package.
 
 Package created (its files downloaded or sources' hashes created) on 2026-11-30.
-The ontology file is from https://www.marineregions.org/ontology/ontology.ttl.
-That is upstream's file. EcoPortal keeps the same file as submission 6 of MR, https://ecoportal.lifewatch.eu/ontologies/MR, taken from that URL on 2021-03-12.
+The ontology file is from https://data.ecoportal.lifewatch.eu/ontologies/MR/submissions/6/download.
+That is the file EcoPortal keeps as submission 6 of MR, https://ecoportal.lifewatch.eu/ontologies/MR, of 2021-03-12.
+EcoPortal took it from https://www.marineregions.org/ontology/ontology.ttl, which answers automated downloads with 403, so the portal's copy is used.
+EcoPortal serves its files only with an API key.
 The file is a remote source.
 
 Notes:

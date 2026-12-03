@@ -9,11 +9,11 @@ licenseFiles: [LICENSE]
 dependencies: ["obo/iao@2022-11-07", "obo/swo@2023-03-05"]
 title: "Knowledge Object Implementation Ontology (KOIO)"
 authors:
-  - name: "Knowledge Systems Lab. Department of Learning Health Sciences. University of Michigan Medical School."
-  - name: "https://knowledge-systems.lab.medicine.umich.edu/"
+  - name: "Knowledge Systems Lab. Department of Learning Health Sciences. University of Michigan Medical School"
+    link: "https://knowledge-systems.lab.medicine.umich.edu/"
 publishers:
-  - name: "Knowledge Systems Lab. Department of Learning Health Sciences. University of Michigan Medical School."
-  - name: "https://knowledge-systems.lab.medicine.umich.edu/"
+  - name: "Knowledge Systems Lab. Department of Learning Health Sciences. University of Michigan Medical School"
+    link: "https://knowledge-systems.lab.medicine.umich.edu/"
 contributors:
   - name: "Allen Flynn"
   - name: "Charles P. Friedman"

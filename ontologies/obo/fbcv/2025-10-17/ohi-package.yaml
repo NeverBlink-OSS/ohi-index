@@ -9,10 +9,14 @@ licenseFiles: [legalcode.txt]
 dependencies: []
 title: "FlyBase Controlled Vocabulary (FBcv)"
 authors:
-  - name: "http://orcid.org/0000-0002-1373-1705"
-  - name: "http://orcid.org/0000-0002-7073-9172"
-  - name: "https://orcid.org/0000-0001-5948-3092"
-  - name: "https://orcid.org/0000-0002-0027-0858"
+  - name: "Clare Pilgrim"
+    link: "https://orcid.org/0000-0002-1373-1705"
+  - name: "David Osumi-Sutherland"
+    link: "https://orcid.org/0000-0002-7073-9172"
+  - name: "Marta Costa"
+    link: "https://orcid.org/0000-0001-5948-3092"
+  - name: "Tamsin Jones"
+    link: "https://orcid.org/0000-0002-0027-0858"
 publishers:
   - name: "FlyBase"
     link: "https://flybase.org"

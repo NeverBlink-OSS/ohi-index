@@ -1,4 +1,4 @@
-Brinell Test Ontology (BTO), by Beygi Nasrabadi, Hossein (www.orcid.org/0000-0002-3092-0532). Brinell Test Ontology (BTO) has developed for representing the Brinell testing process, testing equipment requirements, test pieces charactristics, and related testing parameters and their measurement procedure according to DIN EN ISO 6506-1 standard. Ontology IRI: https://gitlab.com/kupferdigital/process-graphs/brinell-hardness-test/
+Brinell Test Ontology (BTO), by Hossein Beygi Nasrabadi. Brinell Test Ontology (BTO) has developed for representing the Brinell testing process, testing equipment requirements, test pieces charactristics, and related testing parameters and their measurement procedure according to DIN EN ISO 6506-1 standard. Ontology IRI: https://gitlab.com/kupferdigital/process-graphs/brinell-hardness-test/
 
 Depends on no other package.
 

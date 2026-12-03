@@ -1,0 +1,28 @@
+namespace: inrae
+name: transformon
+version: "1.0"
+language: owl
+syntax: turtle
+roots: [transformon.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "TransformON"
+authors:
+  - name: "Magalie Weber"
+publishers:
+  - name: "INRAE"
+contributors:
+  - name: "Stephane Dervaux"
+  - name: "Juliette Dibie"
+  - name: "Joe Raad"
+  - name: "Liliana Ibanescu"
+  - name: "Patrice Buche"
+description: "Ontologie de domaine sur les procédés alimentaires et non alimentaires de transformation et de caractérisation de la biomasse (aliments et bioproduits)."
+keywords: ["Transformation process;food;bioproduct;biowaste"]
+domains: [agriculture-and-food, manufacturing-and-engineering]
+originalSources: ["https://quantum.mia-ps.inrae.fr/PO2/", "https://agroportal.eu/ontologies/TRANSFORMON"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

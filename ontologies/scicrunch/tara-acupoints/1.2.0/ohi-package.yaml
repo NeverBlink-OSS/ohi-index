@@ -9,15 +9,20 @@ licenseFiles: [legalcode.txt]
 dependencies: []
 title: "TARA Acupoints Ontology"
 authors:
-  - name: "Fahim T. Imam, PhD - https://orcid.org/0000-0003-4752-543X"
+  - name: "Fahim T. Imam, PhD"
+    link: "https://orcid.org/0000-0003-4752-543X"
 publishers:
   - name: "FDI Laboratory"
     link: "https://www.fdilab.org"
 contributors:
-  - name: "Fahim T. Imam, PhD - https://orcid.org/0000-0003-4752-543X"
-  - name: "Ilias Ziogas, PhD - https://orcid.org/0000-0002-9210-2455"
-  - name: "Maryann E. Martone, PhD - https://orcid.org/0000-0002-8406-3871"
-  - name: "Richard Harris, PhD - https://orcid.org/0000-0002-2067-8447"
+  - name: "Fahim T. Imam, PhD"
+    link: "https://orcid.org/0000-0003-4752-543X"
+  - name: "Ilias Ziogas, PhD"
+    link: "https://orcid.org/0000-0002-9210-2455"
+  - name: "Maryann E. Martone, PhD"
+    link: "https://orcid.org/0000-0002-8406-3871"
+  - name: "Richard Harris, PhD"
+    link: "https://orcid.org/0000-0002-2067-8447"
 description: "The TARA Acupoints Ontology is an ontology developed as part of the Topological Atlas and Repository for Acupoint Research (TARA) project funded by the National Institute of Health (NIH)."
 keywords: ["Traditional Chinese Medicine", "acupuncture points", "TCM", "acupoints"]
 domains: [health-and-medicine, organisms-and-anatomy]

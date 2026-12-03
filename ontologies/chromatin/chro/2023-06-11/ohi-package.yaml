@@ -1,0 +1,27 @@
+namespace: chromatin
+name: chro
+version: "2023-06-11"
+language: owl
+syntax: turtle
+roots: [chro.ttl]
+licenses: ["CC-BY-4.0", "CC0-1.0"]
+licenseFiles: [legalcode-cc-by-4.0.txt, legalcode-cc0-1.0.txt]
+dependencies: []
+title: "Chromatin Regulator Ontology"
+authors:
+  - name: "Minyoung Ahn"
+publishers:
+  - name: "Minyoung Ahn"
+description: "Functional and biochemical description of covalent histone modifiers and chromatin remodeler proteins."
+keywords: []
+domains: [molecular-and-cell-biology]
+originalSources: ["https://bioportal.bioontology.org/ontologies/CHRO"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    name: legalcode-cc-by-4.0.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    name: legalcode-cc0-1.0.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

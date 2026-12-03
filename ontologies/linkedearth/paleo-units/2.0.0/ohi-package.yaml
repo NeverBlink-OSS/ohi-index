@@ -25,7 +25,8 @@ publishers:
 contributors:
   - name: "USCDornsife, Department of Earth Sciences"
     link: "http://earth.usc.edu/~khider/"
-  - name: "http://w3id.org/people/varunr"
+  - name: "Varun Ratnakar"
+    link: "http://w3id.org/people/varunr"
 description: "The Paleo Units Ontology defines different types of paleo units that we can find in a paleo climate dataset."
 keywords: []
 domains: [earth-and-environment, units-and-measurement]

@@ -1,0 +1,62 @@
+namespace: fair-genomes
+name: fg
+version: "1.2-Minor"
+language: owl
+syntax: turtle
+roots: [fg.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "FAIR Genomes metadata schema"
+authors:
+  - name: "XiaoFeng Liao"
+    contact: "XiaoFeng.Liao@radboudumc.nl"
+  - name: "Gurnoor Singh"
+    contact: "gurnoor1990@gmail.com"
+  - name: "Mariëlle E. van Gijn"
+    contact: "m.e.van.gijn@umcg.nl"
+  - name: "Rajaram Kaliyaperumal"
+    contact: "R.Kaliyaperumal@lumc.nl"
+  - name: "Morris A. Swertz"
+    contact: "m.a.swertz@umcg.nl"
+  - name: "FAIR Genomes Consortium"
+  - name: "Jeroen A.M. Beliën"
+    contact: "jam.belien@amsterdamumc.nl"
+  - name: "Peter A.C. 't Hoen"
+    contact: "peter-bram.thoen@radboudumc.nl"
+  - name: "K. Joeri van der Velde"
+    contact: "k.j.van.der.velde@umcg.nl"
+  - name: "Esther van Enckevort"
+    contact: "e.j.van.enckevort@rug.nl"
+  - name: "Daphne Stemkens"
+    contact: "d.stemkens@vsop.nl"
+publishers:
+  - name: "XiaoFeng Liao"
+    contact: "XiaoFeng.Liao@radboudumc.nl"
+  - name: "Gurnoor Singh"
+    contact: "gurnoor1990@gmail.com"
+  - name: "Mariëlle E. van Gijn"
+    contact: "m.e.van.gijn@umcg.nl"
+  - name: "Rajaram Kaliyaperumal"
+    contact: "R.Kaliyaperumal@lumc.nl"
+  - name: "Morris A. Swertz"
+    contact: "m.a.swertz@umcg.nl"
+  - name: "FAIR Genomes Consortium"
+  - name: "Jeroen A.M. Beliën"
+    contact: "jam.belien@amsterdamumc.nl"
+  - name: "Peter A.C. 't Hoen"
+    contact: "peter-bram.thoen@radboudumc.nl"
+  - name: "K. Joeri van der Velde"
+    contact: "k.j.van.der.velde@umcg.nl"
+  - name: "Esther van Enckevort"
+    contact: "e.j.van.enckevort@rug.nl"
+  - name: "Daphne Stemkens"
+    contact: "d.stemkens@vsop.nl"
+description: "The FAIR Genomes semantic metadata schema to power reuse of NGS data in research and healthcare."
+keywords: []
+domains: [molecular-and-cell-biology, data-and-metadata]
+originalSources: ["https://w3id.org/fair-genomes", "https://bioportal.bioontology.org/ontologies/FG"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

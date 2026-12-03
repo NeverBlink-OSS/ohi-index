@@ -1,0 +1,2112 @@
+@prefix : <http://purls.helmholtz-metadaten.de/mwo/> .
+@prefix mwo: <http://purls.helmholtz-metadaten.de/mwo/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix modsci: <https://w3id.org/skgo/modsci#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix nfdicore: <http://nfdi.fiz-karlsruhe.de/ontology/> .
+@base <http://purls.helmholtz-metadaten.de/mwo/> .
+
+<http://purls.helmholtz-metadaten.de/mwo/> rdf:type owl:Ontology ;
+  <http://purl.org/dc/elements/1.1/contributor> <https://orcid.org/0000-0001-7069-9804> ,
+  <https://orcid.org/0000-0001-9106-8825> ,
+  <https://orcid.org/0000-0001-9560-4728> ,
+  <https://orcid.org/0000-0002-2691-6995> ,
+  <https://orcid.org/0000-0002-5149-603X> ,
+  <https://orcid.org/0000-0003-4926-0068> ;
+  dcterms:creator <https://orcid.org/0000-0001-7564-7990> ,
+  <https://orcid.org/0000-0002-1008-4530> ,
+  <https://orcid.org/0000-0002-2818-5890> ;
+  dcterms:description "The MatWerk ontology represents research data and related activities of the MSE community. A first version of the ontology will be simplified, focusing on (i) community structure: researchers, research projects, universities, and institutions; (ii) infrastructure: software, workflows, ontologies, schemas, APIs, instruments, facilities, educational resources; and (iii) data: repositories, databases, scientific publications, published datasets and reference data." ;
+  dcterms:license <https://creativecommons.org/licenses/unspecified> ,
+  <https://creativecommons.org/licenses/by/4.0/> ;
+  dcterms:title "The MatWerk ontology" ;
+  rdfs:comment "The purpose of the MatWerk Ontology is to represent the scientific and infrastructural status of the Materials Science and Engineering (MSE) community. It will be used as a backbone for the MSE Knowledge Graph."@en .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://emmo.info/emmo#EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9
+<http://emmo.info/emmo#EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9> rdf:type owl:AnnotationProperty .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/example
+nfdicore:example rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/BFO_0000179
+<http://purl.obolibrary.org/obo/BFO_0000179> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/BFO_0000180
+<http://purl.obolibrary.org/obo/BFO_0000180> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/IAO_0000111
+<http://purl.obolibrary.org/obo/IAO_0000111> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/IAO_0000112
+<http://purl.obolibrary.org/obo/IAO_0000112> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/IAO_0000114
+<http://purl.obolibrary.org/obo/IAO_0000114> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/IAO_0000115
+<http://purl.obolibrary.org/obo/IAO_0000115> rdf:type owl:AnnotationProperty ;
+  <http://purl.obolibrary.org/obo/IAO_0000111> "definition" ,
+  "definition"@en ,
+  "textual definition" ;
+  <http://purl.obolibrary.org/obo/IAO_0000114> <http://purl.obolibrary.org/obo/IAO_0000122> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "The official OBI definition, explaining the meaning of a class or property. Shall be Aristotelian, formalized and normalized. Can be augmented with colloquial definitions."@en ,
+  "The official definition, explaining the meaning of a class or property. Shall be Aristotelian, formalized and normalized. Can be augmented with colloquial definitions."@en ;
+  <http://purl.obolibrary.org/obo/IAO_0000116> """2012-04-05: 
+Barry Smith
+
+The official OBI definition, explains the meaning of a class or property: 'Shall be Aristotelian, formalized and normalized. Can be augmented with colloquial definitions'  is terrible.
+
+Can you fix to something like:
+
+A statement of necessary and sufficient conditions explaining the meaning of an expression referring to a class or property.
+
+Alan Ruttenberg
+
+Your proposed definition is a reasonable candidate, except that it is very common that necessary and sufficient conditions are not given. Mostly they are necessary, occasionally they are necessary and sufficient or just sufficient. Often they use terms that are not themselves defined and so they effectively can't be evaluated by those criteria. 
+
+On the specifics of the proposed definition:
+
+We don't have definitions of 'meaning' or 'expression' or 'property'. For 'reference' in the intended sense I think we use the term 'denotation'. For 'expression', I think we you mean symbol, or identifier. For 'meaning' it differs for class and property. For class we want documentation that let's the intended reader determine whether an entity is instance of the class, or not. For property we want documentation that let's the intended reader determine, given a pair of potential relata, whether the assertion that the relation holds is true. The 'intended reader' part suggests that we also specify who, we expect, would be able to understand the definition, and also generalizes over human and computer reader to include textual and logical definition. 
+
+Personally, I am more comfortable weakening definition to documentation, with instructions as to what is desirable. 
+
+We also have the outstanding issue of how to aim different definitions to different audiences. A clinical audience reading chebi wants a different sort of definition documentation/definition from a chemistry trained audience, and similarly there is a need for a definition that is adequate for an ontologist to work with.  """@en ;
+  <http://purl.obolibrary.org/obo/IAO_0000117> "PERSON:Daniel Schober"@en ;
+  <http://purl.obolibrary.org/obo/IAO_0000119> "GROUP:OBI:<http://purl.obolibrary.org/obo/obi>"@en ;
+  rdfs:isDefinedBy <http://purl.obolibrary.org/obo/iao.owl> ;
+  rdfs:label "definition" ,
+  "definition"@en ,
+  "textual definition" .
+
+
+###  http://purl.obolibrary.org/obo/IAO_0000116
+<http://purl.obolibrary.org/obo/IAO_0000116> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/IAO_0000117
+<http://purl.obolibrary.org/obo/IAO_0000117> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/IAO_0000118
+<http://purl.obolibrary.org/obo/IAO_0000118> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/IAO_0000119
+<http://purl.obolibrary.org/obo/IAO_0000119> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/IAO_0000600
+<http://purl.obolibrary.org/obo/IAO_0000600> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/IAO_0000602
+<http://purl.obolibrary.org/obo/IAO_0000602> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/IAO_0010000
+<http://purl.obolibrary.org/obo/IAO_0010000> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/NCIT_C42610
+<http://purl.obolibrary.org/obo/NCIT_C42610> rdf:type owl:AnnotationProperty ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A shortened form of a word or phrase. [Definition Source: NCI]" ;
+  rdfs:label "abbreviation"@en ;
+  rdfs:subPropertyOf <http://www.w3.org/2004/02/skos/core#altLabel> .
+
+
+###  http://purl.obolibrary.org/obo/NCIT_C93495
+<http://purl.obolibrary.org/obo/NCIT_C93495> rdf:type owl:AnnotationProperty ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "The non-unique initials or abbreviated name used for identification. [Definition Source: NCI]" ;
+  rdfs:label "acronym"@en ;
+  rdfs:subPropertyOf <http://www.w3.org/2004/02/skos/core#altLabel> .
+
+
+###  http://purl.org/dc/elements/1.1/contributor
+<http://purl.org/dc/elements/1.1/contributor> rdf:type owl:AnnotationProperty ;
+  rdfs:isDefinedBy <http://www.udcc.org/> ;
+  rdfs:label "Media Type or Extent"@en-us ,
+  "UDC"@en-us ;
+  <http://www.w3.org/2004/02/skos/core#definition> "A media type or extent."@en-us ,
+  "The set of conceptual resources specified by the Universal Decimal Classification."@en-us .
+
+
+###  http://purl.org/dc/elements/1.1/creator
+<http://purl.org/dc/elements/1.1/creator> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/date
+<http://purl.org/dc/elements/1.1/date> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/description
+<http://purl.org/dc/elements/1.1/description> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/format
+<http://purl.org/dc/elements/1.1/format> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/identifier
+<http://purl.org/dc/elements/1.1/identifier> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/bibliographicCitation
+dcterms:bibliographicCitation rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/creator
+dcterms:creator rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/description
+dcterms:description rdf:type owl:AnnotationProperty ;
+  rdfs:label "description" .
+
+
+###  http://purl.org/dc/terms/format
+dcterms:format rdf:type owl:AnnotationProperty ;
+  dcterms:bibliographicCitation "[MIME] http://www.iana.org/assignments/media-types/" ;
+  rdfs:comment "Examples of dimensions include size and duration. Recommended best practice is to use a controlled vocabulary such as the list of Internet Media Types [MIME]."@en-us ,
+  """The file format, physical medium, or dimensions of the resource.
+
+Examples of dimensions include size and duration. Recommended best practice is to use a controlled vocabulary such as the list of Internet Media Types."""@en ;
+  rdfs:label "Format"@en-us ,
+  "has format"@en ;
+  rdfs:seeAlso <http://www.iana.org/assignments/media-types/> ;
+  <http://www.w3.org/2004/02/skos/core#definition> "The file format, physical medium, or dimensions of the resource."@en-us ;
+  rdfs:subPropertyOf <http://purl.org/dc/elements/1.1/format> ;
+  rdfs:range <http://purl.org/dc/elements/1.1/contributor> .
+
+
+###  http://purl.org/dc/terms/identifier
+dcterms:identifier rdf:type owl:AnnotationProperty ;
+  rdfs:subPropertyOf <http://purl.org/dc/elements/1.1/identifier> ;
+  rdfs:range rdfs:Literal .
+
+
+###  http://purl.org/dc/terms/license
+dcterms:license rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/terms/title
+dcterms:title rdf:type owl:AnnotationProperty .
+
+
+###  http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym
+<http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym> rdf:type owl:AnnotationProperty ;
+  <http://www.geneontology.org/formats/oboInOwl#hasDbXref> [ ] ;
+  <http://www.geneontology.org/formats/oboInOwl#hasDefinition> [ ] ;
+  rdfs:label "has_broad_synonym"@en ;
+  rdfs:subPropertyOf <http://www.geneontology.org/formats/oboInOwl#hasSynonym> .
+
+
+###  http://www.geneontology.org/formats/oboInOwl#hasDbXref
+<http://www.geneontology.org/formats/oboInOwl#hasDbXref> rdf:type owl:AnnotationProperty ;
+  rdfs:label "database_cross_reference" .
+
+
+###  http://www.geneontology.org/formats/oboInOwl#hasDefinition
+<http://www.geneontology.org/formats/oboInOwl#hasDefinition> rdf:type owl:AnnotationProperty .
+
+
+###  http://www.geneontology.org/formats/oboInOwl#hasExactSynonym
+<http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> rdf:type owl:AnnotationProperty ;
+  <http://www.geneontology.org/formats/oboInOwl#hasDbXref> [ ] ;
+  <http://www.geneontology.org/formats/oboInOwl#hasDefinition> [ ] ;
+  rdfs:label "has_exact_synonym"@en ;
+  rdfs:subPropertyOf <http://www.geneontology.org/formats/oboInOwl#hasSynonym> .
+
+
+###  http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym
+<http://www.geneontology.org/formats/oboInOwl#hasNarrowSynonym> rdf:type owl:AnnotationProperty ;
+  <http://www.geneontology.org/formats/oboInOwl#hasDbXref> [ ] ;
+  <http://www.geneontology.org/formats/oboInOwl#hasDefinition> [ ] ;
+  rdfs:label "has_narrow_synonym"@en ;
+  rdfs:subPropertyOf <http://www.geneontology.org/formats/oboInOwl#hasSynonym> .
+
+
+###  http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym
+<http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> rdf:type owl:AnnotationProperty ;
+  <http://www.geneontology.org/formats/oboInOwl#hasDbXref> [ ] ;
+  <http://www.geneontology.org/formats/oboInOwl#hasDefinition> [ ] ;
+  rdfs:label "has_related_synonym"@en ;
+  rdfs:subPropertyOf <http://www.geneontology.org/formats/oboInOwl#hasSynonym> .
+
+
+###  http://www.geneontology.org/formats/oboInOwl#hasSynonym
+<http://www.geneontology.org/formats/oboInOwl#hasSynonym> rdf:type owl:AnnotationProperty ;
+  <http://www.geneontology.org/formats/oboInOwl#hasDbXref> [ ] ;
+  <http://www.geneontology.org/formats/oboInOwl#hasDefinition> [ ] ;
+  rdfs:comment "Note that this should be a super-property of hasRelatedSynonym, hasExactSynonym etc; however, we cannot state this and remain in OWL-DL" ;
+  rdfs:label "has_synonym"@en .
+
+
+###  http://www.w3.org/2002/07/owl#versionInfo
+owl:versionInfo rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2004/02/skos/core#altLabel
+<http://www.w3.org/2004/02/skos/core#altLabel> rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2004/02/skos/core#definition
+<http://www.w3.org/2004/02/skos/core#definition> rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2004/02/skos/core#prefLabel
+<http://www.w3.org/2004/02/skos/core#prefLabel> rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Object Properties
+#################################################################
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/bestPractice
+nfdicore:bestPractice rdf:type owl:ObjectProperty ;
+  owl:inverseOf nfdicore:bestPracticeOf ;
+  rdfs:domain nfdicore:Resource ;
+  rdfs:range nfdicore:Specification ;
+  rdfs:comment "The property is a relationship between a resource and the best practice."@en ;
+  rdfs:label "best practice"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/bestPracticeOf
+nfdicore:bestPracticeOf rdf:type owl:ObjectProperty ;
+  rdfs:label "best practice of"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/country
+nfdicore:country rdf:type owl:ObjectProperty ;
+  owl:inverseOf nfdicore:countryOf ;
+  rdfs:domain [ rdf:type owl:Class ;
+    owl:unionOf ( nfdicore:City
+      nfdicore:FederalState
+    )
+  ] ;
+  rdfs:range nfdicore:Country ;
+  rdfs:comment "The property relates a city or a state to a country where it is located."@en ;
+  rdfs:label "country"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/countryOf
+nfdicore:countryOf rdf:type owl:ObjectProperty ;
+  rdfs:label "country of"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/federalState
+nfdicore:federalState rdf:type owl:ObjectProperty ;
+  owl:inverseOf nfdicore:federalStateOf ;
+  rdfs:domain nfdicore:City ;
+  rdfs:range nfdicore:FederalState ;
+  rdfs:comment "The property relates a city to a federal state where it is located."@en ;
+  rdfs:label "federal state"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/federalStateOf
+nfdicore:federalStateOf rdf:type owl:ObjectProperty ;
+  rdfs:label "federal state of"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/funder
+nfdicore:funder rdf:type owl:ObjectProperty ;
+  owl:inverseOf nfdicore:funderOf ;
+  rdfs:domain owl:Thing ;
+  rdfs:range [ rdf:type owl:Class ;
+    owl:unionOf ( nfdicore:Organization
+      nfdicore:Project
+    )
+  ] ;
+  rdfs:comment "The property relates a thing to an organisation or a project that provided funding for it. The sub-properties are used to specify more specific funding relationships. "@en ;
+  rdfs:label "funder"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/funderOf
+nfdicore:funderOf rdf:type owl:ObjectProperty ;
+  rdfs:label "funder of"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/fundingOrganisation
+nfdicore:fundingOrganisation rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf nfdicore:funder ;
+  owl:inverseOf nfdicore:fundingOrganisationOf ;
+  rdfs:domain [ rdf:type owl:Class ;
+    owl:unionOf ( nfdicore:Project
+      nfdicore:Resource
+    )
+  ] ;
+  rdfs:range nfdicore:Organization ;
+  rdfs:comment "The property relates a resource or a project to the organisation that provided funding for it."@en ;
+  rdfs:label "funding organisation"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/fundingOrganisationOf
+nfdicore:fundingOrganisationOf rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf nfdicore:funderOf ;
+  rdfs:domain [ rdf:type owl:Class ;
+    owl:unionOf ( nfdicore:Project
+      nfdicore:Resource
+    )
+  ] ;
+  rdfs:label "funding organisation of"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/fundingProject
+nfdicore:fundingProject rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf nfdicore:funder ;
+  owl:inverseOf nfdicore:fundingProjectOf ;
+  rdfs:domain nfdicore:Resource ;
+  rdfs:range nfdicore:Project ;
+  rdfs:comment "The property relateds a resource to the project that provided funding for it."@en ;
+  rdfs:label "funding project"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/fundingProjectOf
+nfdicore:fundingProjectOf rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf nfdicore:funderOf ;
+  rdfs:label "funding project of"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/location
+nfdicore:location rdf:type owl:ObjectProperty ;
+  owl:inverseOf nfdicore:locationOf ;
+  rdfs:domain owl:Thing ;
+  rdfs:range nfdicore:Place ;
+  rdfs:comment "The property is a relationship between a thing and a place its located at. "@en ;
+  rdfs:label "location"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/locationOf
+nfdicore:locationOf rdf:type owl:ObjectProperty ;
+  rdfs:label "location of"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/objectType
+nfdicore:objectType rdf:type owl:ObjectProperty ;
+  owl:inverseOf nfdicore:objectTypeOf ;
+  rdfs:domain nfdicore:Collection ;
+  rdfs:range nfdicore:ObjectType ;
+  rdfs:comment "The property relates a data collection to the type of object it contains. "@en ;
+  rdfs:label "object type"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/objectTypeOf
+nfdicore:objectTypeOf rdf:type owl:ObjectProperty ;
+  rdfs:label "object type of"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/parentOrganisation
+nfdicore:parentOrganisation rdf:type owl:ObjectProperty ;
+  owl:inverseOf nfdicore:subsidiaryOrganization ;
+  rdfs:domain nfdicore:Organization ;
+  rdfs:range nfdicore:Organization ;
+  rdfs:comment "The property is a parental relationship between organisations."@en ;
+  rdfs:label "parent organisation"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/partnerOrganization
+nfdicore:partnerOrganization rdf:type owl:ObjectProperty ,
+  owl:SymmetricProperty ;
+  rdfs:domain nfdicore:Organization ;
+  rdfs:range nfdicore:Organization .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/programmingLanguage
+nfdicore:programmingLanguage rdf:type owl:ObjectProperty ;
+  owl:inverseOf nfdicore:programmingLanguageOf ;
+  rdfs:domain nfdicore:Software ;
+  rdfs:range nfdicore:ProgrammingLanguage ;
+  rdfs:comment "The property links software to a programming language it is written in." ;
+  rdfs:label "programming language"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/programmingLanguageOf
+nfdicore:programmingLanguageOf rdf:type owl:ObjectProperty ;
+  rdfs:label "programming language of"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/publisher
+nfdicore:publisher rdf:type owl:ObjectProperty ;
+  owl:inverseOf nfdicore:publisherOf ;
+  rdfs:domain nfdicore:Resource ;
+  rdfs:range [ rdf:type owl:Class ;
+    owl:unionOf ( nfdicore:Organization
+      nfdicore:Person
+    )
+  ] ;
+  rdfs:comment "The property is a relationship between a resource and an organisation or a person responsible for publishing it."@en ;
+  rdfs:label "publisher"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/publisherOf
+nfdicore:publisherOf rdf:type owl:ObjectProperty ;
+  rdfs:label "publisher of"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/relatedProject
+nfdicore:relatedProject rdf:type owl:ObjectProperty ,
+  owl:SymmetricProperty ;
+  rdfs:domain nfdicore:Project ;
+  rdfs:range nfdicore:Project ;
+  rdfs:comment "The property is a relationship between related projects. The property is symmetric."@en ;
+  rdfs:label "related project"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/semanticExpressivity
+nfdicore:semanticExpressivity rdf:type owl:ObjectProperty ;
+  owl:inverseOf nfdicore:semanticExpressivityOf ;
+  rdfs:domain mwo:SemanticResource ;
+  rdfs:range nfdicore:SemanticExpressivity ;
+  rdfs:comment "The property relates a resource to its semantic expressivity spectrum."@en ;
+  rdfs:label "semantic expressivity"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/semanticExpressivityOf
+nfdicore:semanticExpressivityOf rdf:type owl:ObjectProperty ;
+  rdfs:label "semantic expressivity of"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/standard
+nfdicore:standard rdf:type owl:ObjectProperty ;
+  owl:inverseOf nfdicore:standardOf ;
+  rdfs:domain nfdicore:Resource ;
+  rdfs:range nfdicore:Standard ;
+  rdfs:comment "The property relates a resource to the standard it relies on."@en ;
+  rdfs:label "standard"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/standardOf
+nfdicore:standardOf rdf:type owl:ObjectProperty ;
+  rdfs:label "standard of"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/subsidiaryOrganization
+nfdicore:subsidiaryOrganization rdf:type owl:ObjectProperty ;
+  rdfs:label "subsidiary organization"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/aboutMaterial
+mwo:aboutMaterial rdf:type owl:ObjectProperty ;
+  rdfs:domain nfdicore:Dataset ;
+  rdfs:range <http://emmo.info/emmo#EMMO_4207e895_8b83_4318_996a_72cfb32acd94> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between a dataset and the material it contains data on."@en ;
+  rdfs:label "about material"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/belongsTo
+mwo:belongsTo rdf:type owl:ObjectProperty ;
+  rdfs:domain [ rdf:type owl:Class ;
+    owl:unionOf ( mwo:LargeScaleFacility
+      mwo:ResearchGroup
+    )
+  ] ;
+  rdfs:range nfdicore:Organization ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between a research group or large-scale facility and the organization it belongs to."@en ;
+  rdfs:label "belongs to"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/conformsToSpecification
+mwo:conformsToSpecification rdf:type owl:ObjectProperty ;
+  rdfs:domain nfdicore:Resource ;
+  rdfs:range nfdicore:Specification ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between a resource and the specification it conforms to."@en ;
+  rdfs:label "conforms to specification"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasAffiliation
+mwo:hasAffiliation rdf:type owl:ObjectProperty ;
+  rdfs:domain nfdicore:Person ;
+  rdfs:range nfdicore:Organization ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "a relation between a person and an organization to which the person is affiliated."@en ;
+  rdfs:label "has affiliation"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasAuthor
+mwo:hasAuthor rdf:type owl:ObjectProperty ;
+  rdfs:domain nfdicore:Resource ;
+  rdfs:range nfdicore:Person ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between a resource and a person, who is the author."@en ;
+  rdfs:label "has author"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasContactPoint
+mwo:hasContactPoint rdf:type owl:ObjectProperty ;
+  rdfs:domain owl:Thing ;
+  rdfs:range mwo:ContactPoint ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between a thing and its contact point, which can be a person or website."@en ;
+  rdfs:label "has contact point"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasContributor
+mwo:hasContributor rdf:type owl:ObjectProperty ;
+  owl:inverseOf mwo:isContributorOf ;
+  rdfs:label "has contributor"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasCreator
+mwo:hasCreator rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf mwo:hasAuthor ;
+  rdfs:domain nfdicore:Dataset ;
+  rdfs:range [ rdf:type owl:Class ;
+    owl:unionOf ( nfdicore:Organization
+      nfdicore:Person
+    )
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between a dataset and a person or organization, who has created the data."@en ;
+  rdfs:label "has creator" .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasDiscipline
+mwo:hasDiscipline rdf:type owl:ObjectProperty ;
+  rdfs:domain [ rdf:type owl:Class ;
+    owl:unionOf ( nfdicore:Resource
+      mwo:LargeScaleFacility
+    )
+  ] ;
+  rdfs:range nfdicore:AcademicDiscipline ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between a resource or large-scale facility and the academic discipline of the produced work."@en ;
+  rdfs:label "has discipline"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasDocumentation
+mwo:hasDocumentation rdf:type owl:ObjectProperty ;
+  rdfs:domain nfdicore:Resource ;
+  rdfs:range mwo:Documentation ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between a resource and its documentation."@en ;
+  rdfs:label "has documentation"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasExpertiseIn
+mwo:hasExpertiseIn rdf:type owl:ObjectProperty ;
+  rdfs:domain nfdicore:Person ;
+  rdfs:range nfdicore:AcademicDiscipline ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between a person and an academic discipline or research topic, in which this person is an expert."@en ;
+  rdfs:label "has expertise in"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasFormat
+mwo:hasFormat rdf:type owl:ObjectProperty ;
+  rdfs:domain nfdicore:Resource ;
+  rdfs:range dcterms:FileFormat ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "The file format of the resource"@en ;
+  rdfs:label "has format"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasLeader
+mwo:hasLeader rdf:type owl:ObjectProperty ;
+  owl:inverseOf mwo:isLeaderOf ;
+  rdfs:domain mwo:ResearchGroup ;
+  rdfs:range mwo:GroupLeader ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between a research group and its leader."@en ;
+  rdfs:label "has leader"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasLecturer
+mwo:hasLecturer rdf:type owl:ObjectProperty ;
+  rdfs:domain [ rdf:type owl:Class ;
+    owl:unionOf ( mwo:EducationalEvent
+      mwo:EducationalResource
+    )
+  ] ;
+  rdfs:range nfdicore:Person ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between an academic event and a person, who participates in teaching capacity in the event."@en ;
+  rdfs:label "has lecturer"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasManual
+mwo:hasManual rdf:type owl:ObjectProperty ;
+  rdfs:domain modsci:Instrument ;
+  rdfs:range mwo:Documentation ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between an instrument and its documentation."@en ;
+  rdfs:label "has manual"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasMember
+mwo:hasMember rdf:type owl:ObjectProperty ;
+  owl:inverseOf mwo:memberOf ;
+  rdfs:domain nfdicore:Project ;
+  rdfs:range mwo:ProjectMember ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between a research project and its members."@en ;
+  rdfs:label "has member"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasOwner
+mwo:hasOwner rdf:type owl:ObjectProperty ;
+  rdfs:domain modsci:Instrument ;
+  rdfs:range nfdicore:Organization ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between an instrument and the organization that acts as its owner."@en ;
+  rdfs:label "has owner"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasRelatedResource
+mwo:hasRelatedResource rdf:type owl:ObjectProperty ,
+  owl:SymmetricProperty ;
+  rdfs:domain nfdicore:Resource ;
+  rdfs:range nfdicore:Resource ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between two different resources, which indicates both are associated."@en ;
+  rdfs:label "has related resource"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasRepository
+mwo:hasRepository rdf:type owl:ObjectProperty ;
+  rdfs:domain nfdicore:Resource ;
+  rdfs:range mwo:Repository ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between a software and the website of the repository where it is stored."@en ;
+  rdfs:label "has repository"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasRole
+mwo:hasRole rdf:type owl:ObjectProperty ;
+  rdfs:domain nfdicore:Person ;
+  rdfs:range <http://purl.obolibrary.org/obo/BFO_0000023> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between a person (the bearer) and a role, in which the role specifically depends on the bearer for its existence."@en ;
+  rdfs:label "has role"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasSparqlEndpoint
+mwo:hasSparqlEndpoint rdf:type owl:ObjectProperty ;
+  rdfs:domain mwo:SemanticResource ;
+  rdfs:range mwo:SparqlEndpoint ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between a semantic resource and its SPARQL Endpoint."@en ;
+  rdfs:label "has SPARQL endpoint"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasTopic
+mwo:hasTopic rdf:type owl:ObjectProperty ;
+  rdfs:domain nfdicore:Project ;
+  rdfs:range mwo:ResearchTopic ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between a research project and the topic of the research question it investigates."@en ;
+  rdfs:label "has topic"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasWebsite
+mwo:hasWebsite rdf:type owl:ObjectProperty ;
+  rdfs:domain owl:Thing ;
+  rdfs:range nfdicore:Website ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "a relation between a thing and its website."@en ;
+  rdfs:label "has website"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/isContributorOf
+mwo:isContributorOf rdf:type owl:ObjectProperty ;
+  rdfs:domain [ rdf:type owl:Class ;
+    owl:unionOf ( nfdicore:Organization
+      nfdicore:Person
+    )
+  ] ;
+  rdfs:range nfdicore:Resource ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between an organization or person and the resource of which it is a contributor."@en ;
+  rdfs:label "is contributor of"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/isLeaderOf
+mwo:isLeaderOf rdf:type owl:ObjectProperty ;
+  rdfs:label "is leader of"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/memberOf
+mwo:memberOf rdf:type owl:ObjectProperty ;
+  rdfs:label "member of"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/requiredTool
+mwo:requiredTool rdf:type owl:ObjectProperty ;
+  rdfs:domain [ rdf:type owl:Class ;
+    owl:unionOf ( mwo:EducationalEvent
+      mwo:EducationalResource
+    )
+  ] ;
+  rdfs:range <http://www.ebi.ac.uk/swo/SWO_0000001> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between an educational resource or academic event and the tools required to participate."@en ;
+  rdfs:label "required tool"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/softwareCitation
+mwo:softwareCitation rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf <https://schema.org/citation> ;
+  rdfs:domain nfdicore:Resource ;
+  rdfs:range nfdicore:Software ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between a work and a cited software."@en ;
+  rdfs:label "software citation"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/usesMethod
+mwo:usesMethod rdf:type owl:ObjectProperty ;
+  rdfs:domain nfdicore:Resource ;
+  rdfs:range mwo:Method ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between a resource and method it implements, uses or describes."@en ;
+  rdfs:label "uses method"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/usesTechnology
+mwo:usesTechnology rdf:type owl:ObjectProperty ;
+  rdfs:domain modsci:Instrument ;
+  rdfs:range modsci:Technology ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between an instrument and the technology it implements."@en ;
+  rdfs:label "uses technology"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/workingOnTopic
+mwo:workingOnTopic rdf:type owl:ObjectProperty ;
+  rdfs:domain mwo:ResearchGroup ;
+  rdfs:range mwo:ResearchTopic ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between a research group and the topic in which it conducts research."@en ;
+  rdfs:label "working on topic"@en .
+
+
+###  http://www.ebi.ac.uk/swo/SWO_0000082
+<http://www.ebi.ac.uk/swo/SWO_0000082> rdf:type owl:ObjectProperty ;
+  owl:inverseOf <http://www.ebi.ac.uk/swo/SWO_0000157> ;
+  rdfs:domain <http://www.ebi.ac.uk/swo/SWO_0000001> ;
+  rdfs:range <http://www.ebi.ac.uk/swo/SWO_0000001> ;
+  <http://purl.obolibrary.org/obo/IAO_0000112> "Cytoscape plugins would be linked to the Cytoscape application via uses software, while Microsoft Excel is linked to Microsoft Office via has_part." ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "This property allows the linkage of two different pieces of software such that one directly executes or uses the other. The has_part relationship should instead be used to describe related but independent members of a larger software package, and 'uses platform' relationship should be used to describe which operating system(s) a particular piece of software can use." ;
+  <http://purl.obolibrary.org/obo/IAO_0000119> "Allyson Lister" ;
+  rdfs:label "uses software"@en .
+
+
+###  http://www.ebi.ac.uk/swo/SWO_0000157
+<http://www.ebi.ac.uk/swo/SWO_0000157> rdf:type owl:ObjectProperty ;
+  rdfs:domain <http://www.ebi.ac.uk/swo/SWO_0000001> ;
+  rdfs:range <http://www.ebi.ac.uk/swo/SWO_0000001> ;
+  rdfs:label "is software for"@en .
+
+
+###  http://www.ebi.ac.uk/swo/SWO_0004001
+<http://www.ebi.ac.uk/swo/SWO_0004001> rdf:type owl:ObjectProperty ;
+  rdfs:range <http://www.ebi.ac.uk/swo/SWO_9000050> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "Provides a method of asserting what type of interactions are possible for the class in question. The interface must be from the 'software interface' hierarchy." ;
+  <http://purl.obolibrary.org/obo/IAO_0000119> "Allyson Lister" ,
+  "Andy Brown" ;
+  dcterms:creator "Andy Brown" ;
+  rdfs:label "has interface" .
+
+
+###  http://www.ebi.ac.uk/swo/has_license
+<http://www.ebi.ac.uk/swo/has_license> rdf:type owl:ObjectProperty ;
+  owl:inverseOf <http://www.ebi.ac.uk/swo/is_license_for> ;
+  rdfs:domain nfdicore:Resource ;
+  rdfs:range <http://www.ebi.ac.uk/swo/SWO_0000002> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "The relationship between an entity and the set of legal restrictions, i.e. license, which are applied in using or otherwise interacting with that entity. Eg. relationship between software and a software license." ;
+  rdfs:label "has license" .
+
+
+###  http://www.ebi.ac.uk/swo/is_license_for
+<http://www.ebi.ac.uk/swo/is_license_for> rdf:type owl:ObjectProperty ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "The relationship between an entity and the set of legal restrictions, i.e. license, which are applied in using or otherwise interacting with that entity. Eg. relationship between a software license and the software which implements it." ;
+  rdfs:label "is license for"@en .
+
+
+###  http://www.ebi.ac.uk/swo/license/SWO_1000048
+<http://www.ebi.ac.uk/swo/license/SWO_1000048> rdf:type owl:ObjectProperty ,
+  owl:SymmetricProperty ;
+  rdfs:domain <http://www.ebi.ac.uk/swo/SWO_0000002> ;
+  rdfs:range <http://www.ebi.ac.uk/swo/SWO_0000002> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "'is compatible license of' provides a method of marking two software licenses as compatible and without conflicts, e.g. that the Apache License version 2 is compatible with GNU GPL version 3. If two licenses are connected with this property, it means code released under one license can be released with code from the other license in a larger program." ;
+  <http://purl.obolibrary.org/obo/IAO_0000119> "http://www.gnu.org/licenses/gpl-faq.html#WhatDoesCompatMean, accessed 12 June 2013." ;
+  dcterms:creator "Allyson Lister" ;
+  rdfs:label "is compatible license of"@en .
+
+
+###  https://schema.org/citation
+<https://schema.org/citation> rdf:type owl:ObjectProperty ;
+  rdfs:domain nfdicore:Resource ;
+  rdfs:range nfdicore:Resource ;
+  rdfs:comment "A citation or reference to another creative work, such as another publication, web page, scholarly article, etc."@en ;
+  rdfs:isDefinedBy <https://schema.org/citation> ;
+  rdfs:label "citation"@en .
+
+
+###  https://schema.org/operatingSystem
+<https://schema.org/operatingSystem> rdf:type owl:ObjectProperty ;
+  rdfs:domain nfdicore:Software ;
+  rdfs:range <http://www.ebi.ac.uk/swo/SWO_0000021> ;
+  rdfs:comment "Operating systems supported (Windows 7, OS X 10.6, Android 1.6)."@en ;
+  rdfs:isDefinedBy <https://schema.org/operatingSystem> ;
+  rdfs:label "operatingSystem"@en .
+
+
+###  https://schema.org/sponsor
+<https://schema.org/sponsor> rdf:type owl:ObjectProperty ;
+  rdfs:domain <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#OrganisedEvent> ;
+  rdfs:range [ rdf:type owl:Class ;
+    owl:unionOf ( nfdicore:Organization
+      nfdicore:Person
+    )
+  ] ;
+  rdfs:comment "A person or organization that supports a thing through a pledge, promise, or financial contribution. E.g. a sponsor of a Medical Study or a corporate sponsor of an event."@en ;
+  rdfs:isDefinedBy <https://schema.org/sponsor> ;
+  rdfs:label "sponsor"@en .
+
+
+###  https://w3id.org/scholarlydata/ontology/conference-ontology.owl#hasPart
+<https://w3id.org/scholarlydata/ontology/conference-ontology.owl#hasPart> rdf:type owl:ObjectProperty ;
+  owl:inverseOf <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#isPartOf> ;
+  rdfs:domain owl:Thing ;
+  rdfs:range owl:Thing ;
+  rdfs:comment "has part"@en ;
+  rdfs:label "has part"@en .
+
+
+###  https://w3id.org/scholarlydata/ontology/conference-ontology.owl#hasSubEvent
+<https://w3id.org/scholarlydata/ontology/conference-ontology.owl#hasSubEvent> rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#hasPart> ;
+  owl:inverseOf <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#isSubEventOf> ;
+  rdfs:domain <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#OrganisedEvent> ;
+  rdfs:range <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#OrganisedEvent> ;
+  rdfs:comment "has sub event"@en ;
+  rdfs:label "has sub event"@en .
+
+
+###  https://w3id.org/scholarlydata/ontology/conference-ontology.owl#isPartOf
+<https://w3id.org/scholarlydata/ontology/conference-ontology.owl#isPartOf> rdf:type owl:ObjectProperty ;
+  rdfs:comment "is part of"@en ;
+  rdfs:label "is part of"@en .
+
+
+###  https://w3id.org/scholarlydata/ontology/conference-ontology.owl#isSubEventOf
+<https://w3id.org/scholarlydata/ontology/conference-ontology.owl#isSubEventOf> rdf:type owl:ObjectProperty ;
+  rdfs:subPropertyOf <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#isPartOf> ;
+  rdfs:comment "is sub event of"@en ;
+  rdfs:label "is sub event of"@en .
+
+
+###  https://w3id.org/skgo/modsci#hasManufacturer
+modsci:hasManufacturer rdf:type owl:ObjectProperty ;
+  owl:inverseOf modsci:isManufacturerOf ;
+  rdfs:domain modsci:ScientificInstrument ;
+  rdfs:range modsci:ScientificInstrumentManufacturer ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A relation between company that makes goods for sale."@en ;
+  rdfs:label "has manufacturer"@en .
+
+
+###  https://w3id.org/skgo/modsci#isManufacturerOf
+modsci:isManufacturerOf rdf:type owl:ObjectProperty ;
+  rdfs:label "is manufacturer of"@en .
+
+
+#################################################################
+#    Data properties
+#################################################################
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/url
+nfdicore:url rdf:type owl:DatatypeProperty ;
+  rdfs:domain owl:Thing ;
+  rdfs:range xsd:anyURI ;
+  rdfs:comment "URL of a thing."@en ;
+  rdfs:label "url"@en .
+
+
+###  http://purl.org/dc/terms/title
+dcterms:title rdf:type owl:DatatypeProperty ;
+  rdfs:domain nfdicore:Resource .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/description
+mwo:description rdf:type owl:DatatypeProperty ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A data property linking an entity to its description."@en ;
+  rdfs:label "description"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/emailAddress
+mwo:emailAddress rdf:type owl:DatatypeProperty ;
+  rdfs:domain [ rdf:type owl:Class ;
+    owl:unionOf ( nfdicore:Organization
+      nfdicore:Person
+    )
+  ] ;
+  rdfs:label "email address"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasAcronym
+mwo:hasAcronym rdf:type owl:DatatypeProperty ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A data property indicating the acronym of an entity, often represented as an abbreviation of the initials of the name or title of the entity."@en ;
+  rdfs:label "has acronym"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasDOI
+mwo:hasDOI rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf dcterms:identifier ;
+  rdfs:domain nfdicore:Resource ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A data property relating a work to its Digital Object Identifier (DOI)."@en ;
+  rdfs:label "has DOI" .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasEndpointURL
+mwo:hasEndpointURL rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf nfdicore:url ;
+  rdfs:domain mwo:SparqlEndpoint ;
+  rdfs:range xsd:anyURI ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A data property relating a SPARQL EndPoint with its URL."@en ;
+  rdfs:label "has endpoint URL"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasORCID
+mwo:hasORCID rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf dcterms:identifier ;
+  rdfs:domain nfdicore:Person ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A data property relating a person to their Open Researcher and Contributor ID (ORCID)." ;
+  rdfs:label "has ORCID" .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasPersonalInformation
+mwo:hasPersonalInformation rdf:type owl:DatatypeProperty ;
+  rdfs:domain nfdicore:Person ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A data property linking a person with information about that person."@en ;
+  rdfs:label "has personal information"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasPostalAddress
+mwo:hasPostalAddress rdf:type owl:DatatypeProperty ;
+  rdfs:domain [ rdf:type owl:Class ;
+    owl:unionOf ( nfdicore:Organization
+      nfdicore:Person
+      mwo:LargeScaleFacility
+    )
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A data property indicating the postal address of an entity."@en ;
+  rdfs:label "has postal address"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasPostalCode
+mwo:hasPostalCode rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf mwo:hasPostalAddress ;
+  rdfs:domain [ rdf:type owl:Class ;
+    owl:unionOf ( nfdicore:Organization
+      nfdicore:Person
+    )
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A data property indicating the postal code of an entity." ;
+  rdfs:label "has postal code" .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasProjectIdentifier
+mwo:hasProjectIdentifier rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf dcterms:identifier ;
+  rdfs:domain nfdicore:Project ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A data property relating a research project with a unique identifier, defined in a given context."@en ;
+  rdfs:label "has project identifier"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasRORID
+mwo:hasRORID rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf dcterms:identifier ;
+  rdfs:domain nfdicore:Organization ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A data property relating an organization to its identifier within the Research Organization Registry (ROR)."@en ;
+  rdfs:label "has ROR ID" .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasSerialNumber
+mwo:hasSerialNumber rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf dcterms:identifier ;
+  rdfs:domain [ rdf:type owl:Class ;
+    owl:unionOf ( <http://schema.org/Product>
+      modsci:Instrument
+    )
+  ] ;
+  rdfs:comment "A data property linking something, for example a piece of equipment, to its serial number."@en ;
+  rdfs:label "has serial number"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/hasVersion
+mwo:hasVersion rdf:type owl:DatatypeProperty ;
+  rdfs:domain nfdicore:Resource ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A number or string that identifies different variants or releases of a resource."@en ;
+  rdfs:label "has version"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/instrumentModel
+mwo:instrumentModel rdf:type owl:DatatypeProperty ;
+  rdfs:domain modsci:Instrument ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A data property relating an instrument with the model information."@en ;
+  rdfs:label "instrument model"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/isOnline
+mwo:isOnline rdf:type owl:DatatypeProperty ;
+  rdfs:domain [ rdf:type owl:Class ;
+    owl:unionOf ( mwo:EducationalResource
+      <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#OrganisedEvent>
+    )
+  ] ;
+  rdfs:range xsd:boolean ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A flag to indicate an organized event or educational resource can be accessed online."@en ;
+  rdfs:label "is online"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/keyword
+mwo:keyword rdf:type owl:DatatypeProperty ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A data property used for defining something with keywords."@en ;
+  rdfs:label "keywords"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/openForUse
+mwo:openForUse rdf:type owl:DatatypeProperty ;
+  rdfs:domain [ rdf:type owl:Class ;
+    owl:unionOf ( mwo:LargeScaleFacility
+      modsci:Instrument
+    )
+  ] ;
+  rdfs:range xsd:boolean ;
+  rdfs:comment "A flag to signal that an instrument or large-scale facility is open to external use."@en ;
+  rdfs:label "open for use"@en .
+
+
+###  http://xmlns.com/foaf/0.1/firstName
+foaf:firstName rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf mwo:hasPersonalInformation ;
+  rdfs:domain nfdicore:Person .
+
+
+###  http://xmlns.com/foaf/0.1/gender
+foaf:gender rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf mwo:hasPersonalInformation ;
+  rdf:type owl:FunctionalProperty ;
+  rdfs:domain nfdicore:Person ;
+  rdfs:comment "The gender of this Agent (typically but not necessarily 'male' or 'female')." ;
+  rdfs:isDefinedBy foaf: ;
+  rdfs:label "gender" .
+
+
+###  http://xmlns.com/foaf/0.1/surname
+foaf:surname rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf mwo:hasPersonalInformation ;
+  rdfs:domain nfdicore:Person .
+
+
+###  http://xmlns.com/foaf/0.1/title
+foaf:title rdf:type owl:DatatypeProperty ;
+  rdfs:subPropertyOf mwo:hasPersonalInformation ;
+  rdfs:domain nfdicore:Person ;
+  rdfs:comment "Title (Mr, Mrs, Ms, Dr. etc)" ;
+  rdfs:isDefinedBy foaf: ;
+  rdfs:label "title" .
+
+
+###  https://schema.org/dateCreated
+<https://schema.org/dateCreated> rdf:type owl:DatatypeProperty ;
+  rdfs:domain nfdicore:Resource ;
+  rdfs:comment "The date on which the CreativeWork was created or the item was added to a DataFeed."@en ;
+  rdfs:isDefinedBy <https://schema.org/dateCreated> ;
+  rdfs:label "dateCreated"@en .
+
+
+###  https://schema.org/datePublished
+<https://schema.org/datePublished> rdf:type owl:DatatypeProperty ;
+  rdfs:domain nfdicore:Resource ;
+  rdfs:comment "Date of first broadcast/publication."@en ;
+  rdfs:isDefinedBy <https://schema.org/datePublished> ;
+  rdfs:label "datePublished"@en .
+
+
+###  https://schema.org/free
+<https://schema.org/free> rdf:type owl:DatatypeProperty ;
+  rdfs:domain [ rdf:type owl:Class ;
+    owl:unionOf ( nfdicore:Resource
+      <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#OrganisedEvent>
+    )
+  ] ;
+  rdfs:comment "A flag to signal that the item, event, or place is accessible for free."@en ;
+  rdfs:isDefinedBy <https://schema.org/free> ;
+  rdfs:label "free"@en .
+
+
+###  https://w3id.org/scholarlydata/ontology/conference-ontology.owl#duration
+<https://w3id.org/scholarlydata/ontology/conference-ontology.owl#duration> rdf:type owl:DatatypeProperty ;
+  rdfs:domain <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#OrganisedEvent> ;
+  rdfs:comment "duration"@en ;
+  rdfs:label "duration"@en .
+
+
+###  https://w3id.org/scholarlydata/ontology/conference-ontology.owl#endDate
+<https://w3id.org/scholarlydata/ontology/conference-ontology.owl#endDate> rdf:type owl:DatatypeProperty ;
+  rdfs:domain <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#OrganisedEvent> ;
+  rdfs:comment "end date"@en ;
+  rdfs:label "end date"@en .
+
+
+###  https://w3id.org/scholarlydata/ontology/conference-ontology.owl#startDate
+<https://w3id.org/scholarlydata/ontology/conference-ontology.owl#startDate> rdf:type owl:DatatypeProperty ;
+  rdfs:domain <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#OrganisedEvent> ;
+  rdfs:comment "start date"@en ;
+  rdfs:label "start date"@en .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://emmo.info/emmo#EMMO_4207e895_8b83_4318_996a_72cfb32acd94
+<http://emmo.info/emmo#EMMO_4207e895_8b83_4318_996a_72cfb32acd94> rdf:type owl:Class ;
+  <http://emmo.info/emmo#EMMO_967080e5_2f42_4eb2_a3a9_c58143e835f9> "A matter individual that stands for a real world object representing an amount of a physical substance (or mixture of substances) in different states of matter or phases."@en ;
+  rdfs:comment "An instance of a material (e.g. nitrogen) can represent different states of matter. The fact that the individual also belongs to other classes (e.g. Gas) would reveal the actual form in which the material is found."@en ,
+  "Material usually means some definite kind, quality, or quantity of matter, especially as intended for use."@en ;
+  rdfs:label "Material" ;
+  <http://www.w3.org/2004/02/skos/core#prefLabel> "Material"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/AcademicDiscipline
+nfdicore:AcademicDiscipline rdf:type owl:Class ;
+  rdfs:subClassOf modsci:ModernScience ;
+  nfdicore:example <https://www.wikidata.org/entity/Q12271> ,
+  "Architecture, Art History, Musicology, Media Studies, Performing Arts"@en ;
+  rdfs:comment "An academic discipline, a research field or domain of a resource, e.g. a data portal or a field of study of a person."@en ;
+  rdfs:label "academic discipline"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/City
+nfdicore:City rdf:type owl:Class ;
+  rdfs:subClassOf nfdicore:Place ;
+  nfdicore:example "Berlin, Hannover, Kyiv"@en ;
+  rdfs:comment "A city or a town where the thing is located."@en ;
+  rdfs:label "city"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/Collection
+nfdicore:Collection rdf:type owl:Class ;
+  rdfs:subClassOf <http://schema.org/Product> ;
+  nfdicore:example "RISM catalogue of musical sources"@en ;
+  rdfs:comment "A tangible collection of valuables published or curated by an organisation or a person."@en ;
+  rdfs:label "collection"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/Consortium
+nfdicore:Consortium rdf:type owl:Class ;
+  rdfs:subClassOf nfdicore:Organization ;
+  nfdicore:example "NFDI4Culture, NFDI-MatWerk, DataPLANT." ;
+  rdfs:comment "NFDI consortia grouped by a discipline based in a science-led process managed by the German Research Foundation (DFG)."@en ;
+  rdfs:label "consortium"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/Country
+nfdicore:Country rdf:type owl:Class ;
+  rdfs:subClassOf nfdicore:Place ;
+  rdfs:comment "A country where the thing is located."@en ;
+  rdfs:label "country"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/DataPortal
+nfdicore:DataPortal rdf:type owl:Class ;
+  rdfs:subClassOf <http://schema.org/Service> ;
+  nfdicore:example "Bach digital, KultSam, MusiXplora"@en ;
+  rdfs:comment "An online platform that provides access to data collections and datasets."@en ;
+  rdfs:label "data portal"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/Dataset
+nfdicore:Dataset rdf:type owl:Class ;
+  rdfs:subClassOf <http://schema.org/CreativeWork> ;
+  rdfs:comment "A dataset is associated with a structured information about a resource."@en ;
+  rdfs:label "dataset"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/FederalState
+nfdicore:FederalState rdf:type owl:Class ;
+  rdfs:subClassOf nfdicore:Place ;
+  nfdicore:example "Sachsen, Berlin"@de ;
+  rdfs:comment "A federal state where the thing is located."@en ;
+  rdfs:label "federal state"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/ObjectType
+nfdicore:ObjectType rdf:type owl:Class ;
+  nfdicore:example "book, photograph, music sheet"@en ;
+  rdfs:comment "A resource that identifies the type of object in a data collection."@en ;
+  rdfs:label "object type"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/Organization
+nfdicore:Organization rdf:type owl:Class ;
+  owl:equivalentClass <http://schema.org/Organization> ;
+  nfdicore:example "Universit\\u00e4tsbibliothek Leipzig, S\\u00e4chsisches Wirtschaftsarchiv, Museen der Stadt K\\u00f6ln" ;
+  rdfs:comment "An organisation of some kind, e.g. research organisation or business organisation"@en ;
+  rdfs:label "organization"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/Person
+nfdicore:Person rdf:type owl:Class ;
+  owl:equivalentClass <http://schema.org/Person> ;
+  nfdicore:example "Harald Sack, Tabea Tietz, Sasha Bruns, Etienne Posthumus" ;
+  rdfs:comment "A resource that represents a single person."@en ;
+  rdfs:label "person"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/Place
+nfdicore:Place rdf:type owl:Class ;
+  nfdicore:example "Hessen, Berlin, Schweiz" ;
+  rdfs:comment "A spatial region, e.g. country, city or district."@en ;
+  rdfs:label "place"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/ProgrammingLanguage
+nfdicore:ProgrammingLanguage rdf:type owl:Class ;
+  owl:equivalentClass modsci:ProgrammingLanguage ;
+  rdfs:subClassOf nfdicore:TechnologicalMeans ;
+  nfdicore:example "Java, Ruby, C++, Perl, PHP" ;
+  rdfs:comment "A formal language used for implementing a software."@en ;
+  rdfs:label "programming language"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/Project
+nfdicore:Project rdf:type owl:Class ;
+  owl:equivalentClass <http://schema.org/Project> ;
+  nfdicore:example "Freisch\\u00fctz digital, Corpus Vitrearum Medii Aevi" ;
+  rdfs:comment "A scientific or business endeavour that aims to conclude an investigation or to answer a research question."@en ;
+  rdfs:label "project"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/ProvidedResource
+nfdicore:ProvidedResource rdf:type owl:Class ;
+  rdfs:subClassOf nfdicore:Resource ;
+  rdfs:comment "A ressource that identifies a resource provided to the nfdi."@en ;
+  rdfs:label "provided resource"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/Publication
+nfdicore:Publication rdf:type owl:Class ;
+  rdfs:subClassOf <http://schema.org/CreativeWork> ;
+  nfdicore:example "MusiXplora: Visual analysis of a musicological encyclopedia, Textkategorien in kompositorischen Werkstattdokumenten" ;
+  rdfs:comment "A published scholarly work that reports on ongoing activity about or within a resource, e.g. a dataset."@en ;
+  rdfs:label "publication"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/Resource
+nfdicore:Resource rdf:type owl:Class ;
+  rdfs:subClassOf [ rdf:type owl:Class ;
+    owl:unionOf ( <http://schema.org/CreativeWork>
+      <http://schema.org/Intangible>
+      <http://schema.org/Product>
+    )
+  ] ;
+  rdfs:comment "The most generic kind of a resource and may be associated with any kind of creative work, e.g. datasets, books, movies, photographs; offered products and services, e.g. data portals, data curation, data digitization; and intangible things, e.g. subjects of creative works, topics of events, offers, a list of enumerations."@en ;
+  rdfs:label "resource"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/SemanticExpressivity
+nfdicore:SemanticExpressivity rdf:type owl:Class ;
+  nfdicore:example "controlled vocabulary, ontology, taxonomy"@en ;
+  rdfs:comment "An entity that identifies the level of the semantic expressivity of a resource. Five instances are now included in nfdicore."@en ;
+  rdfs:label "semantic expressivity"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/ServiceType
+nfdicore:ServiceType rdf:type owl:Class ;
+  nfdicore:example "Expertise, advertisement, curation"@en ;
+  rdfs:comment "A resource that identifies the type of a service."@en ;
+  rdfs:label "service type"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/Software
+nfdicore:Software rdf:type owl:Class ;
+  owl:equivalentClass <http://www.ebi.ac.uk/swo/SWO_0000001> ;
+  rdfs:subClassOf <http://schema.org/Product> ;
+  nfdicore:example "Edirom, Muscat" ;
+  rdfs:comment "A computer software provided by an organisation or a person."@en ;
+  rdfs:label "software"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/Specification
+nfdicore:Specification rdf:type owl:Class ;
+  rdfs:subClassOf <http://schema.org/Product> ;
+  nfdicore:example "RDF, SPARQL, Federation" ;
+  rdfs:comment "A set of requirements, guidelines, standards contributed by an organisation or a person."@en ;
+  rdfs:label "specification"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/Standard
+nfdicore:Standard rdf:type owl:Class ;
+  rdfs:subClassOf nfdicore:Specification ;
+  nfdicore:example "ISO 15511, DINI-Zertifikat" ;
+  rdfs:comment "An international standard and norm that can be used to evaluate or create services."@en ;
+  rdfs:label "standard"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/TechnologicalMeans
+nfdicore:TechnologicalMeans rdf:type owl:Class ;
+  nfdicore:example "Groovy on Grails, Angular"@en ;
+  rdfs:comment "A technology, e.g. a web application or a programming framework used in a resource."@en ;
+  rdfs:label "technological means"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/Website
+nfdicore:Website rdf:type owl:Class ;
+  rdfs:subClassOf <http://schema.org/Product> ;
+  nfdicore:example "https:\\/\\/opac.rism.info" ;
+  rdfs:comment "A collection of webpages contributed by an organisation or a person."@en ;
+  rdfs:label "website"@en .
+
+
+###  http://purl.obolibrary.org/obo/BFO_0000023
+<http://purl.obolibrary.org/obo/BFO_0000023> rdf:type owl:Class ;
+  <http://purl.obolibrary.org/obo/BFO_0000179> "role" ;
+  <http://purl.obolibrary.org/obo/BFO_0000180> "Role" ;
+  <http://purl.obolibrary.org/obo/IAO_0000112> "John’s role of husband to Mary is dependent on Mary’s role of wife to John, and both are dependent on the object aggregate comprising John and Mary as member parts joined together through the relational quality of being married."@en ,
+  "the priest role"@en ,
+  "the role of a boundary to demarcate two neighboring administrative territories"@en ,
+  "the role of a building in serving as a military target"@en ,
+  "the role of a stone in marking a property boundary"@en ,
+  "the role of subject in a clinical trial"@en ,
+  "the student role"@en ;
+  <http://purl.obolibrary.org/obo/IAO_0000116> "BFO 2 Reference: One major family of examples of non-rigid universals involves roles, and ontologies developed for corresponding administrative purposes may consist entirely of representatives of entities of this sort. Thus ‘professor’, defined as follows,b instance_of professor at t =Def. there is some c, c instance_of professor role & c inheres_in b at t.denotes a non-rigid universal and so also do ‘nurse’, ‘student’, ‘colonel’, ‘taxpayer’, and so forth. (These terms are all, in the jargon of philosophy, phase sortals.) By using role terms in definitions, we can create a BFO conformant treatment of such entities drawing on the fact that, while an instance of professor may be simultaneously an instance of trade union member, no instance of the type professor role is also (at any time) an instance of the type trade union member role (any more than any instance of the type color is at any time an instance of the type length). If an ontology of employment positions should be defined in terms of roles following the above pattern, this enables the ontology to do justice to the fact that individuals instantiate the corresponding universals –  professor, sergeant, nurse – only during certain phases in their lives."@en ;
+  <http://purl.obolibrary.org/obo/IAO_0000600> "b is a role means: b is a realizable entity & b exists because there is some single bearer that is in some special physical, social, or institutional set of circumstances in which this bearer does not have to be& b is not such that, if it ceases to exist, then the physical make-up of the bearer is thereby changed. (axiom label in BFO2 Reference: [061-001])"@en ;
+  <http://purl.obolibrary.org/obo/IAO_0000602> "(forall (x) (if (Role x) (RealizableEntity x))) // axiom label in BFO2 CLIF: [061-001] " ;
+  rdfs:isDefinedBy <http://purl.obolibrary.org/obo/bfo.owl> ;
+  rdfs:label "role"@en .
+
+[ rdf:type owl:Axiom ;
+    owl:annotatedSource <http://purl.obolibrary.org/obo/BFO_0000023> ;
+    owl:annotatedProperty <http://purl.obolibrary.org/obo/IAO_0000600> ;
+    owl:annotatedTarget "b is a role means: b is a realizable entity & b exists because there is some single bearer that is in some special physical, social, or institutional set of circumstances in which this bearer does not have to be& b is not such that, if it ceases to exist, then the physical make-up of the bearer is thereby changed. (axiom label in BFO2 Reference: [061-001])"@en ;
+    <http://purl.obolibrary.org/obo/IAO_0010000> <http://purl.obolibrary.org/obo/bfo/axiom/061-001>
+  ] .
+
+[ rdf:type owl:Axiom ;
+    owl:annotatedSource <http://purl.obolibrary.org/obo/BFO_0000023> ;
+    owl:annotatedProperty <http://purl.obolibrary.org/obo/IAO_0000602> ;
+    owl:annotatedTarget "(forall (x) (if (Role x) (RealizableEntity x))) // axiom label in BFO2 CLIF: [061-001] " ;
+    <http://purl.obolibrary.org/obo/IAO_0010000> <http://purl.obolibrary.org/obo/bfo/axiom/061-001>
+  ] .
+
+
+###  http://purl.org/dc/terms/FileFormat
+dcterms:FileFormat rdf:type owl:Class ;
+  rdfs:subClassOf dcterms:MediaType ;
+  rdfs:comment "Examples include the formats defined by the list of Internet Media Types."@en-us ;
+  rdfs:label "File Format"@en-us ;
+  <http://www.w3.org/2004/02/skos/core#definition> "A digital resource format."@en-us .
+
+
+###  http://purl.org/dc/terms/MediaType
+dcterms:MediaType rdf:type owl:Class ;
+  rdfs:label "Media Type"@en-us ;
+  <http://www.w3.org/2004/02/skos/core#definition> "A file format or physical medium."@en-us .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/ChemistryDatabase
+mwo:ChemistryDatabase rdf:type owl:Class ;
+  rdfs:subClassOf mwo:Database ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A database containing chemistry data."@en ;
+  rdfs:label "chemistry database"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/ComputationalWorkflow
+mwo:ComputationalWorkflow rdf:type owl:Class ;
+  rdfs:subClassOf mwo:Workflow ,
+  <http://www.ebi.ac.uk/swo/SWO_0000001> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A computational workflow is a workflow which describes the complex multi-step methods that are used for data collection, data preparation, analytics, predictive modelling, and simulation that lead to new data products."@en ;
+  <http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://doi.org/10.1162/dint_a_00033> ;
+  rdfs:label "computational workflow"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/ContactPerson
+mwo:ContactPerson rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000023> ,
+  mwo:ContactPoint ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A role which inheres in a bearer and is realised when this person acts as the contact point regarding a contribution."@en ;
+  rdfs:label "contact person"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/ContactPoint
+mwo:ContactPoint rdf:type owl:Class ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A contact point is a person, website or e-mail which provides information concerning a resource."@en ;
+  <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "Point of contact"@en ;
+  rdfs:label "contact point"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/CrystallographyDatabase
+mwo:CrystallographyDatabase rdf:type owl:Class ;
+  rdfs:subClassOf mwo:Database ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A database containing crystal structures and data on structural and mathematical crystallography, solid state physics and structural chemistry."@en ;
+  rdfs:label "crystallography database"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/DataCollector
+mwo:DataCollector rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000023> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A role which inheres in a bearer and is realised when this bearer has participated in the gathering of data."@en ;
+  rdfs:comment "The bearer in this definition might be a person or a software agent. Data may consist of subject data, object data or both."@en ;
+  rdfs:label "data collector"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/Database
+mwo:Database rdf:type owl:Class ;
+  rdfs:subClassOf <http://schema.org/Product> ;
+  rdfs:comment "A structured collection of logically related data usually stored and retrieved using computer-based means."@en ;
+  rdfs:label "database"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/Documentation
+mwo:Documentation rdf:type owl:Class ;
+  rdfs:subClassOf <http://schema.org/Product> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "Documentation is any communicable material that is used to describe, explain or instruct regarding some attributes of an object, system or procedure, such as its parts, assembly, installation, maintenance and use"@en ;
+  rdfs:label "documentation"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/EducationalEvent
+mwo:EducationalEvent rdf:type owl:Class ;
+  rdfs:subClassOf <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#OrganisedEvent> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "An organized event with the purpose of teaching knowledge to others by displaying educational materials."@en ;
+  rdfs:label "educational event" .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/EducationalResource
+mwo:EducationalResource rdf:type owl:Class ;
+  rdfs:subClassOf nfdicore:Resource ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A resource or material that can be used for teaching and learning puposes."@en ;
+  rdfs:label "educational resource"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/ElectronicLabNotebook
+mwo:ElectronicLabNotebook rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_0000001> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "An Electronic Lab Notebook is a software tool that digitally replicates paper lab notebooks traditionally used in the sciences to record experimental results. It allows scientists to access, search, and share results from an experiment."@en ;
+  <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "Electronic Laboratory Notebook"@en ;
+  rdfs:label "electronic lab notebook"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/ExperimentalWorkflow
+mwo:ExperimentalWorkflow rdf:type owl:Class ;
+  rdfs:subClassOf mwo:Workflow ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "Experimental workflow is a workflow that describes an experimental process, including the design, preparation, measurement, and analysis of the data."@en ;
+  rdfs:label "experimental workflow"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/GitRepository
+mwo:GitRepository rdf:type owl:Class ;
+  rdfs:subClassOf mwo:Repository ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A repository that is created and managed using a Git version control system."@en ;
+  rdfs:label "git repository" .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/GroupLeader
+mwo:GroupLeader rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000023> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A role which inheres in a bearer and is realized when this person holds the responsibility for the operations of a group of agents."@en ;
+  <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> mwo:Supervisor ;
+  rdfs:comment "The responsibilities of a group leader might include, among others, guiding, motivating, supporting and coordinating the group in different scopes (i.e. scientific, administrative, financial). In scientific projects (i.e. within the NFDI context) the group in this definition will be a research group, institute or department. In most cases the group leader is also the supervisor to the group"@en ;
+  rdfs:label "group leader"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/LargeScaleFacility
+mwo:LargeScaleFacility rdf:type owl:Class ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A facility that provides access to large-scale scientific equipment and allows scientists to carry out state-of-the-art research."@en ;
+  rdfs:label "large-scale facility"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/Lecture
+mwo:Lecture rdf:type owl:Class ;
+  rdfs:subClassOf mwo:EducationalEvent ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "An academic event which is intented to deliver instruction on a specific topic, most commonly to an audience of university students."@en ;
+  rdfs:label "lecture" .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/MaterialsDatabase
+mwo:MaterialsDatabase rdf:type owl:Class ;
+  rdfs:subClassOf mwo:Database ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A database containing data of experimental and computational properties of materials"@en ;
+  rdfs:label "materials database"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/MetadataSchema
+mwo:MetadataSchema rdf:type owl:Class ;
+  rdfs:subClassOf nfdicore:Specification ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A metadata schema is a specification which establishes the elements needed to describe a data resource in a formalized and concise manner."@en ;
+  rdfs:label "metadata schema"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/Method
+mwo:Method rdf:type owl:Class ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A method is a systematic procedure, technique, or mode of inquiry employed by or proper to a particular discipline or art."@en ;
+  <http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://www.merriam-webster.com/dictionary/method#:~:text=a(1),the%20lecture%20method> ;
+  <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "Approach"@en ,
+  "Procedure"@en ,
+  "Technique"@en ;
+  rdfs:label "method"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/OntologyRepository
+mwo:OntologyRepository rdf:type owl:Class ;
+  rdfs:subClassOf mwo:Repository ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A repository which contains ontologies."@en ;
+  rdfs:label "ontology repository"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/Patent
+mwo:Patent rdf:type owl:Class ;
+  rdfs:subClassOf nfdicore:Specification ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A patent is an exclusive right granted for an invention, which is a product or a process that provides, in general, a new way of doing something, or offers a new technical solution to a problem. To get a patent, technical information about the invention must be disclosed to the public in a patent application."@en ;
+  <http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://www.wipo.int/patents/en/> ;
+  rdfs:label "patent"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/PotentialsRepository
+mwo:PotentialsRepository rdf:type owl:Class ;
+  rdfs:subClassOf mwo:Repository ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A data repository which contains interatomic potentials or pseudopotentials for atomistic models."@en ;
+  rdfs:label "potentials repository"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/ProcessingSoftware
+mwo:ProcessingSoftware rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_0000001> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "Software which carries out a (planned) process on digital data,"@en ;
+  rdfs:comment "Depending on the temporal relation of the carried out process to an analysis process, the process might either be termed \"pre-processing\" (e.g. converting file formats) or \"post-processing\" (e.g. spatial filtering of images)."@en ;
+  rdfs:label "processing software"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/ProjectLeader
+mwo:ProjectLeader rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000023> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A role which inheres in a bearer and is realized when a person is responsible for 1) the coordination of project resources and 2) the operations carried out within it."@en ;
+  <http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://www.indeed.com/career-advice/finding-a-job/project-leader-vs-project-manager> ;
+  <http://www.geneontology.org/formats/oboInOwl#hasRelatedSynonym> mwo:ProjectManager ;
+  rdfs:comment "In a project, a project leader might engage, motivate and support the team by establishing and maintaining productive operations"@en ;
+  rdfs:label "project leader"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/ProjectManager
+mwo:ProjectManager rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000023> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A role which inheres in a bearer and is realized when that person is responsible for 1) helping to define the project scope, goals and deliverables, 2) taking care of the budget, documentation and staffing, 3) reporting and documenting the progress, and 4) managing a project and meeting deadlines."@en ;
+  <http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://www.indeed.com/career-advice/finding-a-job/project-leader-vs-project-manager> ;
+  rdfs:label "project manager"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/ProjectMember
+mwo:ProjectMember rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000023> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A role which inheres in a bearer and is realized when this bearer participates in the planning, operation or dissemination of a project."@en ;
+  rdfs:label "project member"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/ReferenceDataset
+mwo:ReferenceDataset rdf:type owl:Class ;
+  rdfs:subClassOf nfdicore:Dataset ;
+  rdfs:comment "A reference dataset is a dataset which meets certain criteria in order to (i) evaluate and validate experimental/modelling methods and their uncertainties; (ii) assess the performance of analysis, modelling and simulation tools by use of standardized processes; and (iii) provide comprehensive material descriptions."@en ;
+  rdfs:label "reference dataset" .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/Repository
+mwo:Repository rdf:type owl:Class ;
+  rdfs:subClassOf <http://schema.org/Product> ;
+  rdfs:comment "A central location in which data is stored and managed."@en ;
+  rdfs:label "repository"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/ResearchGroup
+mwo:ResearchGroup rdf:type owl:Class ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A group of people who work in a university or research institute and carry research on one or more topics."@en ;
+  rdfs:label "research group"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/ResearchSoftware
+mwo:ResearchSoftware rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_0000001> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "Software which was created for a research purpose."@en ;
+  <http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://doi.org/10.5281/zenodo.5504016> ;
+  <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "Scientific software"@en ;
+  rdfs:comment """Software components (e.g., operating systems, libraries, dependencies, packages, scripts, etc.) that are used for research but were not created during or with a clear research intent should be considered software in research and not Research Software. This differentiation may vary between disciplines.
+Research software might be source code files, algorithms, scripts, computational workflows and executables"""@en ;
+  rdfs:label "research software"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/ResearchTopic
+mwo:ResearchTopic rdf:type owl:Class ;
+  rdfs:subClassOf nfdicore:AcademicDiscipline ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A research topic is a specific field of study within a broader academic discipline."@en ;
+  <http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym> "Research area"@en ;
+  <http://www.geneontology.org/formats/oboInOwl#hasExactSynonym> "Research field"@en ,
+  "Research subject"@en ;
+  rdfs:label "research topic"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/SemanticResource
+mwo:SemanticResource rdf:type owl:Class ;
+  rdfs:subClassOf nfdicore:Resource ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A machine-actionable controlled vocabularies to describe the meaning of the content and express relations among them."@en ;
+  rdfs:label "semantic resource" .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/Seminar
+mwo:Seminar rdf:type owl:Class ;
+  rdfs:subClassOf <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#AcademicEvent> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "An academic event where recuring meetings are held on a particular research topic, usually attended by academic and research staff."@en ;
+  rdfs:label "Seminar"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/SoftwareRepository
+mwo:SoftwareRepository rdf:type owl:Class ;
+  rdfs:subClassOf mwo:Repository ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A repository which contains software and its components, including libraries, scripts, etc."@en ;
+  rdfs:label "software repository"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/SparqlEndpoint
+mwo:SparqlEndpoint rdf:type owl:Class ;
+  rdfs:subClassOf mwo:WebService ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A SPARQL endpoint is a web service that provides an access point for receiving and processing SPARQL protocol requests"@en ;
+  rdfs:label "SPARQL endpoint"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/SummerSchool
+mwo:SummerSchool rdf:type owl:Class ;
+  rdfs:subClassOf mwo:EducationalEvent ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "An academic event where a school session is conducted in summer enabling students to accelerate progress toward a diploma or degree, to make up credits lost through absence or failure, or to round out professional education."@en ;
+  <http://www.geneontology.org/formats/oboInOwl#hasDbXref> <https://www.merriam-webster.com/dictionary/summer%20school#:~:text=noun,to%20round%20out%20professional%20education> ;
+  rdfs:label "Summer School"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/Supervisor
+mwo:Supervisor rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/BFO_0000023> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A role which inheres in a bearer and is realized when a person is responsible for 1) the coordination  and 2) the operations of another person, group or department."@en ;
+  rdfs:comment "In a project with more than one member, the project leader might engage, motivate and support the team by establishing and maintaining productive operations. Note that a project leader is not necessarily the group leader."@en ;
+  rdfs:label "supervisor"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/TrainingCourse
+mwo:TrainingCourse rdf:type owl:Class ;
+  rdfs:subClassOf mwo:EducationalEvent ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "An academic event where the objective is to teach skills needed for a particular task or job."@en ;
+  rdfs:label "Training Course"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/VisualizationSoftware
+mwo:VisualizationSoftware rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_0000001> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "Software which creates graphical representations of data, features of data or data sets."@en ;
+  <http://www.geneontology.org/formats/oboInOwl#hasBroadSynonym> "Graphics software"@en ;
+  rdfs:label "visualization software"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/WebService
+mwo:WebService rdf:type owl:Class ;
+  owl:equivalentClass <http://www.ebi.ac.uk/swo/interface/SWO_9000051> ;
+  rdfs:subClassOf <http://schema.org/Service> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A service that supports interoperable machine-to-machine interaction over a network."@en ;
+  rdfs:label "web service"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/Workflow
+mwo:Workflow rdf:type owl:Class ;
+  rdfs:subClassOf nfdicore:Specification ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A workflow is a specification which describes a repeatable sequence of steps needed to create or produce a work."@en ;
+  rdfs:label "workflow"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/WorkflowEnvironment
+mwo:WorkflowEnvironment rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_0000001> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A workflow environment is a software that manages and allows the user to create and interact with computational workflows."@en ;
+  rdfs:label "workflow environment"@en .
+
+
+###  http://schema.org/ComputerLanguage
+<http://schema.org/ComputerLanguage> rdf:type owl:Class ;
+  rdfs:subClassOf <http://schema.org/Intangible> ;
+  rdfs:comment "This type covers computer programming languages such as Scheme and Lisp, as well as other language-like computer representations. Natural languages are best represented with the <a class=\"localLink\" href=\"https://schema.org/Language\">Language</a> type."@en ;
+  rdfs:isDefinedBy <http://schema.org/ComputerLanguage> ;
+  rdfs:label "ComputerLanguage"@en .
+
+
+###  http://schema.org/CreativeWork
+<http://schema.org/CreativeWork> rdf:type owl:Class .
+
+
+###  http://schema.org/Intangible
+<http://schema.org/Intangible> rdf:type owl:Class .
+
+
+###  http://schema.org/Organization
+<http://schema.org/Organization> rdf:type owl:Class ;
+  rdfs:comment "An organization such as a school, NGO, corporation, club, etc."@en ;
+  rdfs:label "Organization"@en .
+
+
+###  http://schema.org/Person
+<http://schema.org/Person> rdf:type owl:Class .
+
+
+###  http://schema.org/Product
+<http://schema.org/Product> rdf:type owl:Class .
+
+
+###  http://schema.org/Project
+<http://schema.org/Project> rdf:type owl:Class ;
+  rdfs:comment "An enterprise (potentially individual but typically collaborative), planned to achieve a particular aim. Use properties from Organization, subOrganization/parentOrganization to indicate project sub-structures."@en ;
+  rdfs:label "Project"@en .
+
+
+###  http://schema.org/Service
+<http://schema.org/Service> rdf:type owl:Class ;
+  rdfs:subClassOf <http://schema.org/Intangible> ;
+  rdfs:comment "A service provided by an organization, e.g. delivery service, print services, etc."@en ;
+  rdfs:isDefinedBy <http://schema.org/Service> ;
+  rdfs:label "Service"@en .
+
+
+###  http://www.ebi.ac.uk/swo/SWO_0000001
+<http://www.ebi.ac.uk/swo/SWO_0000001> rdf:type owl:Class ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "Computer software, or generally just software, is any set of machine-readable instructions (most often in the form of a computer program) that conform to a given syntax (sometimes referred to as a language) that is interpretable by a given processor and that directs a computer's processor to perform specific operations." ;
+  <http://purl.obolibrary.org/obo/IAO_0000119> "James Malone" ,
+  "Modified in parts from https://en.wikipedia.org/wiki/Software" ,
+  "Robert Stevens" ;
+  rdfs:comment "AL 7.9.22: There are some reasoning oddities associated with marking IAO and SWO software as equivalent; once these are sorted out, the equivalence statement will take the place of this current parent-child relationship." ;
+  rdfs:label "software" .
+
+
+###  http://www.ebi.ac.uk/swo/SWO_0000002
+<http://www.ebi.ac.uk/swo/SWO_0000002> rdf:type owl:Class ;
+  rdfs:subClassOf [ rdf:type owl:Restriction ;
+    owl:onProperty [ owl:inverseOf <http://www.ebi.ac.uk/swo/has_license>
+    ] ;
+    owl:someValuesFrom <http://www.ebi.ac.uk/swo/SWO_0000001>
+  ] ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A licence is a legal instrument (usually by way of contract law, with or without printed material) governing the use or redistribution of the resource containing the licence." ;
+  <http://purl.obolibrary.org/obo/IAO_0000119> "Modified from http://en.wikipedia.org/wiki/Software_license" ;
+  dcterms:creator "James Malone" ;
+  rdfs:label "licence"@en ,
+  "software license" .
+
+
+###  http://www.ebi.ac.uk/swo/SWO_0000020
+<http://www.ebi.ac.uk/swo/SWO_0000020> rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_0000021> ;
+  rdfs:label "Unix" .
+
+
+###  http://www.ebi.ac.uk/swo/SWO_0000021
+<http://www.ebi.ac.uk/swo/SWO_0000021> rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_0000001> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "An operating system is a piece of software which is responsible for managing software that runs on a computer and the interactions of that software with the hardware and system resources." ;
+  rdfs:label "operating system" .
+
+
+###  http://www.ebi.ac.uk/swo/SWO_0000022
+<http://www.ebi.ac.uk/swo/SWO_0000022> rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_0000021> ;
+  rdfs:label "Linux" .
+
+
+###  http://www.ebi.ac.uk/swo/SWO_0000149
+<http://www.ebi.ac.uk/swo/SWO_0000149> rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_0000021> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "Mac OS is software which is used as the operating system for the Macintosh personal computer created by Apple Inc." ;
+  <http://purl.obolibrary.org/obo/IAO_0000119> "http://en.wikipedia.org/wiki/History_of_Mac_OS, accessed 25 March 2015." ;
+  dcterms:creator "Allyson Lister" ;
+  rdfs:label "Mac OS"@en .
+
+
+###  http://www.ebi.ac.uk/swo/SWO_9000050
+<http://www.ebi.ac.uk/swo/SWO_9000050> rdf:type owl:Class ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "The mode of interaction with a piece of software." ;
+  rdfs:label "software interface" .
+
+
+###  http://www.ebi.ac.uk/swo/SWO_9000072
+<http://www.ebi.ac.uk/swo/SWO_9000072> rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_0000021> ;
+  rdfs:comment "The Windows Operating System" ;
+  rdfs:label "Microsoft Windows" .
+
+
+###  http://www.ebi.ac.uk/swo/interface/SWO_9000051
+<http://www.ebi.ac.uk/swo/interface/SWO_9000051> rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_9000050> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A web service is a software interface which works as a method of communication between two electronic devices over the World Wide Web and which is provided at a particular network address. There are two major classes of Web services: REST-compliant Web services, and arbitrary (or application-specific) Web services." ;
+  <http://purl.obolibrary.org/obo/IAO_0000118> "Web Service" ;
+  <http://purl.obolibrary.org/obo/IAO_0000119> "Modified from http://www.w3.org/TR/ws-arch/, accessed 6 June 2013; Modified from http://en.wikipedia.org/wiki/Web_service, accessed 6 June 2013." ;
+  dcterms:creator "Allyson Lister" ;
+  rdfs:label "web service" .
+
+
+###  http://www.ebi.ac.uk/swo/interface/SWO_9000054
+<http://www.ebi.ac.uk/swo/interface/SWO_9000054> rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_9000050> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "An application programming interface is a set of routines, protocols, and tools for building software applications. An API expresses a software component in terms of its operations, inputs, outputs, and underlying types. An API defines functionalities that are independent of their respective implementations, which allows definitions and implementations to vary without compromising each other. The API specifies how software components should interact." ;
+  <http://purl.obolibrary.org/obo/IAO_0000118> "API" ;
+  <http://purl.obolibrary.org/obo/IAO_0000119> "http://en.wikipedia.org/wiki/Application_programming_interface, accessed 25 November 2014." ;
+  rdfs:label "application programming interface" .
+
+
+###  http://www.ebi.ac.uk/swo/license/SWO_1000001
+<http://www.ebi.ac.uk/swo/license/SWO_1000001> rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_0000002> ;
+  <http://purl.obolibrary.org/obo/IAO_0000118> "CC" ;
+  rdfs:label "Creative Commons" .
+
+
+###  http://www.ebi.ac.uk/swo/license/SWO_1000002
+<http://www.ebi.ac.uk/swo/license/SWO_1000002> rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_0000002> ;
+  rdfs:label "Proprietary commercial software license" .
+
+
+###  http://www.ebi.ac.uk/swo/license/SWO_1000008
+<http://www.ebi.ac.uk/swo/license/SWO_1000008> rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_0000002> ;
+  rdfs:label "Open source software license" .
+
+
+###  http://www.ebi.ac.uk/swo/license/SWO_1000009
+<http://www.ebi.ac.uk/swo/license/SWO_1000009> rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_0000002> ;
+  rdfs:label "License without restrictions on derivatives" .
+
+
+###  http://www.ebi.ac.uk/swo/license/SWO_1000043
+<http://www.ebi.ac.uk/swo/license/SWO_1000043> rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/license/SWO_1000008> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> """A licensed is a free license according to GNU if the users have the four essential freedoms:
+
+    The freedom to run the program, for any purpose (freedom 0).
+    The freedom to study how the program works, and change it so it does your computing as you wish (freedom 1). Access to the source code is a precondition for this.
+    The freedom to redistribute copies so you can help your neighbor (freedom 2).
+    The freedom to distribute copies of your modified versions to others (freedom 3). By doing this you can give the whole community a chance to benefit from your changes. Access to the source code is a precondition for this.
+
+A program is free software if users have all of these freedoms. Thus, you should be free to redistribute copies, either with or without modifications, either gratis or charging a fee for distribution, to anyone anywhere. Being free to do these things means (among other things) that you do not have to ask or pay for permission to do so.
+
+“Free software” does not mean “noncommercial”. A free program must be available for commercial use, commercial development, and commercial distribution. Commercial development of free software is no longer unusual; such free commercial software is very important. You may have paid money to get copies of free software, or you may have obtained copies at no charge. But regardless of how you got your copies, you always have the freedom to copy and change the software, even to sell copies. """ ;
+  <http://purl.obolibrary.org/obo/IAO_0000119> "http://www.gnu.org/philosophy/free-sw.html, accessed 12 June 2013." ;
+  dcterms:creator "Allyson Lister" ;
+  rdfs:comment "Allyson Lister: This class defines those licenses which are free licenses, but which may or may not be compatible with any version of the GNU GPL." ;
+  rdfs:label "GNU Project Free License Type" .
+
+
+###  http://www.ebi.ac.uk/swo/license/SWO_1000056
+<http://www.ebi.ac.uk/swo/license/SWO_1000056> rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_0000002> ;
+  dcterms:creator "Allyson Lister" ;
+  rdfs:label "Artistic License" .
+
+
+###  http://www.ebi.ac.uk/swo/license/SWO_1000061
+<http://www.ebi.ac.uk/swo/license/SWO_1000061> rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_0000002> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A license which allows any form of usage of the artifact." ;
+  rdfs:label "free to use license"@en .
+
+
+###  http://www.ebi.ac.uk/swo/license/SWO_1000069
+<http://www.ebi.ac.uk/swo/license/SWO_1000069> rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_0000002> ;
+  rdfs:label "GNU AGPL"@en .
+
+
+###  http://www.ebi.ac.uk/swo/license/SWO_1000095
+<http://www.ebi.ac.uk/swo/license/SWO_1000095> rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_0000002> ;
+  rdfs:label "Open Data Commons"@en .
+
+
+###  http://www.ebi.ac.uk/swo/license/SWO_1000103
+<http://www.ebi.ac.uk/swo/license/SWO_1000103> rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_0000002> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "A vendor-specific license is a license which was, at least originally, created by a specific organization to be used just on the resources created within that organization. This is a hierarchy of convenience rather than of shared philosophy. Many of the licenses have since been taken up by other groups whose licensing requirements matched those of the originating organization." ;
+  <http://purl.obolibrary.org/obo/IAO_0000119> "Allyson Lister" ;
+  dcterms:creator "Allyson Lister" ;
+  rdfs:label "Vendor-specific License"@en .
+
+
+###  http://www.ebi.ac.uk/swo/license/SWO_1000137
+<http://www.ebi.ac.uk/swo/license/SWO_1000137> rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_0000002> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "Fee-Based Commercial License is a license which, among its license clauses, states that commercial entities may use the resource for a fee." ;
+  <http://purl.obolibrary.org/obo/IAO_0000119> "Allyson Lister" ;
+  dcterms:creator "Allyson Lister" ;
+  rdfs:comment "Allyson Lister: This is a convenience class which combines multiple license clauses to create a defined class, such that any license type which meets the requirements will be inferred to fall into this category." ;
+  rdfs:label "Fee-Based Commercial License"@en .
+
+
+###  http://www.ebi.ac.uk/swo/license/SWO_1000140
+<http://www.ebi.ac.uk/swo/license/SWO_1000140> rdf:type owl:Class ;
+  rdfs:subClassOf <http://www.ebi.ac.uk/swo/SWO_0000002> ;
+  <http://purl.obolibrary.org/obo/IAO_0000115> "Non-Commercial No-Fee License is a license which, among its license clauses, states that non-commercial entities may use the resource without a purchase or usage cost." ;
+  <http://purl.obolibrary.org/obo/IAO_0000119> "Allyson Lister" ;
+  dcterms:creator "Allyson Lister" ;
+  rdfs:comment "Allyson Lister: This is a convenience class which combines multiple license clauses to create a defined class, such that any license type which meets the requirements will be inferred to fall into this category." ;
+  rdfs:label "Non-Commercial No-Fee License"@en .
+
+
+###  https://w3id.org/scholarlydata/ontology/conference-ontology.owl#AcademicEvent
+<https://w3id.org/scholarlydata/ontology/conference-ontology.owl#AcademicEvent> rdf:type owl:Class ;
+  rdfs:subClassOf <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#OrganisedEvent> ;
+  rdfs:comment "Academic events are e.g. conferences and conference-like events, and all the sub-events of those which are about the topic or theme of the conference, such as talks or panels."@en ;
+  rdfs:label "Academic event"@en .
+
+
+###  https://w3id.org/scholarlydata/ontology/conference-ontology.owl#Conference
+<https://w3id.org/scholarlydata/ontology/conference-ontology.owl#Conference> rdf:type owl:Class ;
+  rdfs:subClassOf <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#AcademicEvent> ;
+  rdfs:comment "A conference event."@en ;
+  rdfs:label "Conference"@en .
+
+
+###  https://w3id.org/scholarlydata/ontology/conference-ontology.owl#OrganisedEvent
+<https://w3id.org/scholarlydata/ontology/conference-ontology.owl#OrganisedEvent> rdf:type owl:Class ;
+  rdfs:subClassOf [ rdf:type owl:Restriction ;
+    owl:onProperty <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#hasSubEvent> ;
+    owl:allValuesFrom <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#OrganisedEvent>
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#endDate> ;
+    owl:someValuesFrom xsd:dateTime
+  ] ,
+  [ rdf:type owl:Restriction ;
+    owl:onProperty <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#startDate> ;
+    owl:someValuesFrom xsd:dateTime
+  ] ;
+  rdfs:comment "Any kind of organised event having a start and an end date."@en ;
+  rdfs:label "Organised event"@en .
+
+
+###  https://w3id.org/scholarlydata/ontology/conference-ontology.owl#Talk
+<https://w3id.org/scholarlydata/ontology/conference-ontology.owl#Talk> rdf:type owl:Class ;
+  rdfs:subClassOf <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#AcademicEvent> ;
+  rdfs:comment "A talk event."@en ;
+  rdfs:label "Talk"@en .
+
+
+###  https://w3id.org/scholarlydata/ontology/conference-ontology.owl#Tutorial
+<https://w3id.org/scholarlydata/ontology/conference-ontology.owl#Tutorial> rdf:type owl:Class ;
+  rdfs:subClassOf mwo:EducationalEvent ;
+  rdfs:comment "An event which a teaching session is given to to an individual or very small group."@en ;
+  rdfs:label "Tutorial"@en .
+
+
+###  https://w3id.org/scholarlydata/ontology/conference-ontology.owl#Workshop
+<https://w3id.org/scholarlydata/ontology/conference-ontology.owl#Workshop> rdf:type owl:Class ;
+  rdfs:subClassOf <https://w3id.org/scholarlydata/ontology/conference-ontology.owl#AcademicEvent> ;
+  rdfs:comment "An event which is a long interactive meeting or educational session designed to create a specialized result. Workshops are smaller than conferences, and are usually only a day or two long and are dedicated to discussing a specific topic."@en ;
+  rdfs:label "Workshop"@en .
+
+
+###  https://w3id.org/seo#InvitedSpeakers
+<https://w3id.org/seo#InvitedSpeakers> rdf:type owl:Class ;
+  rdfs:subClassOf nfdicore:Person ;
+  rdfs:comment "Invited person to give a speech in an event."@en ;
+  rdfs:label "Invited speakers"@en .
+
+
+###  https://w3id.org/seo#KeynoteSpeaker
+<https://w3id.org/seo#KeynoteSpeaker> rdf:type owl:Class ;
+  rdfs:subClassOf <https://w3id.org/seo#InvitedSpeakers> ;
+  rdfs:comment "Someone who gives the main address at a formal gathering such as a conference ."@en ;
+  rdfs:label "Keynote speaker"@en .
+
+
+###  https://w3id.org/skgo/modsci#Instrument
+modsci:Instrument rdf:type owl:Class ;
+  rdfs:subClassOf <http://schema.org/Product> ;
+  rdfs:comment "A tool or implement, especially one for precision work."@en ;
+  rdfs:label "Instrument"@en .
+
+
+###  https://w3id.org/skgo/modsci#LaboratoryInstrument
+modsci:LaboratoryInstrument rdf:type owl:Class ;
+  owl:equivalentClass modsci:ScientificInstrument ;
+  rdfs:subClassOf modsci:Instrument ;
+  rdfs:comment "An instrument needed for operations in various laboratories, synthesis and analysis."@en ;
+  rdfs:label "Laboratory Instrument"@en .
+
+
+###  https://w3id.org/skgo/modsci#ModernScience
+modsci:ModernScience rdf:type owl:Class ;
+  rdfs:comment "Science is a systematic enterprise that builds and organizes knowledge in the form of testable explanations and predictions about the universe." ;
+  rdfs:label "Science" .
+
+
+###  https://w3id.org/skgo/modsci#ProgrammingLanguage
+modsci:ProgrammingLanguage rdf:type owl:Class ;
+  rdfs:subClassOf <http://schema.org/ComputerLanguage> ;
+  rdfs:comment "A programming language is a formal language, which comprises a set of instructions that produce various kinds of output. Programming languages are used in computer programming to implement algorithms." ;
+  rdfs:label "Programming Language" .
+
+
+###  https://w3id.org/skgo/modsci#ScientificInstrument
+modsci:ScientificInstrument rdf:type owl:Class ;
+  rdfs:subClassOf modsci:Instrument ;
+  rdfs:comment "A scientific instrument is, broadly speaking, a device or tool used for scientific purposes, including the study of both natural phenomena and theoretical research."@en ;
+  rdfs:label "Scientific Instrument" ;
+  <http://www.w3.org/2004/02/skos/core#prefLabel> "Instrument"@en .
+
+
+###  https://w3id.org/skgo/modsci#ScientificInstrumentManufacturer
+modsci:ScientificInstrumentManufacturer rdf:type owl:Class ;
+  rdfs:comment "Companies manufacturing equipment for scientific sstudies." ;
+  rdfs:label "Scientific Instrument Manufacturer" .
+
+
+###  https://w3id.org/skgo/modsci#Technology
+modsci:Technology rdf:type owl:Class ;
+  rdfs:comment "Technology is the collection of techniques, skills, methods, and processes used in the production of goods or services or in the accomplishment of objectives, such as scientific investigation." ;
+  rdfs:label "Technology" .
+
+
+#################################################################
+#    Individuals
+#################################################################
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/ControlledVocabulary
+nfdicore:ControlledVocabulary rdf:type owl:NamedIndividual ,
+  nfdicore:SemanticExpressivity ;
+  rdfs:comment "A list of terms, natural language definitions and naming conventions. In comparisson to a glossary, there is a dedicated curation mechanism for new terms in a controlled vocabulary."@en ;
+  rdfs:label "controlled vocabulary"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/Glossary
+nfdicore:Glossary rdf:type owl:NamedIndividual ,
+  nfdicore:SemanticExpressivity ;
+  rdfs:comment "A list of terms and their with natural language definitions."@en ;
+  rdfs:label "glossary"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/Taxonomy
+nfdicore:Taxonomy rdf:type owl:NamedIndividual ,
+  nfdicore:SemanticExpressivity ;
+  rdfs:comment "A data model in a class hierarchy, where all concepts inherit their behaviour from the super-class concept. Taxonomies can be strict or non strict and can contain instances."@en ;
+  rdfs:label "taxonomy"@en .
+
+
+###  http://nfdi.fiz-karlsruhe.de/ontology/Thesaurus
+nfdicore:Thesaurus rdf:type owl:NamedIndividual ,
+  nfdicore:SemanticExpressivity ;
+  rdfs:comment "A structured list of terms and relations between the terms, as e.g. broader/narrower."@en ;
+  rdfs:label "thesaurus"@en .
+
+
+###  http://purls.helmholtz-metadaten.de/mwo/Ontology
+mwo:Ontology rdf:type owl:NamedIndividual ;
+  rdfs:comment "A set of concepts belong to a specific domain and their properties and the relations between them."@en ;
+  rdfs:label "ontology"@en .
+
+
+#################################################################
+#    Annotations
+#################################################################
+
+dcterms:identifier rdfs:comment "Recommended best practice is to identify the resource by means of a string conforming to a formal identification system."@en-us ;
+  rdfs:label "Identifier"@en-us ;
+  <http://www.w3.org/2004/02/skos/core#definition> "An unambiguous reference to the resource within a given context."@en-us .
+
+
+dcterms:title rdfs:comment "A name given to a resource.  Typically, the title will be the name by which the resource is formally known."@en ;
+  rdfs:label "has title"@en .
+
+
+###  Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi

@@ -9,7 +9,8 @@ licenseFiles: [legalcode.txt]
 dependencies: []
 title: "Open Seas Observatory Ontology"
 authors:
-  - name: "<https://orcid.org/0009-0008-1759-5254>"
+  - name: "Steven Piel"
+    link: "https://orcid.org/0009-0008-1759-5254"
 publishers:
   - name: "EMSO ERIC"
     link: "https://github.com/emso-eric/oso-ontology"

@@ -1,0 +1,913 @@
+@prefix : <http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@base <http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2> .
+
+<http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2> rdf:type owl:Ontology .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasAcquisition
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasAcquisition> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasCTF
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasCTF> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasCoordinate
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasCoordinate> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasInput
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasInput> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasRelation
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasRelation> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasRepresentative
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasRepresentative> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasTransform
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasTransform> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasVolume
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasVolume> rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf> rdf:type owl:AnnotationProperty .
+
+
+###  http://www.geneontology.org/formats/oboInOwl#hasOBOFormatVersion
+<http://www.geneontology.org/formats/oboInOwl#hasOBOFormatVersion> rdf:type owl:AnnotationProperty ;
+  rdfs:label "has_obo_format_version" .
+
+
+###  http://www.geneontology.org/formats/oboInOwl#id
+<http://www.geneontology.org/formats/oboInOwl#id> rdf:type owl:AnnotationProperty .
+
+
+###  http://www.w3.org/2000/01/rdf-schema#comment
+rdfs:comment rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Acquisition
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Acquisition> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMObject> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "Acquisition" ;
+  rdfs:comment "Contains acquisition parameters such as magnification, voltage, spherical aberration, amplitude contrast, dose per frame and inital dose, optics group, and beam tilt" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#AtomStruct
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#AtomStruct> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMObject> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasVolume> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Volume> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "AtomStruct" ;
+  rdfs:comment "File representing an atomic structure (PDB, mmCIF, ...)" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Average
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Average> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Image2D> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "Average" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#CTFModel
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#CTFModel> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMObject> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "CTFModel" ;
+  rdfs:comment "Contains a minimum description of the Microscope Contrast Transfer Function with parameters like the two defoci, the defocus angle, phase shift and an image of the Power Spectrum Density." .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Class2D
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Class2D> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfParticles> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasRepresentative> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Average> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Particle> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "Class2D" ;
+  rdfs:comment "This is a set of particles and its 2D representative" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Class3D
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Class3D> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfParticles> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasRepresentative> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Volume> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Particle> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "Class3D" ;
+  rdfs:comment "This is a set of particles and its 3D representative" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ClassVol
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ClassVol> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfVolumes> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasRepresentative> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Volume> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ClassVol" ;
+  rdfs:comment "This is a set of volumes and its 3D representative" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Coordinate
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Coordinate> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMObject> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "Coordinate" ;
+  rdfs:comment "x,y coordinate of a particle in a micrograph" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#DefocusGroup
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#DefocusGroup> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMObject> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasRelation> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Micrograph> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "DefocusGroup" ;
+  rdfs:comment "Defines a min and maximum defocus that belongs to this group." .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMObject
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMObject> rdf:type owl:Class ;
+  rdfs:subClassOf :EMThing .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMProtocol
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMProtocol> rdf:type owl:Class ;
+  rdfs:subClassOf :EMThing .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMSet
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMSet> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMObject> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "EMSet" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#FSC
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#FSC> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMObject> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasVolume> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Volume> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "FSC" ;
+  rdfs:comment "Fourier Shell Correlation" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Image
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Image> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMObject> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasTransform> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Transform> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "Image" ;
+  rdfs:comment "It has an index and filename to point to the physical image. Contains sampling rate. It refers to 2D or 3D." .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Image2D
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Image2D> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Image> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "Image2D" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Image3D
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Image3D> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Image> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "Image3D" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Mask
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Mask> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Image2D> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "Mask" ;
+  rdfs:comment "Mask 2D" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Micrograph
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Micrograph> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Image2D> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasAcquisition> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Acquisition> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "Micrograph" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Movie
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Movie> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Image2D> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasAcquisition> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Acquisition> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "Movie" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#MovieParticle
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#MovieParticle> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Particle> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "MovieParticle" ;
+  rdfs:comment "This is a set of images corresponding to a single particle in each ones of the frames." .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#NormalMode
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#NormalMode> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMObject> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasRelation> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#AtomStruct> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "NormalMode" ;
+  rdfs:comment "This is the result of a normal mode analysis on an atomic or pseudoatomic structure" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Particle
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Particle> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Image2D> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasAcquisition> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Acquisition> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasCTF> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#CTFModel> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasCoordinate> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Coordinate> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasTransform> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Transform> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "Particle" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Prot2D
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Prot2D> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMProtocol> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "Prot2D" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Prot3D
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Prot3D> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMProtocol> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "Prot3D" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAlign2D
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAlign2D> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAnalysis2D> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfParticles> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtAlign2D" ;
+  rdfs:comment "Aligns a set of 2D images" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAlignMovies
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAlignMovies> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtMovies> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMicrographs> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtAlignMovies" ;
+  rdfs:comment "Aligns a set of movies into a set of micrographs" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAlignVolume
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAlignVolume> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtVolume> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Volume> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtAlignVolume" ;
+  rdfs:comment "Align volumes" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAlignmentAssign
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAlignmentAssign> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAlign2D> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtAlignmentAssign" ;
+  rdfs:comment "Assigns a 2D alignment to a SetOfParticles" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAnalysis2D
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAnalysis2D> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtParticles> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasInput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfParticles> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtAnalysis2D" ;
+  rdfs:comment "Performs some other kind of 2D analysis" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAnalysis3D
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAnalysis3D> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Prot3D> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasInput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfParticles> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtAnalysis3D" ;
+  rdfs:comment "Performs any 3D analysis on a set of particles" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAverageFrames
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAverageFrames> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtMovies> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMicrographs> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtAverageFrames" ;
+  rdfs:comment "Computes the average of a set of movies into a set of micrographs" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtCTFAssign
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtCTFAssign> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtMicrographs> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasInput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfCTF> ,
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfParticles> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMicrographs> ,
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfParticles> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtCTFAssign" ;
+  rdfs:comment "Assigns an already computed set of CTFs to a set of Micrographs or Particles" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtCTFMicrographs
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtCTFMicrographs> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtMicrographs> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasInput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMicrographs> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfCTF> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtCTFMicrographs" ;
+  rdfs:comment "Computes the CTF of a set of micrographs" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtClassesConsensus
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtClassesConsensus> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtOther> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasInput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfClasses> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfClasses> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtClassesConsensus" ;
+  rdfs:comment "Creates a consensus of a set of classes" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtClassify2D
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtClassify2D> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAnalysis2D> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfClasses2D> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtClassify2D" ;
+  rdfs:comment "Classifies a set of particles in 2D classes" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtClassify3D
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtClassify3D> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAnalysis3D> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfClasses3D> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtClassify3D" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtCoords
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtCoords> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMProtocol> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtCoords" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtCreateFSC
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtCreateFSC> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtOther> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#FSC> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtCreateFSC" ;
+  rdfs:comment "Creates an FSC" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtCreateMask
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtCreateMask> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtCreateMask2D> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtCreateMask" ;
+  rdfs:comment "Special protocol used in batch mode" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtCreateMask2D
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtCreateMask2D> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Prot2D> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Mask> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtCreateMask2D" ;
+  rdfs:comment "Creates a 2D mask" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtCreateMask3D
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtCreateMask3D> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtVolume> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#VolumeMask> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtCreateMask3D" ;
+  rdfs:comment "Create a 3D mask" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtExtractCoords
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtExtractCoords> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtCoords> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasInput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfParticles> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfCoordinates> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtExtractCoords" ;
+  rdfs:comment "Extracts coordinates from a set of particles" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtExtractMovieParticles
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtExtractMovieParticles> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtMovies> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasInput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfParticles> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMovieParticles> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtExtractMovieParticles" ;
+  rdfs:comment "Extracts a set of MovieParticles from a set of Movies and a set of Particles" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtExtractParticles
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtExtractParticles> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtParticles> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasInput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfCoordinates> ,
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMicrographs> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfParticles> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtExtractParticles" ;
+  rdfs:comment "Takes a set of micrographs and coordinates and extract the particles" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtExtractParticlesPair
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtExtractParticlesPair> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtExtractParticles> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtExtractParticlesPair" ;
+  rdfs:comment "Extracts particles from a set of tilt pairs" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtFilterParticles
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtFilterParticles> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtProcessParticles> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtFilterParticles" ;
+  rdfs:comment "Applies a filter" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtFilterVolumes
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtFilterVolumes> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtVolume> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Volume> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtFilterVolumes" ;
+  rdfs:comment "Filter volumes" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtFitting3D
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtFitting3D> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Prot3D> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasInput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#AtomStruct> ,
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Volume> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtFitting3D" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImport
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImport> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMProtocol> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtImport" ;
+  rdfs:comment "Any import protocol" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportAverages
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportAverages> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImport> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfAverages> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtImportAverages" ;
+  rdfs:comment "Imports a set of averages" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportCTF
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportCTF> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImport> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasInput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMicrographs> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfCTF> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtImportCTF" ;
+  rdfs:comment "Imports a set of CTFs and assigns it to a set of micrographs" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportCoordinates
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportCoordinates> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImport> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasInput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMicrographs> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfCoordinates> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtImportCoordinates" ;
+  rdfs:comment "Produces a set of coordinates" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportCoordinatesPairs
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportCoordinatesPairs> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportCoordinates> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtImportCoordinatesPairs" ;
+  rdfs:comment "Importing coordinates for tilt pairs" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportMask
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportMask> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImport> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Mask> ,
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#VolumeMask> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtImportMask" ;
+  rdfs:comment "Imports a 2D or 3D mask." .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportMicrographs
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportMicrographs> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImport> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMicrographs> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtImportMicrographs" ;
+  rdfs:comment "Imports a set of micrographs" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportMicrographsTiltPairs
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportMicrographsTiltPairs> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImport> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMicrographs> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtImportMicrographsTiltPairs" ;
+  rdfs:comment "Import micrographs tilt pairs" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportMovies
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportMovies> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImport> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMovies> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtImportMovies" ;
+  rdfs:comment "Imports a set of movies" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportParticles
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportParticles> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImport> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfParticles> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtImportParticles" ;
+  rdfs:comment "Import a set of particles" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportPdb
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportPdb> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImport> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#AtomStruct> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtImportPdb" ;
+  rdfs:comment "Imports an atomic structure" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportSequence
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportSequence> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImport> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Sequence> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtImportSequence" ;
+  rdfs:comment "Imports sequence" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportVolumes
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImportVolumes> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtImport> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Volume> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtImportVolumes" ;
+  rdfs:comment "Imports a volume" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtInitialVolume
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtInitialVolume> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAnalysis3D> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasInput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfAverages> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfVolumes> ,
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Volume> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtInitialVolume" ;
+  rdfs:comment "The input may be a set of particles or a set of averages (which can be regarded as a summary of a set of particles)" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtMaskParticles
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtMaskParticles> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtProcessParticles> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtMaskParticles" ;
+  rdfs:comment "Applies a mask" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtMaskVolumes
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtMaskVolumes> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtVolume> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasInput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#VolumeMask> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Volume> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtMaskVolumes" ;
+  rdfs:comment "Apply a mask to a volume (the mask can be defined by a description, for instance, a geometrical object)" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtMicrographs
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtMicrographs> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMProtocol> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtMicrographs" ;
+  rdfs:comment "Any operation on a set of micrographs" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtMovieAssignGain
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtMovieAssignGain> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtMovies> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMovies> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtMovieAssignGain" ;
+  rdfs:comment "Assigns a gain to a set of movies" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtMovies
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtMovies> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMProtocol> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasInput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMovies> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtMovies" ,
+  "ProtProcessMovies" ;
+  rdfs:comment "Any protocol that takes a set of movies" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtOperateParticles
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtOperateParticles> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtProcessParticles> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtOperateParticles" ;
+  rdfs:comment "Other operations on a SetOfParticles not considered on the other branches" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtOperateVolumes
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtOperateVolumes> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtVolume> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Volume> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtOperateVolumes" ;
+  rdfs:comment "Performs an operation with one or two volumes (calculator)" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtOther
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtOther> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMProtocol> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtOther" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtParticlePicking
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtParticlePicking> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtCoords> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasInput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMicrographs> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfCoordinates> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtParticlePicking" ;
+  rdfs:comment "Takes a set of micrographs and produces a set of coordinates with particle candidates" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtParticlePickingAuto
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtParticlePickingAuto> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtParticlePicking> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtParticlePickingAuto" ;
+  rdfs:comment "A subclass of particle picking algorithms that can perform this operation completely automatically." .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtParticles
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtParticles> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Prot2D> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtParticles" ;
+  rdfs:comment "Protocols dealing with particles and restricted to 2D" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtPickingDifference
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtPickingDifference> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtCoords> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasInput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfCoordinates> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfCoordinates> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtPickingDifference" ;
+  rdfs:comment "Produces a difference between two sets of coordinates" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtPreprocessMicrographs
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtPreprocessMicrographs> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtMicrographs> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasInput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMicrographs> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMicrographs> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtPreprocessMicrographs" ;
+  rdfs:comment "Operations like cropping, resizing, inverting contrast, ..." .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtPreprocessVolumes
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtPreprocessVolumes> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtVolume> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Volume> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtPreprocessVolumes" ;
+  rdfs:comment "Preprocess volumes (filters, ...)" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtProcessParticles
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtProcessParticles> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAnalysis2D> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfParticles> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtProcessParticles" ;
+  rdfs:comment "Any protocol that applies a transformation to a SetOfParticles" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtReconstruct3D
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtReconstruct3D> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAnalysis3D> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Volume> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtReconstruct3D" ;
+  rdfs:comment "Reconstruct a map from a set of particles" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtRefine3D
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtRefine3D> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtAnalysis3D> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Volume> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtRefine3D" ;
+  rdfs:comment "Refine the angular alignment of a set of particles" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtSets
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtSets> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMProtocol> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtSets" ;
+  rdfs:comment "Operations on sets" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtSplitSet
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtSplitSet> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtSets> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtSplitSet" ;
+  rdfs:comment "Splits a set into several pieces" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtSubSet
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtSubSet> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtSets> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtSubSet" ;
+  rdfs:comment "Computes a subset of a set" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtSubSetByMic
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtSubSetByMic> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtSubSet> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasInput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMicrographs> ,
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfParticles> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasOutput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfParticles> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtSubSetByMic" ;
+  rdfs:comment "Computes a subset of particles according to a set of micrographs" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtUnionSet
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtUnionSet> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtSets> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtUnionSet" ;
+  rdfs:comment "Computes the union of several sets" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtUserSubSet
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtUserSubSet> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtSubSet> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtUserSubSet" ;
+  rdfs:comment "Computes a subset of another set by a graphical intervention of the user" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtVolume
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ProtVolume> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Prot3D> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasInput> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Volume> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "ProtVolume" ;
+  rdfs:comment "Protocols whose main input is a volume or a set of volumes" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Sequence
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Sequence> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMObject> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasRelation> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#AtomStruct> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "Sequence" ;
+  rdfs:comment "Protein sequence" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfAtomStructs
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfAtomStructs> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMSet> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#AtomStruct> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "SetOfAtomStructs" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfAverages
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfAverages> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfImages2D> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Particle> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "SetOfAverages" ;
+  rdfs:comment "This is a set of 2D averages" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfCTF
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfCTF> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMSet> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#CTFModel> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "SetOfCTF" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfClasses
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfClasses> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMSet> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "SetOfClasses" ;
+  rdfs:comment "This is a set of classes 2D, 3D or Vol" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfClasses2D
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfClasses2D> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfClasses> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Class2D> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "SetOfClasses2D" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfClasses3D
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfClasses3D> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfClasses> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Class3D> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "SetOfClasses3D" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfClassesVol
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfClassesVol> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfClasses> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#ClassVol> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "SetOfClassesVol" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfCoordinates
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfCoordinates> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMSet> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Coordinate> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "SetOfCoordinates" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfDefocusGroup
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfDefocusGroup> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMSet> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#DefocusGroup> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "SetOfDefocusGroup" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfFSCs
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfFSCs> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMSet> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#FSC> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "SetOfFSCs" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfImages
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfImages> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMSet> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#hasAcquisition> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Acquisition> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Image> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "SetOfImages" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfImages2D
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfImages2D> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfImages> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Image2D> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "SetOfImages2D" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfImages3D
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfImages3D> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfImages> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Image3D> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "SetOfImages3D" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMicrographs
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMicrographs> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfImages2D> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Micrograph> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "SetOfMicrographs" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMovieParticles
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMovieParticles> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfParticles> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#MovieParticle> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "SetOfMovieParticles" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMovies
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfMovies> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfImages2D> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Movie> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "SetOfMovies" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfNormalModes
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfNormalModes> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMSet> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#NormalMode> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "SetOfNormalModes" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfParticles
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfParticles> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfImages2D> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Particle> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "SetOfParticles" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfSequences
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfSequences> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMSet> ;
+  <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#isASetOf> <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Sequence> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "SetOfSequences" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfVolumes
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfVolumes> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#SetOfImages3D> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "SetOfVolumes" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Transform
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Transform> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMObject> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "Transform" ;
+  rdfs:comment "Transformation matrix. It is valid for images and volumes" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Volume
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Volume> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Image3D> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "Volume" ;
+  rdfs:comment "Map" .
+
+
+###  http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#VolumeMask
+<http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#VolumeMask> rdf:type owl:Class ;
+  rdfs:subClassOf <http://purl.obolibrary.org/obo/http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#Image3D> ;
+  <http://www.geneontology.org/formats/oboInOwl#id> "VolumeMask" ;
+  rdfs:comment "Mask 3D" .
+
+
+###  http://www.semanticweb.org/coss/ontologies/2020/2/untitled-ontology-2#EMThing
+:EMThing rdf:type owl:Class .
+
+
+###  Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi

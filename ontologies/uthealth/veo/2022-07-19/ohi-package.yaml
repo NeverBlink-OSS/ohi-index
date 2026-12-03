@@ -1,0 +1,25 @@
+namespace: uthealth
+name: veo
+version: "2022-07-19"
+language: owl
+syntax: turtle
+roots: [veo.ttl]
+licenses: ["CC0-1.0"]
+licenseFiles: [LICENSE]
+dependencies: ["obo/mfoem@2025-07-31"]
+title: "Visualized Emotion Ontology"
+authors:
+  - name: "Cui Tao"
+  - name: "Rebecca Lin"
+  - name: "Muhammad \"Tuan\" Amith"
+publishers:
+  - name: "VEOntology"
+    link: "https://github.com/VEOntology"
+description: "Visual Emotion Ontology (VEO) is an ontology that links visualizations with specific emotions from the Ortony, Clore, and Collins' description of human emotions."
+keywords: []
+domains: [psychology-and-cognitive-science, software-and-computing]
+originalSources: ["https://github.com/VEOntology/VEO", "https://bioportal.bioontology.org/ontologies/VEO"]
+sources:
+  - url: https://github.com/VEOntology/VEO/blob/2a3da2650082b5a15b007991a2851c81001ade2d/LICENSE
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

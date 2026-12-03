@@ -1,4 +1,4 @@
-Knowledge Object Implementation Ontology (KOIO), by Knowledge Systems Lab. Department of Learning Health Sciences. University of Michigan Medical School.. KOIO is a domain ontology that tells us what a Knowledge Object is as an artifact. Ontology IRI: https://kgrid.org/koio
+Knowledge Object Implementation Ontology (KOIO), by Knowledge Systems Lab. Department of Learning Health Sciences. University of Michigan Medical School. KOIO is a domain ontology that tells us what a Knowledge Object is as an artifact. Ontology IRI: https://kgrid.org/koio
 
 Depends on `obo/iao@2022-11-07`, `obo/swo@2023-03-05`.
 

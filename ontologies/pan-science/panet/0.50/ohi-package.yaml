@@ -13,7 +13,7 @@ authors:
   - name: "D Iyayi"
   - name: "H Gorzig"
   - name: "S P Collins"
-  - name: "orcid.org/0000-0001-5120-0764"
+    link: "https://orcid.org/0000-0001-5120-0764"
   - name: "S. Da Graca Ramos"
 publishers:
   - name: "ExPaNDS"

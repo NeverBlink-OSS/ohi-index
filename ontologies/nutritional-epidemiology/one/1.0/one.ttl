@@ -1,0 +1,500 @@
+@prefix : <http://one.ugent.be/> .
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix one: <http://one.ugent.be/> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix sio: <http://semanticscience.org/resource/> .
+@prefix xml: <http://www.w3.org/XML/1998/namespace> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix mesh: <http://purl.bioontology.org/ontology/MESH/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix topic: <http://edamontology.org/> .
+@base <http://one.ugent.be/> .
+
+<http://one.ugent.be/> rdf:type owl:Ontology ;
+  dc:creator "Chen Yang" ;
+  dc:description "" ;
+  dc:title "Ontology for Nutritional Epidemiology" ;
+  owl:versionInfo "V1.0"@en .
+
+#################################################################
+#    Annotation properties
+#################################################################
+
+###  http://purl.org/dc/elements/1.1/creator
+dc:creator rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/description
+dc:description rdf:type owl:AnnotationProperty .
+
+
+###  http://purl.org/dc/elements/1.1/title
+dc:title rdf:type owl:AnnotationProperty .
+
+
+#################################################################
+#    Classes
+#################################################################
+
+###  http://one.ugent.be/00001
+<http://one.ugent.be/00001> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00041> ;
+  rdfs:label "Dietary assessment method"@en .
+
+
+###  http://one.ugent.be/00002
+<http://one.ugent.be/00002> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00001> ;
+  rdfs:label "Dietary records"@en .
+
+
+###  http://one.ugent.be/00003
+<http://one.ugent.be/00003> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00001> ;
+  rdfs:label "24-Hour recall"@en .
+
+
+###  http://one.ugent.be/00004
+<http://one.ugent.be/00004> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00001> ;
+  rdfs:label "Screener"@en .
+
+
+###  http://one.ugent.be/00005
+<http://one.ugent.be/00005> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00001> ;
+  rdfs:label "Food frequency questionnaire"@en .
+
+
+###  http://one.ugent.be/00006
+<http://one.ugent.be/00006> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00001> ;
+  rdfs:label "Diet history"@en .
+
+
+###  http://one.ugent.be/00007
+<http://one.ugent.be/00007> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00002> ;
+  rdfs:label "Dietary records:PDA-technologies"@en .
+
+
+###  http://one.ugent.be/00008
+<http://one.ugent.be/00008> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00002> ;
+  rdfs:label "Dietary records:Mobile phone-based technologies"@en .
+
+
+###  http://one.ugent.be/00009
+<http://one.ugent.be/00009> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00002> ;
+  rdfs:label "Dietary records:Camera-recorder-based technologies"@en .
+
+
+###  http://one.ugent.be/00010
+<http://one.ugent.be/00010> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00002> ;
+  rdfs:label "Dietary records:Tape-recorder-based technologies"@en .
+
+
+###  http://one.ugent.be/00011
+<http://one.ugent.be/00011> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00003> ;
+  rdfs:label "24-Hour Recall:Interactive computer-based technologies"@en .
+
+
+###  http://one.ugent.be/00012
+<http://one.ugent.be/00012> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00003> ;
+  rdfs:label "24-Hour Recall:Interactive web-based technologies"@en .
+
+
+###  http://one.ugent.be/00013
+<http://one.ugent.be/00013> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00004> ;
+  rdfs:label "Screener:Interactive computer-based technologies"@en .
+
+
+###  http://one.ugent.be/00014
+<http://one.ugent.be/00014> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00004> ;
+  rdfs:label "Screener:Interactive web-based technologies"@en .
+
+
+###  http://one.ugent.be/00015
+<http://one.ugent.be/00015> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00004> ;
+  rdfs:label "Screener:qualitative(only frequency)"@en .
+
+
+###  http://one.ugent.be/00016
+<http://one.ugent.be/00016> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00004> ;
+  rdfs:label "Screener:semi-quantitative"@en .
+
+
+###  http://one.ugent.be/00017
+<http://one.ugent.be/00017> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00004> ;
+  rdfs:label "Screener:quantitative"@en .
+
+
+###  http://one.ugent.be/00018
+<http://one.ugent.be/00018> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00005> ;
+  rdfs:label "FFQ:Interactive computer-based technologies"@en .
+
+
+###  http://one.ugent.be/00019
+<http://one.ugent.be/00019> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00005> ;
+  rdfs:label "FFQ:Interactive web-based technologies"@en .
+
+
+###  http://one.ugent.be/00020
+<http://one.ugent.be/00020> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00005> ;
+  rdfs:label "FFQ:qualitative"@en .
+
+
+###  http://one.ugent.be/00021
+<http://one.ugent.be/00021> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00005> ;
+  rdfs:label "FFQ:semi-quantitative"@en .
+
+
+###  http://one.ugent.be/00022
+<http://one.ugent.be/00022> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00005> ;
+  rdfs:label "FFQ:quantitative"@en .
+
+
+###  http://one.ugent.be/00023
+<http://one.ugent.be/00023> rdf:type owl:Class ;
+  rdfs:label "Dietary intake data"@en .
+
+
+###  http://one.ugent.be/00024
+<http://one.ugent.be/00024> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00023> ;
+  rdfs:label "Unadjusted data"@en .
+
+
+###  http://one.ugent.be/00025
+<http://one.ugent.be/00025> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00023> ;
+  rdfs:label "Adjusted data for total energy intake using density method"@en .
+
+
+###  http://one.ugent.be/00026
+<http://one.ugent.be/00026> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00023> ;
+  rdfs:label "Adjusted data for total energy intake using residual method"@en .
+
+
+###  http://one.ugent.be/00027
+<http://one.ugent.be/00027> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00023> ;
+  rdfs:label "Estimates of usual intake from short-term measurements"@en .
+
+
+###  http://one.ugent.be/00028
+<http://one.ugent.be/00028> rdf:type owl:Class ;
+  rdfs:label "Dietary assessment administration"@en .
+
+
+###  http://one.ugent.be/00029
+<http://one.ugent.be/00029> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00028> ;
+  rdfs:label "Proxy-administered"@en .
+
+
+###  http://one.ugent.be/00030
+<http://one.ugent.be/00030> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00028> ;
+  rdfs:label "Self-administered not verified by interviewer"@en .
+
+
+###  http://one.ugent.be/00031
+<http://one.ugent.be/00031> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00028> ;
+  rdfs:label "Self-administered and checked by interviewer"@en .
+
+
+###  http://one.ugent.be/00032
+<http://one.ugent.be/00032> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00028> ;
+  rdfs:label "Interview-administered"@en .
+
+
+###  http://one.ugent.be/00033
+<http://one.ugent.be/00033> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00028> ;
+  rdfs:label "Interview-administered using AMPM"@en .
+
+
+###  http://one.ugent.be/00034
+<http://one.ugent.be/00034> rdf:type owl:Class ;
+  rdfs:label "Dietary assessment questionnaire"@en .
+
+
+###  http://one.ugent.be/00035
+<http://one.ugent.be/00035> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00034> ;
+  rdfs:label "Self-developed questionnaires"@en .
+
+
+###  http://one.ugent.be/00036
+<http://one.ugent.be/00036> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00034> ;
+  rdfs:label "Use of standardized questionnaire"@en .
+
+
+###  http://one.ugent.be/00037
+<http://one.ugent.be/00037> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00034> ;
+  rdfs:label "Adopted other questionnaires"@en .
+
+
+###  http://one.ugent.be/00038
+<http://one.ugent.be/00038> rdf:type owl:Class ;
+  rdfs:label "Content validity of dietary assessment questionnaire"@en .
+
+
+###  http://one.ugent.be/00039
+<http://one.ugent.be/00039> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00038> ;
+  rdfs:label "Verified content validity in another population"@en .
+
+
+###  http://one.ugent.be/00040
+<http://one.ugent.be/00040> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00038> ;
+  rdfs:label "Verified content validity in a comparable population in terms of both age and dietary habits"@en .
+
+
+###  http://one.ugent.be/00041
+<http://one.ugent.be/00041> rdf:type owl:Class ;
+  rdfs:label "Reference of dietary assessment questionnaire validation"@en .
+
+
+###  http://one.ugent.be/00042
+<http://one.ugent.be/00042> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00002> ;
+  rdfs:label "Dietary records: short term"@en .
+
+
+###  http://one.ugent.be/00043
+<http://one.ugent.be/00043> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00002> ;
+  rdfs:label "Dietary records: long term weighted(>7 days)"@en .
+
+
+###  http://one.ugent.be/00044
+<http://one.ugent.be/00044> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00041> ;
+  rdfs:label "Objective method"@en .
+
+
+###  http://one.ugent.be/00045
+<http://one.ugent.be/00045> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00044> ;
+  rdfs:label "Biomarker of dietary intake"@en .
+
+
+###  http://one.ugent.be/00046
+<http://one.ugent.be/00046> rdf:type owl:Class ;
+  rdfs:label "Validated information of dietary assessment questionnaire"@en .
+
+
+###  http://one.ugent.be/00047
+<http://one.ugent.be/00047> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00046> ;
+  rdfs:label "Properties of dietary assessment questionnaire"@en .
+
+
+###  http://one.ugent.be/00048
+<http://one.ugent.be/00048> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00046> ;
+  rdfs:label "Frequency options to identify between-person variations"@en .
+
+
+###  http://one.ugent.be/00049
+<http://one.ugent.be/00049> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00046> ;
+  rdfs:label "Food items lead to underestimated target nutrients intake"@en .
+
+
+###  http://one.ugent.be/00050
+<http://one.ugent.be/00050> rdf:type owl:Class ;
+  rdfs:label "Validation type for dietary assessment questionnaire"@en .
+
+
+###  http://one.ugent.be/00051
+<http://one.ugent.be/00051> rdf:type owl:Class ;
+  rdfs:label "Quantification of portion sizes"@en .
+
+
+###  http://one.ugent.be/00052
+<http://one.ugent.be/00052> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00051> ;
+  rdfs:label "Not quantified portion sizes"@en .
+
+
+###  http://one.ugent.be/00053
+<http://one.ugent.be/00053> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00051> ;
+  rdfs:label "Standard portion sizes without aids"@en .
+
+
+###  http://one.ugent.be/00054
+<http://one.ugent.be/00054> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00051> ;
+  rdfs:label "Standard portion sizes with aids"@en .
+
+
+###  http://one.ugent.be/00055
+<http://one.ugent.be/00055> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00051> ;
+  rdfs:label "Portion sizes are assessed digitally but not verified by trained staff"@en .
+
+
+###  http://one.ugent.be/00056
+<http://one.ugent.be/00056> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00051> ;
+  rdfs:label "Portion sizes are assessed digitally and verified by trained staff (or packaging)"@en .
+
+
+###  http://one.ugent.be/00057
+<http://one.ugent.be/00057> rdf:type owl:Class ;
+  rdfs:label "Portion size of dietary intake data"@en .
+
+
+###  http://one.ugent.be/00058
+<http://one.ugent.be/00058> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00057> ;
+  rdfs:label "Directly expressed portion size"@en .
+
+
+###  http://one.ugent.be/00059
+<http://one.ugent.be/00059> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00057> ;
+  rdfs:label "Converted portion size"@en .
+
+
+###  http://one.ugent.be/00060
+<http://one.ugent.be/00060> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00057> ;
+  rdfs:label "Unconverted portion size"@en .
+
+
+###  http://one.ugent.be/00061
+<http://one.ugent.be/00061> rdf:type owl:Class ;
+  rdfs:label "Matched consumed food to referred food composition data"@en .
+
+
+###  http://one.ugent.be/00062
+<http://one.ugent.be/00062> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00061> ;
+  rdfs:label "Exact matching"@en .
+
+
+###  http://one.ugent.be/00063
+<http://one.ugent.be/00063> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00061> ;
+  rdfs:label "Matched to means of min. 3 food items"@en .
+
+
+###  http://one.ugent.be/00064
+<http://one.ugent.be/00064> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00061> ;
+  rdfs:label "Matched to same food items with similar moisture content"@en .
+
+
+###  http://one.ugent.be/00065
+<http://one.ugent.be/00065> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00061> ;
+  rdfs:label "Matched to a different food"@en .
+
+
+###  http://one.ugent.be/00066
+<http://one.ugent.be/00066> rdf:type owl:Class ;
+  rdfs:label "Representativeness of the week/weekend days"@en .
+
+
+###  http://one.ugent.be/00067
+<http://one.ugent.be/00067> rdf:type owl:Class ;
+  rdfs:label "Number of recall/measurement days per individual"@en .
+
+
+###  http://one.ugent.be/00068
+<http://one.ugent.be/00068> rdf:type owl:Class ;
+  rdfs:label "Selection of recall/measurement days"@en .
+
+
+###  http://one.ugent.be/00069
+<http://one.ugent.be/00069> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00068> ;
+  rdfs:label "Convenience selection"@en .
+
+
+###  http://one.ugent.be/00070
+<http://one.ugent.be/00070> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00068> ;
+  rdfs:label "Consecutive days"@en .
+
+
+###  http://one.ugent.be/00071
+<http://one.ugent.be/00071> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00068> ;
+  rdfs:label "Non-consecutive, non-random days"@en .
+
+
+###  http://one.ugent.be/00072
+<http://one.ugent.be/00072> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00068> ;
+  rdfs:label "Randomly over the week"@en .
+
+
+###  http://one.ugent.be/00073
+<http://one.ugent.be/00073> rdf:type owl:Class ;
+  rdfs:label "The time of diet records"@en .
+
+
+###  http://one.ugent.be/00074
+<http://one.ugent.be/00074> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00073> ;
+  rdfs:label "Not during eating occasions nor immediately after"@en .
+
+
+###  http://one.ugent.be/00075
+<http://one.ugent.be/00075> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00073> ;
+  rdfs:label "Immediately after eating occasion"@en .
+
+
+###  http://one.ugent.be/00076
+<http://one.ugent.be/00076> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00073> ;
+  rdfs:label "During eating occasion"@en .
+
+
+###  http://one.ugent.be/00077
+<http://one.ugent.be/00077> rdf:type owl:Class ;
+  rdfs:label "Food quantification method"@en .
+
+
+###  http://one.ugent.be/00078
+<http://one.ugent.be/00078> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00077> ;
+  rdfs:label "Food quantification method tailored to the characteristics of the population"@en .
+
+
+###  http://one.ugent.be/00079
+<http://one.ugent.be/00079> rdf:type owl:Class ;
+  rdfs:subClassOf <http://one.ugent.be/00077> ;
+  rdfs:label "Food quantification method not specifically tailored to the characteristics of the population"@en .
+
+
+###  Generated by the OWL API (version 4.5.29) https://github.com/owlcs/owlapi

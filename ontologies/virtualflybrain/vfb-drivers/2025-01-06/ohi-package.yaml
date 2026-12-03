@@ -15,7 +15,8 @@ publishers:
   - name: "Virtual Fly Brain"
     link: "https://www.virtualflybrain.org/"
 contributors:
-  - name: "http://orcid.org/0000-0002-1373-1705"
+  - name: "Clare Pilgrim"
+    link: "https://orcid.org/0000-0002-1373-1705"
 description: "An ontology of Drosophila melanogaster drivers and expression patterns."
 keywords: []
 domains: [organisms-and-anatomy, molecular-and-cell-biology]

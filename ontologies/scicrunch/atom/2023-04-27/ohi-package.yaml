@@ -9,17 +9,24 @@ licenseFiles: [LICENSE]
 dependencies: []
 title: "Atlas Ontology Model"
 authors:
-  - name: "Heidi Kleven - https://orcid.org/0000-0002-3710-321X"
-  - name: "Tom Gillespie - https://orcid.org/0000-0002-7509-4801"
-  - name: "Trygve B. Leergaard - https://orcid.org/0000-0001-5965-8470"
+  - name: "Heidi Kleven"
+    link: "https://orcid.org/0000-0002-3710-321X"
+  - name: "Tom Gillespie"
+    link: "https://orcid.org/0000-0002-7509-4801"
+  - name: "Trygve B. Leergaard"
+    link: "https://orcid.org/0000-0001-5965-8470"
 publishers:
   - name: "FDI Laboratory"
     link: "https://www.fdilab.org"
 contributors:
-  - name: "Jan G. Bjaalie - https://orcid.org/0000-0001-7899-906X"
-  - name: "Lyuba Zehl - https://orcid.org/0000-0002-5947-9939"
-  - name: "Maryann Martone - https://orcid.org/0000-0002-8406-3871"
-  - name: "Timo Dickscheid - https://orcid.org/0000-0002-9051-3701"
+  - name: "Jan G. Bjaalie"
+    link: "https://orcid.org/0000-0001-7899-906X"
+  - name: "Lyuba Zehl"
+    link: "https://orcid.org/0000-0002-5947-9939"
+  - name: "Maryann Martone"
+    link: "https://orcid.org/0000-0002-8406-3871"
+  - name: "Timo Dickscheid"
+    link: "https://orcid.org/0000-0002-9051-3701"
 description: "An ontology model for anatomical atlases."
 keywords: []
 domains: [organisms-and-anatomy, health-and-medicine]

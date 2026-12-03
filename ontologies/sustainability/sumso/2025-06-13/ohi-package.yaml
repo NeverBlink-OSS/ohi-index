@@ -1,0 +1,26 @@
+namespace: sustainability
+name: sumso
+version: "2025-06-13"
+language: owl
+syntax: turtle
+roots: [sumso.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Sustainable Meat Systems Ontology (SuMSO)"
+authors:
+  - name: "Giorgio A. Ubbiali"
+publishers:
+  - name: "Giorgio A. Ubbiali"
+contributors:
+  - name: "Matthew Lange"
+  - name: "Andrea Borghini"
+    link: "https://orcid.org/0000-0002-2239-1482"
+description: "SuMSO is a domain of ontology, representing meat systems sustainability."
+keywords: ["Sustainability", "Sustainable Development", "Meat Systems"]
+domains: [agriculture-and-food, earth-and-environment]
+originalSources: ["https://www.w3id.org/sumso/repo", "https://github.com/GioUbbiali/Sustainable-Meat-Systems-Ontology", "https://agroportal.eu/ontologies/SUMSO"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

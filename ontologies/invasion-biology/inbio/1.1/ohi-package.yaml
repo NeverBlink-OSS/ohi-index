@@ -10,17 +10,17 @@ dependencies: []
 title: "Invasion Biology Ontology"
 authors:
   - name: "Alsayed Algergawy"
-  - name: "alsayed.algergawy@uni-jena.de"
+    contact: "alsayed.algergawy@uni-jena.de"
   - name: "Merle Gänßinger"
-  - name: "merle.gaenssinger@uni-jena.de"
+    contact: "merle.gaenssinger@uni-jena.de"
   - name: "Tina Heger"
-  - name: "t.heger@tum.de"
+    contact: "t.heger@tum.de"
 publishers:
   - name: "Alsayed Algergawy"
     link: "https://orcid.org/0000-0002-8550-4720"
 contributors:
   - name: "Birgitta König-Ries"
-  - name: "birgitta.koenig-ries@uni-jena.de"
+    contact: "birgitta.koenig-ries@uni-jena.de"
 description: "The Invasion Biology Ontology (INBIO) contains terms and concepts relevant in the field of invasion biology, which is a research area dealing with the translocation, establishment, spread, impact and management of species outside of their native ranges, where they are called non-native or alien…"
 keywords: []
 domains: [ecology-and-biodiversity, science-and-research]
