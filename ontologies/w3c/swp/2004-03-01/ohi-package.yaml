@@ -16,6 +16,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "This vocabulary allows to attach an authority to a named graph."
 keywords: ["RDF"]
+domains: [data-and-metadata]
 originalSources: ["https://www.w3.org/2004/03/trix"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/swp/versions/2004-03-01.n3

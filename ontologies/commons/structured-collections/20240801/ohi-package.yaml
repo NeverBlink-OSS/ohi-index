@@ -16,6 +16,7 @@ publishers:
     link: "https://www.omg.org/"
 description: "Structured collections: sets, lists and collections ordered by time or by other criteria."
 keywords: ["OMG Commons", "collections"]
+domains: [knowledge-representation]
 originalSources: ["https://www.omg.org/spec/Commons"]
 sources:
   - url: https://www.omg.org/spec/Commons/20240801/StructuredCollections.rdf

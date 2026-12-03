@@ -17,6 +17,7 @@ publishers:
     link: "http://www.environmentontology.org"
 description: "ECTO describes exposures to experimental treatments of plants and model organisms (e.g."
 keywords: ["environment", "OBO"]
+domains: [earth-and-environment]
 originalSources: ["https://github.com/EnvironmentOntology/environmental-exposure-ontology"]
 sources:
   - url: https://github.com/EnvironmentOntology/environmental-exposure-ontology/blob/v2026-02-17/ecto.owl

@@ -16,6 +16,7 @@ publishers:
     link: "https://www.w3.org/WoT/WG/"
 description: "Web of Things ontology for the JSON Schema data types of thing interactions."
 keywords: ["Web of Things", "IoT", "JSON Schema"]
+domains: [sensors-and-devices]
 originalSources: ["https://github.com/w3c/wot-thing-description"]
 sources:
   - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt

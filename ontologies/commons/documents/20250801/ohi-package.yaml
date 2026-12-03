@@ -21,6 +21,7 @@ contributors:
   - name: "Pete Rivett"
 description: "Documents, legal documents and records, such as contracts and transaction records."
 keywords: ["OMG Commons", "documents", "records"]
+domains: [law-and-regulation]
 originalSources: ["https://www.omg.org/spec/Commons"]
 sources:
   - url: https://www.omg.org/spec/Commons/20250801/Documents.rdf

@@ -52,6 +52,7 @@ contributors:
   - name: "김병준"
 description: "EKC Data Model Ontology is a domain-specific vocabulary for modeling entities and relationships in Korean cultural heritage, especially historical facts, source documents, persons, places, institutions, and related knowledge structures."
 keywords: ["Metadata", "Multimedia"]
+domains: [cultural-heritage]
 originalSources: ["https://doi.org/10.5281/zenodo.19059550"]
 sources:
   - url: https://dh.aks.ac.kr/ontologies/ekc

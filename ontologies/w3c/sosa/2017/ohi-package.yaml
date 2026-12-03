@@ -17,6 +17,7 @@ publishers:
     link: "https://www.ogc.org/"
 description: "Lightweight W3C/OGC vocabulary for sensors, observations, samples and actuators."
 keywords: ["sensors", "observations", "IoT"]
+domains: [sensors-and-devices, units-and-measurement]
 originalSources: ["https://www.w3.org/TR/vocab-ssn"]
 sources:
   - url: https://www.w3.org/ns/sosa/sosa.ttl

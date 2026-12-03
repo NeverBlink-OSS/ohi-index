@@ -16,6 +16,7 @@ publishers:
     link: "https://projects.tib.eu/datamanager/ontologies/"
 description: "Holistic Ontology for semiconductor manufacturing and development, products and systems containing semiconductors and connected supply chains."
 keywords: ["coypu", "economics", "electrical engineering", "nfdi4ing", "ontology"]
+domains: [manufacturing-and-engineering]
 originalSources: ["https://github.com/tibonto/dr"]
 sources:
   - url: https://github.com/tibonto/dr/blob/v0.0.1/DigitalReference.ttl

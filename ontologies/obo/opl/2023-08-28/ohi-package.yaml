@@ -28,6 +28,7 @@ contributors:
   - name: "Omar Harb"
 description: "A reference ontology for parasite life cycle stages."
 keywords: ["organisms", "life cycle stage", "parasite organism", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/OPL-ontology/OPL"]
 sources:
   - url: https://github.com/OPL-ontology/OPL/blob/v2023-08-28/opl.owl

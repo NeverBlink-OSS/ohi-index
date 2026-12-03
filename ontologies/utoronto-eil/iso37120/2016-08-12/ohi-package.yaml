@@ -23,6 +23,7 @@ publishers:
     link: "https://www.utoronto.ca/"
 description: "ISO 37120 – Sustainable Development and Resilience of Communities – Indicators for City Services and Quality of Life (under TC268) http://ontology.eil.utoronto.ca/ISO37120.html This OWL file defines a class for each indicator defined in the ISO 37120 standard."
 keywords: ["General & Upper", "Society"]
+domains: [built-environment, government-and-public-sector]
 originalSources: ["http://ontology.eil.utoronto.ca/ISO37120.html"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/iso37120/versions/2016-08-12.n3

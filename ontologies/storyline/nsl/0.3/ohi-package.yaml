@@ -25,6 +25,7 @@ contributors:
   - name: "Matt Chadburn"
 description: "The News Storyline Ontology is a generic model for describing and organising the stories news organisations tell."
 keywords: ["Press"]
+domains: [media-and-entertainment]
 originalSources: ["http://www.bbc.co.uk/ontologies/storyline/2013-05-01.html"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/nsl/versions/2013-05-01.n3

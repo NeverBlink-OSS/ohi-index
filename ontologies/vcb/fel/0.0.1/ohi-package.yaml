@@ -19,6 +19,7 @@ publishers:
     link: "https://www.dcc.uchile.cl/"
 description: "This RDF vocabulary can be use to describe and categorize annotations involving entity mentions (sub-strings of text) that link to knowledgebase identifiers."
 keywords: ["Vocabularies"]
+domains: [linguistics-and-language]
 originalSources: ["https://users.dcc.uchile.cl/~hrosales/fel.html"]
 sources:
   - url: https://users.dcc.uchile.cl/~hrosales/fel.ttl

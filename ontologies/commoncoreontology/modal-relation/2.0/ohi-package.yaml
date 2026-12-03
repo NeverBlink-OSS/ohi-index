@@ -24,6 +24,7 @@ publishers:
     link: "https://cubrc.org"
 description: "The modal counterparts to the object and data properties contained in CCO and BFO2020-core."
 keywords: ["modal relations", "Common Core Ontologies", "BFO"]
+domains: [foundational-ontologies]
 originalSources: ["https://github.com/CommonCoreOntology/CommonCoreOntologies", "https://commoncoreontology.github.io/cco-webpage/"]
 sources:
   - url: https://github.com/CommonCoreOntology/CommonCoreOntologies/blob/v2.0-2024-11-06/src/cco-extensions/ModalRelationOntology.ttl

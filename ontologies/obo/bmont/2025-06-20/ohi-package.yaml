@@ -18,6 +18,7 @@ contributors:
   - name: "Martin Hofmann Aptius"
 description: "An application ontology that represents comprehensive knowledge involving a variety of fields of medical and biological aspects."
 keywords: ["health", "OBO"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/SCAI-BIO/BiomarkerOntology"]
 sources:
   - url: https://github.com/SCAI-BIO/BiomarkerOntology/blob/52a86d0a3b190bb715261a6bbe056d56ec0dfccd/BMONT.owl

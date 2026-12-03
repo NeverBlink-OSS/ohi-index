@@ -33,6 +33,7 @@ contributors:
     contact: "mpoveda@fi.upm.es"
 description: "W3C ontology for organizations, their structure, memberships and roles."
 keywords: ["organizations", "membership", "government"]
+domains: [people-and-organizations]
 originalSources: ["https://www.w3.org/TR/vocab-org"]
 sources:
   - url: https://www.w3.org/ns/org

@@ -17,6 +17,7 @@ publishers:
     link: "http://tw.rpi.edu/web/person/TimLebo"
 description: "Ontology used to describe interpretations of tabular literals to produce RDF."
 keywords: ["RDF"]
+domains: [knowledge-representation]
 originalSources: ["https://github.com/timrdf/csv2rdf4lod-automation"]
 sources:
   - url: https://raw.githubusercontent.com/timrdf/csv2rdf4lod-automation/master/doc/ontology/vocab.ttl

@@ -15,6 +15,7 @@ publishers:
     link: "https://fractastical.org"
 description: "The vocabulary (T-Box) used by Project Delphi / Science Oracle (scienceoracle.com) to represent scientific papers, the discrete claims extracted from them, the hypotheses those claims cluster into, the economic predictions attached to hypotheses, and the probabilistic assessments that a panel of independent models assign to each claim."
 keywords: ["Science", "Provenance", "Nanopublications"]
+domains: [science-and-research]
 originalSources: ["https://github.com/fractastical/project-delphi-ontology"]
 sources:
   - url: https://raw.githubusercontent.com/fractastical/project-delphi-ontology/v1.3/probknow.ttl

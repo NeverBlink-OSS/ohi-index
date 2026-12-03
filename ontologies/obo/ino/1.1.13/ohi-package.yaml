@@ -22,6 +22,7 @@ contributors:
   - name: "Yu Lin"
 description: "An ontology of interactions and interaction networks."
 keywords: ["biological systems", "OBO"]
+domains: [molecular-and-cell-biology]
 originalSources: ["https://github.com/INO-ontology/ino"]
 publications:
   - title: "Development and application of an Interaction Network Ontology for literature mining of vaccine-associated gene-gene interactions"

@@ -15,6 +15,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "Basic vocabulary for latitude, longitude and altitude in WGS84."
 keywords: ["geography", "coordinates", "WGS84"]
+domains: [geography-and-places]
 originalSources: ["https://www.w3.org/2003/01/geo"]
 sources:
   - url: https://www.w3.org/2003/01/geo/wgs84_pos

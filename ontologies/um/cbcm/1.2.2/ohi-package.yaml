@@ -22,6 +22,7 @@ contributors:
   - name: "Walter Simoncini"
 description: "This ontology describes terms concerning companies, their cross-border movements within the European Union (EU), and associated EU company legislation."
 keywords: ["Society", "eBusiness"]
+domains: [economy-and-finance, law-and-regulation]
 originalSources: ["https://github.com/MaastrichtU-IDS/cbcm-ontology"]
 sources:
   - url: https://raw.githubusercontent.com/MaastrichtU-IDS/cbcm-ontology/master/working_copy/eu-cm-ontology.owl

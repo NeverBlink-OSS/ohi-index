@@ -16,6 +16,7 @@ publishers:
     link: "https://github.com/Data-Semantics-Laboratory"
 description: "Modular Ontology Modeling for Food Supply Chains."
 keywords: ["coypu", "economics", "ontology"]
+domains: [agriculture-and-food, commerce-and-trade]
 originalSources: ["https://github.com/Data-Semantics-Laboratory/Modular-Ontology-Modeling-for-Food-Supply-Chains"]
 sources:
   - url: https://github.com/Data-Semantics-Laboratory/Modular-Ontology-Modeling-for-Food-Supply-Chains/blob/3db9a9d8bb1e6cf193d4f7017a40ae03e31a2630/food-traceability-schema.ttl

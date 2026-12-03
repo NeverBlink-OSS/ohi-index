@@ -18,6 +18,7 @@ publishers:
     link: "https://opencitations.net/"
 description: "Ontology of bibliographic references and reference lists."
 keywords: ["bibliographic data", "references", "citations"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/biro"]
 sources:
   - url: https://sparontologies.github.io/biro/2013-05-11/biro.xml

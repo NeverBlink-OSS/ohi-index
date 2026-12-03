@@ -16,6 +16,7 @@ publishers:
     link: "https://www.loc.gov/"
 description: "This list contains Resource Description and Access (RDA) terms and corresponding three-character lower case alphabetic codes for RDA Content types."
 keywords: ["loc"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["http://id.loc.gov/vocabulary/contentTypes"]
 sources:
   - url: https://id.loc.gov/vocabulary/contentTypes.rdf

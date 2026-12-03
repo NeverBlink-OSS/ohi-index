@@ -16,6 +16,7 @@ publishers:
     link: "https://www.w3.org/community/ml-schema/"
 description: "ML-Schema is a collaborative, community effort with a mission to develop, maintain, and promote standard schemas for data mining and machine learning algorithms, datasets, and experiments."
 keywords: ["Methods", "Support"]
+domains: [artificial-intelligence]
 originalSources: ["http://ml-schema.github.io/documentation"]
 sources:
   - url: https://www.w3.org/ns/mls

@@ -17,6 +17,7 @@ contributors:
   - name: "Bernard Vatant"
 description: "Ontology describing geographic entities as seen by the French Statistical Institute."
 keywords: ["Geography"]
+domains: [geography-and-places, government-and-public-sector]
 originalSources: ["http://rdf.insee.fr/geo/index.html"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/igeo/versions/2015-01-11.n3

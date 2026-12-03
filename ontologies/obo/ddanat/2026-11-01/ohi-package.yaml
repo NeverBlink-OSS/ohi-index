@@ -16,6 +16,7 @@ publishers:
     link: "https://dictycr.org"
 description: "A structured controlled vocabulary of the anatomy of the slime-mold Dictyostelium discoideum."
 keywords: ["anatomy and development", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/dictyBase/migration-data", "http://dictybase.org"]
 publications:
   - title: "An anatomy ontology to represent biological knowledge in Dictyostelium discoideum"

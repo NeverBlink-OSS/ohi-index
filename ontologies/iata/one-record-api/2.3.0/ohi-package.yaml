@@ -16,6 +16,7 @@ publishers:
     link: "https://www.iata.org/"
 description: "Data model of the IATA ONE Record API: logistics objects, events, notifications and access control."
 keywords: ["air cargo", "API", "logistics"]
+domains: [mobility-and-transport]
 originalSources: ["https://github.com/IATA-Cargo/ONE-Record"]
 sources:
   - url: https://github.com/IATA-Cargo/ONE-Record/blob/698d641a5ed3bebc2ff73ba62665b64edbaa0c1f/2026-07-standard/API-Security/ONE-Record-API-Ontology.ttl

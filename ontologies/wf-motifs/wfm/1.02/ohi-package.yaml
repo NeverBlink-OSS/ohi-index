@@ -28,6 +28,7 @@ contributors:
   - name: "Oscar Corcho"
 description: "Ontology for describing Workflow Motifs."
 keywords: ["Methods"]
+domains: [software-and-computing]
 originalSources: ["http://vocab.linkeddata.es/motifs"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/wfm/versions/2013-03-15.n3

@@ -16,6 +16,7 @@ publishers:
     link: "https://vivoweb.org/"
 description: "An ontology of academic and research domain, developed in the framework of the VIVO project."
 keywords: ["Academy"]
+domains: [science-and-research]
 originalSources: ["http://www.vivoweb.org/download"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/vivo/versions/2014-07-12.n3

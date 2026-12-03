@@ -16,6 +16,7 @@ publishers:
     link: "https://zfin.org"
 description: "Developmental stages of the Zebrafish."
 keywords: ["anatomy and development", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/ZFIN/zebrafish-anatomical-ontology", "https://wiki.zfin.org/display/general/Anatomy+Atlases+and+Resources"]
 sources:
   - url: https://github.com/ZFIN/zebrafish-anatomical-ontology/blob/v2026-06-02/zfs.owl

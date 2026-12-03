@@ -23,6 +23,7 @@ contributors:
   - name: "Wolfgang Nejdl"
 description: "An educational ontology for personalised recommendation learning systems that is based on learning path and user profile."
 keywords: ["ontology"]
+domains: [education]
 originalSources: ["https://github.com/tibonto/educor", "http://ontology.tib.eu/educor"]
 publications:
   - title: "EduCOR: An Educational and Career-Oriented Recommendation Ontology"

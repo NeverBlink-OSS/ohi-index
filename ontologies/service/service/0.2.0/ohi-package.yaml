@@ -15,6 +15,7 @@ publishers:
     link: "https://wiki.dnb.de/display/DINIAGKIM"
 description: "A micro-ontology that defines the general concept of a service."
 keywords: ["Services"]
+domains: [software-and-computing]
 originalSources: ["https://github.com/dini-ag-kim/service-ontology"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/service/versions/2013-11-24.n3

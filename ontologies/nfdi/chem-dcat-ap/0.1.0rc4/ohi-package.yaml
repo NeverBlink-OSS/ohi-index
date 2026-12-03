@@ -19,6 +19,7 @@ publishers:
     link: "https://www.nfdi.de/"
 description: "DCAT application profile for describing chemistry research data."
 keywords: ["chemistry", "research data", "data catalogs"]
+domains: [chemistry, data-and-metadata]
 originalSources: ["https://github.com/nfdi-de/chem-dcat-ap"]
 sources:
   - url: https://nfdi-de.github.io/chem-dcat-ap/v0.1.0rc4/schema/merged-yaml/chem_dcat_ap.yaml

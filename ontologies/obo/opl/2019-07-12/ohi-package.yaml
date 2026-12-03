@@ -26,6 +26,7 @@ contributors:
   - name: "Satya S. Sahoo"
 description: "A reference ontology for parasite life cycle stages."
 keywords: ["organisms", "life cycle stage", "parasite organism", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/OPL-ontology/OPL"]
 sources:
   - url: https://github.com/OPL-ontology/OPL/blob/v2019-07-12/opl.owl

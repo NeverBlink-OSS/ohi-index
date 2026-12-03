@@ -71,6 +71,7 @@ contributors:
     link: "https://orcid.org/0009-0008-6410-7217"
 description: "The Electron Microscopy (EM) Glossary is a widespread community effort to harmonize terminology in the electron and ion microscopies."
 keywords: ["material science", "miscellaneous", "ontology", "physics"]
+domains: [physics-and-astronomy, materials]
 originalSources: ["https://purls.helmholtz-metadaten.de/emg", "https://codebase.helmholtz.cloud/em_glossary/em_glossary"]
 sources:
   - url: https://owl.emglossary.helmholtz-metadaten.de/ontology.ttl

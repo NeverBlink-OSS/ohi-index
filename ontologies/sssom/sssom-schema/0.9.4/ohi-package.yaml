@@ -61,6 +61,7 @@ publishers:
     link: "https://github.com/mapping-commons"
 description: "Simple Standard for Sharing Ontological Mappings between terms."
 keywords: ["mappings", "ontology alignment"]
+domains: [knowledge-representation]
 originalSources: ["https://github.com/mapping-commons/sssom"]
 sources:
   - url: https://github.com/mapping-commons/sssom/blob/0.9.4/LICENSE

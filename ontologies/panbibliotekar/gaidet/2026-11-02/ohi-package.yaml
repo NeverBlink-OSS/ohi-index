@@ -16,6 +16,7 @@ publishers:
     link: "https://orcid.org/0000-0002-5067-4498"
 description: "The Generative Artificial Intelligence Delegation Taxonomy (GAIDeT) assigns identifiers to contributor roles as an extension to the Contributor Roles Taxonomy (CRediT) to support promoting transparency and accountability in academic publishing when AI contribtors are involved in research."
 keywords: ["artificial intelligence", "attribution", "contributor roles", "delegation", "ontology"]
+domains: [artificial-intelligence, publishing-and-scholarly-communication]
 originalSources: ["https://github.com/panbibliotekar/gaidet-declaration"]
 publications:
   - title: "GAIDeT: a practical taxonomy for declaring AI use in research and publishing"

@@ -18,6 +18,7 @@ contributors:
   - name: "Elisa Kendall"
 description: "Facilities, virtual and physical, and the sites they are at."
 keywords: ["OMG Commons", "facilities", "sites"]
+domains: [geography-and-places, built-environment]
 originalSources: ["https://www.omg.org/spec/Commons"]
 sources:
   - url: https://www.omg.org/spec/Commons/20250801/SitesAndFacilities.rdf

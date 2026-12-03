@@ -21,6 +21,7 @@ contributors:
   - name: "Pete Rivett"
 description: "Names, identifiers and other designators of things."
 keywords: ["identifiers", "names"]
+domains: [data-and-metadata]
 originalSources: ["https://www.omg.org/spec/Commons"]
 sources:
   - url: https://www.omg.org/spec/Commons/20240801/Designators.rdf

@@ -19,6 +19,7 @@ publishers:
     link: "https://github.com/ontoice"
 description: "ICEO is an integrated biological ontology for the description of bacterial integrative and conjugative elements (ICEs)."
 keywords: ["microbiology", "OBO"]
+domains: [molecular-and-cell-biology]
 originalSources: ["https://github.com/ontoice/ICEO"]
 publications:
   - title: "ICEO, a biological ontology for representing and analyzing bacterial integrative and conjugative elements"

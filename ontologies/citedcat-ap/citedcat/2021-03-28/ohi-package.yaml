@@ -20,6 +20,7 @@ publishers:
     link: "https://commission.europa.eu/"
 description: "CiteDCAT-AP is an extension of the DCAT application profile for data portals in Europe (DCAT-AP) for describing resources documented by using the DataCite metadata schema - the de facto standard for data citation, and used across scientific disciplines."
 keywords: ["Catalogs", "Methods"]
+domains: [data-and-metadata, publishing-and-scholarly-communication]
 originalSources: ["https://ec-jrc.github.io/datacite-to-dcat-ap"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/citedcat/versions/2021-03-28.n3

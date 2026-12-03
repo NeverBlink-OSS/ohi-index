@@ -22,6 +22,7 @@ publishers:
     link: "https://www.southampton.ac.uk/"
 description: "This vocabulary provides supplementary terms for organisations wishing to publish open data about themselves."
 keywords: ["Society"]
+domains: [people-and-organizations]
 originalSources: ["http://neologism.ecs.soton.ac.uk/oo", "http://neologism.ecs.soton.ac.uk/oo.html"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/oo/versions/2013-04-17.n3

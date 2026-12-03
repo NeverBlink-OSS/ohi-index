@@ -22,6 +22,7 @@ publishers:
     link: "https://www.etsi.org/"
 description: "ETSI Smart Applications REFerence ontology for IoT devices and their functions."
 keywords: ["IoT", "devices", "smart appliances"]
+domains: [sensors-and-devices]
 originalSources: ["https://saref.etsi.org/core"]
 sources:
   - url: https://saref.etsi.org/core/v3.2.1/saref.ttl

@@ -19,6 +19,7 @@ contributors:
     link: "https://orcid.org/0000-0002-0799-1527"
 description: "Ontology for rating journal articles on the five stars of online publishing."
 keywords: ["scholarly publications", "open access"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/fivestars"]
 publications:
   - title: "Shotton, D. (2012). The Five Stars of Online Journal Articles - a Framework for Article Evaluation. In D-Lib Magazine, 18 (1/2). https://doi.org/10.1045/january2012-shotton (Open Access)"

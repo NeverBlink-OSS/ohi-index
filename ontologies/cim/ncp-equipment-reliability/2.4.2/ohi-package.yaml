@@ -16,6 +16,7 @@ publishers:
     link: "https://www.entsoe.eu/"
 description: "This vocabulary is describing the equipment reliability profile."
 keywords: ["CIM", "power grid", "ENTSO-E", "network codes"]
+domains: [energy]
 originalSources: ["https://github.com/entsoe/application-profiles-library"]
 sources:
   - url: https://github.com/entsoe/application-profiles-library/blob/ncp-2.4.2/NCP/RDFS/EquipmentReliability-AP-Voc-RDFS2020.rdf

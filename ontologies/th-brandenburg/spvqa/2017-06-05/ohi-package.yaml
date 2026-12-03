@@ -17,6 +17,7 @@ publishers:
     link: "http://th-brandenburg.de"
 description: "The ontology is aimed at the support of research groups in the field of Business Modeling and Knowledge Engineering (BMaKE) in their collaborative work for qualitatively analyzing scholarly papers as well as sharing the results of that analyses and judgements."
 keywords: ["Quality", "Tag", "Vocabularies"]
+domains: [publishing-and-scholarly-communication, science-and-research]
 originalSources: ["https://bmake.th-brandenburg.de/spv"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/spvqa/versions/2017-06-05.n3

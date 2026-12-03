@@ -44,6 +44,7 @@ publishers:
     link: "https://material-digital.de"
 description: "The PMD Core Ontology (PMDco) is a comprehensive framework for representing knowledge that encompasses fundamental concepts from the domains of materials science and engineering (MSE)."
 keywords: ["chemical and environmental engineering", "material science", "mechanical engineering, energy technology", "nfdi-matwerk", "nfdi4ing", "ontology"]
+domains: [materials]
 originalSources: ["https://github.com/materialdigital/core-ontology", "https://materialdigital.github.io/core-ontology"]
 publications:
   - title: "Semantic Modeling in Materials Science and Engineering With Platform MaterialDigital Core Ontology 3.0"

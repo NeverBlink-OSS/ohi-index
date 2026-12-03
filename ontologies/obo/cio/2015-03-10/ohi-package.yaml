@@ -16,6 +16,7 @@ publishers:
     link: "https://www.bgee.org/"
 description: "An ontology to capture confidence information about annotations."
 keywords: ["information", "OBO"]
+domains: [data-and-metadata, molecular-and-cell-biology]
 originalSources: ["https://github.com/BgeeDB/confidence-information-ontology"]
 publications:
   - title: "The Confidence Information Ontology: a step towards a standard for asserting confidence in annotations"

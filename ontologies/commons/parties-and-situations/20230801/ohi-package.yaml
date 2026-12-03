@@ -19,6 +19,7 @@ contributors:
   - name: "Elisa Kendall"
 description: "Parties and the roles they play in situations."
 keywords: ["OMG Commons", "parties", "roles"]
+domains: [people-and-organizations]
 originalSources: ["https://www.omg.org/spec/Commons"]
 sources:
   - url: https://www.omg.org/spec/Commons/20230801/PartiesAndSituations.rdf

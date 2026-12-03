@@ -16,6 +16,7 @@ publishers:
     link: "https://www.entsoe.eu/"
 description: "This vocabulary is describing the geographical location profile from IEC 61970-600-2."
 keywords: ["CIM", "power grid", "ENTSO-E", "CGMES"]
+domains: [energy]
 originalSources: ["https://github.com/entsoe/application-profiles-library"]
 sources:
   - url: https://github.com/entsoe/application-profiles-library/blob/cgmes3.0/CGMES/RDFS/61970-600-2_GeographicalLocation-AP-Voc-RDFS2020.rdf

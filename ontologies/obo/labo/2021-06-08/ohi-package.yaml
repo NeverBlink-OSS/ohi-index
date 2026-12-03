@@ -17,6 +17,7 @@ publishers:
     link: "https://griis.ca"
 description: "LABO is an ontology of informational entities formalizing clinical laboratory tests prescriptions and reporting documents."
 keywords: ["information", "clinical documentation", "OBO"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/OpenLHS/LABO"]
 publications:
   - title: "LABO: An Ontology for Laboratory Test Prescription and Reporting"

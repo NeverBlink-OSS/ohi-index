@@ -16,6 +16,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "W3C ontology for vCard contact information of people and organizations."
 keywords: ["contacts", "people", "addresses"]
+domains: [people-and-organizations]
 originalSources: ["https://www.w3.org/TR/vcard-rdf"]
 sources:
   - url: https://www.w3.org/2006/vcard/ns

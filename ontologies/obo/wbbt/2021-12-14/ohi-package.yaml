@@ -16,6 +16,7 @@ publishers:
     link: "https://wormbase.org/"
 description: "A structured controlled vocabulary of the anatomy of <i>Caenorhabditis elegans</i>."
 keywords: ["anatomy and development", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/obophenotype/c-elegans-gross-anatomy-ontology"]
 publications:
   - title: "Building a cell and anatomy ontology of Caenorhabditis elegans"

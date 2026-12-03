@@ -23,6 +23,7 @@ contributors:
   - name: "Robert West"
 description: "An ontology of affective phenomena such as emotions, moods, appraisals and subjective feelings."
 keywords: ["health", "OBO"]
+domains: [psychology-and-cognitive-science]
 originalSources: ["https://github.com/jannahastings/emotion-ontology"]
 sources:
   - url: https://github.com/jannahastings/emotion-ontology/blob/7f4bddd2dee96ef635880987315a1cf947b57ed8/ontology/MFOEM.owl

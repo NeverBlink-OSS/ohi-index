@@ -16,6 +16,7 @@ publishers:
   - name: "Max Marian"
 description: "The tribAIn1 ontology aims to formalize knowledge gained from tribological experiments for reuse, comparison and documentation."
 keywords: ["engineering", "nfdi-matwerk", "nfdi4ing", "ontology"]
+domains: [materials]
 originalSources: ["https://github.com/snow0815/tribAIn"]
 sources:
   - url: https://github.com/snow0815/tribAIn/blob/6835ade0eac0c82743a04939abc7679ad3fa3436/tribAin.ttl

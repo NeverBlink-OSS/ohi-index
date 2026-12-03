@@ -19,6 +19,7 @@ contributors:
   - name: "Suzi Aleksander"
 description: "A structured controlled vocabulary for the phenotypes of Ascomycete fungi."
 keywords: ["phenotype", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/obophenotype/ascomycete-phenotype-ontology", "http://www.yeastgenome.org"]
 publications:
   - title: "New mutant phenotype data curation system in the Saccharomyces Genome Database"

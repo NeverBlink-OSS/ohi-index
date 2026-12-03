@@ -16,6 +16,7 @@ publishers:
     link: "https://www.ontotext.com/"
 description: "The PROTON Top module represents the most general classes."
 keywords: ["PROTON"]
+domains: [foundational-ontologies]
 originalSources: ["http://www.ontotext.com/proton-ontology"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/ptop/versions/2012-02-13.n3

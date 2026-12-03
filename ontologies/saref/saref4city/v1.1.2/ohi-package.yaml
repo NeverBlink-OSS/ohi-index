@@ -17,6 +17,7 @@ publishers:
     link: "https://www.etsi.org/"
 description: "SAREF extension for smart cities: city objects, administrative areas and public services."
 keywords: ["smart cities", "IoT"]
+domains: [sensors-and-devices, built-environment]
 originalSources: ["https://saref.etsi.org/saref4city"]
 sources:
   - url: https://saref.etsi.org/saref4city/v1.1.2/saref4city.ttl

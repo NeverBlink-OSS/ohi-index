@@ -17,6 +17,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "W3C ontology for the provenance of entities, activities and agents."
 keywords: ["provenance"]
+domains: [data-and-metadata]
 originalSources: ["https://www.w3.org/TR/prov-o"]
 sources:
   - url: https://www.w3.org/ns/prov-o.ttl

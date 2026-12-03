@@ -20,6 +20,7 @@ contributors:
   - name: "Pier Luigi Buttigieg"
 description: "Ontology of agronomic practices, agronomic techniques, and agronomic variables used in agronomic experiments."
 keywords: ["agriculture", "agronomy", "OBO"]
+domains: [agriculture-and-food]
 originalSources: ["https://github.com/AgriculturalSemantics/agro"]
 publications:
   - title: "Data-driven Agricultural Research for Development: A Need for Data Harmonization Via Semantics."

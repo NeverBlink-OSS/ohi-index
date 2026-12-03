@@ -16,6 +16,7 @@ publishers:
     link: "https://monarchinitiative.org/"
 description: "The Medical Action Ontology (MAxO) provides a broad view of medical actions and includes terms for medical procedures, interventions, therapies, treatments, and recommendations."
 keywords: ["health", "medical", "OBO"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/monarch-initiative/MAxO"]
 sources:
   - url: https://github.com/monarch-initiative/MAxO/blob/v2024-07-29/maxo.owl

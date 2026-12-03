@@ -16,6 +16,7 @@ publishers:
     link: "https://www.adaptcentre.ie/"
 description: "GConsent provides concepts and relationships for defining consent and its associated information or metadata with a view towards GDPR compliance."
 keywords: ["People", "Society"]
+domains: [law-and-regulation]
 originalSources: ["http://openscience.adaptcentre.ie/ontologies/GConsent/docs/ontology"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/gcon/versions/2018-11-25.n3

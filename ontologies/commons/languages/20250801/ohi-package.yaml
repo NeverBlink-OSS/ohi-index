@@ -19,6 +19,7 @@ contributors:
   - name: "Pete Rivett"
 description: "Languages, based on ISO 639 and BCP 47 language tags."
 keywords: ["OMG Commons", "languages"]
+domains: [linguistics-and-language]
 originalSources: ["https://www.omg.org/spec/Commons"]
 sources:
   - url: https://www.omg.org/spec/Commons/20250801/Languages.rdf

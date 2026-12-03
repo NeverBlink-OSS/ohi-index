@@ -17,6 +17,7 @@ publishers:
     link: "https://www.igs.umaryland.edu/"
 description: "An ontology for experimental and other evidence statements."
 keywords: ["investigations", "OBO"]
+domains: [science-and-research, molecular-and-cell-biology]
 originalSources: ["https://github.com/evidenceontology/evidenceontology", "https://www.evidenceontology.org"]
 publications:
   - title: "ECO: the Evidence and Conclusion Ontology, an update for 2022."

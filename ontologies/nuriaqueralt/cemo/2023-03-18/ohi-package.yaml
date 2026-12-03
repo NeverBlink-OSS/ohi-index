@@ -27,6 +27,7 @@ contributors:
     link: "https://orcid.org/0000-0003-0351-6523"
 description: "The covid-19 epidemiology and monitoring ontology (cemo) provides a common ontological model to make epidemiological quantitative data for monitoring the covid-19 outbreak machine-readable and interoperable to facilitate its exchange, integration and analysis, to eventually support evidence-based…"
 keywords: ["ontology"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/NuriaQueralt/covid19-epidemiology-ontology"]
 sources:
   - url: https://github.com/NuriaQueralt/covid19-epidemiology-ontology/blob/ecebda8e0d5038d211cd7a2d38dc141631b2bd97/owl/cemo.owl

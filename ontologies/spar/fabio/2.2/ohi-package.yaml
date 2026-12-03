@@ -22,6 +22,7 @@ contributors:
   - name: "Tim Clark"
 description: "FRBR-aligned Bibliographic Ontology for publications and other entities that are published or referred to."
 keywords: ["bibliographic data", "publishing", "scholarly publications"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/fabio"]
 sources:
   - url: https://sparontologies.github.io/fabio/2023-05-09/fabio.xml

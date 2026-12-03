@@ -16,6 +16,7 @@ publishers:
     link: "https://orcid.org/0000-0003-0744-0562"
 description: "OntoRXN is an ontology for the description of reaction networks as undirected graphs characterized by energies."
 keywords: ["chemistry", "nfdi4chem", "ontology"]
+domains: [chemistry]
 originalSources: ["https://gitlab.com/dgarayr/ontorxn"]
 publications:
   - title: "Chemical reaction network knowledge graphs: the OntoRXN ontology"

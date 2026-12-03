@@ -15,6 +15,7 @@ publishers:
     link: "https://www.hbz-nrw.de/"
 description: "Under this name space new properties and classes needed for the lobid.org service are defined ."
 keywords: ["Catalogs"]
+domains: [cultural-heritage]
 originalSources: ["https://github.com/hbz/lobid-vocabs"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/lv/versions/2015-02-09.n3

@@ -23,6 +23,7 @@ contributors:
   - name: "Raúl García-Castro"
 description: "SAREF extension for environmental monitoring, such as light and air quality."
 keywords: ["environment", "IoT", "monitoring"]
+domains: [sensors-and-devices, earth-and-environment]
 originalSources: ["https://saref.etsi.org/saref4envi"]
 sources:
   - url: https://saref.etsi.org/saref4envi/v2.1.1/saref4envi.ttl

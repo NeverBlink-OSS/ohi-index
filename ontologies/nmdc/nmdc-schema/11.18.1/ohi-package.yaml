@@ -25,6 +25,7 @@ publishers:
     link: "https://microbiomedata.org/"
 description: "National Microbiome Data Collaborative schema for microbiome samples, studies and analyses."
 keywords: ["microbiology", "microbiome", "samples"]
+domains: [molecular-and-cell-biology, earth-and-environment]
 originalSources: ["https://github.com/microbiomedata/nmdc-schema"]
 sources:
   - url: https://github.com/microbiomedata/nmdc-schema/blob/v11.18.1/LICENSE

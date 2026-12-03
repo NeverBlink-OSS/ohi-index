@@ -20,6 +20,7 @@ publishers:
     link: "http://sioc-project.org/"
 description: "A vocabulary of argumentation predicates for SIOC."
 keywords: ["ontology", "sioc"]
+domains: [social-sciences, software-and-computing]
 originalSources: ["http://rdfs.org/sioc/spec"]
 sources:
   - url: https://rdfs.org/sioc/argument

@@ -16,6 +16,7 @@ publishers:
     link: "https://www.irb.fraunhofer.de/"
 description: "SKOS-Modellierung des Thesaurus FINDEX Raum des Fraunhofer-Informationszentrums Raum und Bau IRB."
 keywords: ["civil engineering", "digital planning and construction", "earth sciences", "fid baudigital", "nfdi4ing", "ontology"]
+domains: [built-environment]
 originalSources: ["https://gitlab.com/fid-bau/terminologie/findex-raum", "https://terminology.fraunhofer.de/findex-thesauri"]
 sources:
   - url: https://gitlab.com/fid-bau/terminologie/findex-raum/-/raw/0.0.7/TS/findex-raum-skos.owl

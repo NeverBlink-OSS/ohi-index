@@ -21,6 +21,7 @@ publishers:
     link: "https://www.mardi4nfdi.de"
 description: "MathModDB is a database of mathematical models developed by the Mathematical Research Data Initiative (MaRDI)."
 keywords: ["computer science", "engineering", "mardi", "mathematics", "nfdi4ing", "nfdixcs", "ontology"]
+domains: [mathematics-and-statistics]
 originalSources: ["https://github.com/mardi4nfdi/MathModDB"]
 publications:
   - title: "Shehu, A., Schembera, B., Schmidt, B., Biedinger, C., Fiedler, J., Reidelbach, M., Koprucki, T. (2025): MathModDB Ontology and Knowledge Graph for Mathematical Models"

@@ -15,6 +15,7 @@ publishers:
     link: "https://linkeddata.center/"
 description: "KEES (Knowledge Exchange Engine Schema ) ontology describes a knowledge base configuration in terms of ABox and TBox statements together with their accrual and reasoning policies."
 keywords: ["Industry", "Services"]
+domains: [knowledge-representation]
 originalSources: ["http://linkeddata.center/kees"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/kees/versions/2016-02-04.n3

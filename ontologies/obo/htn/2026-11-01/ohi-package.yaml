@@ -22,6 +22,7 @@ publishers:
   - name: "Danielle Mowery"
 description: "An ontology for representing clinical data about hypertension, intended to support classification of patients according to various diagnostic guidelines."
 keywords: ["health", "OBO"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/aellenhicks/htn_owl"]
 sources:
   - url: https://github.com/aellenhicks/htn_owl/blob/c94808c3eb25252b9deb8fc313466f858330d2a6/htn.owl

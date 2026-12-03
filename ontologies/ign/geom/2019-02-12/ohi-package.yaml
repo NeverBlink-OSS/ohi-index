@@ -24,6 +24,7 @@ contributors:
     contact: "lewis.j.mcgibbney@jpl.nasa.gov"
 description: "An ontology for describing the shape and the location of topographic entities."
 keywords: ["Geometry"]
+domains: [geography-and-places]
 originalSources: ["https://data.ign.fr/def/geometrie"]
 sources:
   - url: https://data.ign.fr/def/geometrie/20190212.ttl

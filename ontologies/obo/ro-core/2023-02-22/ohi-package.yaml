@@ -16,6 +16,7 @@ publishers:
     link: "https://oborel.github.io/"
 description: "The core relations of the Relation Ontology, such as part of and has participant."
 keywords: ["relations", "OBO"]
+domains: [foundational-ontologies]
 originalSources: ["https://github.com/oborel/obo-relations"]
 sources:
   - url: https://github.com/oborel/obo-relations/blob/v2023-02-22/core.owl

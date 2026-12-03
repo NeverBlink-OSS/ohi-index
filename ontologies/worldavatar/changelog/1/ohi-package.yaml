@@ -16,6 +16,7 @@ publishers:
     link: "https://theworldavatar.io"
 description: "The OntoChangelog ontology provides a clear history of every change, acting as a digital paper trail that records who made a change, when it occurred, and a description of the action."
 keywords: ["ontology", "worldavatar"]
+domains: [data-and-metadata]
 originalSources: ["https://github.com/TheWorldAvatar/ontology", "https://theworldavatar.io"]
 sources:
   - url: https://github.com/TheWorldAvatar/ontology/blob/ec488b26e34d444fbf624833fe6c2660e0ce1b29/ontology/ontochangelog/ontochangelog.owl

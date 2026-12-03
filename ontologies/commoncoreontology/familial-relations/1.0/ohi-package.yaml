@@ -24,6 +24,7 @@ publishers:
     link: "https://cubrc.org"
 description: "This ontology is designed to represent familial relationships."
 keywords: ["family relations", "kinship", "Common Core Ontologies"]
+domains: [people-and-organizations]
 originalSources: ["https://github.com/CommonCoreOntology/CommonCoreOntologies", "https://commoncoreontology.github.io/cco-webpage/"]
 sources:
   - url: https://github.com/CommonCoreOntology/CommonCoreOntologies/blob/v2.1/src/cco-extensions/FamilialRelationsOntology.ttl

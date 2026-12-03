@@ -24,6 +24,7 @@ contributors:
   - name: "Alison Wright"
 description: "The Mental Functioning Ontology is an overarching ontology for all aspects of mental functioning."
 keywords: ["health", "OBO"]
+domains: [psychology-and-cognitive-science, health-and-medicine]
 originalSources: ["https://github.com/jannahastings/mental-functioning-ontology"]
 sources:
   - url: https://github.com/jannahastings/mental-functioning-ontology/blob/ba59d2c92dfa5c3190c8cba636687c1ef2fa06f2/ontology/MF.owl

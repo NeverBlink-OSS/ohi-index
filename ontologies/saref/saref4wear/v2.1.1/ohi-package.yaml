@@ -17,6 +17,7 @@ publishers:
     link: "https://www.etsi.org/"
 description: "SAREF extension for wearables: wearable devices, their users and their measurements."
 keywords: ["wearables", "IoT"]
+domains: [sensors-and-devices]
 originalSources: ["https://saref.etsi.org/saref4wear"]
 sources:
   - url: https://saref.etsi.org/saref4wear/v2.1.1/saref4wear.ttl

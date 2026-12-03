@@ -20,6 +20,7 @@ publishers:
     link: "https://www.etsi.org/"
 description: "SAREF extension for lifts: their parts, sensors and operating states."
 keywords: ["lifts", "elevators", "IoT"]
+domains: [sensors-and-devices, built-environment]
 originalSources: ["https://saref.etsi.org/saref4lift"]
 sources:
   - url: https://saref.etsi.org/saref4lift/v1.1.1/saref4lift.ttl

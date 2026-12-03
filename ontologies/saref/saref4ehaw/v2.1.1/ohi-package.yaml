@@ -21,6 +21,7 @@ contributors:
     link: "http://maxime-lefrancois.info/"
 description: "SAREF extension for eHealth and ageing well: health devices, measurements and actors."
 keywords: ["eHealth", "IoT", "ageing well"]
+domains: [sensors-and-devices, health-and-medicine]
 originalSources: ["https://saref.etsi.org/saref4ehaw"]
 sources:
   - url: https://saref.etsi.org/saref4ehaw/v2.1.1/saref4ehaw.ttl

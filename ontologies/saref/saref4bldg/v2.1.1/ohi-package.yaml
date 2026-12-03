@@ -20,6 +20,7 @@ contributors:
   - name: "Mauro Dragoni"
 description: "SAREF extension for buildings, their spaces and the devices in them, aligned with IFC."
 keywords: ["buildings", "IoT", "IFC"]
+domains: [sensors-and-devices, built-environment]
 originalSources: ["https://saref.etsi.org/saref4bldg"]
 sources:
   - url: https://saref.etsi.org/saref4bldg/v2.1.1/saref4bldg.ttl

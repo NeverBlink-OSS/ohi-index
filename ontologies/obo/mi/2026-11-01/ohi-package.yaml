@@ -16,6 +16,7 @@ publishers:
     link: "http://www.psidev.info/"
 description: "A structured controlled vocabulary for the annotation of experiments concerned with protein-protein interactions."
 keywords: ["investigations", "OBO"]
+domains: [molecular-and-cell-biology]
 originalSources: ["https://github.com/HUPO-PSI/psi-mi-CV"]
 sources:
   - url: https://github.com/HUPO-PSI/psi-mi-CV/blob/13b574767a81580092e7f6b62ff84c0c8f75cf69/psi-mi.owl

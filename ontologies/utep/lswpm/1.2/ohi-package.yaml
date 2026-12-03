@@ -22,6 +22,7 @@ contributors:
   - name: "Natalia Villanueva-Rosales"
 description: "The ELSEWeb Lifemapper parameters ontology provides auxiliary classes and instances that describe input parameters of Lifemapper modelling services."
 keywords: ["Support"]
+domains: [earth-and-environment, data-and-metadata]
 originalSources: ["http://elseweb.cybershare.utep.edu/ontologies"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/lswpm/versions/2015-09-24.n3

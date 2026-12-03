@@ -16,6 +16,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "The SKOS core vocabulary reworked to stay within OWL 1 DL."
 keywords: ["SKOS", "thesauri", "taxonomies"]
+domains: [knowledge-representation]
 originalSources: ["https://www.w3.org/TR/skos-reference"]
 sources:
   - url: https://www.w3.org/2009/08/skos-reference/skos-owl1-dl.rdf

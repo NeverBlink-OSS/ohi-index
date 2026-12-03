@@ -20,6 +20,7 @@ publishers:
     link: "https://makolab.com/"
 description: "A Web vocabulary for describing aspects of used cars for e-commerce."
 keywords: ["eBusiness"]
+domains: [commerce-and-trade, mobility-and-transport]
 originalSources: ["http://ontologies.makolab.com/uco/ns.html#"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/uco/versions/2012-12-31.n3

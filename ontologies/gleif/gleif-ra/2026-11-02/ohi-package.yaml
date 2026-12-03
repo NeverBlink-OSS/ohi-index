@@ -21,6 +21,7 @@ contributors:
   - name: "Pete Rivett"
 description: "Ontology defining concepts for Business Registries, including the jurisdictions served."
 keywords: ["Contracts"]
+domains: [economy-and-finance]
 originalSources: ["https://www.gleif.org/ontology/RegistrationAuthority"]
 sources:
   - url: https://www.gleif.org/ontology/v1.0/RegistrationAuthority/ontology.ttl

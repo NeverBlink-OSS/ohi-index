@@ -14,6 +14,7 @@ publishers:
   - name: "Colin Maudry"
 description: "The OCDS is a data model that aims at structuring and publishing contracting data (tenders, procurements, awards, transactions, etc.)."
 keywords: ["Contracts"]
+domains: [government-and-public-sector, commerce-and-trade]
 originalSources: ["https://github.com/ColinMaudry/open-contracting-ld"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/ocds/versions/2018-07-03.n3

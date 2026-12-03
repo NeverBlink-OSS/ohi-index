@@ -21,6 +21,7 @@ publishers:
     link: "https://github.com/BiodiversityOntologies"
 description: "An ontology to support the interoperability of biodiversity data, including data on museum collections, environmental/metagenomic samples, and ecological surveys."
 keywords: ["organisms", "biodiversity collections", "OBO"]
+domains: [organisms-and-anatomy, ecology-and-biodiversity]
 originalSources: ["https://github.com/BiodiversityOntologies/bco"]
 publications:
   - title: "Semantics in Support of Biodiversity Knowledge Discovery: An Introduction to the Biological Collections Ontology and Related Ontologies"

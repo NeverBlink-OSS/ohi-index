@@ -16,6 +16,7 @@ publishers:
     link: "https://github.com/chemkg"
 description: "Schema for chemistry ontology classes."
 keywords: ["chebi", "chemistry", "linkml", "metaclass", "obo", "Chemistry"]
+domains: [chemistry]
 originalSources: ["https://github.com/chemkg/chemrof"]
 sources:
   - url: https://github.com/chemkg/chemrof/blob/v0.4.1/src/chemrof/schema/chemrof.yaml

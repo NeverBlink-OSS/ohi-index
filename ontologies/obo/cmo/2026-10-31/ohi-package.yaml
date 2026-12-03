@@ -21,6 +21,7 @@ publishers:
     link: "https://rgd.mcw.edu/"
 description: "Morphological and physiological measurement records generated from clinical and model organism research and health programs."
 keywords: ["health", "clinical", "OBO"]
+domains: [health-and-medicine]
 originalSources: ["http://rgd.mcw.edu/rgdweb/ontology/search.html", "https://github.com/rat-genome-database/CMO-Clinical-Measurement-Ontology"]
 publications:
   - title: "Three ontologies to define phenotype measurement data."

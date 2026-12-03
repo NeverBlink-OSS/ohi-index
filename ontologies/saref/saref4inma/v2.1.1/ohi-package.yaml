@@ -21,6 +21,7 @@ contributors:
   - name: "María Poveda-Villalón"
 description: "SAREF extension for industry and manufacturing: production equipment, items and batches."
 keywords: ["manufacturing", "industry", "IoT"]
+domains: [sensors-and-devices, manufacturing-and-engineering]
 originalSources: ["https://saref.etsi.org/saref4inma"]
 sources:
   - url: https://saref.etsi.org/saref4inma/v2.1.1/saref4inma.ttl

@@ -19,6 +19,7 @@ contributors:
   - name: "Roman Rachkov"
 description: "The Geonames ontology provides elements of description for geographical features defined in the geonames.org data base."
 keywords: ["Geography"]
+domains: [geography-and-places]
 originalSources: ["http://www.geonames.org/ontology/documentation.html"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/gn/versions/2012-02-14.n3

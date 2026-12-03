@@ -21,6 +21,7 @@ publishers:
     link: "https://www.irit.fr/"
 description: "This ontology is intended to describe Semantic Actuator Networks, as a counterpoint to SSN definition of Semantic Sensor Networks."
 keywords: ["IoT", "Support"]
+domains: [sensors-and-devices]
 originalSources: ["https://lov.linkeddata.es/dataset/vocabs/SAN"]
 sources:
   - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt

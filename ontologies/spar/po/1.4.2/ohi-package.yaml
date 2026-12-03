@@ -20,6 +20,7 @@ publishers:
     link: "https://opencitations.net/"
 description: "Ontology of structural patterns in documents, such as blocks, inlines and containers."
 keywords: ["documents", "markup", "structure"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/po"]
 sources:
   - url: https://sparontologies.github.io/po/2013-07-16/po.xml

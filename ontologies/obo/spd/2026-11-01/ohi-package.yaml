@@ -16,6 +16,7 @@ publishers:
     link: "https://www.amnh.org/"
 description: "An ontology for spider comparative biology including anatomical parts (e.g."
 keywords: ["anatomy and development", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/obophenotype/spider-ontology", "http://research.amnh.org/atol/files"]
 publications:
   - title: "The Spider Anatomy Ontology (SPD)—A Versatile Tool to Link Anatomy with Cross-Disciplinary Data"

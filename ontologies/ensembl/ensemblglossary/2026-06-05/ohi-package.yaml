@@ -16,6 +16,7 @@ publishers:
     link: "http://www.ensembl.org"
 description: "The Ensembl glossary lists the terms, data types and file types that are used in Ensembl and describes how they are used."
 keywords: ["ontology"]
+domains: [molecular-and-cell-biology]
 originalSources: ["https://github.com/Ensembl/ensembl-glossary", "http://ensembl.org/glossary"]
 sources:
   - url: https://github.com/Ensembl/ensembl-glossary/blob/17df9528127e6717a09695b7fa2827144856ce0c/ensembl-glossary.owl

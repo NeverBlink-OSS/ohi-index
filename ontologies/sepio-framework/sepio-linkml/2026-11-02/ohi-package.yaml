@@ -16,6 +16,7 @@ publishers:
     link: "https://monarchinitiative.org/"
 description: "LinkML-based specification of the SEPIO information model."
 keywords: ["Computer Science"]
+domains: [science-and-research]
 originalSources: ["https://github.com/sepio-framework/sepio-linkml"]
 sources:
   - url: https://github.com/sepio-framework/sepio-linkml/blob/abcf3024827324c3d40f2079a592959f0e424afd/src/sepio_linkml/schema/sepio_classes.yaml

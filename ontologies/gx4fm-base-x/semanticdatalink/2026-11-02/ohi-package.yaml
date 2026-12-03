@@ -16,6 +16,7 @@ publishers:
     link: "https://www.gaia-x4futuremobility.de/"
 description: "The Semantic Data Link repository hosts a Streamlit-based web application designed for managing and augmenting data schemas using LinkML (Linked Data Modeling Language)."
 keywords: ["Computer Science"]
+domains: [knowledge-representation]
 originalSources: ["https://github.com/GX4FM-Base-X/SemanticDataLink"]
 sources:
   - url: https://github.com/GX4FM-Base-X/SemanticDataLink/blob/e4db8401b9e91e219db7daf5de08f3d6f920af44/linkml/roaddamage.yaml

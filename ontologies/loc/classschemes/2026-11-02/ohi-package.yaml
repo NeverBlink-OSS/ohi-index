@@ -16,6 +16,7 @@ publishers:
     link: "https://www.loc.gov/"
 description: "Controlled list of Classification Schemes."
 keywords: ["loc", "registry"]
+domains: [cultural-heritage]
 originalSources: ["http://id.loc.gov/vocabulary/classSchemes"]
 sources:
   - url: https://id.loc.gov/vocabulary/classSchemes.rdf

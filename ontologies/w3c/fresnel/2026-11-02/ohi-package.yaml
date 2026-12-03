@@ -22,6 +22,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "OWL Full vocabulary for defining lenses and formats on RDF models."
 keywords: ["RDF"]
+domains: [software-and-computing]
 originalSources: ["https://www.w3.org/2005/04/fresnel-info"]
 sources:
   - url: https://www.w3.org/2004/09/fresnel

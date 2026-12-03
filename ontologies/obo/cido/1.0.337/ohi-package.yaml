@@ -38,6 +38,7 @@ contributors:
   - name: "Hongfang Liu"
 description: "The Coronavirus Infectious Disease Ontology (CIDO) aims to ontologically represent and standardize various aspects of coronavirus infectious diseases, including their etiology, transmission, epidemiology, pathogenesis, diagnosis, prevention, and treatment."
 keywords: ["health", "OBO"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/CIDO-ontology/cido"]
 publications:
   - title: "A comprehensive update on CIDO: the community-based coronavirus infectious disease ontology"

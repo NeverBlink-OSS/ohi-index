@@ -17,6 +17,7 @@ publishers:
     link: "https://github.com/pato-ontology"
 description: "An ontology of phenotypic qualities (properties, attributes or characteristics)."
 keywords: ["phenotype", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/pato-ontology/pato"]
 publications:
   - title: "The anatomy of phenotype ontologies: principles, properties and applications"

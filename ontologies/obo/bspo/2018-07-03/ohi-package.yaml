@@ -17,6 +17,7 @@ publishers:
     link: "https://github.com/obophenotype/biological-spatial-ontology"
 description: "An ontology for representing spatial concepts, anatomical axes, gradients, regions, planes, sides, and surfaces."
 keywords: ["anatomy and development", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/obophenotype/biological-spatial-ontology"]
 publications:
   - title: "Nose to tail, roots to shoots: spatial descriptors for phenotypic diversity in the Biological Spatial Ontology."

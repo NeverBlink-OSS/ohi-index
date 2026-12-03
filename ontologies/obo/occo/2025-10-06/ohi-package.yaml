@@ -27,6 +27,7 @@ contributors:
   - name: "Eric Merrell"
 description: "An ontology representing occupations."
 keywords: ["information", "OBO"]
+domains: [work-and-employment]
 originalSources: ["https://github.com/Occupation-Ontology/OccO"]
 sources:
   - url: https://github.com/Occupation-Ontology/OccO/blob/3c1521ff6843717a9cb8b28e1af7adf349f82f50/occo.owl

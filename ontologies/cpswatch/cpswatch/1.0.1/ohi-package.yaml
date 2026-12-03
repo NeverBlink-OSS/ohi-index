@@ -15,6 +15,7 @@ publishers:
   - name: "CPSWatch"
 description: "This ontology defines a vocabulary for describing cyber physical systems for monitoring purpose."
 keywords: ["IoT"]
+domains: [sensors-and-devices]
 originalSources: ["https://github.com/B-Ludwig/CPSWatch", "https://b-ludwig.github.io/CPSWatch/"]
 sources:
   - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt

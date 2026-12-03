@@ -16,6 +16,7 @@ publishers:
     link: "https://zfin.org"
 description: "A structured controlled vocabulary of the anatomy and development of the Zebrafish."
 keywords: ["anatomy and development", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/ZFIN/zebrafish-anatomical-ontology", "https://wiki.zfin.org/display/general/Anatomy+Atlases+and+Resources"]
 publications:
   - title: "The zebrafish anatomy and stage ontologies: representing the anatomy and development of Danio rerio."

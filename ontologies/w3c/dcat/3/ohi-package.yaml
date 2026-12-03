@@ -19,6 +19,7 @@ contributors:
     link: "http://makxdekkers.com/"
 description: "W3C vocabulary for describing datasets and data services in catalogs."
 keywords: ["data catalogs", "datasets", "metadata"]
+domains: [data-and-metadata]
 originalSources: ["https://www.w3.org/TR/vocab-dcat"]
 sources:
   - url: https://www.w3.org/ns/dcat3.ttl

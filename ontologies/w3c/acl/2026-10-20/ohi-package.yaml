@@ -17,6 +17,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "Vocabulary for access control lists on web resources, as used by Solid."
 keywords: ["access control", "Solid", "authorization"]
+domains: [cybersecurity]
 originalSources: ["https://solid.github.io/web-access-control-spec"]
 sources:
   - url: https://www.w3.org/ns/auth/acl

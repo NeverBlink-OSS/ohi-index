@@ -69,6 +69,7 @@ contributors:
     contact: "kris.peirelinck@lne.vlaanderen.be"
 description: "Person ontology in Dutch."
 keywords: ["People", "Society"]
+domains: [people-and-organizations]
 originalSources: ["http://data.vlaanderen.be/ns/#Vocabularia"]
 sources:
   - url: https://data.vlaanderen.be/ns/persoon.ttl

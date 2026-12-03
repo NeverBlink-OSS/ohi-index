@@ -18,6 +18,7 @@ publishers:
     link: "https://opencitations.net/"
 description: "Ontology of the status of documents in publishing, such as submitted, accepted or published."
 keywords: ["publishing", "status", "workflows"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/pso"]
 sources:
   - url: https://sparontologies.github.io/pso/2014-02-01/pso.xml

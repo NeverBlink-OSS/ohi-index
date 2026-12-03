@@ -26,6 +26,7 @@ contributors:
   - name: "Aimee Stewart"
 description: "The ELSEWeb Lifemapper ontology provides classes for describing biodiversity modelling services provided by Lifemapper."
 keywords: ["Services", "Support"]
+domains: [ecology-and-biodiversity, data-and-metadata]
 originalSources: ["http://elseweb.cybershare.utep.edu/ontologies"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/lslife/versions/2015-09-24.n3

@@ -16,6 +16,7 @@ publishers:
     link: "https://www.e3d.rwth-aachen.de"
 description: "The scope of the TUBES ontology is to explicitly define the topology of interconnected building service system and their relationship to the spatial structure."
 keywords: ["engineering", "nfdi4ing", "ontology"]
+domains: [built-environment]
 originalSources: ["https://github.com/RWTH-E3D/tso", "https://rwth-e3d.github.io/tso/index.html"]
 sources:
   - url: https://github.com/RWTH-E3D/tso/blob/v0.11/tubes.ttl

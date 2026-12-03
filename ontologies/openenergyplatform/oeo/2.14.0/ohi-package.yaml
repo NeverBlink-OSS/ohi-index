@@ -62,6 +62,7 @@ contributors:
   - name: "Ahlem Rhayem"
 description: "OEO is a domain reference ontology for energy system modeling."
 keywords: ["energy", "energy engineering", "engineering", "mechanical engineering, energy technology", "nfdi4energy", "nfdi4ing", "ontology"]
+domains: [energy]
 originalSources: ["https://openenergyplatform.org/ontology", "https://github.com/OpenEnergyPlatform/ontology"]
 publications:
   - title: "Introducing the Open Energy Ontology: Enhancing data interpretation and interfacing in energy systems analysis"

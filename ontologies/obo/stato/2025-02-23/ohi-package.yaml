@@ -44,6 +44,7 @@ contributors:
     link: "http://nisox.org"
 description: "STATO is a general-purpose STATistics Ontology."
 keywords: ["information technology", "statistics", "OBO"]
+domains: [mathematics-and-statistics]
 originalSources: ["https://github.com/ISA-tools/stato", "http://stato-ontology.org"]
 publications:
   - title: "Experiment design driven FAIRification of omics data matrices, an exemplar"

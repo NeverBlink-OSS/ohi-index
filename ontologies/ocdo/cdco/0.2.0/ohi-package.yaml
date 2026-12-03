@@ -28,6 +28,7 @@ contributors:
     link: "https://orcid.org/0009-0002-1604-5812"
 description: "The Crystallographic Defect Core Ontology (CDCO) defines the common terminology shared across all types of crystallographic defects, providing a unified framework for data integration in materials science."
 keywords: ["ontology"]
+domains: [materials]
 originalSources: ["https://github.com/OCDO/cdco"]
 sources:
   - url: https://github.com/OCDO/cdco/blob/v0.2.0/cdco.owl

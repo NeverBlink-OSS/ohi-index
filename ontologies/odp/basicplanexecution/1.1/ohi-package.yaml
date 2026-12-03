@@ -16,4 +16,5 @@ publishers:
     link: "http://ontologydesignpatterns.org/"
 description: "Ontology design pattern for executions of plans by agents."
 keywords: ["ontology design patterns", "plans"]
+domains: [knowledge-representation]
 originalSources: ["http://ontologydesignpatterns.org"]

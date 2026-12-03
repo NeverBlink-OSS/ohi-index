@@ -17,6 +17,7 @@ publishers:
     link: "https://vemonet.github.io"
 description: "LinkML model for the SemanticScience Integrated Ontology."
 keywords: ["knowledge-graph", "ontology", "owl-ontology", "semanticscience", "shacl", "Computer Science"]
+domains: [foundational-ontologies, molecular-and-cell-biology]
 originalSources: ["https://github.com/vemonet/semanticscience-model"]
 sources:
   - url: https://github.com/vemonet/semanticscience-model/blob/6e70a3828e9738a7f0365513307e0c86c6448319/model/sio-model.yaml

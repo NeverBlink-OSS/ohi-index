@@ -16,6 +16,7 @@ publishers:
     link: "https://dblp.org/"
 description: "This ontology describes the RDF representation of the contents of the dblp computer science bibliography."
 keywords: ["bibliometrics", "computer science", "dblp", "nfdixcs", "ontology", "other subjects"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://dblp.org/rdf/docu"]
 sources:
   - url: https://dblp.org/rdf/schema.ttl

@@ -19,6 +19,7 @@ publishers:
     link: "https://orcid.org/0000-0002-1595-3213"
 description: "A schema for ontology metadata (WIP)."
 keywords: ["Schema"]
+domains: [knowledge-representation]
 originalSources: ["https://github.com/StroemPhi/Ontology-Metadata"]
 sources:
   - url: https://github.com/StroemPhi/Ontology-Metadata/blob/1f6b3d7355be2bbf1bbec0207601ee634650cd6e/src/ontology_metadata/schema/ontology_metadata.yaml

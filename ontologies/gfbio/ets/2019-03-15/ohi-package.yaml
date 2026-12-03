@@ -22,6 +22,7 @@ contributors:
   - name: "David Fichtmueller"
 description: "The Ecological Trait-data Standard defines terms for the use in datasets containing quantitative and qualitative functional traits."
 keywords: ["earth sciences", "ess", "fair data spaces", "life sciences, biology", "ontology"]
+domains: [ecology-and-biodiversity]
 originalSources: ["https://terminologies.gfbio.org/terms/ets/pages/index.html", "https://github.com/EcologicalTraitData/ETS"]
 sources:
   - url: https://terminologies.gfbio.org/terms/ets/pages/ets.owl

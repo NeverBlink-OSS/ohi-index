@@ -17,6 +17,7 @@ publishers:
     link: "https://www.earthcube.org/resource_registry"
 description: "The Audience Types Controlled Vocabulary was created for NSF's EarthCube program's Resource Registry."
 keywords: ["audience type", "ontology", "person", "role"]
+domains: [data-and-metadata]
 originalSources: ["https://github.com/earthcubearchitecture-ecresourcereg/AUT", "http://cor.esipfed.org/ont/earthcube/AUT"]
 sources:
   - url: https://github.com/earthcubearchitecture-ecresourcereg/AUT/blob/5283906e50e36efb8643627adaa548fda05c7060/aut.ttl

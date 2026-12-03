@@ -23,6 +23,7 @@ contributors:
   - name: "Amrapali Zaveri"
 description: "W3C vocabulary for the quality of datasets: metrics, measurements, annotations and certificates."
 keywords: ["data quality", "datasets", "metadata"]
+domains: [data-and-metadata]
 originalSources: ["http://www.w3.org/TR/vocab-dqv"]
 sources:
   - url: https://www.w3.org/ns/dqv.ttl

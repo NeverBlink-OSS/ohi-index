@@ -20,6 +20,7 @@ publishers:
     link: "https://opencitations.net/"
 description: "Ontology of the steps of publishing workflows."
 keywords: ["publishing", "workflows"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/pwo"]
 sources:
   - url: https://sparontologies.github.io/pwo/2017-06-01/pwo.xml

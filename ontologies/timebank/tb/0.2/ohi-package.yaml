@@ -18,6 +18,7 @@ publishers:
     link: "https://www.hku.hk/"
 description: "An ontology to describe people and requests for timebanks."
 keywords: ["Services", "eBusiness"]
+domains: [social-sciences]
 originalSources: ["https://tobiasgrubenmann.github.io/Ontologies/Timebank/0.2/index.html"]
 sources:
   - url: https://tobiasgrubenmann.github.io/Ontologies/Timebank/0.2/ontology.ttl

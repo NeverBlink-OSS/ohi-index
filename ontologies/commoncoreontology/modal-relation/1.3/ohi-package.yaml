@@ -19,6 +19,7 @@ publishers:
     link: "https://cubrc.org"
 description: "The modal counterparts to relations contained in the Common Core Ontologies (CCO), including those CCO imports from the OBO Relation Ontology (RO)."
 keywords: ["modal relations", "Common Core Ontologies", "BFO"]
+domains: [foundational-ontologies]
 originalSources: ["https://github.com/CommonCoreOntology/CommonCoreOntologies", "https://commoncoreontology.github.io/cco-webpage/"]
 sources:
   - url: https://github.com/CommonCoreOntology/CommonCoreOntologies/blob/v2021-03-01/ModalRelationOntology.ttl

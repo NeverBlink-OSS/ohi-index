@@ -16,6 +16,7 @@ publishers:
     link: "https://www.uah.es/"
 description: "An ontology and vocabulary used for exposing IEEE LOM, a metadata standard for educational contents, as Linked Data."
 keywords: ["Metadata"]
+domains: [education]
 originalSources: ["http://data.opendiscoveryspace.eu"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/lom/versions/2015-03-30.n3

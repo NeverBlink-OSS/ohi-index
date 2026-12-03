@@ -20,6 +20,7 @@ publishers:
     link: "https://linkeddata.center/"
 description: "This ontology describes a person character as a vector of demographic traits, each dimension refers to a concept contained within a specific taxonomy or to an instance of a wikidata item."
 keywords: ["People"]
+domains: [people-and-organizations]
 originalSources: ["https://gitlab.com/linkeddatacenter/coach"]
 sources:
   - url: https://coach-660862.gitlab.io/ontology.ttl

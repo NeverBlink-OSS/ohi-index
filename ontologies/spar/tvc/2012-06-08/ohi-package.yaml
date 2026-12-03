@@ -21,6 +21,7 @@ contributors:
     link: "https://orcid.org/0000-0002-7562-5203"
 description: "Pattern for values that hold within a context and a period of time."
 keywords: ["patterns", "time"]
+domains: [knowledge-representation, time-and-events]
 originalSources: ["https://github.com/SPAROntologies/tvc"]
 sources:
   - url: https://sparontologies.github.io/tvc/2012-06-08/tvc.xml

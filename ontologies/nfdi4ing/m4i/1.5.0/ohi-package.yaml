@@ -31,6 +31,7 @@ contributors:
     link: "https://orcid.org/0009-0006-0568-8790"
 description: "Metadata4Ing defines classes and properties or reuses such classes and properties from other ontologies to describe research processes and research data management in NFDI4Ing."
 keywords: ["Academy", "Metadata"]
+domains: [science-and-research, data-and-metadata]
 originalSources: ["https://nfdi4ing.pages.rwth-aachen.de/metadata4ing/metadata4ing", "https://git.rwth-aachen.de/nfdi4ing/metadata4ing/metadata4ing"]
 sources:
   - url: https://nfdi4ing.pages.rwth-aachen.de/metadata4ing/metadata4ing/ontology.ttl

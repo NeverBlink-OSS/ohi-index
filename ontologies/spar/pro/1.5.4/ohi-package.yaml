@@ -18,6 +18,7 @@ publishers:
     link: "https://opencitations.net/"
 description: "Ontology of the roles people and organizations hold in publishing, such as author or editor."
 keywords: ["publishing", "roles"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/pro"]
 sources:
   - url: https://sparontologies.github.io/pro/2017-09-04/pro.xml

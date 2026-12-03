@@ -16,6 +16,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "A vocabulary for description of events and calendars."
 keywords: ["Time"]
+domains: [time-and-events]
 originalSources: ["http://www.w3.org/TR/rdfcal"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/cal/versions/2015-01-11.n3

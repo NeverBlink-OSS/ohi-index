@@ -18,6 +18,7 @@ publishers:
     link: "https://www.w3.org/community/shex/"
 description: "Shape Expressions vocabulary for the RDF form of ShEx schemas."
 keywords: ["ShEx", "validation", "shapes"]
+domains: [knowledge-representation]
 originalSources: ["https://shex.io/shex-semantics"]
 sources:
   - url: https://www.w3.org/ns/shex.ttl

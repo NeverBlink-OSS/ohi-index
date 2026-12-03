@@ -18,6 +18,7 @@ publishers:
     link: "http://nemo.inf.ufes.br/jpalmeida"
 description: "A small ontology expressing skills and competencies."
 keywords: ["competence", "ontology", "skills"]
+domains: [work-and-employment, education]
 originalSources: ["https://github.com/jpalmeida/competence-ontology"]
 publications:
   - title: "Towards Ontology-based Competence Modeling in Enterprise Architecture"

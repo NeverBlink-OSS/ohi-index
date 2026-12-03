@@ -16,6 +16,7 @@ publishers:
     link: "https://raras.org"
 description: "Classes of the Raras rare disease knowledge graph."
 keywords: ["ontology", "raras"]
+domains: [health-and-medicine]
 originalSources: ["https://raras.org"]
 sources:
   - url: https://raras.org/ontology

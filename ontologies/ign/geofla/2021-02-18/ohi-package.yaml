@@ -24,6 +24,7 @@ contributors:
     contact: "lewis.j.mcgibbney@jpl.nasa.gov"
 description: "An ontology describing the administrative divisions in France."
 keywords: ["Geography"]
+domains: [geography-and-places]
 originalSources: ["https://data.ign.fr/def/geofla"]
 sources:
   - url: https://data.ign.fr/def/geofla/20210218.ttl

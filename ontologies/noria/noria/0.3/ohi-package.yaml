@@ -20,6 +20,7 @@ publishers:
     link: "https://www.orange.com/"
 description: "The NORIA-O project is a data model for IT networks, events and operations information."
 keywords: ["API"]
+domains: [software-and-computing]
 originalSources: ["https://github.com/Orange-OpenSource/noria-ontology"]
 publications:
   - title: "NORIA-O: an Ontology for Anomaly Detection and Incident Management in ICT Systems"

@@ -16,6 +16,7 @@ publishers:
     link: "https://github.com/biodatamodels"
 description: "Obographs LinkML model."
 keywords: ["linkml", "Computer Science"]
+domains: [knowledge-representation]
 originalSources: ["https://github.com/biodatamodels/obograph"]
 sources:
   - url: https://github.com/biodatamodels/obograph/blob/5e37965de4affe91dec05928cf5abacb77a05a12/model/schema/obograph.yaml

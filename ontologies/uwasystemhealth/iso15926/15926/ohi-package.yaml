@@ -16,6 +16,7 @@ publishers:
     link: "https://systemhealthlab.com"
 description: "The primary purpose of ISO 15926 is to provide a foundation ontology to support the integration and sharing of data related to the lifecycle of a process plant in such a way that it is consistent, unambiguous, and minimizing the number of ways something could be expressed."
 keywords: ["ontology"]
+domains: [manufacturing-and-engineering]
 originalSources: ["https://github.com/uwasystemhealth/modular_ontologies", "https://15926.org/home"]
 sources:
   - url: https://github.com/uwasystemhealth/modular_ontologies/blob/8476c85277f8cb77636e64cf3b099e9ce1e40620/LIS-14.ttl

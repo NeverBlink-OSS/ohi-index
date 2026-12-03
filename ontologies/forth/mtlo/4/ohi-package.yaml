@@ -25,6 +25,7 @@ contributors:
   - name: "Julien Barde"
 description: "MarineTLO is a top-level ontology for the marine domain (also applicable to the terrestrial domain)."
 keywords: ["Biology"]
+domains: [ecology-and-biodiversity, earth-and-environment]
 originalSources: ["http://www.ics.forth.gr/isl/MarineTLO"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/mtlo/versions/2014-08-02.n3

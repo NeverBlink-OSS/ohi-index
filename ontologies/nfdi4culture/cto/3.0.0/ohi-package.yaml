@@ -31,6 +31,7 @@ contributors:
     link: "https://nfdi4culture.de/id/E3715"
 description: "The NFDI4Culture Ontology (CTO) is a domain-specific ontology module developed within the Task Area 5 of the NFDI4Culture initiative."
 keywords: ["architecture", "nfdi4culture", "ontology", "other subjects"]
+domains: [cultural-heritage]
 originalSources: ["https://github.com/ISE-FIZKarlsruhe/nfdi4culture", "https://nfdi4culture.de/ontology"]
 sources:
   - url: https://github.com/ISE-FIZKarlsruhe/nfdi4culture/blob/v3.0.0/cto.owl

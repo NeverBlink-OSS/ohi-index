@@ -16,6 +16,7 @@ publishers:
     link: "https://www.iedb.org"
 description: "The Ontology of Immune Epitopes (ONTIE) is an effort to represent terms in the immunology domain in a formal ontology with the specific goal of representing experiments that identify and characterize immune epitopes."
 keywords: ["immunology", "infection process", "life science", "major histocompatibility complex", "ontology"]
+domains: [molecular-and-cell-biology, health-and-medicine]
 originalSources: ["https://github.com/IEDB/ONTIE", "https://ontology.iedb.org"]
 sources:
   - url: https://github.com/IEDB/ONTIE/blob/0eabe13876af679f814eaacbcf3c5e5c387c4eb2/ontie.owl

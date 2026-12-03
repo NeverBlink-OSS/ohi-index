@@ -19,6 +19,7 @@ contributors:
   - name: "Fabien Gandon"
 description: "EmOCA is used to contextualize dimensionnal emotion and to categorize it for human readability."
 keywords: ["People"]
+domains: [psychology-and-cognitive-science]
 originalSources: ["http://ns.inria.fr/emoca"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/emotion/versions/2013-11-26.n3

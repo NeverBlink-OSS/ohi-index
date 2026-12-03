@@ -16,6 +16,7 @@ publishers:
     link: "https://opencitations.net/"
 description: "Ontology for rating journal articles on the five stars of online publishing."
 keywords: ["scholarly publications", "open access"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/fivestars"]
 sources:
   - url: https://sparontologies.github.io/fivestars/2012-01-16/fivestars.xml

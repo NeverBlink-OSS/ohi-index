@@ -34,6 +34,7 @@ contributors:
   - name: "Sean Mooney"
 description: "The Ontology of Precision Medicine and Investigation (OPMI) aims to ontologically represent and standardize various entities and relations associated with precision medicine and related investigations at different conditions."
 keywords: ["investigations", "OBO"]
+domains: [health-and-medicine, science-and-research]
 originalSources: ["https://github.com/OPMI/opmi"]
 sources:
   - url: https://github.com/OPMI/opmi/blob/d2a7a60bffbcaa7ebfad835a88ee4ec3838a9466/opmi.owl

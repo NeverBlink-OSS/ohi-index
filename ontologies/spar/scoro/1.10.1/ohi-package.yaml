@@ -21,6 +21,7 @@ contributors:
     link: "https://orcid.org/0000-0002-0799-1527"
 description: "Ontology of contributions to scholarly works and the roles of contributors."
 keywords: ["research", "contributions", "roles"]
+domains: [science-and-research, publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/scoro"]
 sources:
   - url: https://sparontologies.github.io/scoro/2026-08-14/scoro.xml

@@ -16,6 +16,7 @@ publishers:
     link: "https://www.ebi.ac.uk/spot/"
 description: "An ontology for the development and anatomy of Amphioxus (Branchiostoma lanceolatum)."
 keywords: ["anatomy and development", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/EBISPOT/amphx_ontology"]
 sources:
   - url: https://github.com/EBISPOT/amphx_ontology/blob/v2020-03-26/amphx.owl

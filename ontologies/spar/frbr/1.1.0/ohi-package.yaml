@@ -23,6 +23,7 @@ contributors:
     link: "https://orcid.org/0000-0002-0799-1527"
 description: "The FRBR model of works, expressions, manifestations and items as an OWL 2 DL ontology."
 keywords: ["bibliographic data", "FRBR", "publishing"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/frbr"]
 sources:
   - url: https://sparontologies.github.io/frbr/2026-08-14/frbr.xml

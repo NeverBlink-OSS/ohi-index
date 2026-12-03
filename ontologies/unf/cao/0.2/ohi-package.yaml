@@ -16,6 +16,7 @@ contributors:
   - name: "Antony Williams"
 description: "An ontology developed as part of the Chemical Analysis Metadata Project (ChAMP) as a resource to semantically annotate standards developed using the ChAMP platform."
 keywords: ["analytical chemistry", "characterisation data heat", "chemistry", "nfdi4cat", "ontology", "transport and kinetic data"]
+domains: [chemistry]
 originalSources: ["https://champ.stuchalk.domains.unf.edu", "https://github.com/stuchalk/chemical-analysis-ontology"]
 sources:
   - url: https://champ.stuchalk.domains.unf.edu/images/ontology/cao.owl

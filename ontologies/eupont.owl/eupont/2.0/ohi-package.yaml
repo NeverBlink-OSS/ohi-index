@@ -19,6 +19,7 @@ contributors:
     contact: "luigi.derussis@polito.it"
 description: "EUPont is an ontology to model high level rules for Internet of Things End User Programming (IoT-EUP)."
 keywords: ["IoT"]
+domains: [sensors-and-devices]
 originalSources: ["https://elite.polito.it/ontologies/eupont.owl"]
 sources:
   - url: https://elite.polito.it/ontologies/eupont.owl

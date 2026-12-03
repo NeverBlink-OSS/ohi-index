@@ -16,6 +16,7 @@ publishers:
     link: "https://www.loc.gov/"
 description: "MADS/RDF (Metadata Authority Description Schema in RDF) is a knowledge organization system (KOS) designed for use with controlled values for names (personal, corporate, geographic, etc.), thesauri, taxonomies, subject heading systems, and other controlled value lists."
 keywords: ["Metadata"]
+domains: [cultural-heritage]
 originalSources: ["http://www.loc.gov/standards/mads/rdf"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/mads/versions/2015-10-28.n3

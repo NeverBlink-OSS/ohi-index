@@ -16,6 +16,7 @@ publishers:
     link: "https://hpc-fair.github.io/"
 description: "The HPC Ontology describes software, hardware, and artifacts in the domain of High-Performance Computing."
 keywords: ["ontology"]
+domains: [software-and-computing]
 originalSources: ["https://hpc-fair.github.io/ontology"]
 sources:
   - url: https://hpc-fair.github.io/ontology/ontology.ttl

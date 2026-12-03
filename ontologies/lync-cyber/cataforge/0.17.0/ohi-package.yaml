@@ -15,6 +15,7 @@ publishers:
     link: "https://github.com/lync-cyber"
 description: "LinkML schema for the business-document domain entities produced by the 6 SDLC role agents (product-manager, architect, ui-designer, tech-lead, qa-engineer, devops)."
 keywords: ["Schema"]
+domains: [software-and-computing]
 originalSources: ["https://github.com/lync-cyber/CataForge"]
 sources:
   - url: https://github.com/lync-cyber/CataForge/blob/v0.17.0/src/cataforge/domain/kg/schemas/core.yaml

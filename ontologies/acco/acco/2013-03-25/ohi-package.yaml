@@ -18,6 +18,7 @@ contributors:
   - name: "Dieter Fensel"
 description: "A vocabulary for the description of hotels, vacation homes, camping sites, and other accommodation offers for e-commerce."
 keywords: ["eBusiness"]
+domains: [sport-leisure-and-tourism, commerce-and-trade]
 originalSources: ["https://lov.linkeddata.es/dataset/vocabs/acco"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/acco/versions/2013-03-25.n3

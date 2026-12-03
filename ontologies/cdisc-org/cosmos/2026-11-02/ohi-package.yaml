@@ -16,6 +16,7 @@ publishers:
     link: "https://www.cdisc.org/"
 description: "CDISC Conceptual and Operational Standards Metadata Services (COSMoS)."
 keywords: ["cosmos", "Schema"]
+domains: [health-and-medicine, data-and-metadata]
 originalSources: ["https://github.com/cdisc-org/COSMoS"]
 sources:
   - url: https://github.com/cdisc-org/COSMoS/blob/373daca976248b1c2f23328e990749dbcefa7365/model/cosmos_bc_model.yaml

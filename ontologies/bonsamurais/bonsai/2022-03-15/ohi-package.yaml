@@ -20,6 +20,7 @@ contributors:
   - name: "Bo Weidemma"
 description: "The BONSAI ontologies provides elements of description for product footprint concepts defined in the bonsai.uno data base."
 keywords: ["engineering", "nfdi4energy", "nfdi4ing", "ontology"]
+domains: [earth-and-environment]
 originalSources: ["https://github.com/BONSAMURAIS/ontology", "https://github.com/BONSAMURAIS/BONSAI-ontology-RDF-framework", "http://ontology.bonsai.uno/core/documentation.html"]
 sources:
   - url: https://github.com/BONSAMURAIS/ontology/blob/482fe241f74548a5e26faea3f44f186975fc04b9/core/ontology_v0.2.ttl

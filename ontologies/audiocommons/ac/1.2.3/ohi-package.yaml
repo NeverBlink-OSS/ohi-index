@@ -18,6 +18,7 @@ publishers:
     link: "https://www.audiocommons.org"
 description: "The Audio Commons Ontology has been created in the context of the European project [Audio Commons](https://www.audiocommons.org/), which were aimed at favouring sharing and reuse of audio content (both of musical and non-musical nature), specially using [Creative…"
 keywords: ["engineering", "nfdi4ing", "ontology"]
+domains: [media-and-entertainment]
 originalSources: ["https://github.com/AudioCommons/ac-ontology", "https://audiocommons.github.io/ac-ontology/aco.html"]
 sources:
   - url: https://github.com/AudioCommons/ac-ontology/blob/v1.2.3/LICENSE

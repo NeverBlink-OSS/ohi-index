@@ -20,6 +20,7 @@ contributors:
   - name: "Pete Rivett, agnos.ai"
 description: "Collections, bags, lists and their members."
 keywords: ["collections"]
+domains: [knowledge-representation]
 originalSources: ["https://www.omg.org/spec/Commons"]
 sources:
   - url: https://www.omg.org/spec/Commons/20221101/Collections.rdf

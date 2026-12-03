@@ -21,6 +21,7 @@ contributors:
     link: "https://www.unibo.it/sitoweb/silvio.peroni/en"
 description: "Ontology for mentions of one entity in another, such as a person mentioned in a text."
 keywords: ["mentions", "citations"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/mito"]
 sources:
   - url: https://sparontologies.github.io/mito/2026-08-14/mito.xml

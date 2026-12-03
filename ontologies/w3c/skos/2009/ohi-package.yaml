@@ -20,6 +20,7 @@ contributors:
   - name: "W3C Semantic Web Deployment Working Group"
 description: "W3C vocabulary for concept schemes such as thesauri, taxonomies and classification schemes."
 keywords: ["thesauri", "taxonomies", "classification"]
+domains: [knowledge-representation]
 originalSources: ["https://www.w3.org/TR/skos-reference"]
 sources:
   - url: https://www.w3.org/2009/08/skos-reference/skos.rdf

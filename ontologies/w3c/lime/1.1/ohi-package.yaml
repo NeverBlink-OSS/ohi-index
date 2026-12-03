@@ -35,6 +35,7 @@ contributors:
     link: "https://sites.google.com/site/francescafrontini/"
 description: "OntoLex-Lemon module for metadata about lexicons and lexicalizations."
 keywords: ["lexicons", "metadata", "OntoLex-Lemon"]
+domains: [linguistics-and-language]
 originalSources: ["https://www.w3.org/2016/05/ontolex"]
 sources:
   - url: https://www.w3.org/ns/lemon/lime

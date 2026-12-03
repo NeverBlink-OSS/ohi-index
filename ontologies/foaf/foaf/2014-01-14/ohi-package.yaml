@@ -16,6 +16,7 @@ publishers:
     link: "http://xmlns.com/foaf/spec/"
 description: "Friend of a Friend vocabulary for people, their online accounts and the links between them."
 keywords: ["people", "social networks", "agents"]
+domains: [people-and-organizations]
 originalSources: ["https://xmlns.com/foaf/spec/"]
 sources:
   - url: https://xmlns.com/foaf/spec/20140114.rdf

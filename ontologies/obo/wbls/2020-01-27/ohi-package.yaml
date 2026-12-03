@@ -16,6 +16,7 @@ publishers:
     link: "https://wormbase.org/"
 description: "A structured controlled vocabulary of the development of <i>Caenorhabditis elegans</i>."
 keywords: ["anatomy and development", "developemental life stage", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/obophenotype/c-elegans-development-ontology"]
 publications:
   - title: "WormBase: a modern Model Organism Information Resource"

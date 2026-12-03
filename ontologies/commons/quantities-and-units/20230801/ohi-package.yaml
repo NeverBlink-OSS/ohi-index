@@ -23,6 +23,7 @@ contributors:
   - name: "Stuart Chalk"
 description: "Quantities, units of measure and the systems they belong to."
 keywords: ["OMG Commons", "quantities", "units of measure"]
+domains: [units-and-measurement]
 originalSources: ["https://www.omg.org/spec/Commons"]
 sources:
   - url: https://www.omg.org/spec/Commons/20230801/QuantitiesAndUnits.rdf

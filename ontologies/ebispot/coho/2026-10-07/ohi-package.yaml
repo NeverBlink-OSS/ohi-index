@@ -16,6 +16,7 @@ publishers:
     link: "https://www.ebi.ac.uk/spot/"
 description: "A lightweight ontology for consistent identification and description of human cohorts."
 keywords: ["ontology"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/EBISPOT/cohort-ontology"]
 sources:
   - url: https://github.com/EBISPOT/cohort-ontology/blob/30d25a347d904d3adc0770492fa04edf8a0c9a0d/coho.owl

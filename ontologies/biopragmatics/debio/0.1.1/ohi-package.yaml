@@ -16,6 +16,7 @@ publishers:
     link: "https://biopragmatics.github.io"
 description: "A repository for the TSV-based, decentralized, community-curated curation of terms, properties, and relations that get turned into OBO, OWL, and OBO Graph JSON."
 keywords: ["ontology"]
+domains: [molecular-and-cell-biology, health-and-medicine]
 originalSources: ["https://github.com/biopragmatics/debio", "https://biopragmatics.github.io/debio"]
 sources:
   - url: https://github.com/biopragmatics/debio/blob/v0.1.1/releases/current/debio.owl

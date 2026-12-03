@@ -18,6 +18,7 @@ contributors:
   - name: "Ivan Spajić"
 description: "SAREF extension for the maritime domain: vessels, ports and their equipment."
 keywords: ["maritime", "IoT", "shipping"]
+domains: [sensors-and-devices, mobility-and-transport]
 originalSources: ["https://saref.etsi.org/saref4mari"]
 sources:
   - url: https://saref.etsi.org/saref4mari/v1.1.1/saref4mari.ttl

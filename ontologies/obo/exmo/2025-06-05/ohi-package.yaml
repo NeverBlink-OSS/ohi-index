@@ -26,6 +26,7 @@ publishers:
     link: "https://github.com/Exercise-Medicine-Ontology"
 description: "A core reference ontology built upon BFO about exercise medicine and it contains the related terms for healthy people, people with chronic conditions and people living with diability to exercise."
 keywords: ["health", "OBO"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/Exercise-Medicine-Ontology/EXMO"]
 publications:
   - title: "Core reference ontology for individualized exercise prescription"

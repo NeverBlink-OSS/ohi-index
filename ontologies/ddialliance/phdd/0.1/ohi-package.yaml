@@ -19,6 +19,7 @@ contributors:
   - name: "Richard Cyganiak"
 description: "Physical data description (PHDD) of existing or published data (tables) in a rectangular format."
 keywords: ["CSV"]
+domains: [data-and-metadata]
 originalSources: ["http://www.ddialliance.org/Specification/RDF/PHDD"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/phdd/versions/2014-05-25.n3

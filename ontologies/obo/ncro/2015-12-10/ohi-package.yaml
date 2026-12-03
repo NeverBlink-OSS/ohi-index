@@ -22,6 +22,7 @@ contributors:
   - name: "Asiyah Yu Lin"
 description: "An ontology for non-coding RNA, both of biological origin, and engineered."
 keywords: ["investigations", "OBO"]
+domains: [molecular-and-cell-biology]
 originalSources: ["https://github.com/OmniSearch/ncro", "http://omnisearch.soc.southalabama.edu/w/index.php/Ontology"]
 sources:
   - url: https://github.com/OmniSearch/ncro/blob/abd363fe32db52cf4245c370c5ba7bb00b9ce4dc/build/ncro-all-in-one.owl

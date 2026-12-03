@@ -18,6 +18,7 @@ contributors:
   - name: "ODRL Community Group"
 description: "Open Digital Rights Language vocabulary for policies of permissions, prohibitions and duties over assets."
 keywords: ["rights", "policies", "licensing"]
+domains: [law-and-regulation]
 originalSources: ["https://www.w3.org/TR/odrl-vocab"]
 sources:
   - url: https://www.w3.org/ns/odrl/2/ODRL21.ttl

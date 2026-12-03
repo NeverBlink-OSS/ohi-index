@@ -16,6 +16,7 @@ publishers:
     link: "https://github.com/NASA-IMPACT"
 description: "The Science Data Discovery Ontology (sddo) is being developed to provide a semantic foundation for the discovery of information managed by NASA's Science Mission Directorate."
 keywords: ["ontology"]
+domains: [data-and-metadata, science-and-research]
 originalSources: ["https://github.com/NASA-IMPACT/sddo"]
 sources:
   - url: https://github.com/NASA-IMPACT/sddo/blob/v2022-01-14/sddo.owl

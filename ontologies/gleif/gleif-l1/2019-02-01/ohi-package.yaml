@@ -21,6 +21,7 @@ contributors:
   - name: "Pete Rivett"
 description: "Ontology for legal entity identifier registration."
 keywords: ["People"]
+domains: [economy-and-finance]
 originalSources: ["https://www.gleif.org/ontology/L1"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/gleif-L1/versions/2019-02-01.n3

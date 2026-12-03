@@ -21,6 +21,7 @@ contributors:
   - name: "Paul Fabry"
 description: "HEPRO is an ontology of informational entities and processes related to health procedures and health activities."
 keywords: ["ontology"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/OpenLHS/HEPRO", "https://openlhs.github.io/HEPRO"]
 sources:
   - url: https://github.com/OpenLHS/HEPRO/blob/v2023-04-27/HEPRO.owl

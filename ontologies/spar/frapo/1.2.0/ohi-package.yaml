@@ -21,6 +21,7 @@ contributors:
     link: "https://orcid.org/0000-0002-0799-1527"
 description: "Ontology of research funding, grants, projects and their administration."
 keywords: ["research funding", "projects", "grants"]
+domains: [science-and-research]
 originalSources: ["https://github.com/SPAROntologies/frapo"]
 sources:
   - url: https://sparontologies.github.io/frapo/2026-08-14/frapo.xml

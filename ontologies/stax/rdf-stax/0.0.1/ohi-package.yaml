@@ -16,6 +16,7 @@ publishers:
     link: "https://ostrzyciel.eu"
 description: "RDF Stream Taxonomy: a taxonomy of the types of RDF streams."
 keywords: ["RDF streams", "streaming", "taxonomies"]
+domains: [software-and-computing]
 originalSources: ["https://github.com/RDF-STaX/rdf-stax.github.io"]
 sources:
   - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt

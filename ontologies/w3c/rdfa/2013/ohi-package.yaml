@@ -16,6 +16,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "W3C vocabulary for RDFa prefixes, terms and default vocabularies."
 keywords: ["RDFa", "web"]
+domains: [knowledge-representation]
 originalSources: ["https://www.w3.org/TR/rdfa-core"]
 sources:
   - url: https://www.w3.org/ns/rdfa.ttl

@@ -22,6 +22,7 @@ publishers:
     contact: "abyrd@conveyal.com"
 description: "This ontology is a translation of the General Transit Feed Specification towards URIs."
 keywords: ["Travel"]
+domains: [mobility-and-transport]
 originalSources: ["https://github.com/OpenTransport/vocabulary"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/gtfs/versions/2014-10-23.n3

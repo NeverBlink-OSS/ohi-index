@@ -18,6 +18,7 @@ publishers:
     link: "https://griis.ca"
 description: "An ontology to describe entities related to cardiovascular diseases."
 keywords: ["health", "OBO"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/OpenLHS/CVDO"]
 sources:
   - url: https://github.com/OpenLHS/CVDO/blob/aee6b37304001df936cd25273b5ef5045c30a3ae/cvdo.owl

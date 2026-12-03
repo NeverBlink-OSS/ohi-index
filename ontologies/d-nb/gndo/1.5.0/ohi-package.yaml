@@ -16,6 +16,7 @@ publishers:
     link: "https://www.dnb.de/"
 description: "GND stands for \"Gemeinsame Normdatei\" (Integrated Authority File) and offers a broad range of elements to describe authorities."
 keywords: ["Catalogs"]
+domains: [cultural-heritage]
 originalSources: ["https://d-nb.info/standards/elementset/gnd"]
 sources:
   - url: https://d-nb.info/standards/elementset/gnd.ttl

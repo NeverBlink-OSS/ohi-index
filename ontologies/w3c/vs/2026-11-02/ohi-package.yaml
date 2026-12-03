@@ -19,6 +19,7 @@ contributors:
   - name: "Pierre-Yves Vandenbussche"
 description: "An RDF vocabulary for relating SW vocabulary terms to their status."
 keywords: ["Metadata"]
+domains: [knowledge-representation]
 originalSources: ["https://www.w3.org/2003/06/sw-vocab-status/note"]
 sources:
   - url: https://www.w3.org/2003/06/sw-vocab-status/ns

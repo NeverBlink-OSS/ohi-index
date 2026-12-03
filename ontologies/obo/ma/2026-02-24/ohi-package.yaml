@@ -16,6 +16,7 @@ publishers:
     link: "https://www.informatics.jax.org/"
 description: "A structured controlled vocabulary of the adult anatomy of the mouse (Mus)."
 keywords: ["anatomy and development", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/obophenotype/adult-mouse-anatomy-ontology"]
 sources:
   - url: https://github.com/obophenotype/adult-mouse-anatomy-ontology/blob/5cd7d03b30c520c1ef535faf747c9e6344307eea/ma.owl

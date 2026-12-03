@@ -18,6 +18,7 @@ contributors:
   - name: "W3C Semantic Web Deployment Working Group"
 description: "SKOS extension that treats labels as resources of their own."
 keywords: ["SKOS", "labels", "thesauri"]
+domains: [knowledge-representation]
 originalSources: ["https://www.w3.org/TR/skos-reference"]
 sources:
   - url: https://www.w3.org/2009/08/skos-reference/skos-xl.rdf

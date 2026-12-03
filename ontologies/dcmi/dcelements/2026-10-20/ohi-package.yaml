@@ -16,6 +16,7 @@ publishers:
     link: "https://www.dublincore.org/"
 description: "The fifteen Dublin Core elements, such as title, creator, subject and date."
 keywords: ["metadata", "Dublin Core"]
+domains: [data-and-metadata]
 originalSources: ["https://www.dublincore.org/specifications/dublin-core/dcmi-terms"]
 sources:
   - url: https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_elements.ttl

@@ -16,6 +16,7 @@ publishers:
     link: "https://www.entsoe.eu/"
 description: "This vocabulary is describing the object registry profile."
 keywords: ["CIM", "power grid", "ENTSO-E", "network codes"]
+domains: [energy]
 originalSources: ["https://github.com/entsoe/application-profiles-library"]
 sources:
   - url: https://github.com/entsoe/application-profiles-library/blob/ncp2.4.0/NCP/RDFS/ObjectRegistry-AP-Voc-RDFS2020.rdf

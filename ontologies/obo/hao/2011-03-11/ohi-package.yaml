@@ -17,6 +17,7 @@ publishers:
     link: "http://hymao.org"
 description: "A structured controlled vocabulary of the anatomy of the Hymenoptera (bees, wasps, and ants)."
 keywords: ["anatomy and development", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/hymao/hao", "http://hymao.org"]
 publications:
   - title: "A gross anatomy ontology for hymenoptera"

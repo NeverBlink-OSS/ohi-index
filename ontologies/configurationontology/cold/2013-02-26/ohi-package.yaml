@@ -18,6 +18,7 @@ publishers:
     link: "https://www.renaultgroup.com/"
 description: "Ontology for the description of customizable products."
 keywords: ["eBusiness"]
+domains: [commerce-and-trade, manufacturing-and-engineering]
 originalSources: ["https://doc.rplug.renault.com/car-configurator/cold/configurationontology/configurationontology.html"]
 sources:
   - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt

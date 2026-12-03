@@ -22,6 +22,7 @@ publishers:
     link: "https://wiki.dnb.de/display/DINIAGKIM"
 description: "This ontology is a formal representation that captures the fundamental concepts and their relationships to one another in the field of curriculum design and implementation of the German school system."
 keywords: ["ontology"]
+domains: [education]
 originalSources: ["https://github.com/dini-ag-kim/school-curriculum-pg"]
 sources:
   - url: https://github.com/dini-ag-kim/school-curriculum-pg/blob/83986be8a33bd5147afeddf1d2bfe6f062b63c8f/lp.owl

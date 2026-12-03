@@ -16,6 +16,7 @@ publishers:
     link: "https://www.ontotext.com/"
 description: "Upper-level ontology with extensions to handle Linked Open Data (LOD)."
 keywords: ["PROTON"]
+domains: [foundational-ontologies]
 originalSources: ["http://www.ontotext.com/proton-ontology"]
 sources:
   - url: https://www.ontotext.com/proton/protonext.ttl

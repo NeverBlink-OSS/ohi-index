@@ -17,6 +17,7 @@ publishers:
     link: "http://www.sequenceontology.org"
 description: "A structured controlled vocabulary for sequence annotation, for the exchange of annotation data and for the description of sequence objects in databases."
 keywords: ["chemistry and biochemistry", "biological sequence", "OBO"]
+domains: [molecular-and-cell-biology]
 originalSources: ["https://github.com/The-Sequence-Ontology/SO-Ontologies", "http://www.sequenceontology.org"]
 publications:
   - title: "The Sequence Ontology: a tool for the unification of genome annotations."

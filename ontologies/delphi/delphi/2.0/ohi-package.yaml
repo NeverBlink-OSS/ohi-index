@@ -15,6 +15,7 @@ publishers:
     link: "https://fractastical.org"
 description: "The vocabulary (T-Box) used by Project Delphi / Science Oracle (scienceoracle.com) to represent scientific papers, the propositions drawn from them or synthesised across them, the economic predictions attached to those propositions, and the probabilistic assessments that a panel of independent software agents assign to them."
 keywords: ["Science", "Provenance", "Nanopublications"]
+domains: [science-and-research]
 originalSources: ["https://github.com/fractastical/project-delphi-ontology"]
 sources:
   - url: https://raw.githubusercontent.com/fractastical/project-delphi-ontology/v2.0/delphi.ttl

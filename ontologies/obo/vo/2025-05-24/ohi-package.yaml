@@ -55,6 +55,7 @@ contributors:
   - name: "Shunzhou Deng"
 description: "VO is a biomedical ontology in the domain of vaccine and vaccination."
 keywords: ["health", "OBO"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/vaccineontology/VO", "https://violinet.org/vaccineontology"]
 publications:
   - title: "Ontology representation and analysis of vaccine formulation and administration and their effects on vaccine immune responses"

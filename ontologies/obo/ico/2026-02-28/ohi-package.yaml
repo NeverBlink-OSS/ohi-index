@@ -41,6 +41,7 @@ contributors:
   - name: "William D. Duncan"
 description: "An ontology of clinical informed consents."
 keywords: ["investigations", "informed consent", "OBO"]
+domains: [health-and-medicine, law-and-regulation]
 originalSources: ["https://github.com/ICO-ontology/ICO"]
 sources:
   - url: https://github.com/ICO-ontology/ICO/blob/f5fad837693a9d66faf52b0e6a71133337dc9ae2/ico.owl

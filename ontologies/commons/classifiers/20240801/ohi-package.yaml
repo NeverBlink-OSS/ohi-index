@@ -19,6 +19,7 @@ contributors:
   - name: "Pete Rivett"
 description: "Classifiers and classification schemes for categorizing things."
 keywords: ["classification", "taxonomies"]
+domains: [knowledge-representation]
 originalSources: ["https://www.omg.org/spec/Commons"]
 sources:
   - url: https://www.omg.org/spec/Commons/20240801/Classifiers.rdf

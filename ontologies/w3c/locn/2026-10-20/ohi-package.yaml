@@ -18,6 +18,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "Vocabulary for locations: places, addresses and geometries."
 keywords: ["locations", "addresses", "geography"]
+domains: [geography-and-places]
 originalSources: ["https://www.w3.org/ns/locn"]
 sources:
   - url: https://uri.semic.eu/w3c/ns/locn.ttl

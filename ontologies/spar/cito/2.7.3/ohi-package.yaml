@@ -23,6 +23,7 @@ contributors:
     link: "https://orcid.org/0000-0002-5156-2703"
 description: "Ontology of citations and the reasons for them, such as agreeing with, extending or disputing a work."
 keywords: ["citations", "scholarly publications"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/cito"]
 sources:
   - url: https://sparontologies.github.io/cito/2017-10-30/cito.xml

@@ -19,6 +19,7 @@ contributors:
     link: "https://www.unibo.it/sitoweb/silvio.peroni/en"
 description: "Ontology of research funding, grants, projects and their administration."
 keywords: ["research funding", "projects", "grants"]
+domains: [science-and-research]
 originalSources: ["https://github.com/SPAROntologies/frapo"]
 sources:
   - url: https://sparontologies.github.io/frapo/2017-09-04/frapo.xml

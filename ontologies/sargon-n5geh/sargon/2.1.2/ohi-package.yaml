@@ -18,6 +18,7 @@ contributors:
   - name: "Raúl García-Castro"
 description: "SARGON (SmArt eneRGy dOmain oNtology) is an open-source effort to define semantic descriptions of the smart assets in building automation and smart grid and the relationships between them."
 keywords: ["engineering", "nfdi4energy", "ontology"]
+domains: [energy]
 originalSources: ["https://sargon-n5geh.netlify.app"]
 sources:
   - url: https://sargon-n5geh.netlify.app/ontologies/Sargon.owl

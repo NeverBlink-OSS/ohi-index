@@ -22,6 +22,7 @@ publishers:
     link: "http://www.isi.edu/~gil/"
 description: "Wf-invoc is a simple profile of the P-plan ontology to describe how workflow steps are invoked within a workflow execution."
 keywords: ["Methods"]
+domains: [software-and-computing, data-and-metadata]
 originalSources: ["http://www.opmw.org/model/wf-invocation"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/wf-invoc/versions/2013-05-17.n3

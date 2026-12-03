@@ -18,6 +18,7 @@ contributors:
   - name: "Elisa Kendall"
 description: "Mapping from the OMG Commons Dates and Times ontology to W3C OWL-Time."
 keywords: ["OMG Commons", "time", "mapping"]
+domains: [time-and-events]
 originalSources: ["https://www.omg.org/spec/Commons"]
 sources:
   - url: https://www.omg.org/spec/Commons/20250801/MappingDatesAndTimesToOWLTime.rdf

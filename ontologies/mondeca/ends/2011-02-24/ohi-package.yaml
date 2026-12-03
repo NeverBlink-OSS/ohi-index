@@ -15,6 +15,7 @@ publishers:
     link: "http://dbpedia.org/resource/Mondeca"
 description: "Endpoint Status vocabulary intends to describe endpoint availability."
 keywords: ["API"]
+domains: [software-and-computing]
 originalSources: ["http://labs.mondeca.com/vocab/endpointStatus/index.html"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/ends/versions/2011-02-24.n3

@@ -26,6 +26,7 @@ contributors:
   - name: "Aimee Stewart"
 description: "The ELSEWeb EDAC ontology describes datasets published by EDAC."
 keywords: ["Catalogs", "Support"]
+domains: [earth-and-environment, data-and-metadata]
 originalSources: ["http://elseweb.cybershare.utep.edu/ontologies"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/edac/versions/2015-09-24.n3

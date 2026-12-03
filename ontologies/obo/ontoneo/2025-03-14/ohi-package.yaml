@@ -23,6 +23,7 @@ contributors:
   - name: "Zilma Silveira Nogueira Reis"
 description: "The Obstetric and Neonatal Ontology is a structured controlled vocabulary to provide a representation of the data from electronic health records (EHRs) involved in the care of the pregnant woman, and of her baby."
 keywords: ["health", "OBO"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/ontoneo-project/Ontoneo", "https://ontoneo.com"]
 publications:
   - title: "OntONeo: The Obstetric and Neonatal Ontology"

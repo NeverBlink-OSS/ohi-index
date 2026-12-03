@@ -16,6 +16,7 @@ publishers:
     link: "https://www.bristol.ac.uk/alspac/"
 description: "This repo is for the schema of alspac data catalogues and meta data for alspac data sets."
 keywords: ["Schema"]
+domains: [data-and-metadata, health-and-medicine]
 originalSources: ["https://github.com/alspac/alspac-data-catalogue-schema"]
 sources:
   - url: https://github.com/alspac/alspac-data-catalogue-schema/blob/f05e67d9fa9331d02d10a847256a5f0a8eafa780/src/alspac_data_catalogue_schema/schema/alspac_data_catalogue_schema.yaml

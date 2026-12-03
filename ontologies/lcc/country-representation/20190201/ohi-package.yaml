@@ -16,6 +16,7 @@ publishers:
     link: "https://www.omg.org/"
 description: "Countries, their subdivisions and the code sets that identify them."
 keywords: ["OMG LCC", "countries", "subdivisions"]
+domains: [geography-and-places]
 originalSources: ["https://www.omg.org/spec/LCC"]
 sources:
   - url: https://www.omg.org/spec/LCC/20190201/Countries/CountryRepresentation.rdf

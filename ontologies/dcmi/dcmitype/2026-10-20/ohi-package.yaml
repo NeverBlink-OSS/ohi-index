@@ -16,6 +16,7 @@ publishers:
     link: "https://www.dublincore.org/"
 description: "Dublin Core classes for the type of a resource, such as text, image or dataset."
 keywords: ["metadata", "Dublin Core", "resource types"]
+domains: [data-and-metadata]
 originalSources: ["https://www.dublincore.org/specifications/dublin-core/dcmi-terms"]
 sources:
   - url: https://www.dublincore.org/specifications/dublin-core/dcmi-terms/dublin_core_type.ttl

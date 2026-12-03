@@ -16,6 +16,7 @@ publishers:
     link: "https://www.fundacionctic.org/"
 description: "The objective of this vocabulary is to describe the vote process and results."
 keywords: ["Government"]
+domains: [government-and-public-sector]
 originalSources: ["https://lov.linkeddata.es/dataset/vocabs/elec"]
 sources:
   - url: https://creativecommons.org/licenses/by-nc-sa/3.0/legalcode.txt

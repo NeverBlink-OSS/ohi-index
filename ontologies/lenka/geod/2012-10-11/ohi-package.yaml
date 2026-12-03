@@ -16,6 +16,7 @@ publishers:
     link: "https://www.uio.no/"
 description: "Vocabulary describing the administrative subdivision of Norway."
 keywords: ["Geography"]
+domains: [geography-and-places, government-and-public-sector]
 originalSources: ["http://vocab.lenka.no/geo-deling.html"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/geod/versions/2012-10-11.n3

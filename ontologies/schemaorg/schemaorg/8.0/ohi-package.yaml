@@ -16,6 +16,7 @@ publishers:
     link: "https://schema.org/"
 description: "Schema.org vocabulary for structured data on the web, with all its sections and retired terms."
 keywords: ["web", "structured data", "search engines"]
+domains: [data-and-metadata, software-and-computing]
 originalSources: ["https://github.com/schemaorg/schemaorg"]
 sources:
   - url: https://github.com/schemaorg/schemaorg/blob/70a8dc0bf6d1ee89baf694932a751eb774a2ca2c/data/releases/8.0/all-layers.ttl

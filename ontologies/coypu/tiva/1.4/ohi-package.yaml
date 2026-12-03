@@ -20,6 +20,7 @@ contributors:
   - name: "Nils Steinert"
 description: "An ontology for modeling international trade flows."
 keywords: ["coypu", "economics", "ontology"]
+domains: [commerce-and-trade]
 originalSources: ["https://gitlab.com/coypu-project/coy-ontology"]
 sources:
   - url: https://gitlab.com/coypu-project/coy-ontology/-/raw/main/ontology/indicators/valueandtradeflows.ttl

@@ -22,6 +22,7 @@ contributors:
   - name: "Taras Günther"
 description: "The health Surveillance Ontology (HSO) focuses on \"surveillance system level data\", that is, data outputs from surveillance activities, such as number of samples collected, cases observed, etc."
 keywords: ["health", "OBO"]
+domains: [health-and-medicine]
 originalSources: ["https://github.com/SVA-SE/HSO"]
 sources:
   - url: https://github.com/SVA-SE/HSO/blob/2cb6a9badc1e5a33369ffcc28928d4ac99efc71e/hso.owl

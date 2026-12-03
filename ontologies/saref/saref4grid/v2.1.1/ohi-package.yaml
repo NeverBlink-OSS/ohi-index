@@ -18,6 +18,7 @@ publishers:
     link: "https://www.etsi.org/"
 description: "SAREF extension for the smart grid: meters, metering data and grid devices."
 keywords: ["energy", "smart grid", "IoT"]
+domains: [sensors-and-devices, energy]
 originalSources: ["https://saref.etsi.org/saref4grid"]
 sources:
   - url: https://saref.etsi.org/saref4grid/v2.1.1/saref4grid.ttl

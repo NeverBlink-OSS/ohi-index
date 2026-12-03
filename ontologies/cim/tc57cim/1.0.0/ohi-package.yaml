@@ -20,6 +20,7 @@ contributors:
     link: "https://github.com/bartkl"
 description: "IEC TC57 CIM for power system and electricity grid data."
 keywords: ["energy", "power grid", "utilities"]
+domains: [energy]
 originalSources: ["https://github.com/netbeheernederland/tc57cim"]
 sources:
   - url: https://github.com/netbeheernederland/tc57cim/blob/v1.0.0/LICENSE

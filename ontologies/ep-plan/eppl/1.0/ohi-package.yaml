@@ -17,6 +17,7 @@ publishers:
     link: "https://trustlens.org/"
 description: "PROV extension for linking Plans and parts of plans to their respective executions."
 keywords: ["IoT", "Methods"]
+domains: [data-and-metadata]
 originalSources: ["https://github.com/TrustLens/EP-PLAN"]
 sources:
   - url: https://trustlens.github.io/EP-PLAN/ontologies/ep-plan.ttl

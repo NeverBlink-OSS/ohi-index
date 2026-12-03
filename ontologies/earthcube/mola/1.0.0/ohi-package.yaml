@@ -17,6 +17,7 @@ publishers:
     link: "https://www.earthcube.org/resource_registry"
 description: "The Data Model Language Controlled Vocabulary was created for NSF's EarthCube Program's Resource Registry."
 keywords: ["metamodel", "ontology"]
+domains: [knowledge-representation]
 originalSources: ["https://github.com/earthcubearchitecture-ecresourcereg/mola", "http://cor.esipfed.org/ont/earthcube/mola"]
 sources:
   - url: https://github.com/earthcubearchitecture-ecresourcereg/mola/blob/ed7e6e4b42cd9b26b8aeab8af0a4e28569a6f7ec/mola.ttl

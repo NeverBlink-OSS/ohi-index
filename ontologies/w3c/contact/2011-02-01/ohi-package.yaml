@@ -15,6 +15,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "Utility concepts for everyday life."
 keywords: ["People"]
+domains: [people-and-organizations]
 originalSources: ["https://www.w3.org/2000/10/swap/pim/contact"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/con/versions/2011-02-01.n3

@@ -16,6 +16,7 @@ publishers:
     link: "https://github.com/mapping-commons"
 description: "The Semantic Mapping Vocabulary provides and defines terms used for creating and maintaining semantic mappings, in particular mapping metadata."
 keywords: ["ontology"]
+domains: [knowledge-representation]
 originalSources: ["https://github.com/mapping-commons/semantic-mapping-vocabulary", "https://mapping-commons.github.io/semantic-mapping-vocabulary"]
 publications:
   - title: "A Simple Standard for Ontological Mappings 2022: Updates of data model and outlook"

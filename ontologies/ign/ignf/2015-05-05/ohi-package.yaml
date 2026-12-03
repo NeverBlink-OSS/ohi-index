@@ -20,6 +20,7 @@ contributors:
     link: "http://www.eurecom.fr/~troncy/"
 description: "Codes for describing coordinates reference systems consistently with ISO TC/211."
 keywords: ["Geography"]
+domains: [geography-and-places]
 originalSources: ["https://data.ign.fr/def/ignf"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/ignf/versions/2015-05-05.n3

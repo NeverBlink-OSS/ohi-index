@@ -16,6 +16,7 @@ publishers:
     link: "https://www.ebi.ac.uk/spot/"
 description: "The Clytia hemisphaerica Development and Anatomy Ontology (CLYH) describes the anatomical and developmental features of the Clytia hemisphaerica life cycle."
 keywords: ["anatomy and development", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/EBISPOT/clyh_ontology"]
 sources:
   - url: https://github.com/EBISPOT/clyh_ontology/blob/v28-05-20/clyh.owl

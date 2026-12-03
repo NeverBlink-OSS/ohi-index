@@ -16,6 +16,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "RDF Schema terms for classes, properties, domains and ranges."
 keywords: ["RDF Schema", "semantic web"]
+domains: [knowledge-representation]
 originalSources: ["https://www.w3.org/TR/rdf-schema"]
 sources:
   - url: https://www.w3.org/2000/01/rdf-schema

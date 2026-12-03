@@ -29,6 +29,7 @@ contributors:
     link: "https://orcid.org/0000-0003-3679-145X"
 description: "The GESAH Graphic Arts Ontology is designed for the inventory, classification and structured description of works on paper."
 keywords: ["architecture", "history", "nfdi4culture", "ontology"]
+domains: [arts-and-music, cultural-heritage]
 originalSources: ["https://github.com/tibonto/gesah", "https://sah.tib.eu"]
 sources:
   - url: https://github.com/tibonto/gesah/blob/3de03d429f22786636844aa2c8eb303e4a86eddb/gesah.ttl

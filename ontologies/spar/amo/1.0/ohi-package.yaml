@@ -18,6 +18,7 @@ publishers:
     link: "https://opencitations.net/"
 description: "Ontology of the Toulmin argument model: claims, evidence, warrants and rebuttals."
 keywords: ["argumentation", "rhetoric"]
+domains: [publishing-and-scholarly-communication]
 originalSources: ["https://github.com/SPAROntologies/amo"]
 sources:
   - url: https://sparontologies.github.io/amo/2011-05-04/amo.xml

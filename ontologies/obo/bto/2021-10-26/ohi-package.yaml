@@ -16,6 +16,7 @@ publishers:
     link: "https://www.brenda-enzymes.org"
 description: "A structured controlled vocabulary for the source of an enzyme comprising tissues, cell lines, cell types and cell cultures."
 keywords: ["anatomy and development", "OBO"]
+domains: [organisms-and-anatomy, molecular-and-cell-biology]
 originalSources: ["https://github.com/BRENDA-Enzymes/BTO", "http://www.brenda-enzymes.org"]
 publications:
   - title: "The BRENDA Tissue Ontology (BTO): the first all-integrating ontology of all organisms for enzyme sources"

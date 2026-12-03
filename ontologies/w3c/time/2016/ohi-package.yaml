@@ -26,6 +26,7 @@ contributors:
     link: "https://orcid.org/0000-0001-8269-8171"
 description: "W3C and OGC ontology of temporal concepts: instants, intervals, durations and positions on calendars and clocks."
 keywords: ["time", "temporal", "calendars"]
+domains: [time-and-events]
 originalSources: ["https://www.w3.org/TR/owl-time"]
 sources:
   - url: https://www.w3.org/2006/time

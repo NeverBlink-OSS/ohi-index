@@ -16,6 +16,7 @@ publishers:
     link: "https://sed-ml.org/"
 description: "A classification of algorithms for simulating biology, their parameters, and their outputs."
 keywords: ["simulation", "systems biology", "computational biology", "mathematical modeling", "numerical simulation", "simulation algorithms", "OBO"]
+domains: [molecular-and-cell-biology, mathematics-and-statistics]
 originalSources: ["https://github.com/SED-ML/KiSAO"]
 publications:
   - title: "Controlled vocabularies and semantics in systems biology"

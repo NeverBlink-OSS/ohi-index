@@ -25,6 +25,7 @@ contributors:
   - name: "Barry Smith"
 description: "The Ontology of Host-Microbiome Interactions aims to ontologically represent and standardize various entities and relations related to microbiomes, microbiome host organisms (e.g., human and mouse), and the interactions between the hosts and microbiomes at different conditions."
 keywords: ["organisms", "OBO"]
+domains: [molecular-and-cell-biology, organisms-and-anatomy]
 originalSources: ["https://github.com/OHMI-ontology/OHMI"]
 sources:
   - url: https://github.com/OHMI-ontology/OHMI/blob/2019-05-28/ohmi.owl

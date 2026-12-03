@@ -16,6 +16,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "An entry sub-ontology of time (OWL-Time)."
 keywords: ["Time"]
+domains: [time-and-events]
 originalSources: ["https://www.w3.org/2006/time-entry"]
 sources:
   - url: https://www.w3.org/2006/time-entry

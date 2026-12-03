@@ -16,6 +16,7 @@ publishers:
     link: "https://opencitations.net/"
 description: "Small ontology for describing errors."
 keywords: ["errors"]
+domains: [software-and-computing]
 originalSources: ["https://github.com/SPAROntologies/error"]
 sources:
   - url: https://sparontologies.github.io/error/2010-11-29/error.xml

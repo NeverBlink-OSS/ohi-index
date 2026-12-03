@@ -21,6 +21,7 @@ contributors:
     link: "http://aksw.org/MarvinFrommhold"
 description: "A vocabulary & data model for describing RDF changes and revisions."
 keywords: ["RDF"]
+domains: [data-and-metadata]
 originalSources: ["https://github.com/eccenca/eccrev-vocab"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/eccrev/versions/2016-03-14.n3

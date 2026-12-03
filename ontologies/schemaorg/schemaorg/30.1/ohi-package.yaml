@@ -25,6 +25,7 @@ contributors:
     link: "http://purl.org/goodrelations/"
 description: "Schema.org vocabulary for structured data on the web, with all its sections and retired terms."
 keywords: ["web", "structured data", "search engines"]
+domains: [data-and-metadata, software-and-computing]
 originalSources: ["https://github.com/schemaorg/schemaorg"]
 sources:
   - url: https://github.com/schemaorg/schemaorg/blob/e5133e06d01e9acb677dd42370b82d3feccf7aca/data/releases/30.1/schemaorg-all-https.ttl

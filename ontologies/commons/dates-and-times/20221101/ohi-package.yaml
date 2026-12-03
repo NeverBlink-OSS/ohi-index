@@ -20,6 +20,7 @@ contributors:
   - name: "Pete Rivett"
 description: "Dates, times, durations and recurring time intervals, as used in business."
 keywords: ["OMG Commons", "dates", "time"]
+domains: [time-and-events]
 originalSources: ["https://www.omg.org/spec/Commons"]
 sources:
   - url: https://www.omg.org/spec/Commons/20221101/DatesAndTimes.rdf

@@ -16,6 +16,7 @@ publishers:
     link: "https://www.adaptcentre.ie/"
 description: "GDPRov is an OWL2 ontology to express provenance metadata of consent and data lifecycles towards documenting compliance for GDPR."
 keywords: ["People", "Quality", "Society"]
+domains: [law-and-regulation, data-and-metadata]
 originalSources: ["https://openscience.adaptcentre.ie/ontologies/GDPRov/docs/ontology"]
 sources:
   - url: https://lov.linkeddata.es/dataset/vocabs/gdprov/versions/2018-04-06.n3

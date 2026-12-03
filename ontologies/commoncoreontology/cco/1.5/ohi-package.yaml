@@ -24,6 +24,7 @@ publishers:
     link: "https://cubrc.org"
 description: "A stand-alone file containing the eleven mid-level Common Core ontologies plus BFO. Provided for use-cases where one file representing a specific release of CCO and its imports is desirable."
 keywords: ["mid-level ontology", "BFO"]
+domains: [foundational-ontologies]
 originalSources: ["https://github.com/CommonCoreOntology/CommonCoreOntologies", "https://commoncoreontology.github.io/cco-webpage/"]
 publications:
   - title: "Mark Jensen, Giacomo De Colle, Sean Kindya, Cameron More, Alexander P. Cox, and John Beverley. The Common Core Ontologies. arXiv, 2024."

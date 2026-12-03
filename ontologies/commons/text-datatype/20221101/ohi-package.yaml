@@ -19,6 +19,7 @@ contributors:
   - name: "Evren Sirin"
 description: "Datatype for text that combines strings and language-tagged strings."
 keywords: ["datatypes", "text"]
+domains: [knowledge-representation]
 originalSources: ["https://www.omg.org/spec/Commons"]
 sources:
   - url: https://www.omg.org/spec/Commons/20221101/TextDatatype.rdf

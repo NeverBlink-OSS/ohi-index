@@ -16,6 +16,7 @@ publishers:
     link: "https://theworldavatar.io"
 description: "The Ontology for Sea Level is developed to represent information about sea level."
 keywords: ["ontology", "worldavatar"]
+domains: [earth-and-environment]
 originalSources: ["https://github.com/TheWorldAvatar/ontology", "https://theworldavatar.io"]
 sources:
   - url: https://github.com/TheWorldAvatar/ontology/blob/ec488b26e34d444fbf624833fe6c2660e0ce1b29/ontology/ontosealevel/OntoSeaLevel.owl

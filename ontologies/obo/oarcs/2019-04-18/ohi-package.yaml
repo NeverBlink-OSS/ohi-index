@@ -17,6 +17,7 @@ publishers:
     link: "https://github.com/aszool"
 description: "OArCS is an ontology describing the Arthropod ciruclatory system."
 keywords: ["anatomy and development", "OBO"]
+domains: [organisms-and-anatomy]
 originalSources: ["https://github.com/aszool/oarcs"]
 sources:
   - url: https://github.com/aszool/oarcs/blob/29c0366a8fea204fdfc71ede8dc7873fb57318dd/src/ontology/oarcs.owl

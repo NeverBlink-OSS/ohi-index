@@ -16,6 +16,7 @@ publishers:
     link: "https://coypu.org/"
 description: "Crisis and hazard related taxonomy developed by CRED for disaster preparedness and humanitarian actions at national and international level."
 keywords: ["coypu", "earth sciences", "life sciences, biology", "ontology"]
+domains: [earth-and-environment, public-safety-and-emergencies]
 originalSources: ["https://gitlab.com/coypu-project/coy-ontology", "https://schema.coypu.org/em-dat/1.0"]
 sources:
   - url: https://gitlab.com/coypu-project/coy-ontology/-/raw/main/ontology/events/em-dat.ttl

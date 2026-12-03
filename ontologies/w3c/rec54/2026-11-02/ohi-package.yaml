@@ -16,6 +16,7 @@ publishers:
     link: "https://www.w3.org/"
 description: "This is (the start of) an event-based model of the W3C process; e.g."
 keywords: ["Metadata"]
+domains: [data-and-metadata]
 originalSources: ["https://www.w3.org/2001/02pd/rec54"]
 sources:
   - url: https://www.w3.org/2001/02pd/rec54

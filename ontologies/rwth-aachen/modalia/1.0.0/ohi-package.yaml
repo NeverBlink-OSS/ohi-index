@@ -22,6 +22,7 @@ contributors:
   - name: "Frank Lange"
 description: "The aim of DALIA project is to build a platform for learning material for Research Data Management (RDM) and Data Science."
 keywords: ["educational resources", "educational science", "ontology"]
+domains: [education, science-and-research]
 originalSources: ["https://dalia.pages.rwth-aachen.de/dalia-ontology", "https://git.rwth-aachen.de/dalia/dalia-ontology"]
 sources:
   - url: https://git.rwth-aachen.de/dalia/dalia-ontology/-/raw/main/MoDalia.ttl

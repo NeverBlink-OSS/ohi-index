@@ -16,6 +16,7 @@ publishers:
     link: "http://borg.kaust.edu.sa"
 description: "Metrical units for use in conjunction with PATO."
 keywords: ["phenotype", "OBO"]
+domains: [units-and-measurement]
 originalSources: ["https://github.com/bio-ontology-research-group/unit-ontology"]
 publications:
   - title: "The Units Ontology: a tool for integrating units of measurement in science"
