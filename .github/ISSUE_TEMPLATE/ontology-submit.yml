@@ -75,7 +75,7 @@ body:
       label: Ontology file
       description: >-
         Only when the ontology file has no URL that answers 200 without a redirect. Attach it here, up to 25 MB; it is stored in the package folder.
-        GitHub accepts `.xml`, `.json`, `.yaml`, `.yml` and `.txt` files as they are. Put any other file, such as `.ttl`, `.owl` or `.rdf`, in a `.zip` or `.gz` archive.
+        GitHub accepts `.xml`, `.json`, `.yaml`, `.yml` and `.txt` files as they are. Put any other file, such as `.ttl`, `.owl` or `.rdf`, in a `.zip` archive.
   - type: dropdown
     id: language
     attributes:
