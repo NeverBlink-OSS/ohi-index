@@ -104,7 +104,7 @@ body:
     id: licenses
     attributes:
       label: Licenses
-      description: License names or standard identifiers such as `Apache-2.0`, of this release. Use [SPDX identifiers](https://spdx.org/licenses/) if possible, separated by commas. The license must allow redistribution and derivative works.
+      description: License names or standard identifiers such as `Apache-2.0`, of this release. If possible, use [SPDX identifiers](https://spdx.org/licenses/), separated by commas. The license must allow redistribution and derivative works.
       placeholder: CC-BY-4.0
     validations:
       required: true
@@ -233,18 +233,6 @@ body:
         - op: replace
           path: /default_prefix
           value: example
-
-  - type: input
-    id: revises
-    attributes:
-      label: Revises version
-      description: The published version this revision replaces. Only for a revision, which fixes an already published release in a new version named `<original version>-revision-<id>`, such as `1.0.0-revision-2026-12-31`.
-      placeholder: 1.0.0
-  - type: textarea
-    id: revisionReason
-    attributes:
-      label: Revision reason
-      description: Only for a revision. Reason why this revision was created.
 
   - type: textarea
     id: notes
