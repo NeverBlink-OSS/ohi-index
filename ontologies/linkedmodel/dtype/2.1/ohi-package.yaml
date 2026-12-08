@@ -1,0 +1,25 @@
+namespace: linkedmodel
+name: dtype
+version: "2.1"
+language: owl
+syntax: rdfxml
+roots: [dtype.rdf]
+licenses: ["CC-BY-SA-3.0-US"]
+licenseFiles: [legalcode.txt]
+dependencies: ["linkedmodel/vaem@2.0"]
+title: "Datatype Ontology"
+authors:
+  - name: "LinkedModel.org"
+    link: "https://www.linkedmodel.org/"
+publishers:
+  - name: "LinkedModel.org"
+    link: "https://www.linkedmodel.org/"
+description: "The ontology \"dtype\" provides a specification of simple data types such as enumerations and codelists."
+keywords: ["LinkedModel", "datatypes", "enumerations", "code lists"]
+domains: [data-and-metadata, knowledge-representation]
+originalSources: ["https://www.linkedmodel.org/schema/dtype"]
+sources:
+  - url: https://www.linkedmodel.org/schema/dtype
+    name: dtype.rdf
+    sha256: "361e931328660f0c982274d4097de93a16872bc007093974d75bb1c7778a6e78"
+    size: 23951

@@ -1,0 +1,28 @@
+namespace: qudt
+name: schema
+version: "3.2.1"
+language: owl
+syntax: turtle
+roots: [schema.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [LICENSE.md]
+dependencies: ["qudt/coordinatesystems@3.2.1", "qudt/datatype@3.2.1", "linkedmodel/dtype@2.1", "linkedmodel/vaem@2.0", "w3c/skos-owl1-dl@2009"]
+title: "QUDT Schema - Version 3.2.1"
+authors:
+  - name: "QUDT.org"
+    link: "https://qudt.org/"
+publishers:
+  - name: "QUDT.org"
+    link: "https://qudt.org/"
+description: "The QUDT, or \"Quantity, Unit, Dimension and Type\" schema defines the base classes properties, and restrictions used for modeling physical quantities, units of measure, and their dimensions in various measurement systems."
+keywords: ["QUDT", "units of measure", "quantity kinds", "dimensions"]
+domains: [units-and-measurement, science-and-research]
+originalSources: ["https://qudt.org/", "https://github.com/qudt/qudt-public-repo"]
+sources:
+  - url: https://qudt.org/3.2.1/schema/qudt.ttl
+    name: schema.ttl
+    sha256: "9cf0173c5eec899f53f29f735353909bf41dd0e694e0a4ed0105aee7800d107b"
+    size: 111618
+  - url: https://github.com/qudt/qudt-public-repo/blob/v3.2.1/LICENSE.md
+    sha256: "77238443162b7f95f17951206864a95377aff8155ad52fc7d80212acc73b82b9"
+    size: 167

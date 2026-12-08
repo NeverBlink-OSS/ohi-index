@@ -1,0 +1,24 @@
+namespace: qudt
+name: datatype
+version: "3.4.0"
+language: owl
+syntax: turtle
+roots: [datatype.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [LICENSE.md]
+dependencies: ["linkedmodel/dtype@2.1", "linkedmodel/vaem@2.0", "w3c/skos-owl1-dl@2009"]
+title: "QUDT SCHEMA - Datatypes"
+authors:
+  - name: "QUDT.org"
+    link: "https://qudt.org/"
+publishers:
+  - name: "QUDT.org"
+    link: "https://qudt.org/"
+description: "The QUDT 'Datatype' ontology is a specification of scalar and structured data types."
+keywords: ["QUDT", "units of measure", "quantity kinds", "dimensions", "datatypes"]
+domains: [units-and-measurement, data-and-metadata]
+originalSources: ["https://qudt.org/", "https://github.com/qudt/qudt-public-repo"]
+sources:
+  - url: https://github.com/qudt/qudt-public-repo/blob/v3.4.0/LICENSE.md
+    sha256: "77238443162b7f95f17951206864a95377aff8155ad52fc7d80212acc73b82b9"
+    size: 167
