@@ -1,0 +1,28 @@
+namespace: qudt
+name: finance
+version: "2.1.1"
+language: owl
+syntax: turtle
+roots: [finance.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [LICENSE.md]
+dependencies: ["qudt/schema@2.1.1", "linkedmodel/dtype@2.1", "linkedmodel/vaem@2.0", "w3c/skos-owl1-dl@2009"]
+title: "QUDT Schema - Finance - version 2.0"
+authors:
+  - name: "QUDT.org"
+    link: "https://qudt.org/"
+publishers:
+  - name: "QUDT.org"
+    link: "https://qudt.org/"
+description: "The QUDT, or \"Quantity, Unit, Dimension and Type\" schema defines the base classes properties, and restrictions used for modeling physical quantities, units of measure, and their dimensions in various measurement systems."
+keywords: ["QUDT", "units of measure", "quantity kinds", "dimensions", "finance"]
+domains: [units-and-measurement, economy-and-finance]
+originalSources: ["https://qudt.org/", "https://github.com/qudt/qudt-public-repo"]
+sources:
+  - url: https://github.com/qudt/qudt-public-repo/blob/v2.1.1/schema/SCHEMA_QUDT-FINANCE-v2.0.ttl
+    name: finance.ttl
+    sha256: "49df0fb62a4c73824ff8813b98a6abc7b878819d061fc9d02b13e1ab3038b035"
+    size: 10342
+  - url: https://github.com/qudt/qudt-public-repo/blob/v2.1.1/LICENSE.md
+    sha256: "1e51af2eabe9ccf736c10cf1e004b251f80e2f7be3771c00c5bac6c96377a8f4"
+    size: 169

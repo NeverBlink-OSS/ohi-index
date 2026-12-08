@@ -1,0 +1,28 @@
+namespace: qudt
+name: coordinatesystems
+version: "3.3.0"
+language: owl
+syntax: turtle
+roots: [coordinatesystems.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [LICENSE.md]
+dependencies: ["linkedmodel/dtype@2.1", "linkedmodel/vaem@2.0", "w3c/skos-owl1-dl@2009"]
+title: "QUDT SCHEMA - Coordinate Systems"
+authors:
+  - name: "QUDT.org"
+    link: "https://qudt.org/"
+publishers:
+  - name: "QUDT.org"
+    link: "https://qudt.org/"
+description: "The QUDT coordinate systems schema specifies coordinate-system, reference-frame, coordinate-type, and related supporting concepts used across the QUDT ontologies."
+keywords: ["QUDT", "units of measure", "quantity kinds", "dimensions", "coordinate systems", "reference frames"]
+domains: [units-and-measurement, geography-and-places]
+originalSources: ["https://qudt.org/", "https://github.com/qudt/qudt-public-repo"]
+sources:
+  - url: https://qudt.org/3.3.0/schema/coordinateSystems.ttl
+    name: coordinatesystems.ttl
+    sha256: "879573cdc552cae716c7e7f032d134fa50518af0986a9bef68e5c01326e74fd5"
+    size: 33081
+  - url: https://github.com/qudt/qudt-public-repo/blob/v3.3.0/LICENSE.md
+    sha256: "77238443162b7f95f17951206864a95377aff8155ad52fc7d80212acc73b82b9"
+    size: 167

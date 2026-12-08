@@ -1,0 +1,25 @@
+namespace: linkedmodel
+name: vaem
+version: "2.0"
+language: owl
+syntax: rdfxml
+roots: [vaem.rdf]
+licenses: ["CC-BY-SA-3.0-US"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Vocabulary for Attaching Essential Metadata (VAEM)"
+authors:
+  - name: "TopQuadrant, Inc."
+    link: "https://www.topquadrant.com/"
+publishers:
+  - name: "TopQuadrant, Inc."
+    link: "https://www.topquadrant.com/"
+description: "VAEM stands for \"Vocabulary for Attaching Essential Metadata\"."
+keywords: ["LinkedModel", "metadata", "graph metadata"]
+domains: [data-and-metadata, knowledge-representation]
+originalSources: ["https://www.linkedmodel.org/schema/vaem"]
+sources:
+  - url: https://www.linkedmodel.org/schema/vaem
+    name: vaem.rdf
+    sha256: "b2f19510a089aeee23b7773b7f619fe06f05e6e4185f250a0829df1d8d9cf62c"
+    size: 61455
