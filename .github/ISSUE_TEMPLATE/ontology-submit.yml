@@ -1,0 +1,251 @@
+name: Submit an ontology package
+description: Describe an ontology release so it can be added to ohi.dev
+labels: ["submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to submit one release of an ontology. Each release becomes the package `namespace/name@version`.
+        
+        After a maintainer accepts the submission, a pull request with the package folder is opened for it.
+        You can edit this issue later to correct the submission.
+
+  - type: input
+    id: namespace
+    attributes:
+      label: Namespace
+      description: Namespace qualifying the ontology name, such as `w3c` in `w3c/prov-o`. Usually the publisher or the ontology family, in lowercase.
+      placeholder: neverblink
+    validations:
+      required: true
+  - type: input
+    id: name
+    attributes:
+      label: Name
+      description: Short catalog identifier, qualified by namespace. The namespace/name pair identifies the same ontology across releases. In lowercase.
+      placeholder: example
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Complete ontology's version label.
+      placeholder: 1.0.0
+    validations:
+      required: true
+
+  - type: input
+    id: ontologyTitle
+    attributes:
+      label: Title
+      description: Display title of the ontology.
+      placeholder: NeverBlink Example Ontology
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Short description of the ontology's domain and intended use.
+    validations:
+      required: true
+
+  - type: input
+    id: sourceUrl
+    attributes:
+      label: Ontology file URL
+      description: Location of this release's ontology file. It must answer 200 without a redirect.
+      placeholder: https://raw.githubusercontent.com/NeverBlink-OSS/example-ontology/v1.0.0/example.ttl
+  - type: input
+    id: sourceSha256
+    attributes:
+      label: Ontology file SHA-256
+      description: Required when you give the ontology file URL. SHA-256 of the file bytes before HTTP content encoding, such as the output of `sha256sum <file>`.
+      placeholder: 66d0b44e9257e0dbfc3f1a488c34d8c5453c19631070247a9b30d7f72da26147
+  - type: input
+    id: sourceSize
+    attributes:
+      label: Ontology file size
+      description: Required when you give the ontology file URL. Size of the file in bytes, such as the output of `wc -c < <file>`.
+      placeholder: "17330"
+  - type: textarea
+    id: ontologyFile
+    attributes:
+      label: Ontology file
+      description: >-
+        Only when the ontology file has no URL that answers 200 without a redirect. Attach it here, up to 25 MB; it is stored in the package folder.
+        GitHub accepts `.xml`, `.json`, `.yaml`, `.yml` and `.txt` files as they are. Put any other file, such as `.ttl`, `.owl` or `.rdf`, in a `.zip` archive.
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options:
+        - owl
+        - rdfs
+        - linkml
+        - ossie
+    validations:
+      required: true
+  - type: dropdown
+    id: syntax
+    attributes:
+      label: Syntax
+      options:
+        - turtle
+        - rdfxml
+        - ntriples
+        - jsonld
+        - yaml
+    validations:
+      required: true
+
+  - type: input
+    id: licenses
+    attributes:
+      label: Licenses
+      description: License names or standard identifiers such as `Apache-2.0`, of this release. If possible, use [SPDX identifiers](https://spdx.org/licenses/), separated by commas. The license must allow redistribution and derivative works.
+      placeholder: CC-BY-4.0
+    validations:
+      required: true
+  - type: input
+    id: licenseUrl
+    attributes:
+      label: License text URL
+      description: Location of the full license text for this release. It must answer 200 without a redirect.
+      placeholder: https://raw.githubusercontent.com/NeverBlink-OSS/example-ontology/v1.0.0/LICENSE
+  - type: input
+    id: licenseSha256
+    attributes:
+      label: License text SHA-256
+      description: Required when you give the license URL. SHA-256 of the file bytes before HTTP content encoding, such as the output of `sha256sum <file>`.
+      placeholder: 3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986
+  - type: input
+    id: licenseSize
+    attributes:
+      label: License text size
+      description: Required when you give the license URL. Size of the file in bytes, such as the output of `wc -c < <file>`.
+      placeholder: "18657"
+  - type: textarea
+    id: licenseFile
+    attributes:
+      label: License text file
+      description: Only when the license has no URL. Attach it here as a .txt or .md file.
+  - type: input
+    id: copyrightUrl
+    attributes:
+      label: Copyright notice URL
+      description: Location of a separate copyright notice, if exists. It must answer 200 without a redirect.
+      placeholder: https://raw.githubusercontent.com/NeverBlink-OSS/example-ontology/v1.0.0/NOTICE
+  - type: input
+    id: copyrightSha256
+    attributes:
+      label: Copyright notice SHA-256
+      description: Required when you give the copyright notice URL. SHA-256 of the file bytes before HTTP content encoding, such as the output of `sha256sum <file>`.
+      placeholder: 9a3e2c1f0b8d7e6a5c4b3a29180f7e6d5c4b3a291807f6e5d4c3b2a190807f6e
+  - type: input
+    id: copyrightSize
+    attributes:
+      label: Copyright notice size
+      description: Required when you give the copyright notice URL. Size of the file in bytes, such as the output of `wc -c < <file>`.
+      placeholder: "642"
+  - type: textarea
+    id: copyrightFile
+    attributes:
+      label: Copyright notice file
+      description: Only when the copyright notice has no URL. Attach it here as a .txt or .md file.
+
+  - type: textarea
+    id: authors
+    attributes:
+      label: Authors
+      description: "The people or organizations that made the ontology. One per line, as `name | contact | link`: name of the person or organization; optionally their contact, such as an email address; optionally their web page, such as a homepage or a profile."
+      placeholder: Jane Doe | jane.doe@neverblink.eu | https://neverblink.eu/
+    validations:
+      required: true
+  - type: textarea
+    id: publishers
+    attributes:
+      label: Publishers
+      description: "The people or organizations that publish the ontology upstream. One per line, as `name | contact | link`: name of the person or organization; optionally their contact, such as an email address; optionally their web page, such as a homepage or a profile."
+      placeholder: NeverBlink | contact@neverblink.eu | https://neverblink.eu/
+    validations:
+      required: true
+  - type: textarea
+    id: contributors
+    attributes:
+      label: Contributors
+      description: "The people or organizations that contributed to the ontology. One per line, as `name | contact | link`: name of the person or organization; optionally their contact, such as an email address; optionally their web page, such as a homepage or a profile."
+      placeholder: John Roe | john.roe@neverblink.eu | https://github.com/NeverBlink-OSS
+  - type: textarea
+    id: maintainers
+    attributes:
+      label: Maintainers
+      description: "The third-party people or organizations that maintain the ontology in the ohi index. Required, probably add yourself. One per line, as `name | contact | link`: name of the person or organization; optionally their contact, such as an email address; optionally their web page, such as a homepage or a profile."
+      placeholder: Alex Smith | alex.smith@neverblink.eu | https://github.com/NeverBlink-OSS
+  - type: textarea
+    id: originalSources
+    attributes:
+      label: Original sources
+      description: Upstream official sources of the ontology, such as its homepage or repository, one URL per line.
+      placeholder: https://github.com/NeverBlink-OSS/example-ontology
+    validations:
+      required: true
+
+  - type: input
+    id: keywords
+    attributes:
+      label: Keywords
+      description: Keywords describing the ontology's subject, separated by commas.
+      placeholder: knowledge graphs, data integration
+    validations:
+      required: true
+  - type: input
+    id: domains
+    attributes:
+      label: Domains
+      description: Thematic areas of the ontology, ohi's official ids, such as `health-and-medicine`, separated by commas. Run `ohi domains` to list the available ids.
+  - type: textarea
+    id: dependencies
+    attributes:
+      label: Dependencies
+      description: The packages the ontology imports, one per line, as `namespace/name@version`. They must exist in ohi.
+      placeholder: neverblink/core@2.3.0
+  - type: textarea
+    id: publications
+    attributes:
+      label: Publications
+      description: "Papers that introduce or describe the ontology. One per line, as `title | link`: title of the paper, or its full citation; an optional web page about the paper, such as its DOI."
+
+  - type: input
+    id: base
+    attributes:
+      label: Base IRI
+      description: Only for OWL or RDFS in Turtle or RDF/XML that uses relative IRIs without declaring a base. It is added to the file when publishing.
+      placeholder: https://neverblink.eu/ontologies/example/
+  - type: textarea
+    id: patch
+    attributes:
+      label: Patch
+      description: Only for LinkML. A [JSON Patch](https://www.rfc-editor.org/rfc/rfc6902) in YAML or JSON, applied to the LinkML file before publishing.
+      render: yaml
+      placeholder: |
+        - op: replace
+          path: /default_prefix
+          value: example
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Any notes and comments for the maintainers.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The license of this release allows redistribution and derivative works.
+          required: true
+        - label: I follow the [Code of Conduct](https://github.com/NeverBlink-OSS/ohi-index/blob/main/CODE_OF_CONDUCT.md).
+          required: true

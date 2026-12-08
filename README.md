@@ -16,7 +16,9 @@ A package follows the naming convention `namespace/name@version`.  For example, 
 
 To request an ontology, [open an issue](https://github.com/NeverBlink-OSS/ohi-index/issues/new?template=ontology-request.yml) with its official source, the version you need if known, and what you want to use it for. You do not need to prepare a package.
 
-To submit a new ontology or a new version yourself:
+To submit a new ontology or a new version, we recommend to [fill in the submission form](https://github.com/NeverBlink-OSS/ohi-index/issues/new?template=ontology-submit.yml) with the details of the release. After a maintainer accepts it, a pull request with the package folder is opened for it. You can edit the issue later to correct the submission.
+
+To prepare the package yourself:
 
 1. Fork this repository and create a branch.
 2. Add a folder `ontologies/<namespace>/<name>/<version>/` with:
@@ -26,7 +28,7 @@ To submit a new ontology or a new version yourself:
     - a short `README.md` identifying the original sources and any changes you made.
 3. Open a pull request against `main` for maintainer review.
 
-The ontology's license must allow redistribution. If you are not an author or publisher of the ontology, add yourself or your organization under `maintainers` so there is someone to contact about the index entry.
+The ontology's license must allow redistribution and derivative works. If you are not an author or publisher of the ontology, add yourself or your organization under `maintainers` so there is someone to contact about the index entry.
 
 Follow the [Code of Conduct](CODE_OF_CONDUCT.md) when participating.
 
