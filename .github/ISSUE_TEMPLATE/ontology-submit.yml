@@ -7,7 +7,7 @@ body:
       value: |
         Use this form to submit one release of an ontology. Each release becomes the package `namespace/name@version`.
         
-        After a maintainer accepts the submission, a pull request with the package folder is opened for it.
+        Once the submission is accepted, a pull request with the package folder is opened for it.
         You can edit this issue later to correct the submission.
 
   - type: input
@@ -236,7 +236,7 @@ body:
     id: notes
     attributes:
       label: Notes
-      description: Any notes and comments for the maintainers.
+      description: Any notes and comments for the review.
 
   - type: checkboxes
     id: checks
