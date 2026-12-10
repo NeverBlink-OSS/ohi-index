@@ -74,7 +74,7 @@ body:
     attributes:
       label: Ontology file
       description: >-
-        Only when the ontology file has no URL that answers 200 without a redirect. Attach it here, up to 25 MB; it is stored in the package folder.
+        The ontology file attached as a file. URL is preferred. Up to 25 MB; to be stored in the package folder.
         GitHub accepts `.xml`, `.json`, `.yaml`, `.yml` and `.txt` files as they are. Put any other file, such as `.ttl`, `.owl` or `.rdf`, in a `.zip` archive.
   - type: input
     id: language
@@ -123,7 +123,7 @@ body:
     id: licenseFile
     attributes:
       label: License text file
-      description: Only when the license has no URL. Attach it here.
+      description: The license attached as a file. URL is preferred.
   - type: input
     id: copyrightUrl
     attributes:
@@ -143,10 +143,15 @@ body:
       description: Required when you give the copyright notice URL. Size of the file in bytes, at most 40 MB, such as the output of `wc -c < <file>`.
       placeholder: "642"
   - type: textarea
+    id: copyrightText
+    attributes:
+      label: Copyright notice text
+      description: Alternatively, the notice itself; to be stored as a file in the package folder.
+  - type: textarea
     id: copyrightFile
     attributes:
       label: Copyright notice file
-      description: Only when the copyright notice has no URL. Attach it here.
+      description: The notice attached as a file. URL is preferred.
 
   - type: textarea
     id: authors
