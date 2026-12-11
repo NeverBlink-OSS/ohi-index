@@ -80,7 +80,7 @@ body:
     id: language
     attributes:
       label: Language
-      description: One of `owl`, `rdfs`, `linkml` or `ossie`.
+      description: One of `owl`, `rdfs`, `linkml`, `ossie` or `neo4j`.
       placeholder: owl
     validations:
       required: true
