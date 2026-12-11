@@ -7,8 +7,8 @@ body:
       value: |
         Use this form to submit one release of an ontology. Each release becomes the package `namespace/name@version`.
         
-        After a maintainer accepts the submission, a pull request with the package folder is opened for it.
-        You can edit this issue later to correct the submission.
+        Once the submission is accepted, a pull request with the package folder is opened for it.
+        Edits of this issue are not allowed: to change the submission, close the issue and open a new one.
 
   - type: input
     id: namespace
@@ -30,7 +30,7 @@ body:
     id: version
     attributes:
       label: Version
-      description: Complete ontology's version label.
+      description: The full version label of this release, as upstream gives it.
       placeholder: 1.0.0
     validations:
       required: true
@@ -67,36 +67,29 @@ body:
     id: sourceSize
     attributes:
       label: Ontology file size
-      description: Required when you give the ontology file URL. Size of the file in bytes, such as the output of `wc -c < <file>`.
+      description: Required when you give the ontology file URL. Size of the file in bytes, at most 40 MB, such as the output of `wc -c < <file>`.
       placeholder: "17330"
   - type: textarea
     id: ontologyFile
     attributes:
       label: Ontology file
       description: >-
-        Only when the ontology file has no URL that answers 200 without a redirect. Attach it here, up to 25 MB; it is stored in the package folder.
+        The ontology file attached as a file. URL is preferred. Up to 25 MB; to be stored in the package folder.
         GitHub accepts `.xml`, `.json`, `.yaml`, `.yml` and `.txt` files as they are. Put any other file, such as `.ttl`, `.owl` or `.rdf`, in a `.zip` archive.
-  - type: dropdown
+  - type: input
     id: language
     attributes:
       label: Language
-      options:
-        - owl
-        - rdfs
-        - linkml
-        - ossie
+      description: One of `owl`, `rdfs`, `linkml`, `ossie` or `neo4j`.
+      placeholder: owl
     validations:
       required: true
-  - type: dropdown
+  - type: input
     id: syntax
     attributes:
       label: Syntax
-      options:
-        - turtle
-        - rdfxml
-        - ntriples
-        - jsonld
-        - yaml
+      description: One of `turtle`, `rdfxml`, `ntriples` or `yaml`. The format the ontology file is written in.
+      placeholder: turtle
     validations:
       required: true
 
@@ -124,13 +117,13 @@ body:
     id: licenseSize
     attributes:
       label: License text size
-      description: Required when you give the license URL. Size of the file in bytes, such as the output of `wc -c < <file>`.
+      description: Required when you give the license URL. Size of the file in bytes, at most 40 MB, such as the output of `wc -c < <file>`.
       placeholder: "18657"
   - type: textarea
     id: licenseFile
     attributes:
       label: License text file
-      description: Only when the license has no URL. Attach it here as a .txt or .md file.
+      description: The license attached as a file. URL is preferred.
   - type: input
     id: copyrightUrl
     attributes:
@@ -147,13 +140,18 @@ body:
     id: copyrightSize
     attributes:
       label: Copyright notice size
-      description: Required when you give the copyright notice URL. Size of the file in bytes, such as the output of `wc -c < <file>`.
+      description: Required when you give the copyright notice URL. Size of the file in bytes, at most 40 MB, such as the output of `wc -c < <file>`.
       placeholder: "642"
+  - type: textarea
+    id: copyrightText
+    attributes:
+      label: Copyright notice text
+      description: Alternatively, the notice itself; to be stored as a file in the package folder.
   - type: textarea
     id: copyrightFile
     attributes:
       label: Copyright notice file
-      description: Only when the copyright notice has no URL. Attach it here as a .txt or .md file.
+      description: The notice attached as a file. URL is preferred.
 
   - type: textarea
     id: authors
@@ -181,8 +179,10 @@ body:
     id: maintainers
     attributes:
       label: Maintainers
-      description: "The third-party people or organizations that maintain the ontology in the ohi index. Required, probably add yourself. One per line, as `name | contact | link`: name of the person or organization; optionally their contact, such as an email address; optionally their web page, such as a homepage or a profile."
+      description: "The people or organizations that look after the ontology in the ohi index, often you. They don't have to be its authors. One per line, as `name | contact | link`: name of the person or organization; optionally their contact, such as an email address; optionally their web page, such as a homepage or a profile."
       placeholder: Alex Smith | alex.smith@neverblink.eu | https://github.com/NeverBlink-OSS
+    validations:
+      required: true
   - type: textarea
     id: originalSources
     attributes:
@@ -198,13 +198,11 @@ body:
       label: Keywords
       description: Keywords describing the ontology's subject, separated by commas.
       placeholder: knowledge graphs, data integration
-    validations:
-      required: true
   - type: input
     id: domains
     attributes:
       label: Domains
-      description: Thematic areas of the ontology, ohi's official ids, such as `health-and-medicine`, separated by commas. Run `ohi domains` to list the available ids.
+      description: Thematic areas of the ontology, ohi's official ids, such as `health-and-medicine`, separated by commas. See the [list of domain ids](https://ohi.dev/domains/ids).
   - type: textarea
     id: dependencies
     attributes:
@@ -238,7 +236,7 @@ body:
     id: notes
     attributes:
       label: Notes
-      description: Any notes and comments for the maintainers.
+      description: Any notes and comments for the review.
 
   - type: checkboxes
     id: checks
