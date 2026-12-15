@@ -1,0 +1,30 @@
+namespace: apco
+name: apco
+version: "1.0.0"
+language: owl
+syntax: turtle
+roots: [apco.ttl]
+licenses: ["MIT"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "African Public Contract Ontology"
+authors:
+  - name: "Jules Quentin Kouamo"
+  - name: "Etienne Kouakam"
+  - name: "Ghislain Atemezing"
+publishers:
+  - name: "Jules Quentin Kouamo"
+  - name: "Etienne Kouakam"
+  - name: "Ghislain Atemezing"
+description: "APCO is an ontology that allows the description of public procurement terms."
+keywords: ["APCO", "public procurement", "public contracts", "tenders", "Africa", "Government", "Services"]
+domains: [government-and-public-sector, commerce-and-trade]
+originalSources: ["https://github.com/AI4Africa/apcoKG"]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/apco/versions/2022-08-31.n3
+    name: apco.ttl
+    sha256: "aaeb44bef27cbed5e1cc270d1707cb37dff8156d6bc3e4d8d79af2bdfa400748"
+    size: 23608
+  - url: https://github.com/ai4africa/apcoKG/blob/5c071320889afb29a97951a97dfe73c6024b2c06/LICENSE
+    sha256: "2f8e33a4e861915d0c279c74466087fecefa80e9e42a912982d5b2881db0a319"
+    size: 1070

@@ -1,0 +1,32 @@
+namespace: affectedby
+name: affectedby
+version: "1.2"
+language: owl
+syntax: rdfxml
+roots: [affectedby.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["odp/cpannotationschema@2026-10-21"]
+title: "AffectedBy ODP"
+authors:
+  - name: "Iker Esnaola-Gonzalez"
+    contact: "iker.esnaola@tekniker.es"
+  - name: "Jesús Bermúdez"
+    contact: "jesus.bermudez@ehu.eus"
+publishers:
+  - name: "Iker Esnaola-Gonzalez"
+    contact: "iker.esnaola@tekniker.es"
+  - name: "Jesús Bermúdez"
+    contact: "jesus.bermudez@ehu.eus"
+description: "The AffectedBy ODP consists of two classes aff:FeatureOfInterest and aff:Quality; and three properties aff:influencedBy, aff:belongsTo, and aff:affectedBy."
+keywords: ["AffectedBy", "ontology design pattern", "features of interest", "qualities"]
+domains: [sensors-and-devices, knowledge-representation]
+originalSources: ["https://w3id.org/affectedBy"]
+sources:
+  - url: https://raw.githubusercontent.com/iesnaola/AffectedBy/c6b483bb2aef231fd683b1a500b6b9cc8be8b1dc/ontology/ontology.xml
+    name: affectedby.rdf
+    sha256: "3aea59722baab36e4ce823eb2a59528b1911fe75ac554b3d89f01940227c1d9d"
+    size: 11634
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,26 @@
+namespace: cidoc-crm
+name: crm
+version: "7.1.3"
+language: owl
+syntax: rdfxml
+roots: [crm.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "CIDOC Conceptual Reference Model"
+authors:
+  - name: "FORTH-ICS"
+publishers:
+  - name: "FORTH-ICS"
+description: "This is the implementation approved by the 58th CRM-SIG meeting (March 2024) as the current RDFS version for the CIDOC CRM namespace."
+keywords: ["CIDOC CRM", "Conceptual Reference Model", "cultural heritage", "museums", "museum documentation", "ISO 21127", "General & Upper"]
+domains: [cultural-heritage]
+originalSources: ["http://www.cidoc-crm.org/", "https://bioportal.bioontology.org/ontologies/CIDOC-CRM"]
+sources:
+  - url: https://cidoc-crm.org/rdfs/7.1.3/CIDOC_CRM_v7.1.3.rdf
+    name: crm.rdf
+    sha256: "3f9c634092e34f65927ea73b6ac232cda724da927dd93ff9efb8624cfff562d2"
+    size: 736763
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

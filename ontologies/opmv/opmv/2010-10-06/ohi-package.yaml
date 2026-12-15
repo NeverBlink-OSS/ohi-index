@@ -1,0 +1,23 @@
+namespace: opmv
+name: opmv
+version: "2010-10-06"
+language: owl
+syntax: turtle
+roots: [opmv.ttl]
+licenses: ["CC-BY-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Open Provenance Model Vocabulary"
+authors:
+  - name: "Jun Zhao"
+publishers:
+  - name: "Jun Zhao"
+description: "OPMV, the Open Provenance Model Vocabulary, provides terms to enable practitioners of data publishing to publish their data responsibly."
+keywords: ["OPMV", "Open Provenance Model", "provenance", "data provenance", "Linked Data publishing", "Quality"]
+domains: [data-and-metadata]
+originalSources: ["https://lov.linkeddata.es/dataset/vocabs/opmv"]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/opmv/versions/2010-10-06.n3
+    name: opmv.ttl
+    sha256: "04a2c7bb1cf14aecda7028675f7eef60f113ad739e2f0e4ac75894ee47b9f6e6"
+    size: 11484

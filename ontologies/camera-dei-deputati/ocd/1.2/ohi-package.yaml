@@ -1,0 +1,26 @@
+namespace: camera-dei-deputati
+name: ocd
+version: "1.2"
+language: owl
+syntax: turtle
+roots: [ocd.ttl]
+licenses: ["CC-BY-SA-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["dcmi/dcelements@2026-10-20", "dcmi/dcterms@2026-10-20", "w3c/skos@2009"]
+title: "Ontology of Italian Deputy Chamber"
+authors:
+  - name: "Camera dei deputati"
+publishers:
+  - name: "Camera dei deputati"
+description: "Ontology of the Chamber of Deputies of the Italian Parliament."
+keywords: ["Italian Parliament", "Chamber of Deputies", "Camera dei deputati", "deputies", "parliamentary groups", "bills", "votes", "legislatures", "Government"]
+domains: [government-and-public-sector, people-and-organizations]
+originalSources: ["https://dati.camera.it/"]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/ocd/versions/2013-05-02.n3
+    name: ocd.ttl
+    sha256: "088d52da35a837f0090aede76404a90153aa60078d0f06e111e2bc7279b7bc77"
+    size: 55745
+  - url: https://creativecommons.org/licenses/by-sa/3.0/legalcode.txt
+    sha256: "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f"
+    size: 22240

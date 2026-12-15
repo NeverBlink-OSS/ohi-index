@@ -1,0 +1,25 @@
+namespace: provenance
+name: prv
+version: "2012-03-14"
+language: owl
+syntax: turtle
+roots: [prv.ttl]
+licenses: ["CC-BY-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Provenance Vocabulary Core Ontology"
+authors:
+  - name: "Olaf Hartig"
+  - name: "Jun Zhao"
+publishers:
+  - name: "Olaf Hartig"
+  - name: "Jun Zhao"
+description: "The Provenance Vocabulary Core Ontology provides the main classes and properties required to describe provenance of data on the Web."
+keywords: ["Provenance Vocabulary", "PRV", "provenance", "Web data provenance", "data access", "data creation", "Quality"]
+domains: [data-and-metadata]
+originalSources: ["https://lov.linkeddata.es/dataset/vocabs/prv"]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/prv/versions/2012-03-14.n3
+    name: prv.ttl
+    sha256: "981ecdd8fdad3dd3616626b0da9765cf4ec1d1738e4011566a90f3eee2485ee6"
+    size: 21233

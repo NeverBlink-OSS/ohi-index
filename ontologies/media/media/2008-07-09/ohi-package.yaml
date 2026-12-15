@@ -1,0 +1,27 @@
+namespace: media
+name: media
+version: "2008-07-09"
+language: owl
+syntax: turtle
+roots: [media.ttl]
+licenses: ["CC-PDDC"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "The Media RDF Vocabulary"
+authors:
+  - name: "Digital Bazaar"
+publishers:
+  - name: "Digital Bazaar"
+description: "In order to enable and encourage the sharing, distribution, syndication, and aggregation of media content, the authors propose the Media RDF vocabulary, an open standard for distributed media metadata."
+keywords: ["Media RDF Vocabulary", "media metadata", "audio", "video", "recordings", "PaySwarm", "Digital Bazaar", "Multimedia"]
+domains: [media-and-entertainment]
+originalSources: ["https://lov.linkeddata.es/dataset/vocabs/media"]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/media/versions/2008-07-09.n3
+    name: media.ttl
+    sha256: "7d5527387bf59ebc3c93e26b27e699261c7a8db214d26dfb5892883803d69b1e"
+    size: 5664
+  - url: https://raw.githubusercontent.com/spdx/license-list-data/v3.29.0/text/CC-PDDC.txt
+    name: LICENSE
+    sha256: "40f05ccacf018e7311690cd03bba659a1329b3df9775d2aafd33715d52541fe0"
+    size: 1593

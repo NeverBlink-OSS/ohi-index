@@ -1,0 +1,32 @@
+namespace: eep
+name: eep
+version: "1.1"
+language: owl
+syntax: rdfxml
+roots: [eep.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["affectedby/affectedby@1.2"]
+title: "Execution-Executor-Procedure ODP"
+authors:
+  - name: "Iker Esnaola-Gonzalez"
+    contact: "iker.esnaola@tekniker.es"
+  - name: "Jesús Bermúdez"
+    contact: "jesus.bermudez@ehu.eus"
+publishers:
+  - name: "Iker Esnaola-Gonzalez"
+    contact: "iker.esnaola@tekniker.es"
+  - name: "Jesús Bermúdez"
+    contact: "jesus.bermudez@ehu.eus"
+description: "The Execution-Executor-Procedure (EEP) ODP imports the AffectedBy ODP (https://w3id.org/affectedBy), that involves classes for Features of Interest and their intrinsic Properties/Qualities."
+keywords: ["Execution-Executor-Procedure", "EEP", "ontology design pattern", "procedures", "sensors", "actuators"]
+domains: [sensors-and-devices, knowledge-representation]
+originalSources: ["https://w3id.org/eep"]
+sources:
+  - url: https://raw.githubusercontent.com/iesnaola/EEP/2683689b731167974236bc9f2add8f5fd67cc19c/ontology/ontology.xml
+    name: eep.rdf
+    sha256: "000063a61f24c2bd04bbb57fd0408401490b21abe3d4398eab3132ae76915b81"
+    size: 16145
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

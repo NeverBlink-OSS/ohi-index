@@ -1,0 +1,32 @@
+namespace: okn
+name: sdont
+version: "1.8.0"
+language: owl
+syntax: rdfxml
+roots: [sdont.owl]
+licenses: ["CC-BY-2.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "The Software Description Ontology"
+authors:
+  - name: "Daniel Garijo"
+  - name: "Varun Ratnakar"
+  - name: "Yolanda Gil"
+  - name: "Deborah Khider"
+publishers:
+  - name: "Daniel Garijo"
+  - name: "Varun Ratnakar"
+  - name: "Yolanda Gil"
+  - name: "Deborah Khider"
+contributors:
+  - name: "Hernan Vargas"
+  - name: "Maximiliano Osorio"
+description: "An ontology for describing software and their links to inputs, outputs and variables."
+keywords: ["Software Description Ontology", "software metadata", "software", "software versions", "inputs and outputs", "variables", "codemeta"]
+domains: [software-and-computing]
+originalSources: ["https://github.com/KnowledgeCaptureAndDiscovery/SoftwareDescriptionOntology", "https://knowledgecaptureanddiscovery.github.io/SoftwareDescriptionOntology/release/1.8.0/index-en.html"]
+sources:
+  - url: https://raw.githubusercontent.com/knowledgecaptureanddiscovery/SoftwareDescriptionOntology/v1.9.0/release/1.8.0/ontology.xml
+    name: sdont.owl
+    sha256: "a258031a15193d7068dea725aaac4f77d52e704a68b9779e88ddcd75455cdc41"
+    size: 91060

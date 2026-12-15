@@ -1,0 +1,27 @@
+namespace: eclap
+name: eclap
+version: "1.0"
+language: owl
+syntax: turtle
+roots: [eclap.ttl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["dcmi/dcterms@2026-10-20", "w3c/skos@2009", "w3c/oa@2016-11-12", "foaf/foaf@2014-01-14"]
+title: "ECLAP, Performing Arts Vocabulary"
+authors:
+  - name: "Pierfrancesco Bellini"
+  - name: "Paolo Nesi"
+publishers:
+  - name: "DISIT Lab, University of Florence, Italy"
+description: "The ECLAP vocabulary provide classes and properties for the description of multimedia content related with performing arts."
+keywords: ["ECLAP", "performing arts", "theatre", "dance", "music", "digital libraries", "Multimedia"]
+domains: [arts-and-music, cultural-heritage]
+originalSources: ["https://lov.linkeddata.es/dataset/vocabs/eclap"]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/eclap/versions/2014-09-04.n3
+    name: eclap.ttl
+    sha256: "ff797c52a34728b52bb9c93e5d12a14233fc207574a5c4094a52ca4532312c7b"
+    size: 26829
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

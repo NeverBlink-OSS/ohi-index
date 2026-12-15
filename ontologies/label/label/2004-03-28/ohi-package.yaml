@@ -1,0 +1,23 @@
+namespace: label
+name: label
+version: "2004-03-28"
+language: owl
+syntax: turtle
+roots: [label.ttl]
+licenses: ["CC-BY-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["w3c/rdfs@2026-10-20", "w3c/owl@2009"]
+title: "label"
+authors:
+  - name: "Morten Høybye Frederiksen"
+publishers:
+  - name: "Morten Høybye Frederiksen"
+description: "Term definitions for singular and plural label properties."
+keywords: ["labels", "plural labels", "singular labels", "naming", "Vocabularies"]
+domains: [knowledge-representation, linguistics-and-language]
+originalSources: ["https://lov.linkeddata.es/dataset/vocabs/label"]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/label/versions/2004-03-28.n3
+    name: label.ttl
+    sha256: "a9b50ad931e7cbab7546a976dd9b5b42dbaf774323717af68ce74c33c54921c6"
+    size: 3811

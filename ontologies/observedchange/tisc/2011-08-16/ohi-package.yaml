@@ -1,0 +1,25 @@
+namespace: observedchange
+name: tisc
+version: "2011-08-16"
+language: owl
+syntax: turtle
+roots: [tisc.ttl]
+licenses: ["CC-BY-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Open Time and Space Core Vocabulary"
+authors:
+  - name: "Tomi Kauppinen"
+    link: "http://kauppinen.net/tomi"
+publishers:
+  - name: "Tomi Kauppinen"
+    link: "http://kauppinen.net/tomi"
+description: "TISC, the Open Time and Space Core Vocabulary, is a lightweight spatiotemporal vocabulary aiming to provide spatial and temporal terms such as \"happensAt\", \"locatedAt\", \"rightOf\" to enable practitioners to relate their data to time and space."
+keywords: ["TISC", "Open Time and Space Core Vocabulary", "spatiotemporal", "time", "space", "spatial relations", "Events"]
+domains: [time-and-events, geography-and-places]
+originalSources: ["https://lov.linkeddata.es/dataset/vocabs/tisc"]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/tisc/versions/2011-08-16.n3
+    name: tisc.ttl
+    sha256: "978a53a70c7a322d104e2e86dedd902c88f70e2af6446bad52ccaa2f456dcb31"
+    size: 12109

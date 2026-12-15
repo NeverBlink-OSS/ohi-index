@@ -1,0 +1,43 @@
+namespace: datos-gob-es
+name: orges
+version: "2015-02-19"
+language: owl
+syntax: turtle
+roots: [orges.ttl]
+licenses: ["CC-BY-NC-SA-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["vann/vann@2010-06-07", "datosabiertos/territorio@2026-12-08", "w3c/skos@2009", "w3c/org@2014"]
+title: "Ontology about Spanish public organizations"
+authors:
+  - name: "Red.es"
+  - name: "Ministerio de Hacienda y Administraciones Públicas"
+  - name: "Ministerio de Industria, Energía y Turismo"
+publishers:
+  - name: "Red.es"
+  - name: "Ministerio de Hacienda y Administraciones Públicas"
+  - name: "Ministerio de Industria, Energía y Turismo"
+contributors:
+  - name: "Imanol Argüeso"
+  - name: "José M. Subero"
+  - name: "Toño Velasco"
+  - name: "Óscar Corcho"
+  - name: "David Rey Jordán"
+  - name: "Asuncion Gomez-Perez"
+  - name: "María Jesús Fernández"
+  - name: "Martín Álvarez"
+  - name: "José Manuel Crespo"
+  - name: "Mª Dolores Hernández"
+  - name: "Antonio Ibáñez"
+  - name: "Carlos Jimenez"
+description: "Extension of the Org ontology to make it suitable for the Spanish common registry of public entities."
+keywords: ["public sector", "public organizations", "Spain", "DIR3", "Directorio Común", "organizational structure", "Government"]
+domains: [government-and-public-sector, people-and-organizations]
+originalSources: ["https://lov.linkeddata.es/dataset/vocabs/orges"]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/orges/versions/2015-02-19.n3
+    name: orges.ttl
+    sha256: "44282ab286859c995c88ca035c7d5e29194065561b20d3ea1f9cceffedf1fd59"
+    size: 14630
+  - url: https://creativecommons.org/licenses/by-nc-sa/3.0/legalcode.txt
+    sha256: "8812f83442fd0eca14eb0208988e190fdcbfebec58fa5459d3218edfdfdc5a32"
+    size: 22306

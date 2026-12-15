@@ -1,0 +1,28 @@
+namespace: rdaregistry
+name: rdae
+version: "5.5.2"
+language: rdfs
+syntax: ntriples
+roots: [rdae.nt]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "RDA Expression properties"
+authors:
+  - name: "RDA Steering Committee"
+publishers:
+  - name: "ALA Digital Reference"
+contributors:
+  - name: "RSC Technical Working Group"
+description: "The Expression properties element set consists of properties representing the attributes and relationships of the RDA Expression entity."
+keywords: ["RDA", "Resource Description and Access", "library cataloguing", "bibliographic metadata", "expressions", "FRBR"]
+originalSources: ["https://github.com/RDARegistry/RDA-Vocabularies"]
+domains: [publishing-and-scholarly-communication]
+sources:
+  - url: https://www.rdaregistry.info/nt/Elements/e.nt
+    name: rdae.nt
+    sha256: "62e0c4945b94f4aa5feb6e9b6690b41ff54490144111855d9df1a9d1072331ab"
+    size: 9282772
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

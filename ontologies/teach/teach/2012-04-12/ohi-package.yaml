@@ -1,0 +1,25 @@
+namespace: teach
+name: teach
+version: "2012-04-12"
+language: owl
+syntax: turtle
+roots: [teach.ttl]
+licenses: ["CC-BY-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Teaching Core Vocabulary Specification"
+authors:
+  - name: "Tomi Kauppinen"
+    link: "http://kauppinen.net/tomi"
+publishers:
+  - name: "Tomi Kauppinen"
+    link: "http://kauppinen.net/tomi"
+description: "TEACH, the Teaching Core Vocabulary, is a lightweight vocabulary providing terms to enable teachers to relate things in their courses together."
+keywords: ["TEACH", "Teaching Core Vocabulary", "teaching", "courses", "seminars", "course descriptions", "Academy"]
+domains: [education]
+originalSources: ["http://linkedscience.org/teach/ns"]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/teach/versions/2012-04-12.n3
+    name: teach.ttl
+    sha256: "9761fe77e000b94d6e2b163dcb9fc2d1e675698801bee9869b7439bebc4ba3fe"
+    size: 8925

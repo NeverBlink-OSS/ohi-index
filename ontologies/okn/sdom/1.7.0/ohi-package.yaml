@@ -1,0 +1,33 @@
+namespace: okn
+name: sdom
+version: "1.7.0"
+language: owl
+syntax: turtle
+roots: [sdom.ttl]
+licenses: ["CC-BY-2.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["okn/sdont@1.8.0"]
+title: "The Software Description Ontology for Models"
+authors:
+  - name: "Daniel Garijo"
+  - name: "Deborah Khider"
+  - name: "Yolanda Gil"
+publishers:
+  - name: "Daniel Garijo"
+  - name: "Deborah Khider"
+  - name: "Yolanda Gil"
+contributors:
+  - name: "Armen Kemanian"
+  - name: "Christopher Duffy"
+  - name: "Hernán Vargas"
+  - name: "Kelly Cobourn"
+  - name: "Scott Peckham"
+description: "The Software Description Ontology for Models (SDM) expands the software description ontology (SD) to add information about scientific software models."
+keywords: ["Software Description Ontology for Models", "MINT", "scientific models", "model catalogue", "model configurations", "calibration", "causal diagrams", "Support"]
+domains: [software-and-computing]
+originalSources: ["https://github.com/mintproject/Mint-ModelCatalog-Ontology", "https://mintproject.github.io/Mint-ModelCatalog-Ontology/release/1.7.0/index-en.html"]
+sources:
+  - url: https://raw.githubusercontent.com/mintproject/Mint-ModelCatalog-Ontology/v1.8.0/release/1.7.0/ontology.ttl
+    name: sdom.ttl
+    sha256: "a23e568bf8b7ab53a00248cb04e3c9ef4829df590a3010d760af9b89783c9688"
+    size: 26993

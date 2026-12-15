@@ -1,0 +1,29 @@
+namespace: fbk
+name: pmo
+version: "2026-12-08"
+language: owl
+syntax: turtle
+roots: [pmo.ttl]
+licenses: ["CC-BY-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["w3c/ontolex@1.1"]
+title: "Predicate Model for Ontologies (PreMOn) - Core ontology module"
+authors:
+  - name: "Francesco Corcoglioniti"
+  - name: "Marco Rospocher"
+    link: "https://dkm.fbk.eu/rospocher"
+publishers:
+  - name: "DKM, Fondazione Bruno Kessler"
+    link: "http://dkm.fbk.eu/"
+description: "The PreMOn Ontology Core Module extends lemon by introducing classes pmo:SemanticClass and pmo:SemanticRole."
+keywords: ["PreMOn", "predicate models", "semantic roles", "lemon", "lexical resources"]
+domains: [linguistics-and-language]
+originalSources: ["http://premon.fbk.eu/ontology/core"]
+sources:
+  - url: https://premon.fbk.eu/ontology/core
+    name: pmo.ttl
+    sha256: "a1ac49a10a1868763abcf5ada77116325552901f6c50e603e30040a7eb8b917a"
+    size: 23896
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

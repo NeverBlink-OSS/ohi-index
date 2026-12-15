@@ -1,0 +1,26 @@
+namespace: nicetag
+name: ntag
+version: "2010-09-09"
+language: owl
+syntax: turtle
+roots: [ntag.ttl]
+licenses: ["CC-BY-SA-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Nice Tag Ontology"
+authors:
+  - name: "Freddy Limpens"
+publishers:
+  - name: "Freddy Limpens"
+description: "NiceTag Ontology is an ontology which describes as generally as possible tags or rather tag actions understood as a speech acts occurring on the Web."
+keywords: ["NiceTag", "tagging", "tag actions", "folksonomies", "speech acts", "Tag"]
+domains: [data-and-metadata, knowledge-representation]
+originalSources: ["http://ns.inria.fr/nicetag/2010/09/09/voc.html"]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/ntag/versions/2010-09-09.n3
+    name: ntag.ttl
+    sha256: "8b1da1ba36b0a04a263e82d9bf0f1b2b68cf511d8994621723911ac10e09d78c"
+    size: 52910
+  - url: https://creativecommons.org/licenses/by-sa/3.0/legalcode.txt
+    sha256: "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f"
+    size: 22240

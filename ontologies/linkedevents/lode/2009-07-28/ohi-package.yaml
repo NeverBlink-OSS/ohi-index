@@ -1,0 +1,29 @@
+namespace: linkedevents
+name: lode
+version: "2009-07-28"
+language: owl
+syntax: turtle
+roots: [lode.ttl]
+licenses: ["CC-BY-SA-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Linking Open Descriptions of Events"
+authors:
+  - name: "Ryan Shaw"
+publishers:
+  - name: "Ryan Shaw"
+contributors:
+  - name: "Raphaël Troncy"
+  - name: "Lynda Hardman"
+description: "An ontology for publishing descriptions of historical events as Linked Data, and for mapping between other event-related vocabularies and ontologies."
+keywords: ["LODE", "historical events", "event descriptions", "Events"]
+originalSources: ["https://lov.linkeddata.es/dataset/vocabs/lode"]
+domains: [time-and-events, cultural-heritage]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/lode/versions/2009-07-28.n3
+    name: lode.ttl
+    sha256: "2d80dc52d4f52643a0b994bb9078ff7bb8a4bf37131cd68dc73f1f468b129b1d"
+    size: 10019
+  - url: https://creativecommons.org/licenses/by-sa/3.0/legalcode.txt
+    sha256: "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f"
+    size: 22240

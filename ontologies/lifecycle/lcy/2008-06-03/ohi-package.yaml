@@ -1,0 +1,25 @@
+namespace: lifecycle
+name: lcy
+version: "2008-06-03"
+language: owl
+syntax: turtle
+roots: [lcy.ttl]
+licenses: ["CC-BY-2.0-UK"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Lifecycle Schema"
+authors:
+  - name: "Nadeem Shabir"
+  - name: "Rob Styles"
+publishers:
+  - name: "Nadeem Shabir"
+  - name: "Rob Styles"
+description: "The Lifecycle Schema provides classes and properties that allow the specification of a lifecycle that any resource may pass through."
+keywords: ["lifecycles", "states", "transitions", "workflow", "PLM"]
+originalSources: ["https://vocab.org/lifecycle/schema"]
+domains: [data-and-metadata]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/lcy/versions/2008-06-03.n3
+    name: lcy.ttl
+    sha256: "e6db56e78c9c1f39e6edc2563546f7be5dfdae4b0cc57df14a5bd59f96d88a29"
+    size: 13267

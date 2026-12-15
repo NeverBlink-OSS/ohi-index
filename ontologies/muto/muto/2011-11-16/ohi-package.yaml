@@ -1,0 +1,26 @@
+namespace: muto
+name: muto
+version: "2011-11-16"
+language: owl
+syntax: turtle
+roots: [muto.ttl]
+licenses: ["CC-BY-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Modular Unified Tagging Ontology (MUTO)"
+authors:
+  - name: "Steffen Lohmann"
+publishers:
+  - name: "Steffen Lohmann"
+description: "The Modular and Unified Tagging Ontology (MUTO) is an ontology for tagging and folksonomies."
+keywords: ["MUTO", "tagging", "social tagging", "folksonomies", "tags", "Tag"]
+domains: [data-and-metadata, knowledge-representation]
+originalSources: ["https://muto.socialtagging.org/"]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/muto/versions/2011-11-16.n3
+    name: muto.ttl
+    sha256: "b505c10e330841df983a151c49475460eea724f33c83b6550be865a313c2adce"
+    size: 13154
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

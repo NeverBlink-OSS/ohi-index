@@ -1,0 +1,26 @@
+namespace: fair-o
+name: fairo
+version: "1.1.0"
+language: owl
+syntax: turtle
+roots: [fairo.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["w3c/skos@2009", "w3c/prov@2013", "fair-nanopubs/fair-vocabulary@2025-12-10"]
+title: "FAIR-O: An Ontology for FAIR Assessment and Scoring"
+authors:
+  - name: "Gabriele Tuozzo and Maria Angela Pellegrino"
+publishers:
+  - name: "Gabriele Tuozzo and Maria Angela Pellegrino"
+description: "The FAIR Assessment Ontology is designed to model the process and outcomes of evaluating digital objects according to the FAIR principles."
+keywords: ["FAIR-O", "FAIR principles", "FAIR assessment", "research data", "data quality", "provenance", "Quality"]
+domains: [data-and-metadata, science-and-research]
+originalSources: ["https://github.com/GabrieleT0/FAIR-O-An-Ontology-for-FAIR-Assessment-and-Scoring"]
+sources:
+  - url: https://raw.githubusercontent.com/gabrielet0/FAIR-O-An-Ontology-for-FAIR-Assessment-and-Scoring/V1.1.1/docs/1.1.0/ontology.ttl
+    name: fairo.ttl
+    sha256: "b5ee2052bc7a81116f265be58ce3557dda5ffaac19b8ac39c797a16a4ffe25c4"
+    size: 21469
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

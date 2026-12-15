@@ -1,0 +1,32 @@
+namespace: datosabiertos
+name: territorio
+version: "2026-12-08"
+language: owl
+syntax: rdfxml
+roots: [territorio.rdf]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Vocabulario para la representación de datos de territorio (incluyendo divisiones administrativas) en España"
+authors:
+  - name: "David Portolés (Idearium Consultores)"
+  - name: "Esther Minguela (LocaliData)"
+  - name: "José María Subero (Gobierno de Aragón)"
+  - name: "María Jesús Fernández (Ayuntamiento de Zaragoza)"
+  - name: "Oscar Corcho (Ontology Engineering Group - Universidad Politécnica de Madrid, LocaliData)"
+  - name: "Paola Espinoza (Ontology Engineering Group, Universidad Politécnica de Madrid)"
+publishers:
+  - name: "David Portolés (Idearium Consultores)"
+  - name: "Esther Minguela (LocaliData)"
+  - name: "José María Subero (Gobierno de Aragón)"
+  - name: "María Jesús Fernández (Ayuntamiento de Zaragoza)"
+  - name: "Oscar Corcho (Ontology Engineering Group - Universidad Politécnica de Madrid, LocaliData)"
+  - name: "Paola Espinoza (Ontology Engineering Group, Universidad Politécnica de Madrid)"
+description: "Este vocabulario se utiliza para la descripción de territorios en España (incluyendo divisiones administrativas y también otros conceptos que se utilizan normalmente pero no tienen entidad jurídica, como por ejemplo barrios)."
+keywords: ["territory", "administrative divisions", "Spain", "municipalities", "neighbourhoods", "public sector"]
+domains: [geography-and-places, government-and-public-sector]
+originalSources: ["http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

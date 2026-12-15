@@ -1,0 +1,28 @@
+namespace: aks
+name: ekc
+version: "2025-07-27"
+language: owl
+syntax: turtle
+roots: [ekc.ttl]
+licenses: ["CC-BY-SA-4.0"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "EKC Data Model Vocabulary: Ontology Design for the Encyclopedic Archives of Korean Culture (ekc)"
+authors:
+  - name: "Center for Digital Humanities, The Academy of Korean Studies"
+    link: "https://dh.aks.ac.kr/"
+publishers:
+  - name: "Center for Digital Humanities, The Academy of Korean Studies"
+    link: "https://dh.aks.ac.kr/"
+description: "EKC Data Model Ontology is a domain-specific vocabulary for modeling entities and relationships in Korean cultural heritage, especially historical facts, source documents, persons, places, institutions, and related knowledge structures."
+keywords: ["EKC", "Encyclopedic Archives of Korean Culture", "Korean culture", "Korean cultural heritage", "digital humanities", "historical persons", "Metadata", "Multimedia"]
+domains: [cultural-heritage]
+originalSources: ["https://doi.org/10.5281/zenodo.19059550"]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/ekc/versions/2025-07-27.n3
+    name: ekc.ttl
+    sha256: "bfb815c488882ea71718238c5578935ca42a73a493c5268855075260504ed9fd"
+    size: 86490
+  - url: https://github.com/dongshins/EKC_ontology/blob/8efe12a2ae3e2d429ad6be19cfe775ba6a400add/LICENSE
+    sha256: "7abe19ec9bb73b36141b999b861d24ad855e808bafe0f81e84cce28556f6c297"
+    size: 20131
