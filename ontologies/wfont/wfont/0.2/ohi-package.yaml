@@ -1,0 +1,35 @@
+namespace: wfont
+name: wfont
+version: "0.2"
+language: owl
+syntax: rdfxml
+roots: [wfont.owl]
+licenses: ["CC-BY-NC-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["eep/eep@1.1"]
+title: "Wind Farm Ontology (wfont)"
+authors:
+  - name: "Iker Esnaola-Gonzalez"
+    contact: "iker.esnaola@tekniker.es"
+publishers:
+  - name: "Iker Esnaola-Gonzalez"
+    contact: "iker.esnaola@tekniker.es"
+contributors:
+  - name: "Egoitz Konde"
+    contact: "egoitz.konde@tekniker.es"
+  - name: "Francisco Javier Diez"
+    contact: "francisco.diez@tekniker.es"
+  - name: "Gonzalo Gil"
+    contact: "gonzalo.gil@tekniker.es"
+description: "The Wind Farm Ontology (wfont) describes wind farms and their components."
+keywords: ["wind farms", "wind turbines", "wind energy", "sensors", "actuators", "Environment", "IoT"]
+domains: [energy, sensors-and-devices]
+originalSources: ["https://github.com/fundaciontekniker/daekin-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/fundaciontekniker/daekin-ontology/c9ab7bbe475c4726b07b6906ed29245ce38a3328/wfont/ontology/ontology.owl
+    name: wfont.owl
+    sha256: "70712920405c451fc44ec675f5eec6479ad0fc84506f9ac45f425cd84451881f"
+    size: 45009
+  - url: https://creativecommons.org/licenses/by-nc/4.0/legalcode.txt
+    sha256: "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0"
+    size: 19347

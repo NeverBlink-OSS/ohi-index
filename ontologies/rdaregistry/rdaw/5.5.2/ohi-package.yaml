@@ -1,0 +1,28 @@
+namespace: rdaregistry
+name: rdaw
+version: "5.5.2"
+language: rdfs
+syntax: ntriples
+roots: [rdaw.nt]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "RDA Work properties"
+authors:
+  - name: "RDA Steering Committee"
+publishers:
+  - name: "ALA Digital Reference"
+contributors:
+  - name: "RSC Technical Working Group"
+description: "The Work properties element set consists of properties representing the attributes and relationships of the RDA Work entity."
+keywords: ["RDA", "Resource Description and Access", "library cataloguing", "bibliographic metadata", "works", "FRBR"]
+originalSources: ["https://github.com/RDARegistry/RDA-Vocabularies"]
+domains: [publishing-and-scholarly-communication]
+sources:
+  - url: https://www.rdaregistry.info/nt/Elements/w.nt
+    name: rdaw.nt
+    sha256: "8c6a377f3e9a315847d96332417aad20df076e705568e5cd28877f7b008a992b"
+    size: 9841017
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,28 @@
+namespace: mod
+name: mod
+version: "2.0"
+language: owl
+syntax: turtle
+roots: [mod.ttl]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Metadata for Ontology Description and publication"
+authors:
+  - name: "Biswanath Dutta"
+  - name: "Clement Jonquet"
+publishers:
+  - name: "Biswanath Dutta"
+  - name: "Clement Jonquet"
+description: "Metadata for Ontology Description and publication."
+keywords: ["MOD", "ontology metadata", "ontology description", "ontology publication", "semantic artefacts", "Metadata", "Vocabularies"]
+domains: [knowledge-representation, data-and-metadata]
+originalSources: ["https://github.com/FAIR-IMPACT/MOD"]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/modp/versions/2021-12-06.n3
+    name: mod.ttl
+    sha256: "db6ebff03b49a00831a39deb8fb1473aea4b707da83c1844d76e60c0fd30c8ea"
+    size: 108025
+  - url: https://github.com/FAIR-IMPACT/MOD/blob/b79ad459c73c4fbacaab2eec161211a59aaa2845/LICENSE
+    sha256: "fd3a263fe19ed8faa9068b43abaebafc02c77897b0c6fc09abc04bb592e5f16e"
+    size: 18651

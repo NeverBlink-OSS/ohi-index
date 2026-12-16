@@ -1,0 +1,28 @@
+namespace: rdaregistry
+name: rdau
+version: "5.5.2"
+language: owl
+syntax: ntriples
+roots: [rdau.nt]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "RDA Unconstrained properties"
+authors:
+  - name: "RDA Steering Committee"
+publishers:
+  - name: "ALA Digital Reference"
+contributors:
+  - name: "RSC Technical Working Group"
+description: "The Unconstrained properties element set consists of properties representing the attributes and relationships of the all RDA entities."
+keywords: ["RDA", "Resource Description and Access", "library cataloguing", "bibliographic metadata", "unconstrained properties", "FRBR"]
+originalSources: ["https://github.com/RDARegistry/RDA-Vocabularies"]
+domains: [publishing-and-scholarly-communication]
+sources:
+  - url: https://www.rdaregistry.info/nt/Elements/u.nt
+    name: rdau.nt
+    sha256: "963cb0991defe011d92db3652b2815ec5b96439b69801b7fb42116323167b899"
+    size: 6340867
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

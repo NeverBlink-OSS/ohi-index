@@ -1,0 +1,25 @@
+namespace: rev
+name: rev
+version: "2007-11-08"
+language: owl
+syntax: turtle
+roots: [rev.ttl]
+licenses: ["CC-BY-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Review Vocabulary"
+authors:
+  - name: "vocab.org"
+    link: "https://vocab.org/"
+publishers:
+  - name: "vocab.org"
+    link: "https://vocab.org/"
+description: "Vocabulary for expressing reviews and ratings."
+keywords: ["reviews", "ratings", "Review Vocabulary", "Rec"]
+domains: [commerce-and-trade]
+originalSources: ["https://vocab.org/review/"]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/rev/versions/2007-11-08.n3
+    name: rev.ttl
+    sha256: "b871d4e5b16adeb363456efe73718ddd87792336424fc40fd3324d29023545e5"
+    size: 8373

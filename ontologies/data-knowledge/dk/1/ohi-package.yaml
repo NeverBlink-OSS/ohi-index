@@ -1,0 +1,28 @@
+namespace: data-knowledge
+name: dk
+version: "1"
+language: owl
+syntax: turtle
+roots: [dk.ttl]
+licenses: ["CC-BY-NC-SA-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "The Data Knowledge Vocabulary"
+authors:
+  - name: "Erik Thordsen"
+  - name: "Agatha Dabrowski"
+  - name: "Martin Böhmer"
+publishers:
+  - name: "Fraunhofer-Gesellschaft"
+description: "The Data Knowledge Vocabulary allows for a comprehensive description of data assets and enterprise data management."
+keywords: ["Data Knowledge Vocabulary", "data assets", "business data dictionary", "data quality management", "data governance", "enterprise data management", "Industry", "Methods", "Vocabularies", "eBusiness"]
+domains: [data-and-metadata]
+originalSources: ["https://lov.linkeddata.es/dataset/vocabs/dk"]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/dk/versions/2017-11-10.n3
+    name: dk.ttl
+    sha256: "1761980b2a8f587d18528f086fda3e1c42ea4ca250bb9280a7cfcaf7c2aff3f5"
+    size: 38421
+  - url: https://creativecommons.org/licenses/by-nc-sa/3.0/legalcode.txt
+    sha256: "8812f83442fd0eca14eb0208988e190fdcbfebec58fa5459d3218edfdfdc5a32"
+    size: 22306

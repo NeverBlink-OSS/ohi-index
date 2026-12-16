@@ -1,0 +1,23 @@
+namespace: vann
+name: vann
+version: "2010-06-07"
+language: owl
+syntax: turtle
+roots: [vann.ttl]
+licenses: ["CC-BY-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "VANN: A vocabulary for annotating vocabulary descriptions"
+authors:
+  - name: "Ian Davis"
+publishers:
+  - name: "Ian Davis"
+description: "A vocabulary for annotating descriptions of vocabularies with examples and usage notes."
+keywords: ["VANN", "vocabulary annotation", "usage notes", "examples", "preferred namespace prefix", "Metadata"]
+originalSources: ["https://vocab.org/vann/"]
+domains: [knowledge-representation]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/vann/versions/2010-06-07.n3
+    name: vann.ttl
+    sha256: "96de3675a0eae0c2979d58a21fb808417e0c75da18efb9feb050135bbac790ca"
+    size: 3823

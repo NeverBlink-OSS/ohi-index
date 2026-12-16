@@ -1,0 +1,25 @@
+namespace: vsearch
+name: vsearch
+version: "0.1"
+language: owl
+syntax: turtle
+roots: [vsearch.ttl]
+licenses: ["Apache-2.0"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "vSearch Vocabulary"
+authors:
+  - name: "ioannis Stavrakantonakis"
+publishers:
+  - name: "ioannis Stavrakantonakis"
+description: "The vSearch vocabulary facilitates the querying and retrieval of vocabulary terms from a vocabularies directory."
+keywords: ["vSearch", "vocabulary search", "vocabulary directories", "keyword mapping", "search ranking", "Vocabularies"]
+domains: [knowledge-representation, software-and-computing]
+originalSources: ["https://github.com/istavrak/vSearch", "https://istavrak.github.io/vSearch"]
+sources:
+  - url: https://raw.githubusercontent.com/istavrak/vSearch/c4f416b6b5f3446ca40c762c8bf653c0e2511624/vsearch.ttl
+    sha256: "19e1fffe477b8371c3c76f21eb899e33fa3be483175f321f588a9953269c26f9"
+    size: 3641
+  - url: https://github.com/istavrak/vSearch/blob/c4f416b6b5f3446ca40c762c8bf653c0e2511624/LICENSE
+    sha256: "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    size: 11357

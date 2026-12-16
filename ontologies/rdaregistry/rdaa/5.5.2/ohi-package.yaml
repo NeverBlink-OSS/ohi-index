@@ -1,0 +1,28 @@
+namespace: rdaregistry
+name: rdaa
+version: "5.5.2"
+language: rdfs
+syntax: ntriples
+roots: [rdaa.nt]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "RDA Agent properties"
+authors:
+  - name: "RDA Steering Committee"
+publishers:
+  - name: "ALA Digital Reference"
+contributors:
+  - name: "RSC Technical Working Group"
+description: "The Agent properties element set consists of properties representing the attributes and relationships of the RDA Agent, Person, Family, and Corporate Body entities."
+keywords: ["RDA", "Resource Description and Access", "library cataloguing", "bibliographic metadata", "agents", "FRBR"]
+originalSources: ["https://github.com/RDARegistry/RDA-Vocabularies"]
+domains: [publishing-and-scholarly-communication]
+sources:
+  - url: https://www.rdaregistry.info/nt/Elements/a.nt
+    name: rdaa.nt
+    sha256: "26760b967aa346cca64ef529c969c310e5673c3543db30c37db4a80901077484"
+    size: 18226550
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

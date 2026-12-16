@@ -1,0 +1,23 @@
+namespace: transit
+name: transit
+version: "2011-03-28"
+language: owl
+syntax: turtle
+roots: [transit.ttl]
+licenses: ["CC-BY-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "TRANSIT"
+authors:
+  - name: "Ian Davis"
+publishers:
+  - name: "Ian Davis"
+description: "A vocabulary for describing transit systems and routes."
+keywords: ["TRANSIT", "public transport", "transit routes", "stops", "schedules", "GTFS", "Travel"]
+originalSources: ["https://vocab.org/transit/terms/"]
+domains: [mobility-and-transport]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/transit/versions/2011-03-28.n3
+    name: transit.ttl
+    sha256: "9defdeff51b2388299fd7f89df6374bdea806770d6c5d74e7b6a5802d7b9d3ef"
+    size: 35169

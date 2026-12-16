@@ -1,0 +1,28 @@
+namespace: erlangen-crm
+name: ecrm
+version: "2026-12-08"
+language: owl
+syntax: rdfxml
+roots: [ecrm.rdf]
+licenses: ["CC-BY-SA-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Erlangen CRM / OWL"
+authors:
+  - name: "Bernhard Schiemann"
+  - name: "Martin Oischinger"
+  - name: "Günther Görz"
+publishers:
+  - name: "Friedrich-Alexander-University of Erlangen-Nuremberg"
+description: "Erlangen CRM / OWL - An OWL DL 1.0 implementation of the CIDOC Conceptual Reference Model, based on: Nick Crofts, Martin Doerr, Tony Gill, Stephen Stead, Matthew Stiff (eds.): Definition of the CIDOC Conceptual Reference Model (http://cidoc-crm.org/)."
+keywords: ["Erlangen CRM", "CIDOC CRM", "Conceptual Reference Model", "cultural heritage", "museums", "General & Upper"]
+domains: [cultural-heritage]
+originalSources: ["https://erlangen-crm.org/"]
+sources:
+  - url: https://erlangen-crm.org/current/
+    name: ecrm.rdf
+    sha256: "ef6d47e63684929e5a4ae57b6d170d196dbf64ff2a14fca59c6fa9d228184f04"
+    size: 768453
+  - url: https://creativecommons.org/licenses/by-sa/3.0/legalcode.txt
+    sha256: "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f"
+    size: 22240

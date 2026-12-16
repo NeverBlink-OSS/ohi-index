@@ -1,0 +1,29 @@
+namespace: twc
+name: conversion
+version: "2013-04-15"
+language: owl
+syntax: turtle
+roots: [conversion.ttl]
+licenses: ["Apache-2.0"]
+licenseFiles: [LICENSE]
+dependencies: []
+title: "Conversion Ontology"
+authors:
+  - name: "Timothy Lebo"
+    link: "http://tw.rpi.edu/web/person/TimLebo"
+  - name: "Gregory Todd Williams"
+publishers:
+  - name: "Timothy Lebo"
+    link: "http://tw.rpi.edu/web/person/TimLebo"
+description: "Ontology used to describe interpretations of tabular literals to produce RDF."
+keywords: ["Conversion Ontology", "csv2rdf4lod", "tabular data", "CSV", "data conversion", "Linked Data", "RDF"]
+domains: [knowledge-representation]
+originalSources: ["https://github.com/timrdf/csv2rdf4lod-automation"]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/conversion/versions/2013-04-15.n3
+    name: conversion.ttl
+    sha256: "84a74c17d9fc882e848a424ac2af7b291326a9155820e9a33da6e6490957f232"
+    size: 59369
+  - url: https://github.com/timrdf/csv2rdf4lod-automation/blob/e8a3ca948a092a00f5fb7867c4f073e24f074162/LICENSE
+    sha256: "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    size: 11358

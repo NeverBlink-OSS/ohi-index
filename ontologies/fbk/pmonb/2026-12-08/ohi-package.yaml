@@ -1,0 +1,29 @@
+namespace: fbk
+name: pmonb
+version: "2026-12-08"
+language: owl
+syntax: turtle
+roots: [pmonb.ttl]
+licenses: ["CC-BY-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["fbk/pmo@2026-12-08", "w3c/ontolex@1.1"]
+title: "Predicate Model for Ontologies (PreMOn) - NomBank ontology module"
+authors:
+  - name: "Francesco Corcoglioniti"
+  - name: "Marco Rospocher"
+    link: "https://dkm.fbk.eu/rospocher"
+publishers:
+  - name: "DKM, Fondazione Bruno Kessler"
+    link: "http://dkm.fbk.eu/"
+description: "The NomBank module of the PreMOn ontology extends the core module for representing concepts specific to NomBank."
+keywords: ["PreMOn", "NomBank", "nominal predicates", "semantic roles", "predicate models", "lexical resources", "Tag"]
+domains: [linguistics-and-language]
+originalSources: ["http://premon.fbk.eu/ontology/nb"]
+sources:
+  - url: https://premon.fbk.eu/ontology/nb
+    name: pmonb.ttl
+    sha256: "2fa49ebf52aa5dcdb76cc7a6fc0ba5a920d82266002531bb11d362771e319566"
+    size: 7944
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

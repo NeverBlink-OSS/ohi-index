@@ -1,0 +1,29 @@
+namespace: fbk
+name: pmofn
+version: "2026-12-08"
+language: owl
+syntax: turtle
+roots: [pmofn.ttl]
+licenses: ["CC-BY-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["fbk/pmo@2026-12-08", "w3c/ontolex@1.1"]
+title: "Predicate Model for Ontologies (PreMOn) - FrameNet ontology module"
+authors:
+  - name: "Francesco Corcoglioniti"
+  - name: "Marco Rospocher"
+    link: "https://dkm.fbk.eu/rospocher"
+publishers:
+  - name: "DKM, Fondazione Bruno Kessler"
+    link: "http://dkm.fbk.eu/"
+description: "The FrameNet module of the PreMOn ontology extends the core module for representing concepts specific to FrameNet."
+keywords: ["PreMOn", "FrameNet", "frame semantics", "semantic roles", "predicate models", "lexical resources", "Tag"]
+domains: [linguistics-and-language]
+originalSources: ["http://premon.fbk.eu/ontology/fn"]
+sources:
+  - url: https://premon.fbk.eu/ontology/fn
+    name: pmofn.ttl
+    sha256: "57fe9b65f595e9b9981019370dd94e1158143b475128e439cefe0ad07610f453"
+    size: 14206
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

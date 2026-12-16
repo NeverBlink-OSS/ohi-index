@@ -1,0 +1,27 @@
+namespace: frbr
+name: frbr
+version: "2009-05-16"
+language: owl
+syntax: turtle
+roots: [frbr.ttl]
+licenses: ["CC-BY-2.0-UK"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Expression of Core FRBR Concepts in RDF"
+authors:
+  - name: "Ian Davis"
+  - name: "Richard Newman"
+publishers:
+  - name: "Ian Davis"
+  - name: "Richard Newman"
+contributors:
+  - name: "Bruce D'Arcus"
+description: "An expression in RDF of the concepts and relations described in the IFLA report on the Functional Requirements for Bibliographic Records (FRBR)."
+keywords: ["Functional Requirements for Bibliographic Records", "IFLA", "bibliographic records", "works", "expressions", "manifestations", "items", "FRBR"]
+originalSources: ["http://vocab.org/frbr/core.html"]
+domains: [publishing-and-scholarly-communication]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/frbr/versions/2009-05-16.n3
+    name: frbr.ttl
+    sha256: "e55c8e671f20ada9e336d80c324d7f82c1cb6ef30df24595c78bc3447b5ec10f"
+    size: 88822

@@ -1,0 +1,29 @@
+namespace: aiiso
+name: aiiso
+version: "2008-09-25"
+language: owl
+syntax: turtle
+roots: [aiiso.ttl]
+licenses: ["CC-BY-2.0-UK"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Academic Institution Internal Structure Ontology"
+authors:
+  - name: "Rob Styles"
+  - name: "Nadeem Shabir"
+publishers:
+  - name: "Rob Styles"
+  - name: "Nadeem Shabir"
+contributors:
+  - name: "Ian Corns"
+  - name: "Sarah Bartlett"
+  - name: "Chris Wallace"
+description: "The Academic Institution Internal Structure Ontology (AIISO) provides classes and properties to describe the internal organizational structure of an academic institution."
+keywords: ["AIISO", "academic institutions", "universities", "organizational structure", "departments", "courses", "Academy"]
+originalSources: ["http://vocab.org/aiiso/schema-20080925.html"]
+domains: [education, people-and-organizations]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/aiiso/versions/2008-09-25.n3
+    name: aiiso.ttl
+    sha256: "2182b7efa9fb8d1fabb89de762e322d6494113e5990d90db1304790801b18118"
+    size: 18783

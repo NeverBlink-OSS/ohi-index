@@ -1,0 +1,29 @@
+namespace: fbk
+name: pmopb
+version: "2026-12-08"
+language: owl
+syntax: turtle
+roots: [pmopb.ttl]
+licenses: ["CC-BY-SA-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["fbk/pmo@2026-12-08", "w3c/ontolex@1.1"]
+title: "Predicate Model for Ontologies (PreMOn) - PropBank ontology module"
+authors:
+  - name: "Francesco Corcoglioniti"
+  - name: "Marco Rospocher"
+    link: "https://dkm.fbk.eu/rospocher"
+publishers:
+  - name: "DKM, Fondazione Bruno Kessler"
+    link: "http://dkm.fbk.eu/"
+description: "The PropBank module of the PreMOn ontology extends the core module for representing concepts specific to PropBank."
+keywords: ["PreMOn", "PropBank", "predicate-argument structure", "semantic roles", "predicate models", "lexical resources", "Tag"]
+domains: [linguistics-and-language]
+originalSources: ["http://premon.fbk.eu/ontology/pb"]
+sources:
+  - url: https://premon.fbk.eu/ontology/pb
+    name: pmopb.ttl
+    sha256: "0394bf330bb9e0edfa62e810df6f1742019537586ebd6ca6113200bf4f870a4b"
+    size: 14858
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

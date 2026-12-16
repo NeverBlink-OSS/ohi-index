@@ -1,0 +1,26 @@
+namespace: metadata
+name: ebucore
+version: "2013-12-21"
+language: owl
+syntax: turtle
+roots: [ebucore.ttl]
+licenses: ["CC-BY-SA-3.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "EBU Ontology"
+authors:
+  - name: "Jean-Pierre Evain"
+publishers:
+  - name: "European Broadcasting Union"
+description: "Combined with the EBU Class Conceptual Data Model (CCDM) of simple business objects, EBUCore provides the appropriate framework for descriptive and technical metadata for use in Service Oriented Architectures and also in audiovisual ontologies for semantic web and linked data developments."
+keywords: ["EBUCore", "European Broadcasting Union", "audiovisual metadata", "broadcasting", "media", "Multimedia"]
+domains: [media-and-entertainment]
+originalSources: ["https://tech.ebu.ch/metadata/ebucore"]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/ebucore/versions/2013-12-21.n3
+    name: ebucore.ttl
+    sha256: "1f2d47876bc63e7c900e4ff5f57dc95fc90424065de6990208af838f3d10b5d2"
+    size: 121095
+  - url: https://creativecommons.org/licenses/by-sa/3.0/legalcode.txt
+    sha256: "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f"
+    size: 22240

@@ -1,0 +1,25 @@
+namespace: bio
+name: bio
+version: "2004-03-05"
+language: rdfs
+syntax: turtle
+roots: [bio.ttl]
+licenses: ["CC-BY-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: ["w3c/rdfs@2026-10-20", "w3c/owl@2009", "foaf/foaf@2014-01-14"]
+title: "BIO: A vocabulary for biographical information"
+authors:
+  - name: "Ian Davis"
+  - name: "David Galbraith"
+publishers:
+  - name: "Ian Davis"
+  - name: "David Galbraith"
+description: "A vocabulary for describing biographical information about people, both living and dead."
+keywords: ["BIO", "biographical information", "biography", "life events", "births and deaths", "People"]
+originalSources: ["https://vocab.org/bio/"]
+domains: [people-and-organizations]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/bio/versions/2004-03-05.n3
+    name: bio.ttl
+    sha256: "24eaf1a39a5441d630f5dc548ff7c89fe874ad37676c5ff829c6d0a28fea522a"
+    size: 5490

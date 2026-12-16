@@ -1,0 +1,27 @@
+namespace: places
+name: place
+version: "2010-11-27"
+language: owl
+syntax: turtle
+roots: [place.ttl]
+licenses: ["CC-BY-1.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "The Places Ontology"
+authors:
+  - name: "Michael Smethurst"
+  - name: "Rob Styles"
+  - name: "Tom Scott"
+publishers:
+  - name: "Michael Smethurst"
+  - name: "Rob Styles"
+  - name: "Tom Scott"
+description: "The Places Ontology is a simple lightweight ontology for describing places of geographic interest."
+keywords: ["places", "geographic features", "gazetteer", "settlements", "administrative areas", "landforms", "bodies of water", "Geography"]
+domains: [geography-and-places]
+originalSources: ["https://lov.linkeddata.es/dataset/vocabs/place"]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/place/versions/2010-11-27.n3
+    name: place.ttl
+    sha256: "94c7db62788ff0fa66ad5a559f85f31931f32ca311853d2d89e23376651f24ce"
+    size: 26088

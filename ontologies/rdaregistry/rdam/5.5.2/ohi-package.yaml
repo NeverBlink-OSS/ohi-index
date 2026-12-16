@@ -1,0 +1,28 @@
+namespace: rdaregistry
+name: rdam
+version: "5.5.2"
+language: rdfs
+syntax: ntriples
+roots: [rdam.nt]
+licenses: ["CC-BY-4.0"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "RDA Manifestation properties"
+authors:
+  - name: "RDA Steering Committee"
+publishers:
+  - name: "ALA Digital Reference"
+contributors:
+  - name: "RSC Technical Working Group"
+description: "The Manifestation properties element set consists of properties representing the attributes and relationships of the RDA Manifestation entity."
+keywords: ["RDA", "Resource Description and Access", "library cataloguing", "bibliographic metadata", "manifestations", "FRBR"]
+originalSources: ["https://github.com/RDARegistry/RDA-Vocabularies"]
+domains: [publishing-and-scholarly-communication]
+sources:
+  - url: https://www.rdaregistry.info/nt/Elements/m.nt
+    name: rdam.nt
+    sha256: "a180f522ecfe2b969084add5c387e14ed690f412b2f63cd9832413a87a3668aa"
+    size: 7340238
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

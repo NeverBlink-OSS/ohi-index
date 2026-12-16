@@ -1,0 +1,27 @@
+namespace: frbr
+name: frbre
+version: "2005-08-10"
+language: owl
+syntax: turtle
+roots: [frbre.ttl]
+licenses: ["CC-BY-2.0-UK"]
+licenseFiles: [legalcode.txt]
+dependencies: []
+title: "Extended FRBR"
+authors:
+  - name: "Ian Davis"
+    link: "http://purl.org/NET/iand"
+  - name: "Richard Newman"
+publishers:
+  - name: "Ian Davis"
+    link: "http://purl.org/NET/iand"
+  - name: "Richard Newman"
+description: "Expression of Extended FRBR Concepts in RDF."
+keywords: ["Functional Requirements for Bibliographic Records", "Extended FRBR", "bibliographic relationships", "works", "expressions", "FRBR"]
+originalSources: ["https://vocab.org/frbr/extended"]
+domains: [publishing-and-scholarly-communication]
+sources:
+  - url: https://lov.linkeddata.es/dataset/vocabs/frbre/versions/2005-08-10.n3
+    name: frbre.ttl
+    sha256: "1bef509b5a4f2460f347ea681d339b2f63191d1070c01ccadd6643f7f8ec8f5e"
+    size: 28348
