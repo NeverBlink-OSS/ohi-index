@@ -10,8 +10,9 @@ language: linkml
 syntax: yaml
 roots: [essdivesamplerf.yaml]
 patch: essdivesamplerf.patch.yaml
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "essdive-sample-reporting-format"
 authors:

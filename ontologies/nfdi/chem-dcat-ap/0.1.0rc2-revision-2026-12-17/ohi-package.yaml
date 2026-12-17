@@ -10,8 +10,11 @@ language: linkml
 syntax: yaml
 roots: [chem_dcat_ap.yaml]
 patch: chem_dcat_ap.patch.yaml
-licenses: ["MIT", "CC-BY-4.0"]
-licenseFiles: [LICENSE, legalcode.txt]
+licensing:
+  - name: MIT
+    file: LICENSE
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Chem-DCAT-AP"
 authors:

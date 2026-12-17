@@ -10,8 +10,9 @@ language: linkml
 syntax: yaml
 roots: [chemrof.yaml]
 patch: chemrof.patch.yaml
-licenses: ["CC0-1.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC0-1.0
+    file: LICENSE
 dependencies: []
 title: "Chemical Entities Mixtures and Reactions Ontological Framework"
 authors:

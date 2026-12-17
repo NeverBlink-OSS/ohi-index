@@ -10,8 +10,9 @@ language: linkml
 syntax: yaml
 roots: [data-definition-spec.yaml]
 patch: data-definition-spec.patch.yaml
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "Data Definition Specification (DDS)"
 authors:

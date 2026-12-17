@@ -10,8 +10,9 @@ language: linkml
 syntax: yaml
 roots: [opencloning-linkml.yaml]
 patch: opencloning-linkml.patch.yaml
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "OpenCloning_LinkML"
 authors:

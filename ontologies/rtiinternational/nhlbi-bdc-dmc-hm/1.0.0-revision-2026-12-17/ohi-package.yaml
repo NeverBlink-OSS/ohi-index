@@ -10,8 +10,9 @@ language: linkml
 syntax: yaml
 roots: [nhlbi-bdc-dmc-hm.yaml]
 patch: nhlbi-bdc-dmc-hm.patch.yaml
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "BioData Catalyst Harmonized Model (bdchm)"
 authors:
