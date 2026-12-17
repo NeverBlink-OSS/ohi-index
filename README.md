@@ -40,11 +40,13 @@ Consider an example manifest for `acme/widgets@1.0.0`:
 namespace: acme
 name: widgets
 version: "1.0.0"
+previous: "0.9.0"
 language: owl                # owl | rdfs | linkml | ossie
 syntax: turtle               # turtle | rdfxml | ntriples | jsonld | yaml
 roots: [widgets.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE
 dependencies: []
 title: "ACME Widgets Ontology"
 description: "Terms for describing widgets, their parts and suppliers."
@@ -62,9 +64,10 @@ originalSources: ["https://ontology.acme.example/widgets"]
 ```
 
 - Match `namespace`, `name` and `version` to the folder path
+- Set `previous` version, usually the current latest. It must already be published on ohi. Leave it out only for the package's first version.
 - List exactly one ontology entry file in `roots`.
-- Use [SPDX license identifiers](https://spdx.org/licenses/) where available.
-- Use `licenseFiles` for paths to full license texts and `copyrightFiles` for paths to separate copyright notices.
+- List every license under `licensing`, each with the `file` that holds its full text. Several licenses can share one file. Use [SPDX license identifiers](https://spdx.org/licenses/) as names where available.
+- Use `copyrightFiles` for paths to separate copyright notices.
 
 If the ontology imports other ontologies, list their exact releases under `dependencies`, for example `dependencies: ["acme/core@2.3.0"]`. These releases must already be published on ohi.
 
@@ -86,4 +89,4 @@ For index related questions or problems, [open an issue here](https://github.com
 
 Project-owned material is licensed under [Apache-2.0](LICENSE).
 
-Ontologies retain their own licenses, recorded in each `ohi-package.yaml` and its referenced `licenseFiles`.
+Ontologies retain their own licenses, recorded under `licensing` in each `ohi-package.yaml`, with the files it references.

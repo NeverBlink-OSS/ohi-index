@@ -4,8 +4,9 @@ version: "2021-01-26"
 language: owl
 syntax: turtle
 roots: [argo.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["foaf/foaf@2014-01-14", "w3c/geo@2026-10-20", "w3c/ssn@2017"]
 title: "Argo floats vocabulary"
 authors:

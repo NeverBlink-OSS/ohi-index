@@ -1,11 +1,13 @@
 namespace: iata
 name: one-record-api
 version: "2.2.0"
+previous: "2.1.0"
 language: owl
 syntax: turtle
 roots: [ONE-Record-API-Ontology.ttl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: ["iata/one-record-cargo@3.2"]
 title: "IATA ONE Record API"
 authors:

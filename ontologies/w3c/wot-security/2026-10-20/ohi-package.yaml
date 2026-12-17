@@ -4,8 +4,9 @@ version: "2026-10-20"
 language: owl
 syntax: turtle
 roots: [security.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "WoT Security"
 authors:

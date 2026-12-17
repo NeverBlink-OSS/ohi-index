@@ -1,11 +1,13 @@
 namespace: cim
 name: ncp-availability-schedule
 version: "2.4.0"
+previous: "2.3.3"
 language: rdfs
 syntax: rdfxml
 roots: [ncp-availability-schedule.rdf]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE.txt
 copyrightFiles: [NOTICE.txt]
 dependencies: []
 title: "Network Code Profile Availability schedule vocabulary"

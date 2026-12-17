@@ -1,11 +1,13 @@
 namespace: vivoweb
 name: vivo
 version: "2014-07-12"
+previous: "2013-12-17"
 language: owl
 syntax: turtle
 roots: [vivo.ttl]
-licenses: ["Unlicense"]
-licenseFiles: [UNLICENSE]
+licensing:
+  - name: Unlicense
+    file: UNLICENSE
 dependencies: []
 title: "VIVO Core Ontology"
 authors:

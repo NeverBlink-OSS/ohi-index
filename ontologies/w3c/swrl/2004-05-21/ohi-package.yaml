@@ -4,8 +4,9 @@ version: "2004-05-21"
 language: owl
 syntax: rdfxml
 roots: [swrl.owl]
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "Semantic Web Rule Language"
 authors:

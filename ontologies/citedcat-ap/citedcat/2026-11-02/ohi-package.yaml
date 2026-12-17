@@ -1,11 +1,13 @@
 namespace: citedcat-ap
 name: citedcat
 version: "2026-11-02"
+previous: "2021-03-28"
 language: owl
 syntax: turtle
 roots: [citedcat.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "CiteDCAT-AP Vocabulary"
 authors:

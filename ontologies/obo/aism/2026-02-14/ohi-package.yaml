@@ -1,11 +1,13 @@
 namespace: obo
 name: aism
 version: "2026-02-14"
+previous: "2026-01-28"
 language: owl
 syntax: rdfxml
 roots: [aism.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Ontology for the Anatomy of the Insect SkeletoMuscular system (AISM)"
 authors:

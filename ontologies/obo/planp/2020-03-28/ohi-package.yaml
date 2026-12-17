@@ -1,11 +1,13 @@
 namespace: obo
 name: planp
 version: "2020-03-28"
+previous: "2020-02-13"
 language: owl
 syntax: rdfxml
 roots: [planp.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Planarian Phenotype Ontology"
 authors:

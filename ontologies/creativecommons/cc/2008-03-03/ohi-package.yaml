@@ -4,8 +4,9 @@ version: "2008-03-03"
 language: owl
 syntax: turtle
 roots: [cc.ttl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Creative Commons Rights Expression Language"
 authors:

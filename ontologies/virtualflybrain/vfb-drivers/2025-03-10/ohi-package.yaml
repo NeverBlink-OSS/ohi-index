@@ -1,11 +1,13 @@
 namespace: virtualflybrain
 name: vfb-drivers
 version: "2025-03-10"
+previous: "2025-03-03"
 language: owl
 syntax: rdfxml
 roots: [vfb-drivers.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "VFB Driver Ontology"
 authors:

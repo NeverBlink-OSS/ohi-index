@@ -4,8 +4,9 @@ version: "2006-07-29"
 language: owl
 syntax: turtle
 roots: [doc.ttl]
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "Works, licences, derivatives and dependencies"
 authors:

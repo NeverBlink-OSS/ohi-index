@@ -4,8 +4,9 @@ version: "1.0"
 language: owl
 syntax: rdfxml
 roots: [c3po.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENCE]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENCE
 dependencies: []
 title: "Crop Planning and Production Process Ontology"
 authors:

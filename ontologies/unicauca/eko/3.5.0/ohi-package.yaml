@@ -4,8 +4,9 @@ version: "3.5.0"
 language: owl
 syntax: turtle
 roots: [eko.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Ontología del proceso de extracción de café espresso"
 authors:

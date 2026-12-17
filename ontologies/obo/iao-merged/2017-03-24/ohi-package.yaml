@@ -1,11 +1,13 @@
 namespace: obo
 name: iao-merged
 version: "2017-03-24"
+previous: "2017-01-06"
 language: owl
 syntax: rdfxml
 roots: [iao-merged.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Information Artifact Ontology, merged"
 authors:

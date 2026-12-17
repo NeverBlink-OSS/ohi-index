@@ -1,12 +1,14 @@
 namespace: w3c
 name: test
 version: "2026-11-02"
+previous: "2005-09-14"
 language: owl
 syntax: rdfxml
 roots: [test.rdf]
 base: http://www.w3.org/2006/03/test-description
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "Test Metadata"
 authors:

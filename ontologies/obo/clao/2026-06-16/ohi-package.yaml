@@ -1,11 +1,13 @@
 namespace: obo
 name: clao
 version: "2026-06-16"
+previous: "2021-09-27"
 language: owl
 syntax: rdfxml
 roots: [clao.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Collembola Anatomy Ontology"
 authors:

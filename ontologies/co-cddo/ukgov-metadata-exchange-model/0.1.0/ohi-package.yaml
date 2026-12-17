@@ -5,8 +5,9 @@ language: linkml
 syntax: yaml
 roots: [ukgov-metadata-exchange-model.yaml]
 patch: ukgov-metadata-exchange-model.patch.yaml
-licenses: ["OGL-UK-3.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: OGL-UK-3.0
+    file: LICENSE
 dependencies: []
 title: "UK Government Organisations"
 authors:

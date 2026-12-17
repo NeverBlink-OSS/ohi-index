@@ -1,11 +1,13 @@
 namespace: cim
 name: ncp-monitoring-area
 version: "2.3.4"
+previous: "2.3.3"
 language: rdfs
 syntax: rdfxml
 roots: [ncp-monitoring-area.rdf]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE.txt
 copyrightFiles: [NOTICE.txt]
 dependencies: []
 title: "Network Code Profile Monitoring area Vocabulary"

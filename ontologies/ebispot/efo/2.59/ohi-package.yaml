@@ -1,11 +1,13 @@
 namespace: ebispot
 name: efo
 version: "2.59"
+previous: "2.58"
 language: owl
 syntax: rdfxml
 roots: [efo.rdf]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
 dependencies: []
 title: "Experimental Factor Ontology"
 authors:

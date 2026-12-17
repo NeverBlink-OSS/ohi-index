@@ -4,8 +4,9 @@ version: "20171115"
 language: owl
 syntax: rdfxml
 roots: [agronomic-taxon.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Agronomic Taxon Core"
 authors:

@@ -1,6 +1,7 @@
 namespace: obo
 name: flopo
 version: "2017-09-22-revision-2026-12-17"
+previous: "0.4"
 revision:
   id: "2026-12-17"
   original_version: "2017-09-22"

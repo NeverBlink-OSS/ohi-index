@@ -4,8 +4,9 @@ version: "1.59"
 language: owl
 syntax: rdfxml
 roots: [poem.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["semanticscience/sio@1.62"]
 title: "Psychometric Ontology of Experience and Measures"
 authors:

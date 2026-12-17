@@ -1,11 +1,13 @@
 namespace: spar
 name: fr
 version: "2.0.0"
+previous: "1.0"
 language: owl
 syntax: rdfxml
 roots: [fr.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE.md]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.md
 dependencies: ["spar/datacite@2.0.0"]
 title: "SPAR FAIR* Reviews Ontology"
 authors:

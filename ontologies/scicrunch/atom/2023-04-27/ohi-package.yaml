@@ -4,8 +4,9 @@ version: "2023-04-27"
 language: owl
 syntax: turtle
 roots: [atom.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE
 dependencies: []
 title: "Atlas Ontology Model"
 authors:

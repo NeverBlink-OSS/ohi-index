@@ -4,8 +4,9 @@ version: "2015-04-09"
 language: owl
 syntax: rdfxml
 roots: [pato.owl]
-licenses: ["BSD-3-Clause"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: BSD-3-Clause
+    file: LICENSE
 dependencies: []
 title: "Phenotype And Trait Ontology"
 authors:

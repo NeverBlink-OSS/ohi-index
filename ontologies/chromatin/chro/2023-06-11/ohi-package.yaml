@@ -4,8 +4,11 @@ version: "2023-06-11"
 language: owl
 syntax: turtle
 roots: [chro.ttl]
-licenses: ["CC-BY-4.0", "CC0-1.0"]
-licenseFiles: [legalcode-cc-by-4.0.txt, legalcode-cc0-1.0.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode-cc-by-4.0.txt
+  - name: CC0-1.0
+    file: legalcode-cc0-1.0.txt
 dependencies: []
 title: "Chromatin Regulator Ontology"
 authors:

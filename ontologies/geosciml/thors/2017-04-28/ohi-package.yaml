@@ -4,8 +4,9 @@ version: "2017-04-28"
 language: owl
 syntax: turtle
 roots: [thors.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["dcmi/dcelements@2026-10-20"]
 title: "The Temporal Ordinal Reference Systems"
 authors:

@@ -4,8 +4,9 @@ version: "2021-03-08"
 language: owl
 syntax: turtle
 roots: [cst.ttl]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
 dependencies: []
 title: "Cancer Staging Terms"
 authors:

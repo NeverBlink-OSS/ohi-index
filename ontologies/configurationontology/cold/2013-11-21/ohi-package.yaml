@@ -1,11 +1,13 @@
 namespace: configurationontology
 name: cold
 version: "2013-11-21"
+previous: "2013-06-06"
 language: owl
 syntax: turtle
 roots: [cold.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "'Configuration as Linked Data' ontology"
 authors:

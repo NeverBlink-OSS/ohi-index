@@ -4,8 +4,9 @@ version: "1.2"
 language: owl
 syntax: turtle
 roots: [ModalRelationOntology.ttl]
-licenses: ["BSD-3-Clause"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: BSD-3-Clause
+    file: LICENSE
 dependencies: []
 title: "Modal Relation Ontology"
 authors:

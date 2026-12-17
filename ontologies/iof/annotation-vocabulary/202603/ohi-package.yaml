@@ -1,11 +1,13 @@
 namespace: iof
 name: annotation-vocabulary
 version: "202603"
+previous: "202401"
 language: owl
 syntax: rdfxml
 roots: [annotation-vocabulary.rdf]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "Industrial Ontology Foundry (IOF) Annotation Vocabulary"
 authors:

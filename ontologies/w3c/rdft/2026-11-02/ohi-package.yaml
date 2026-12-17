@@ -1,11 +1,13 @@
 namespace: w3c
 name: rdft
 version: "2026-11-02"
+previous: "2014-02-25"
 language: rdfs
 syntax: turtle
 roots: [rdft.ttl]
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "The RDF 1.1 Test Vocabulary"
 authors:

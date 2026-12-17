@@ -1,11 +1,13 @@
 namespace: w3c
 name: odrl
 version: "2.2"
+previous: "2.1"
 language: owl
 syntax: turtle
 roots: [ODRL22.ttl]
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "ODRL vocabulary"
 authors:

@@ -4,8 +4,9 @@ version: "201311"
 language: owl
 syntax: turtle
 roots: [h2o.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: ["dcmi/dcelements@2026-10-20"]
 title: "Ontology for conversion of ISO/TC 211"
 authors:

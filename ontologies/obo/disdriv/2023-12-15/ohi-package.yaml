@@ -1,11 +1,13 @@
 namespace: obo
 name: disdriv
 version: "2023-12-15"
+previous: "2021-09-29"
 language: owl
 syntax: rdfxml
 roots: [disdriv.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Disease Drivers Ontology"
 authors:

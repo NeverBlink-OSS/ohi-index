@@ -1,11 +1,13 @@
 namespace: zcu
 name: nihss
 version: "2024"
+previous: "2019"
 language: owl
 syntax: rdfxml
 roots: [nihss.owl]
-licenses: ["CC-BY-NC-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-NC-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Stroke Scale Ontology"
 authors:

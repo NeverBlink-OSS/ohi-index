@@ -1,11 +1,13 @@
 namespace: open-multinet
 name: omn
 version: "2015-04-04"
+previous: "2015-03-05"
 language: owl
 syntax: turtle
 roots: [omn.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Open-Multinet Upper Ontology"
 authors:

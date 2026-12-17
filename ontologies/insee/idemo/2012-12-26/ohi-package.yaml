@@ -4,8 +4,9 @@ version: "2012-12-26"
 language: owl
 syntax: turtle
 roots: [idemo.ttl]
-licenses: ["etalab-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: etalab-2.0
+    file: LICENSE
 dependencies: []
 title: "Demographic ontology from the French Statistics Institute"
 authors:

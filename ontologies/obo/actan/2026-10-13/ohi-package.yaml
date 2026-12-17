@@ -1,11 +1,13 @@
 namespace: obo
 name: actan
 version: "2026-10-13"
+previous: "2026-06-30"
 language: owl
 syntax: rdfxml
 roots: [actan.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC0-1.0
+    file: LICENSE
 dependencies: []
 title: "Active Animals Behaviour Ontology"
 authors:

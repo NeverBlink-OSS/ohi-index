@@ -1,11 +1,13 @@
 namespace: helmholtz-metadaten
 name: mwo
 version: "1.0.1"
+previous: "1.0.0"
 language: owl
 syntax: turtle
 roots: [mwo.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "The MatWerk ontology"
 authors:

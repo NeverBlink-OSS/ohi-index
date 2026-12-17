@@ -4,8 +4,9 @@ version: "2011-10-01"
 language: owl
 syntax: turtle
 roots: [gr.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "The GoodRelations Ontology for Semantic Web-based E-Commerce"
 authors:

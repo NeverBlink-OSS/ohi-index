@@ -4,8 +4,9 @@ version: "20220501"
 language: owl
 syntax: rdfxml
 roots: [MappingDatesAndTimesToOWLTime.rdf]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: ["commons/annotation-vocabulary@20250801", "commons/dates-and-times@20250801", "w3c/time@2016"]
 title: "OMG Commons Mapping Dates and Times to OWL-Time"
 authors:

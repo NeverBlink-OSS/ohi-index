@@ -1,11 +1,13 @@
 namespace: obo
 name: nbo
 version: "2023-02-21"
+previous: "2023-02-19"
 language: owl
 syntax: rdfxml
 roots: [nbo.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Neuro Behavior Ontology"
 authors:

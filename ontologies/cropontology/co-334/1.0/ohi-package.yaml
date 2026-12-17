@@ -1,11 +1,13 @@
 namespace: cropontology
 name: co-334
 version: "1.0"
+previous: "2015-07-01"
 language: owl
 syntax: rdfxml
 roots: [co-334.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Cassava Ontology"
 authors:

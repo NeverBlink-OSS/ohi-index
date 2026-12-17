@@ -4,8 +4,9 @@ version: "2010-09-09"
 language: owl
 syntax: turtle
 roots: [ntag.ttl]
-licenses: ["CC-BY-SA-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-SA-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Nice Tag Ontology"
 authors:

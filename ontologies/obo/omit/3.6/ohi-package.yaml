@@ -1,11 +1,13 @@
 namespace: obo
 name: omit
 version: "3.6"
+previous: "2.1"
 language: owl
 syntax: rdfxml
 roots: [omit.rdf]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Ontology for MicroRNA Target"
 authors:

@@ -4,8 +4,9 @@ version: "1.0"
 language: owl
 syntax: turtle
 roots: [tribont-material.ttl]
-licenses: ["CC-BY-NC-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-NC-4.0
+    file: legalcode.txt
 dependencies: ["tribont/tribont-core@1.0"]
 title: "Material module"
 authors:

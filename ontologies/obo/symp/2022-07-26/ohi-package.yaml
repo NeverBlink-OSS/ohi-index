@@ -1,11 +1,13 @@
 namespace: obo
 name: symp
 version: "2022-07-26"
+previous: "2022-07-12"
 language: owl
 syntax: rdfxml
 roots: [symp.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Symptom Ontology"
 authors:

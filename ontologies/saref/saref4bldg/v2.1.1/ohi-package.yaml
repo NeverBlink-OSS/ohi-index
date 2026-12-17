@@ -1,11 +1,13 @@
 namespace: saref
 name: saref4bldg
 version: "v2.1.1"
+previous: "v1.1.2"
 language: owl
 syntax: turtle
 roots: [saref4bldg.ttl]
-licenses: ["BSD-3-Clause"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: BSD-3-Clause
+    file: LICENSE
 dependencies: ["saref/saref-core@v4.1.1"]
 title: "SAREF4BLDG"
 authors:

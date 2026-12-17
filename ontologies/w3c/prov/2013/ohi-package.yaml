@@ -5,8 +5,9 @@ language: owl
 syntax: turtle
 roots: [prov.ttl]
 base: http://www.w3.org/ns/prov-o-inverses
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "PROV namespace"
 authors:

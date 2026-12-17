@@ -1,11 +1,13 @@
 namespace: ctic
 name: emp
 version: "2013-05-29"
+previous: "2012-09-01"
 language: owl
 syntax: turtle
 roots: [emp.ttl]
-licenses: ["CC-BY-NC-SA-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-NC-SA-3.0
+    file: legalcode.txt
 dependencies: []
 title: "A vocabulary for jobs"
 authors:

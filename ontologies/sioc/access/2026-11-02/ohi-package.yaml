@@ -4,8 +4,9 @@ version: "2026-11-02"
 language: owl
 syntax: rdfxml
 roots: [access.rdf]
-licenses: ["CC-BY-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-1.0
+    file: legalcode.txt
 dependencies: ["sioc/sioc@2026-11-02"]
 title: "Semantically-Interlinked Online Communities Access Ontology"
 authors:

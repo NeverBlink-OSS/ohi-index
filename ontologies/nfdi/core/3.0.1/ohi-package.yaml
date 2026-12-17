@@ -1,11 +1,13 @@
 namespace: nfdi
 name: core
 version: "3.0.1"
+previous: "3.0.0"
 language: owl
 syntax: rdfxml
 roots: [core.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "NFDI Core Ontology"
 authors:

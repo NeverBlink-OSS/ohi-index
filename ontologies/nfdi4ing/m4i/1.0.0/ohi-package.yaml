@@ -4,8 +4,9 @@ version: "1.0.0"
 language: owl
 syntax: turtle
 roots: [m4i.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Metadata4Ing: An ontology for describing the generation of research data within a scientific activity"
 authors:

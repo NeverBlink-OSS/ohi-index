@@ -1,11 +1,13 @@
 namespace: saref
 name: saref4envi
 version: "v2.1.1"
+previous: "v1.1.2"
 language: owl
 syntax: turtle
 roots: [saref4envi.ttl]
-licenses: ["BSD-3-Clause"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: BSD-3-Clause
+    file: LICENSE
 dependencies: ["saref/saref-core@v4.1.1", "saref/saref4syst@v1.1.2"]
 title: "SAREF4ENVI"
 authors:

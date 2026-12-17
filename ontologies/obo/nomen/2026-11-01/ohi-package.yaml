@@ -4,8 +4,9 @@ version: "2026-11-01"
 language: owl
 syntax: rdfxml
 roots: [nomen.owl]
-licenses: ["Unlicense"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Unlicense
+    file: LICENSE
 dependencies: []
 title: "NOMEN - A nomenclatural ontology for biological names"
 authors:

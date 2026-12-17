@@ -1,11 +1,13 @@
 namespace: d-nb
 name: gndo
 version: "1.10"
+previous: "1.9"
 language: owl
 syntax: turtle
 roots: [gndo.ttl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "GND Ontology"
 authors:

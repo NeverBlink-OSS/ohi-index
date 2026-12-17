@@ -4,8 +4,9 @@ version: "2015-04-16"
 language: owl
 syntax: turtle
 roots: [ic.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "International Contact Ontology: Addresses, phone numbers and emails"
 authors:

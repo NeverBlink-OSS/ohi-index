@@ -4,8 +4,9 @@ version: "2026-06-20"
 language: owl
 syntax: rdfxml
 roots: [opmi.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Ontology of Precision Medicine and Investigation"
 authors:

@@ -4,8 +4,9 @@ version: "2019-04-12"
 language: owl
 syntax: rdfxml
 roots: [wtm-foodon.rdf]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: ["omg/specification-metadata@20140801"]
 title: "WhatToMake Food Classification"
 authors:

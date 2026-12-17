@@ -1,11 +1,13 @@
 namespace: vocommons
 name: voaf
 version: "2013-05-24"
+previous: "2013-04-24"
 language: owl
 syntax: turtle
 roots: [voaf.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Vocabulary of a Friend"
 authors:

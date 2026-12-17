@@ -1,11 +1,13 @@
 namespace: w3c
 name: fresnel
 version: "2026-11-02"
+previous: "2015-01-11"
 language: owl
 syntax: rdfxml
 roots: [fresnel.rdf]
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "Fresnel Lens and Format Core Vocabulary"
 authors:

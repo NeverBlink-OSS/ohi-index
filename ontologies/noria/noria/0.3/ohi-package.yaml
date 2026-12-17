@@ -4,8 +4,9 @@ version: "0.3"
 language: owl
 syntax: turtle
 roots: [noria.ttl]
-licenses: ["BSD-4-Clause"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: BSD-4-Clause
+    file: LICENSE
 dependencies: []
 title: "The NORIA Ontology"
 authors:

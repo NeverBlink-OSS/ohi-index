@@ -1,11 +1,13 @@
 namespace: gleif
 name: gleif-elf
 version: "2026-11-02"
+previous: "2019-02-01"
 language: owl
 syntax: turtle
 roots: [gleif-elf.ttl]
-licenses: ["GLEIF LEI Data Terms of Use"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: GLEIF LEI Data Terms of Use
+    file: LICENSE
 dependencies: ["gleif/gleif-base@2026-11-02", "lcc/country-representation@20211101"]
 title: "Entity Legal Form Ontology"
 authors:

@@ -1,11 +1,13 @@
 namespace: spitfire-project
 name: spt
 version: "2013-03-01"
+previous: "2012-10-18"
 language: owl
 syntax: turtle
 roots: [spt.ttl]
-licenses: ["W3C"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C
+    file: LICENSE
 dependencies: []
 title: "SPITFIRE Ontology"
 authors:

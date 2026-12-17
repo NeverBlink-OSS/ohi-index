@@ -1,11 +1,13 @@
 namespace: ebispot
 name: ejprd
 version: "2019-11-19"
+previous: "19-11-2019"
 language: owl
 syntax: rdfxml
 roots: [ejprd.owl]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
 dependencies: []
 title: "European Joint Programme for Rare Disease Ontology"
 authors:

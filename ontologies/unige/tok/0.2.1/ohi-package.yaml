@@ -1,11 +1,13 @@
 namespace: unige
 name: tok
 version: "0.2.1"
+previous: "0.2"
 language: owl
 syntax: rdfxml
 roots: [tok.owl]
-licenses: ["unknown (copyright notice)"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: unknown (copyright notice)
+    file: LICENSE
 dependencies: []
 title: "Ontology Describing terminological and ontological Knowledge resources"
 authors:

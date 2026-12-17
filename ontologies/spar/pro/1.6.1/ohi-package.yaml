@@ -1,11 +1,13 @@
 namespace: spar
 name: pro
 version: "1.6.1"
+previous: "1.5.4"
 language: owl
 syntax: rdfxml
 roots: [pro.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE.md]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.md
 dependencies: ["spar/foaf@2.0", "spar/tvc@1.1.0"]
 title: "SPAR Publishing Roles Ontology"
 authors:

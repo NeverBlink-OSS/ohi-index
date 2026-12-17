@@ -4,8 +4,9 @@ version: "2017-04-28"
 language: owl
 syntax: turtle
 roots: [gts.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: ["geosciml/thors@2017-04-28"]
 title: "Geologic Timescale model"
 authors:

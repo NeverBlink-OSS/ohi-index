@@ -1,11 +1,13 @@
 namespace: edamontology
 name: edam
 version: "1.12"
+previous: "1.11"
 language: owl
 syntax: rdfxml
 roots: [edam.owl]
-licenses: ["CC-BY-SA-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
 dependencies: []
 title: "An ontology of bioinformatics topics, operations, types of data including identifiers, and data formats"
 authors:

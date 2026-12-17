@@ -4,8 +4,9 @@ version: "0.0.1"
 language: linkml
 syntax: yaml
 roots: [linkml-data-dictionary.yaml]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Really basic LinkML model"
 authors:

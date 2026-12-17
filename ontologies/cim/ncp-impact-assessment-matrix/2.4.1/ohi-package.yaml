@@ -1,11 +1,13 @@
 namespace: cim
 name: ncp-impact-assessment-matrix
 version: "2.4.1"
+previous: "2.4.0"
 language: rdfs
 syntax: rdfxml
 roots: [ncp-impact-assessment-matrix.rdf]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE.txt
 copyrightFiles: [NOTICE.txt]
 dependencies: []
 title: "Network Code Profile Impact Assessment Matrix Vocabulary"

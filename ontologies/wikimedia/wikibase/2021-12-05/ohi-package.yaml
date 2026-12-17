@@ -4,8 +4,9 @@ version: "2021-12-05"
 language: owl
 syntax: turtle
 roots: [wikibase.ttl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Wikibase system ontology"
 authors:

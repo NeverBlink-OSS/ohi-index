@@ -1,11 +1,13 @@
 namespace: ocdo
 name: cdco
 version: "0.2.0"
+previous: "0.0.1"
 language: owl
 syntax: rdfxml
 roots: [cdco.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE
 dependencies: []
 title: "Crystallographic Defect Core Ontology"
 authors:

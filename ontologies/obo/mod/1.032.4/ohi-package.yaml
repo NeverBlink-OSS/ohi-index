@@ -1,11 +1,13 @@
 namespace: obo
 name: mod
 version: "1.032.4"
+previous: "1.031.6"
 language: owl
 syntax: rdfxml
 roots: [PSI-MOD.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE
 dependencies: []
 title: "Protein modification"
 authors:

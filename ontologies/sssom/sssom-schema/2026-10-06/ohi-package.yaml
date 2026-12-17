@@ -1,11 +1,13 @@
 namespace: sssom
 name: sssom-schema
 version: "2026-10-06"
+previous: "1.0.0"
 language: linkml
 syntax: yaml
 roots: [sssom_schema.yaml]
-licenses: ["BSD-3-Clause"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: BSD-3-Clause
+    file: LICENSE
 dependencies: []
 title: "SSSOM"
 authors:

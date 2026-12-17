@@ -4,8 +4,11 @@ version: "0.3"
 language: owl
 syntax: turtle
 roots: [ruto.ttl]
-licenses: ["CC-BY-3.0", "Apache-2.0"]
-licenseFiles: [legalcode.txt, LICENSE]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
+  - name: Apache-2.0
+    file: LICENSE
 dependencies: []
 title: "Test-Driven Data Debugging Ontology"
 authors:

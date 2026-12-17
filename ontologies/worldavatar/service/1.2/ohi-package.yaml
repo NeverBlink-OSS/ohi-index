@@ -4,8 +4,9 @@ version: "1.2"
 language: owl
 syntax: rdfxml
 roots: [service.owl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: MIT
+    file: LICENSE.txt
 dependencies: []
 title: "WorldAvatar terms of service ontology"
 authors:

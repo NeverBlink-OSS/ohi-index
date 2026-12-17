@@ -1,11 +1,13 @@
 namespace: deb
 name: deb
 version: "4.0"
+previous: "3.0"
 language: owl
 syntax: rdfxml
 roots: [deb.owl]
-licenses: ["GPL-3.0-only"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: GPL-3.0-only
+    file: LICENSE
 dependencies: []
 title: "Devices, Experimental scaffolds and Biomaterials Ontology (DEB)"
 authors:

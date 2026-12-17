@@ -1,11 +1,13 @@
 namespace: lync-cyber
 name: cataforge
 version: "0.9.2"
+previous: "0.6.1"
 language: linkml
 syntax: yaml
 roots: [cataforge.yaml]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
 dependencies: []
 title: "CataForge Core Business-Document Ontology"
 authors:

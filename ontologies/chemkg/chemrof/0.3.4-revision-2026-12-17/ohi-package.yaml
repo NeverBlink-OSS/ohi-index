@@ -1,6 +1,7 @@
 namespace: chemkg
 name: chemrof
 version: "0.3.4-revision-2026-12-17"
+previous: "0.3.3"
 revision:
   id: "2026-12-17"
   original_version: "0.3.4"

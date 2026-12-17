@@ -4,8 +4,9 @@ version: "2019-07-11"
 language: owl
 syntax: turtle
 roots: [gleif-base.ttl]
-licenses: ["GLEIF LEI Data Terms of Use"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: GLEIF LEI Data Terms of Use
+    file: LICENSE
 dependencies: ["lcc/country-representation@20211101"]
 title: "Global Legal Entity Identifier Foundation Base Ontology"
 authors:

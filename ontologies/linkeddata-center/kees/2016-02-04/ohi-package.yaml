@@ -4,8 +4,11 @@ version: "2016-02-04"
 language: owl
 syntax: turtle
 roots: [kees.ttl]
-licenses: ["CC-BY-4.0", "CC-BY-3.0"]
-licenseFiles: [legalcode-cc-by-4.0.txt, legalcode-cc-by-3.0.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode-cc-by-4.0.txt
+  - name: CC-BY-3.0
+    file: legalcode-cc-by-3.0.txt
 dependencies: []
 title: "KEES Ontology"
 authors:

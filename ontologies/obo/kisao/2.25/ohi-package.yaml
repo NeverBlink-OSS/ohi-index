@@ -1,11 +1,13 @@
 namespace: obo
 name: kisao
 version: "2.25"
+previous: "2.23"
 language: owl
 syntax: rdfxml
 roots: [kisao.owl]
-licenses: ["Artistic-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Artistic-2.0
+    file: LICENSE
 dependencies: []
 title: "Kinetic Simulation Algorithm Ontology"
 authors:

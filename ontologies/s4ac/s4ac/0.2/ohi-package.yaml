@@ -4,8 +4,9 @@ version: "0.2"
 language: owl
 syntax: turtle
 roots: [s4ac.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Social Semantic SPARQL Security For Access Control Ontology"
 authors:

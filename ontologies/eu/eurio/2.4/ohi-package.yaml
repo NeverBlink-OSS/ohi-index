@@ -4,8 +4,9 @@ version: "2.4"
 language: owl
 syntax: turtle
 roots: [eurio.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "EURIO: EUropean Research Information Ontology"
 authors:

@@ -4,8 +4,9 @@ version: "1.5"
 language: owl
 syntax: turtle
 roots: [MergedAllCoreOntology-v1.5-2024-02-14.ttl]
-licenses: ["BSD-3-Clause"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: BSD-3-Clause
+    file: LICENSE
 dependencies: []
 title: "Common Core Ontologies"
 authors:

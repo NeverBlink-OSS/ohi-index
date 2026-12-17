@@ -1,11 +1,13 @@
 namespace: cropontology
 name: co-340
 version: "1.0"
+previous: "2015-08-01"
 language: owl
 syntax: rdfxml
 roots: [co-340.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Cowpea Ontology"
 authors:

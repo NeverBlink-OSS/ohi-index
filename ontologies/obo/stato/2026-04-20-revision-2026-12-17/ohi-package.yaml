@@ -1,6 +1,7 @@
 namespace: obo
 name: stato
 version: "2026-04-20-revision-2026-12-17"
+previous: "2025-02-23"
 revision:
   id: "2026-12-17"
   original_version: "2026-04-20"

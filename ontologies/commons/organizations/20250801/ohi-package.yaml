@@ -1,11 +1,13 @@
 namespace: commons
 name: organizations
 version: "20250801"
+previous: "20240801"
 language: owl
 syntax: rdfxml
 roots: [Organizations.rdf]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: ["commons/annotation-vocabulary@20250801", "commons/classifiers@20240801", "commons/collections@20221101", "commons/contextual-designators@20250801", "commons/designators@20250801", "commons/identifiers@20221101", "commons/locations@20250801", "commons/parties-and-situations@20250801", "commons/roles-and-compositions@20230801"]
 title: "OMG Commons Organizations"
 authors:

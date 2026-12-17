@@ -1,6 +1,7 @@
 namespace: obo
 name: gallont
 version: "2024-04-19-revision-2026-12-17"
+previous: "2024-04-03"
 revision:
   id: "2026-12-17"
   original_version: "2024-04-19"

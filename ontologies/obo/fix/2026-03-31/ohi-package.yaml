@@ -4,8 +4,9 @@ version: "2026-03-31"
 language: owl
 syntax: rdfxml
 roots: [fix.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE
 dependencies: []
 title: "Physico-Chemical Methods and Properties"
 authors:

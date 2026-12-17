@@ -1,11 +1,13 @@
 namespace: geneontology
 name: gocam-py
 version: "0.9.0"
+previous: "0.8.0"
 language: linkml
 syntax: yaml
 roots: [gocam-py.yaml]
-licenses: ["BSD-3-Clause"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: BSD-3-Clause
+    file: LICENSE
 dependencies: []
 title: "gocam-py"
 authors:

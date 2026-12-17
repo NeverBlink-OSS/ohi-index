@@ -4,8 +4,9 @@ version: "2026-11-01"
 language: owl
 syntax: rdfxml
 roots: [htn.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE
 dependencies: []
 title: "Hypertension Ontology"
 authors:

@@ -1,11 +1,13 @@
 namespace: riverbench
 name: metadata
 version: "2.1.0"
+previous: "2.0.0"
 language: owl
 syntax: turtle
 roots: [metadata.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE
 dependencies: ["stax/rdf-stax@1.1.0", "w3c/dcat@3"]
 title: "RiverBench metadata"
 authors:

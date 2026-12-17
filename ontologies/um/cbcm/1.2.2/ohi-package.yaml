@@ -4,8 +4,9 @@ version: "1.2.2"
 language: owl
 syntax: rdfxml
 roots: [cbcm.owl]
-licenses: ["CC-BY-SA-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
 dependencies: ["bfo/bfo@2019-08-26"]
 title: "The European Union Company Mobility Ontology (EUCM ontology)"
 authors:

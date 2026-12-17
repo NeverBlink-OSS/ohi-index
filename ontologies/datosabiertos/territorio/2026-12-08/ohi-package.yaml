@@ -4,8 +4,9 @@ version: "2026-12-08"
 language: owl
 syntax: rdfxml
 roots: [territorio.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Vocabulario para la representación de datos de territorio (incluyendo divisiones administrativas) en España"
 authors:

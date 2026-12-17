@@ -1,11 +1,13 @@
 namespace: obo
 name: hao
 version: "2023-06-01"
+previous: "2021-03-05"
 language: owl
 syntax: rdfxml
 roots: [hao.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC0-1.0
+    file: LICENSE
 dependencies: []
 title: "Hymenoptera Anatomy Ontology"
 authors:

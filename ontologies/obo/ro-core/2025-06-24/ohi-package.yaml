@@ -1,11 +1,13 @@
 namespace: obo
 name: ro-core
 version: "2025-06-24"
+previous: "2025-03-05"
 language: owl
 syntax: rdfxml
 roots: [core.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: CC0-1.0
+    file: LICENSE.txt
 dependencies: []
 title: "Relation Ontology core"
 authors:

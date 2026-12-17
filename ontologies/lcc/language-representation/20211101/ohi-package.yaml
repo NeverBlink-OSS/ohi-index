@@ -1,11 +1,13 @@
 namespace: lcc
 name: language-representation
 version: "20211101"
+previous: "20190201"
 language: owl
 syntax: rdfxml
 roots: [LanguageRepresentation.rdf]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "OMG LCC Language Representation"
 authors:

@@ -4,8 +4,9 @@ version: "2013-11-16"
 language: owl
 syntax: rdfxml
 roots: [mfmo.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: ["obo/ro@2026-09-04"]
 title: "Mammalian Feeding Muscle Ontology"
 authors:

@@ -1,11 +1,13 @@
 namespace: ghga-de
 name: ghga-metadata-schema
 version: "1.1.1"
+previous: "1.1.0"
 language: linkml
 syntax: yaml
 roots: [ghga-metadata-schema.yaml]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
 dependencies: []
 title: "ghga-metadata-schema"
 authors:

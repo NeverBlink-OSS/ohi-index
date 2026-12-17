@@ -4,8 +4,9 @@ version: "2018-06-06"
 language: owl
 syntax: turtle
 roots: [oepo.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "OpenSILEX - Ontology for Experimental Phenotypic Objects (OEPO)"
 authors:

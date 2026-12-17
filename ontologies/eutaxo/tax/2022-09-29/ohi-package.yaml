@@ -4,8 +4,9 @@ version: "2022-09-29"
 language: owl
 syntax: turtle
 roots: [tax.ttl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "EUTaxO - EUdaphobase Taxonomy Ontology"
 authors:

@@ -1,11 +1,13 @@
 namespace: sioc
 name: sioc
 version: "2026-11-02"
+previous: "2010-03-25"
 language: owl
 syntax: rdfxml
 roots: [sioc.rdf]
-licenses: ["CC-BY-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Semantically-Interlinked Online Communities"
 authors:

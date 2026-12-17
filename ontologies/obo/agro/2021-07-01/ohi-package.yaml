@@ -1,11 +1,13 @@
 namespace: obo
 name: agro
 version: "2021-07-01"
+previous: "2020-04-03"
 language: owl
 syntax: rdfxml
 roots: [agro.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Agronomy Ontology"
 authors:

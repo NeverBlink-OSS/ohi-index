@@ -1,11 +1,13 @@
 namespace: loc
 name: bflc
 version: "3.0.0"
+previous: "2.2.0"
 language: owl
 syntax: rdfxml
 roots: [bflc.rdf]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: ["loc/bibframe@2017-05-04", "vocabulary/mrel@2026-11-02"]
 title: "BIBFRAME vocabulary with LC extensions"
 authors:

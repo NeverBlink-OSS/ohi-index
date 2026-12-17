@@ -1,11 +1,13 @@
 namespace: obo
 name: lepao
 version: "2021-11-20"
+previous: "2021-11-17"
 language: owl
 syntax: rdfxml
 roots: [lepao.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Lepidoptera Anatomy Ontology"
 authors:

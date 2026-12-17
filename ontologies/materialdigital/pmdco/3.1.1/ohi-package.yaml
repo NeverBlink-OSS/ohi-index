@@ -1,11 +1,13 @@
 namespace: materialdigital
 name: pmdco
 version: "3.1.1"
+previous: "3.1.0"
 language: owl
 syntax: rdfxml
 roots: [pmdco.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Platform Material Digital Core Ontology"
 authors:

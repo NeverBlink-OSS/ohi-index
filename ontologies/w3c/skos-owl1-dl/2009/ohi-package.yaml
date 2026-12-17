@@ -4,8 +4,9 @@ version: "2009"
 language: owl
 syntax: rdfxml
 roots: [skos-owl1-dl.rdf]
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "SKOS core, OWL 1 DL variant"
 authors:

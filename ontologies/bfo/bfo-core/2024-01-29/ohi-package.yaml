@@ -4,8 +4,9 @@ version: "2024-01-29"
 language: owl
 syntax: turtle
 roots: [bfo-core.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Basic Formal Ontology 2020"
 authors:

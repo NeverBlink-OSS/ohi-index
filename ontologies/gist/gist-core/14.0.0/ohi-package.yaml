@@ -1,11 +1,13 @@
 namespace: gist
 name: gist-core
 version: "14.0.0"
+previous: "13.0.0"
 language: owl
 syntax: turtle
 roots: [gistCore.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.txt
 dependencies: []
 title: "gist core"
 authors:

@@ -1,12 +1,14 @@
 namespace: opencloning
 name: opencloning-linkml
 version: "0.4.9"
+previous: "0.4.8"
 language: linkml
 syntax: yaml
 roots: [opencloning-linkml.yaml]
 patch: opencloning-linkml.patch.yaml
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "OpenCloning_LinkML"
 authors:

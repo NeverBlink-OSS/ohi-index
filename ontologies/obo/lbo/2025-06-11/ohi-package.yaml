@@ -1,11 +1,13 @@
 namespace: obo
 name: lbo
 version: "2025-06-11"
+previous: "2025-01-28"
 language: owl
 syntax: rdfxml
 roots: [lbo.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "The Livestock Breed Ontology"
 authors:

@@ -1,12 +1,14 @@
 namespace: nmdc
 name: nmdc-schema
 version: "10.2.0"
+previous: "10.1.4"
 language: linkml
 syntax: yaml
 roots: [nmdc_materialized_patterns.yaml]
 patch: nmdc_materialized_patterns.patch.yaml
-licenses: ["CC0-1.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC0-1.0
+    file: LICENSE
 dependencies: []
 title: "NMDC Schema"
 authors:

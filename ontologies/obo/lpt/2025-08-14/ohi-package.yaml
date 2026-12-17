@@ -1,11 +1,13 @@
 namespace: obo
 name: lpt
 version: "2025-08-14"
+previous: "2025-08-13"
 language: owl
 syntax: rdfxml
 roots: [lpt.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "The Livestock Product Trait Ontology"
 authors:

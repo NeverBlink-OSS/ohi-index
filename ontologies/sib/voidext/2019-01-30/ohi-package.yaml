@@ -4,8 +4,9 @@ version: "2019-01-30"
 language: owl
 syntax: ntriples
 roots: [voidext.nt]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Extended Vocabulary of Interlinked Datasets (VoIDext)"
 authors:

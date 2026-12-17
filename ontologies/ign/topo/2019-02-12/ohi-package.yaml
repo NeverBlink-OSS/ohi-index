@@ -1,11 +1,17 @@
 namespace: ign
 name: topo
 version: "2019-02-12"
+previous: "2014-04-16"
 language: owl
 syntax: turtle
 roots: [topo.ttl]
-licenses: ["etalab-2.0", "CC-BY-2.0", "ODC-By-1.0"]
-licenseFiles: [LICENSE-etalab-2.0, legalcode.txt, LICENSE-odc-by-1.0]
+licensing:
+  - name: etalab-2.0
+    file: LICENSE-etalab-2.0
+  - name: CC-BY-2.0
+    file: legalcode.txt
+  - name: ODC-By-1.0
+    file: LICENSE-odc-by-1.0
 dependencies: []
 title: "An ontology for describing territory elements an infrastructure at French Mapping Agency"
 authors:

@@ -4,8 +4,9 @@ version: "1.2"
 language: owl
 syntax: turtle
 roots: [edac.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: ["utep/lsweb@1.2"]
 title: "ELSEWeb EDAC Ontology"
 authors:

@@ -4,8 +4,9 @@ version: "4.0.0"
 language: owl
 syntax: turtle
 roots: [dsd.ttl]
-licenses: ["LGPL-2.1-only"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: LGPL-2.1-only
+    file: LICENSE
 dependencies: []
 title: "Description of a Data Source"
 authors:

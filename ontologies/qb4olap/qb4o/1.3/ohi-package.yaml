@@ -1,11 +1,13 @@
 namespace: qb4olap
 name: qb4o
 version: "1.3"
+previous: "1.2"
 language: owl
 syntax: turtle
 roots: [qb4o.ttl]
-licenses: ["PDDL-1.0"]
-licenseFiles: [pddl-10.txt]
+licensing:
+  - name: PDDL-1.0
+    file: pddl-10.txt
 dependencies: ["w3c/qb@2014"]
 title: "Vocabulary for publishing OLAP data cubes"
 authors:

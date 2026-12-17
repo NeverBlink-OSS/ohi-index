@@ -1,11 +1,13 @@
 namespace: optimar
 name: opti
 version: "2.4"
+previous: "1.0"
 language: owl
 syntax: turtle
 roots: [opti.ttl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "Offshore Wind Power Platform Ontology for OPTiMAR"
 authors:

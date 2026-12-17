@@ -4,8 +4,9 @@ version: "2011-02-22"
 language: owl
 syntax: rdfxml
 roots: [omrse.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["bfo/bfo@1.1.1", "obo/iao-ontology-metadata@2019-08-26"]
 title: "The Ontology of Medically Related Social Entities"
 authors:

@@ -1,12 +1,14 @@
 namespace: monarch-initiative
 name: namo
 version: "2026-11-02"
+previous: "2026-08-01"
 language: linkml
 syntax: yaml
 roots: [namo.yaml]
 patch: namo.patch.yaml
-licenses: ["BSD-3-Clause"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: BSD-3-Clause
+    file: LICENSE
 dependencies: []
 title: "namo"
 authors:

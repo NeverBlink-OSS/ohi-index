@@ -1,11 +1,13 @@
 namespace: cropontology
 name: co-320
 version: "2018-01-11"
+previous: "2016-03-01"
 language: owl
 syntax: rdfxml
 roots: [co-320.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Rice Ontology"
 authors:

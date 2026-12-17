@@ -4,8 +4,9 @@ version: "2024-06-10"
 language: owl
 syntax: rdfxml
 roots: [hed.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "HED Schema Ontology (HEDS)"
 authors:

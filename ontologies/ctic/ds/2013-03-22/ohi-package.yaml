@@ -1,11 +1,13 @@
 namespace: ctic
 name: ds
 version: "2013-03-22"
+previous: "2011-11-05"
 language: rdfs
 syntax: turtle
 roots: [ds.ttl]
-licenses: ["CC-BY-NC-SA-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-NC-SA-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Dataset Catalog Vocabulary"
 authors:

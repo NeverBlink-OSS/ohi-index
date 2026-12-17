@@ -4,8 +4,9 @@ version: "201311"
 language: owl
 syntax: turtle
 roots: [gm.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: ["isotc211/basic@201311", "isotc211/h2o@201311"]
 title: "OWL representation of ISO 19107 (Geographic Information)"
 authors:

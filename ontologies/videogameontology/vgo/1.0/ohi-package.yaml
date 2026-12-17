@@ -4,8 +4,9 @@ version: "1.0"
 language: owl
 syntax: turtle
 roots: [vgo.ttl]
-licenses: ["CC-BY-NC-SA-2.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-NC-SA-2.0
+    file: legalcode.txt
 dependencies: []
 title: "The Video Game Ontology"
 authors:

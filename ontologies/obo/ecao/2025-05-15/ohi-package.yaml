@@ -4,8 +4,9 @@ version: "2025-05-15"
 language: owl
 syntax: rdfxml
 roots: [ecao.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "The Echinoderm Anatomy and Development Ontology"
 authors:

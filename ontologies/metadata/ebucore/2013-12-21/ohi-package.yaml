@@ -1,11 +1,13 @@
 namespace: metadata
 name: ebucore
 version: "2013-12-21"
+previous: "2013-02-01"
 language: owl
 syntax: turtle
 roots: [ebucore.ttl]
-licenses: ["CC-BY-SA-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-SA-3.0
+    file: legalcode.txt
 dependencies: []
 title: "EBU Ontology"
 authors:

@@ -4,8 +4,9 @@ version: "0.1.3"
 language: owl
 syntax: turtle
 roots: [tro.ttl]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
 dependencies: []
 title: "Transparent Relations Ontology"
 authors:

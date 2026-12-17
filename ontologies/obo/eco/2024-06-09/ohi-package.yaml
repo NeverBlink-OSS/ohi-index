@@ -1,11 +1,13 @@
 namespace: obo
 name: eco
 version: "2024-06-09"
+previous: "2024-03-25"
 language: owl
 syntax: rdfxml
 roots: [eco.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Evidence and Conclusion Ontology"
 authors:

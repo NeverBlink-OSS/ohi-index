@@ -4,8 +4,9 @@ version: "0.1.0"
 language: linkml
 syntax: yaml
 roots: [mifc.yaml]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "mifc"
 authors:

@@ -1,11 +1,13 @@
 namespace: obo
 name: exo
 version: "2025-08-29"
+previous: "2022-06-29"
 language: owl
 syntax: rdfxml
 roots: [exo.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Exposure ontology"
 authors:

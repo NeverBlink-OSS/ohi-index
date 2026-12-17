@@ -1,11 +1,13 @@
 namespace: mapping-commons
 name: semapv
 version: "2026-06-02"
+previous: "2024-01-08"
 language: owl
 syntax: rdfxml
 roots: [semapv.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Semantic Mapping Vocabulary"
 authors:

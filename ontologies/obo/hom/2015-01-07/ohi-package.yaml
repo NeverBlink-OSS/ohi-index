@@ -4,8 +4,9 @@ version: "2015-01-07"
 language: owl
 syntax: rdfxml
 roots: [hom.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC0-1.0
+    file: LICENSE
 dependencies: []
 title: "Homology Ontology"
 authors:

@@ -1,11 +1,13 @@
 namespace: riverbench
 name: documentation
 version: "2.0.0"
+previous: "1.0.0"
 language: owl
 syntax: turtle
 roots: [documentation.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE
 dependencies: ["riverbench/metadata@2.0.0"]
 title: "RiverBench documentation"
 authors:

@@ -1,11 +1,13 @@
 namespace: w3c
 name: dcat
 version: "2"
+previous: "1"
 language: owl
 syntax: turtle
 roots: [dcat2.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["dcmi/dcterms@2026-10-20", "w3c/skos@2009", "w3c/prov-o@2013"]
 title: "Data Catalog Vocabulary (DCAT)"
 authors:

@@ -1,11 +1,13 @@
 namespace: dsv
 name: dsv
 version: "1.0.1"
+previous: "1.0"
 language: owl
 syntax: turtle
 roots: [dsv.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Data Specification Vocabulary"
 authors:

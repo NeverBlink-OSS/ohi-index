@@ -4,8 +4,9 @@ version: "1.0"
 language: owl
 syntax: turtle
 roots: [demlab.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: ["w3c/time@2016", "foaf/foaf@2014-01-14"]
 title: "Dem@Care Lab Ontology for Dementia Assessment"
 authors:

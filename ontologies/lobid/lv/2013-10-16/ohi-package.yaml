@@ -1,11 +1,13 @@
 namespace: lobid
 name: lv
 version: "2013-10-16"
+previous: "2013-09-25"
 language: owl
 syntax: turtle
 roots: [lv.ttl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "lobid vocab"
 authors:

@@ -4,8 +4,9 @@ version: "2011"
 language: owl
 syntax: rdfxml
 roots: [http.rdf]
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: ["dcmi/dcterms@2026-10-20", "w3c/content@2011"]
 title: "HTTP Vocabulary in RDF"
 authors:

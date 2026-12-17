@@ -1,11 +1,13 @@
 namespace: obo
 name: afpo
 version: "2024-03-21"
+previous: "2023-10-30"
 language: owl
 syntax: rdfxml
 roots: [afpo.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "African Population Ontology"
 authors:

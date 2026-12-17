@@ -4,8 +4,9 @@ version: "2015-03-10"
 language: owl
 syntax: rdfxml
 roots: [cio.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC0-1.0
+    file: LICENSE
 dependencies: []
 title: "Confidence Information Ontology"
 authors:

@@ -4,8 +4,9 @@ version: "2012-07-03"
 language: owl
 syntax: turtle
 roots: [mrel.ttl]
-licenses: ["public domain"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: public domain
+    file: LICENSE
 dependencies: []
 title: "MARC Code List for Relators"
 authors:

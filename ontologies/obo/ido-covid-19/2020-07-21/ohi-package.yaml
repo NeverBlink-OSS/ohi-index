@@ -4,8 +4,9 @@ version: "2020-07-21"
 language: owl
 syntax: turtle
 roots: [ido-covid-19.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "The COVID-19 Infectious Disease Ontology"
 authors:

@@ -4,8 +4,9 @@ version: "2018-07-03"
 language: owl
 syntax: turtle
 roots: [ocds.ttl]
-licenses: ["CC-BY-2.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-2.0
+    file: legalcode.txt
 dependencies: ["odp/sequence@1.1"]
 title: "Schema for an Open Contracting Release (OCDS)"
 authors:

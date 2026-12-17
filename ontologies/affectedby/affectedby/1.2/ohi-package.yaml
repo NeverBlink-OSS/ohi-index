@@ -4,8 +4,9 @@ version: "1.2"
 language: owl
 syntax: rdfxml
 roots: [affectedby.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["odp/cpannotationschema@2026-10-21"]
 title: "AffectedBy ODP"
 authors:

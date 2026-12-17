@@ -4,8 +4,9 @@ version: "2026-11-02"
 language: owl
 syntax: turtle
 roots: [lrmi.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Learning Resource Metadata Innovation Terms"
 authors:

@@ -1,12 +1,14 @@
 namespace: biolink
 name: information-resource-registry
 version: "0.2.3"
+previous: "0.2.0"
 language: linkml
 syntax: yaml
 roots: [information-resource-registry.yaml]
 patch: information-resource-registry.patch.yaml
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "information-resource-registry"
 authors:

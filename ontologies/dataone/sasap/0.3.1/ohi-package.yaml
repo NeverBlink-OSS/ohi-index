@@ -1,11 +1,13 @@
 namespace: dataone
 name: sasap
 version: "0.3.1"
+previous: "0.3"
 language: owl
 syntax: turtle
 roots: [sasap.ttl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "The State of Alaska's Salmon and People Ontology"
 authors:

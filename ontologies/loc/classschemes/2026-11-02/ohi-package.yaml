@@ -4,8 +4,9 @@ version: "2026-11-02"
 language: owl
 syntax: rdfxml
 roots: [classschemes.rdf]
-licenses: ["public domain"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: public domain
+    file: LICENSE
 dependencies: []
 title: "Library of Congress Classification Schemes"
 authors:

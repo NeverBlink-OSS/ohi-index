@@ -4,8 +4,9 @@ version: "0.1.0"
 language: owl
 syntax: turtle
 roots: [eeo.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["bfo/bfo@2019-08-26"]
 title: "Experimental Evaluation Ontology"
 authors:

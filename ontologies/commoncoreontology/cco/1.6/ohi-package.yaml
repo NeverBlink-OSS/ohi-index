@@ -1,11 +1,13 @@
 namespace: commoncoreontology
 name: cco
 version: "1.6"
+previous: "1.5"
 language: owl
 syntax: turtle
 roots: [CommonCoreOntologiesMerged.ttl]
-licenses: ["BSD-3-Clause"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: BSD-3-Clause
+    file: LICENSE
 dependencies: []
 title: "Common Core Ontologies"
 authors:

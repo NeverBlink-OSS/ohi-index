@@ -4,8 +4,9 @@ version: "2013-12-17"
 language: owl
 syntax: turtle
 roots: [vivo.ttl]
-licenses: ["Unlicense"]
-licenseFiles: [UNLICENSE]
+licensing:
+  - name: Unlicense
+    file: UNLICENSE
 dependencies: []
 title: "VIVO Core Ontology"
 authors:

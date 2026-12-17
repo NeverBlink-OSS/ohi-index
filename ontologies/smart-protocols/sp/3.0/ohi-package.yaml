@@ -1,11 +1,13 @@
 namespace: smart-protocols
 name: sp
 version: "3.0"
+previous: "2.0"
 language: owl
 syntax: rdfxml
 roots: [sp.owl]
-licenses: ["CC-BY-NC-SA-2.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-NC-SA-2.0
+    file: legalcode.txt
 dependencies: []
 title: "SMART Protocols Ontology: the modules SP-Document and SP-Workflow are represented in a single ontology."
 authors:

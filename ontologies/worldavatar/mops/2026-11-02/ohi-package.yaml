@@ -4,8 +4,9 @@ version: "2026-11-02"
 language: owl
 syntax: turtle
 roots: [mops.ttl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: MIT
+    file: LICENSE.txt
 dependencies: []
 title: "WorldAvatar metal-organic polyhedra ontology"
 authors:

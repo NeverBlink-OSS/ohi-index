@@ -4,8 +4,9 @@ version: "2015-12-11"
 language: owl
 syntax: rdfxml
 roots: [triphase.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Thesaurus for Animal Physiology and Livestock Systems"
 authors:

@@ -4,8 +4,9 @@ version: "2004-12-31"
 language: rdfs
 syntax: turtle
 roots: [rdfg.ttl]
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "Graph"
 authors:

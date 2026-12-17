@@ -1,11 +1,13 @@
 namespace: nanbyodata
 name: nando
 version: "0.3.1"
+previous: "0.3"
 language: owl
 syntax: turtle
 roots: [nando.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Nanbyo Disease Ontology"
 authors:

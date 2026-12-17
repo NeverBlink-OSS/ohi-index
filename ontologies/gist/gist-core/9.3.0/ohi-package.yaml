@@ -4,8 +4,9 @@ version: "9.3.0"
 language: owl
 syntax: rdfxml
 roots: [gistCore.owl]
-licenses: ["CC-BY-SA-3.0"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: CC-BY-SA-3.0
+    file: LICENSE.txt
 dependencies: []
 title: "gist core"
 authors:

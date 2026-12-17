@@ -4,8 +4,9 @@ version: "201305"
 language: owl
 syntax: turtle
 roots: [basic.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: ["dcmi/dcelements@2026-10-20"]
 title: "OWL representation of ISO 19103 (Basic types package)"
 authors:

@@ -1,11 +1,13 @@
 namespace: emso
 name: oso
 version: "1.2.1"
+previous: "1.2.0"
 language: owl
 syntax: rdfxml
 roots: [oso.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["foaf/foaf@2014-01-14", "w3c/geo@2026-10-20", "w3c/prov-o@2013", "w3c/skos-owl1-dl@2009"]
 title: "Observatories of the Seas Ontology (OSO)"
 authors:

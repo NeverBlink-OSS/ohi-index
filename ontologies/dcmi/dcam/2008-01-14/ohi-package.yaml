@@ -4,8 +4,9 @@ version: "2008-01-14"
 language: rdfs
 syntax: rdfxml
 roots: [dcam.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "DCMI Abstract Model"
 authors:

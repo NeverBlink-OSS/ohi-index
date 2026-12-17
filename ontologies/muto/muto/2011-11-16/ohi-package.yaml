@@ -4,8 +4,9 @@ version: "2011-11-16"
 language: owl
 syntax: turtle
 roots: [muto.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Modular Unified Tagging Ontology (MUTO)"
 authors:

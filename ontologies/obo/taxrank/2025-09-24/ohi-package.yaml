@@ -1,11 +1,13 @@
 namespace: obo
 name: taxrank
 version: "2025-09-24"
+previous: "2024-11-28"
 language: owl
 syntax: rdfxml
 roots: [taxrank.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Taxonomic rank vocabulary"
 authors:

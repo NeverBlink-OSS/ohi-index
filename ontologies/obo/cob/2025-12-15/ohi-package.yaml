@@ -1,11 +1,13 @@
 namespace: obo
 name: cob
 version: "2025-12-15"
+previous: "2025-12-12"
 language: owl
 syntax: rdfxml
 roots: [cob.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Core Ontology for Biology and Biomedicine"
 authors:

@@ -1,11 +1,13 @@
 namespace: d3fend
 name: d3fend
 version: "0.15.0"
+previous: "0.14.0"
 language: owl
 syntax: turtle
 roots: [d3fend.ttl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE.md]
+licensing:
+  - name: MIT
+    file: LICENSE.md
 dependencies: []
 title: "MITRE D3FEND"
 authors:

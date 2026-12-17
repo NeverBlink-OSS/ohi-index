@@ -4,8 +4,9 @@ version: "1.0"
 language: owl
 syntax: turtle
 roots: [tribont-core.ttl]
-licenses: ["CC-BY-NC-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-NC-4.0
+    file: legalcode.txt
 dependencies: ["ischaracterisedby/icb@1.0"]
 title: "Core module"
 authors:

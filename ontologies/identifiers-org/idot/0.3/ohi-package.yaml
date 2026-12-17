@@ -4,8 +4,9 @@ version: "0.3"
 language: owl
 syntax: turtle
 roots: [idot.ttl]
-licenses: ["Unlicense"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Unlicense
+    file: LICENSE
 dependencies: []
 title: "Identifiers.org Terms"
 authors:

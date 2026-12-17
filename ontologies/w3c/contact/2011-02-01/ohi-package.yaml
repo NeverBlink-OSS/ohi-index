@@ -4,8 +4,9 @@ version: "2011-02-01"
 language: owl
 syntax: turtle
 roots: [contact.ttl]
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "Contact"
 authors:

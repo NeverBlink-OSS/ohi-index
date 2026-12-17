@@ -1,11 +1,13 @@
 namespace: obo
 name: amphx
 version: "2020-11-10"
+previous: "2020-11-09"
 language: owl
 syntax: rdfxml
 roots: [amphx.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "The Amphioxus Development and Anatomy Ontology"
 authors:

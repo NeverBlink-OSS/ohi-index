@@ -4,8 +4,9 @@ version: "2017-01-31"
 language: owl
 syntax: rdfxml
 roots: [oribatida.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Oribatida Taxonomy"
 authors:

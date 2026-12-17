@@ -1,11 +1,13 @@
 namespace: fog
 name: fog
 version: "0.0.4"
+previous: "0.0.2"
 language: owl
 syntax: turtle
 roots: [fog.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "FOG: File Ontology for Geometry formats"
 authors:

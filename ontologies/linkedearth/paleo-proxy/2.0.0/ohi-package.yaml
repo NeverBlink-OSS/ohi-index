@@ -4,8 +4,9 @@ version: "2.0.0"
 language: owl
 syntax: turtle
 roots: [paleo-proxy.ttl]
-licenses: ["CC-BY-2.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-2.0
+    file: legalcode.txt
 dependencies: []
 title: "The Paleo Proxy Ontology"
 authors:

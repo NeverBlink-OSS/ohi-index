@@ -4,8 +4,9 @@ version: "1.10"
 language: owl
 syntax: rdfxml
 roots: [derivation.owl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: MIT
+    file: LICENSE.txt
 dependencies: []
 title: "WorldAvatar derivation ontology"
 authors:

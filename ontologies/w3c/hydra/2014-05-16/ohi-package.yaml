@@ -4,8 +4,9 @@ version: "2014-05-16"
 language: rdfs
 syntax: turtle
 roots: [hydra.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "The Hydra Core Vocabulary"
 authors:

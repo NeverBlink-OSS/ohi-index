@@ -4,8 +4,9 @@ version: "2017-03-31"
 language: owl
 syntax: turtle
 roots: [bperson.ttl]
-licenses: ["Modellicentie gratis hergebruik 1.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Modellicentie gratis hergebruik 1.0
+    file: LICENSE
 dependencies: []
 title: "Person"
 authors:

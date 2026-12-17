@@ -4,8 +4,9 @@ version: "4.0.0"
 language: linkml
 syntax: yaml
 roots: [include-linkml.yaml]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "include-linkml"
 authors:

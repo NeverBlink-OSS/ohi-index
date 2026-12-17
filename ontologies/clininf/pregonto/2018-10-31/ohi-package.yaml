@@ -4,8 +4,9 @@ version: "2018-10-31"
 language: owl
 syntax: rdfxml
 roots: [pregonto.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Pregnancy Ontology"
 authors:

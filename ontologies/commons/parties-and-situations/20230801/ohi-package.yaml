@@ -4,8 +4,9 @@ version: "20230801"
 language: owl
 syntax: rdfxml
 roots: [PartiesAndSituations.rdf]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: ["commons/annotation-vocabulary@20250801", "commons/collections@20221101", "commons/contextual-designators@20250801", "commons/dates-and-times@20250801", "commons/designators@20250801", "commons/roles-and-compositions@20230801"]
 title: "OMG Commons Parties and Situations"
 authors:

@@ -4,8 +4,9 @@ version: "3.0"
 language: owl
 syntax: turtle
 roots: [ptop.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "PROTON (Proto Ontology), Top Module"
 authors:

@@ -1,11 +1,13 @@
 namespace: bot
 name: bot
 version: "0.3.2"
+previous: "0.2.0"
 language: owl
 syntax: turtle
 roots: [bot.ttl]
-licenses: ["CC-BY-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-1.0
+    file: legalcode.txt
 dependencies: []
 title: "BOT: Building Topology Ontology"
 authors:

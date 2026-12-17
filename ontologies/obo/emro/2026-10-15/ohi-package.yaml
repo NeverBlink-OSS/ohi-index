@@ -1,11 +1,13 @@
 namespace: obo
 name: emro
 version: "2026-10-15"
+previous: "2026-10-14"
 language: owl
 syntax: rdfxml
 roots: [emro.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Emotion Response Ontology"
 authors:

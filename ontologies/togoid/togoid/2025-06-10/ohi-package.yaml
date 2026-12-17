@@ -1,11 +1,13 @@
 namespace: togoid
 name: togoid
 version: "2025-06-10"
+previous: "2025-04-14"
 language: owl
 syntax: turtle
 roots: [togoid.ttl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "TogoID Ontology"
 authors:

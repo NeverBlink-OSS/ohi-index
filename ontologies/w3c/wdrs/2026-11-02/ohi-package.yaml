@@ -1,11 +1,13 @@
 namespace: w3c
 name: wdrs
 version: "2026-11-02"
+previous: "2010-11-08"
 language: owl
 syntax: rdfxml
 roots: [wdrs.rdf]
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "Protocol for Web Description Resources"
 authors:

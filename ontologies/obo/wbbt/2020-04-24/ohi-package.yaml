@@ -1,11 +1,13 @@
 namespace: obo
 name: wbbt
 version: "2020-04-24"
+previous: "2020-03-26"
 language: owl
 syntax: rdfxml
 roots: [wbbt.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "C. elegans Gross Anatomy Ontology"
 authors:

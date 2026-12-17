@@ -4,8 +4,9 @@ version: "0.2"
 language: owl
 syntax: turtle
 roots: [msv.ttl]
-licenses: ["CC-BY-SA-2.1-JP"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-SA-2.1-JP
+    file: legalcode.txt
 dependencies: ["dcmi/dcelements@2026-10-20", "semanticscience/sio@1.62"]
 title: "MSV: Metagenome Sample Vocabulary"
 authors:

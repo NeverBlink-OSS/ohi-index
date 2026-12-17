@@ -1,11 +1,13 @@
 namespace: humanatlas
 name: ccf
 version: "1.5.0"
+previous: "1.0.0"
 language: owl
 syntax: rdfxml
 roots: [ccf.owl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "Human Reference Atlas Common Coordinate Framework Ontology"
 authors:

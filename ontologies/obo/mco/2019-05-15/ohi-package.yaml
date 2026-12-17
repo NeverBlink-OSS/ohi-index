@@ -1,11 +1,13 @@
 namespace: obo
 name: mco
 version: "2019-05-15"
+previous: "2019-02-15"
 language: owl
 syntax: rdfxml
 roots: [mco.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Microbial Conditions Ontology"
 authors:

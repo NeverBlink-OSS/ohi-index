@@ -4,8 +4,9 @@ version: "2022-07-19"
 language: owl
 syntax: turtle
 roots: [veo.ttl]
-licenses: ["CC0-1.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC0-1.0
+    file: LICENSE
 dependencies: ["obo/mfoem@2025-07-31"]
 title: "Visualized Emotion Ontology"
 authors:

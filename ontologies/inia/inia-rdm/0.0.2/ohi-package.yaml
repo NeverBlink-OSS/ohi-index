@@ -4,8 +4,9 @@ version: "0.0.2"
 language: owl
 syntax: rdfxml
 roots: [inia-rdm.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["foaf/foaf@2014-01-14", "spar/datacite@2.0.0", "w3c/org@2014"]
 title: "Ontología datasets INIA"
 authors:

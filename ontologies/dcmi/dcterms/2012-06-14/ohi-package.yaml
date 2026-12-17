@@ -1,11 +1,13 @@
 namespace: dcmi
 name: dcterms
 version: "2012-06-14"
+previous: "2010-10-11"
 language: owl
 syntax: rdfxml
 roots: [dcterms.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "DCMI Metadata Terms"
 authors:

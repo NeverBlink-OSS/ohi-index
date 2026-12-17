@@ -1,11 +1,13 @@
 namespace: cim
 name: ncp-security-analysis-result
 version: "2.5.1"
+previous: "2.5.0"
 language: rdfs
 syntax: rdfxml
 roots: [ncp-security-analysis-result.rdf]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE.txt
 copyrightFiles: [NOTICE.txt]
 dependencies: []
 title: "Network Code Profile Security Analysis Result Vocabulary"

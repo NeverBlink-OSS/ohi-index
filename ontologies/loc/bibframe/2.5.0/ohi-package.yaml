@@ -1,11 +1,13 @@
 namespace: loc
 name: bibframe
 version: "2.5.0"
+previous: "2.4.0"
 language: owl
 syntax: rdfxml
 roots: [bibframe.rdf]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "BIBFRAME vocabulary"
 authors:

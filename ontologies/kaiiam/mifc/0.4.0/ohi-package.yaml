@@ -1,12 +1,14 @@
 namespace: kaiiam
 name: mifc
 version: "0.4.0"
+previous: "0.3.2"
 language: linkml
 syntax: yaml
 roots: [mifc.yaml]
 patch: mifc.patch.yaml
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "mifc"
 authors:

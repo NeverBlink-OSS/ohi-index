@@ -1,11 +1,13 @@
 namespace: cropontology
 name: co-347
 version: "1.1"
+previous: "2017-03-01"
 language: owl
 syntax: rdfxml
 roots: [co-347.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Castor Bean Ontology"
 authors:

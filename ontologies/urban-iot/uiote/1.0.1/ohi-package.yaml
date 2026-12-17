@@ -1,11 +1,13 @@
 namespace: urban-iot
 name: uiote
 version: "1.0.1"
+previous: "1.0.0"
 language: owl
 syntax: turtle
 roots: [uiote.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["urban-iot/uiot@1.0.1"]
 title: "Urban IoT Ontologies - Electric Mobility Module"
 authors:

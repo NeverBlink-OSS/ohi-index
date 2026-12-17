@@ -1,6 +1,7 @@
 namespace: obo
 name: pcl
 version: "4.1.0-revision-2026-12-17"
+previous: "4.0.0"
 revision:
   id: "2026-12-17"
   original_version: "4.1.0"

@@ -1,11 +1,13 @@
 namespace: spar
 name: error
 version: "1.0.1"
+previous: "1.0"
 language: owl
 syntax: rdfxml
 roots: [error.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE.md]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.md
 dependencies: []
 title: "SPAR Error Ontology"
 authors:

@@ -4,8 +4,9 @@ version: "4.0.0"
 language: owl
 syntax: turtle
 roots: [dcso.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "The DMP Common Standard Ontology."
 authors:

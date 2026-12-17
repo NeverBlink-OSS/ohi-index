@@ -1,11 +1,13 @@
 namespace: obo
 name: uo
 version: "2026-10-12"
+previous: "2026-07-31"
 language: owl
 syntax: rdfxml
 roots: [uo.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Units of measurement ontology"
 authors:

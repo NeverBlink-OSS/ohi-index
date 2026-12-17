@@ -1,11 +1,13 @@
 namespace: zcu
 name: nihss
 version: "2019"
+previous: "2016"
 language: owl
 syntax: rdfxml
 roots: [nihss.owl]
-licenses: ["unknown (copyright notice)"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: unknown (copyright notice)
+    file: LICENSE
 dependencies: []
 title: "National Institutes of Health Stroke Scale Ontology"
 authors:

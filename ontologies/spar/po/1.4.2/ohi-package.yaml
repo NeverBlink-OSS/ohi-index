@@ -4,8 +4,9 @@ version: "1.4.2"
 language: owl
 syntax: rdfxml
 roots: [po.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE.md]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.md
 dependencies: []
 title: "SPAR Pattern Ontology"
 authors:

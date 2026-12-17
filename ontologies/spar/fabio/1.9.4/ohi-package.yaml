@@ -4,8 +4,9 @@ version: "1.9.4"
 language: owl
 syntax: rdfxml
 roots: [fabio.rdf]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: ["spar/frbr@1.1.0"]
 title: "SPAR FaBiO"
 authors:

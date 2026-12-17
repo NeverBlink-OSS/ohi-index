@@ -1,11 +1,13 @@
 namespace: berkeleybop
 name: metpo
 version: "2026-06-02"
+previous: "2026-05-19"
 language: owl
 syntax: rdfxml
 roots: [metpo.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "METPO: Microbial Ecophysiological Trait and Phenotype Ontology"
 authors:

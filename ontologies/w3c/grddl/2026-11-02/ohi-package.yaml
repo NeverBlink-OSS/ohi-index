@@ -1,11 +1,13 @@
 namespace: w3c
 name: grddl
 version: "2026-11-02"
+previous: "2007-10-31"
 language: owl
 syntax: rdfxml
 roots: [grddl.rdf]
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "Gleaning Resource Descriptions from Dialects of Languages Vocabulary"
 authors:

@@ -4,8 +4,9 @@ version: "1.2.0"
 language: owl
 syntax: turtle
 roots: [nidm-results.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "NIDM-Results"
 authors:

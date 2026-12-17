@@ -1,11 +1,13 @@
 namespace: obo
 name: slso
 version: "2024-08-01"
+previous: "2024-05-17"
 language: owl
 syntax: rdfxml
 roots: [slso.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Space Life Sciences Ontology"
 authors:

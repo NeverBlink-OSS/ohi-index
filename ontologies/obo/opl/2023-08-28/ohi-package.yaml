@@ -1,11 +1,13 @@
 namespace: obo
 name: opl
 version: "2023-08-28"
+previous: "2023-06-23"
 language: owl
 syntax: rdfxml
 roots: [opl.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Ontology for Parasite LifeCycle"
 authors:

@@ -1,11 +1,13 @@
 namespace: ebispot
 name: coho
 version: "2026-09-22"
+previous: "2026-08-26"
 language: owl
 syntax: rdfxml
 roots: [coho.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC0-1.0
+    file: LICENSE
 dependencies: []
 title: "Cohort Ontology"
 authors:

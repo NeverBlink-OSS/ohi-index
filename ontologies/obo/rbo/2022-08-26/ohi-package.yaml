@@ -1,11 +1,13 @@
 namespace: obo
 name: rbo
 version: "2022-08-26"
+previous: "2022-08-11"
 language: owl
 syntax: rdfxml
 roots: [rbo.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Radiation Biology Ontology"
 authors:

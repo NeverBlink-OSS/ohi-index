@@ -1,11 +1,13 @@
 namespace: iata
 name: one-record-cargo
 version: "3.1.1"
+previous: "3.0.0"
 language: owl
 syntax: turtle
 roots: [IATA-1R-DM-Ontology.ttl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "IATA ONE Record cargo"
 authors:

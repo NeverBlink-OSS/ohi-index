@@ -4,8 +4,9 @@ version: "2026-11-02"
 language: linkml
 syntax: yaml
 roots: [monarch-documentation.yaml]
-licenses: ["GPL-3.0-only"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: GPL-3.0-only
+    file: LICENSE
 dependencies: []
 title: "monarch-documentation-schema"
 authors:

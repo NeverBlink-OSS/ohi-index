@@ -4,8 +4,9 @@ version: "2017-04-05"
 language: owl
 syntax: rdfxml
 roots: [bipon.owl]
-licenses: ["CC-BY-NC-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-NC-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Bacterial interlocked Process ONtology"
 authors:

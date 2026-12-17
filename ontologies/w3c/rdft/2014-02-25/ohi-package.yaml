@@ -4,8 +4,9 @@ version: "2014-02-25"
 language: rdfs
 syntax: ntriples
 roots: [rdft.nt]
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "The RDF 1.1 Test Vocabulary"
 authors:

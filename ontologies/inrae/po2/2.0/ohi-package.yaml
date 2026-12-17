@@ -1,11 +1,13 @@
 namespace: inrae
 name: po2
 version: "2.0"
+previous: "1.5"
 language: owl
 syntax: turtle
 roots: [po2.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "PO² - Process and Observation Ontology"
 authors:

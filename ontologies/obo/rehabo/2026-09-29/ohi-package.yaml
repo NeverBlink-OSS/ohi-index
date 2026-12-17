@@ -1,11 +1,13 @@
 namespace: obo
 name: rehabo
 version: "2026-09-29"
+previous: "2026-04-22"
 language: owl
 syntax: rdfxml
 roots: [rehabo.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "The Rehabilitation Ontology"
 authors:

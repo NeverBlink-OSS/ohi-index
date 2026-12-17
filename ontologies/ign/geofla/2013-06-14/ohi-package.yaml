@@ -4,8 +4,11 @@ version: "2013-06-14"
 language: owl
 syntax: turtle
 roots: [geofla.ttl]
-licenses: ["CC-BY-3.0", "etalab-2.0"]
-licenseFiles: [legalcode.txt, LICENSE]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
+  - name: etalab-2.0
+    file: LICENSE
 dependencies: []
 title: "Ontology of administrative units at IGN-France"
 authors:

@@ -1,11 +1,13 @@
 namespace: edamontology
 name: edam
 version: "1.16"
+previous: "1.15"
 language: owl
 syntax: rdfxml
 roots: [edam.owl]
-licenses: ["CC-BY-SA-4.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: LICENSE
 dependencies: []
 title: "Bioinformatics operations, data types, formats, identifiers and topics"
 authors:

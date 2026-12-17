@@ -1,11 +1,13 @@
 namespace: obo
 name: phipo
 version: "2022-11-23"
+previous: "2022-07-29"
 language: owl
 syntax: rdfxml
 roots: [phipo.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Pathogen Host Interaction Phenotype Ontology"
 authors:

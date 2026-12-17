@@ -4,8 +4,9 @@ version: "1.0"
 language: owl
 syntax: rdfxml
 roots: [edifact-o.owl]
-licenses: ["CC-BY-NC-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-NC-4.0
+    file: legalcode.txt
 dependencies: []
 title: "EDIFACT Ontology"
 authors:

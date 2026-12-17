@@ -4,8 +4,9 @@ version: "2026-12-08"
 language: owl
 syntax: rdfxml
 roots: [ecrm.rdf]
-licenses: ["CC-BY-SA-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-SA-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Erlangen CRM / OWL"
 authors:

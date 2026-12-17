@@ -4,8 +4,9 @@ version: "2023-03-07"
 language: owl
 syntax: rdfxml
 roots: [mcro.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["obo/iao@2026-03-30", "obo/swo@2023-03-05", "w3c/prov-o@2013", "w3c/skos-owl1-dl@2009"]
 title: "Model Card Ontology"
 authors:

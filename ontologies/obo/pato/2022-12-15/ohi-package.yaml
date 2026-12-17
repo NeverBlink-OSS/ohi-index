@@ -1,11 +1,13 @@
 namespace: obo
 name: pato
 version: "2022-12-15"
+previous: "2022-11-09"
 language: owl
 syntax: rdfxml
 roots: [pato.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Phenotype And Trait Ontology"
 authors:

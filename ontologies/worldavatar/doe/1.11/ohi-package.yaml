@@ -4,8 +4,9 @@ version: "1.11"
 language: owl
 syntax: rdfxml
 roots: [doe.owl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: MIT
+    file: LICENSE.txt
 dependencies: []
 title: "WorldAvatar design of experiment ontology"
 authors:

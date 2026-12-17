@@ -1,6 +1,7 @@
 namespace: obo
 name: gecko
 version: "2021-01-18-revision-2026-12-17"
+previous: "2020-12-03"
 revision:
   id: "2026-12-17"
   original_version: "2021-01-18"

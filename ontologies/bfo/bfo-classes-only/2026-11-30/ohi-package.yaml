@@ -4,8 +4,9 @@ version: "2026-11-30"
 language: owl
 syntax: rdfxml
 roots: [bfo-classes-only.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Basic Formal Ontology 2.0, classes only"
 authors:

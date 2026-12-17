@@ -4,8 +4,9 @@ version: "2026-11-02"
 language: linkml
 syntax: yaml
 roots: [cosmos.yaml]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "COSMoS"
 authors:

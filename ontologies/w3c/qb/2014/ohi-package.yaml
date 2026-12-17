@@ -4,8 +4,9 @@ version: "2014"
 language: owl
 syntax: turtle
 roots: [cube.ttl]
-licenses: ["PDDL-1.0"]
-licenseFiles: [pddl-10.txt]
+licensing:
+  - name: PDDL-1.0
+    file: pddl-10.txt
 dependencies: []
 title: "RDF Data Cube"
 authors:

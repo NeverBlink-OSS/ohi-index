@@ -1,11 +1,15 @@
 namespace: uni-leipzig
 name: nif
 version: "2015-01-11"
+previous: "2014-08-12"
 language: owl
 syntax: turtle
 roots: [nif.ttl]
-licenses: ["Apache-2.0", "CC-BY-3.0"]
-licenseFiles: [LICENSE, legalcode.txt]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "NLP Interchange Format"
 authors:

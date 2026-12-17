@@ -4,8 +4,9 @@ version: "20140801"
 language: owl
 syntax: rdfxml
 roots: [SpecificationMetadata.rdf]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: ["w3c/skos@2009"]
 title: "OMG Specification Metadata"
 authors:

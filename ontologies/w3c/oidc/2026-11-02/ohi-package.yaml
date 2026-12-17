@@ -4,8 +4,9 @@ version: "2026-11-02"
 language: rdfs
 syntax: turtle
 roots: [oidc.ttl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Solid OpenID Connect vocabulary"
 authors:

@@ -4,8 +4,9 @@ version: "2021-04-15"
 language: owl
 syntax: rdfxml
 roots: [scdo.owl]
-licenses: ["GPL-3.0-only"]
-licenseFiles: [gpl-3.0.txt]
+licensing:
+  - name: GPL-3.0-only
+    file: gpl-3.0.txt
 dependencies: []
 title: "Sickle Cell Disease Ontology"
 authors:

@@ -1,11 +1,13 @@
 namespace: dvia
 name: dvia
 version: "2026-11-02"
+previous: "2013-10-09"
 language: owl
 syntax: turtle
 roots: [dvia.ttl]
-licenses: ["PDDL-1.0"]
-licenseFiles: [pddl-10.txt]
+licensing:
+  - name: PDDL-1.0
+    file: pddl-10.txt
 dependencies: []
 title: "The visualization vocabulary for LOD applications"
 authors:

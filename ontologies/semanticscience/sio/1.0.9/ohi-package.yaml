@@ -1,11 +1,13 @@
 namespace: semanticscience
 name: sio
 version: "1.0.9"
+previous: "1.0.8"
 language: owl
 syntax: turtle
 roots: [sio.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Semanticscience Integrated Ontology"
 authors:

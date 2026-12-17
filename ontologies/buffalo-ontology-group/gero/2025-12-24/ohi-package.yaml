@@ -4,8 +4,9 @@ version: "2025-12-24"
 language: owl
 syntax: rdfxml
 roots: [gero.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Gerotranscendence Ontology"
 authors:

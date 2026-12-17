@@ -1,11 +1,13 @@
 namespace: w3c
 name: vs
 version: "2026-11-02"
+previous: "2011-12-12"
 language: rdfs
 syntax: rdfxml
 roots: [vs.rdf]
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "SemWeb Vocab Status ontology"
 authors:

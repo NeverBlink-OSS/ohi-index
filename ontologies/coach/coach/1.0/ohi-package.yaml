@@ -1,11 +1,13 @@
 namespace: coach
 name: coach
 version: "1.0"
+previous: "0.9.0"
 language: owl
 syntax: turtle
 roots: [coach.ttl]
-licenses: ["CC-BY-NC-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-NC-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Character of a Character Ontology (COACH)"
 authors:

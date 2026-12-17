@@ -4,8 +4,9 @@ version: "2012-11-22"
 language: owl
 syntax: turtle
 roots: [food.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Food Ontology"
 authors:

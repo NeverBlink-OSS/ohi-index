@@ -1,11 +1,13 @@
 namespace: humanatlas
 name: ccf
 version: "3.0.0"
+previous: "2.0.1"
 language: owl
 syntax: turtle
 roots: [ccf.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "ccf (v3.0.0) graph data"
 authors:

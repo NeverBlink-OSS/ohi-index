@@ -4,8 +4,9 @@ version: "1.0.0"
 language: owl
 syntax: turtle
 roots: [folio.ttl]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
 dependencies: ["w3c/ssn@2017"]
 title: "Failure mode and effect analysis combined with anomaly ontology"
 authors:

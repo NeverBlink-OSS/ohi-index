@@ -4,8 +4,9 @@ version: "2022-10-05"
 language: owl
 syntax: rdfxml
 roots: [t4fs.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE.md]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.md
 dependencies: []
 title: "terms4FAIRskills"
 authors:

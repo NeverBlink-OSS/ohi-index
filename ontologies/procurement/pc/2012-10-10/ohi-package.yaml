@@ -1,11 +1,13 @@
 namespace: procurement
 name: pc
 version: "2012-10-10"
+previous: "2011-11-18"
 language: owl
 syntax: turtle
 roots: [pc.ttl]
-licenses: ["CC-BY-3.0-CZ"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0-CZ
+    file: legalcode.txt
 dependencies: []
 title: "Public Contracts Ontology"
 authors:

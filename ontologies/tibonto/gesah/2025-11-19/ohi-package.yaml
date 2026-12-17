@@ -1,11 +1,13 @@
 namespace: tibonto
 name: gesah
 version: "2025-11-19"
+previous: "2024-11-25"
 language: owl
 syntax: turtle
 roots: [gesah.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "GESAH Graphic Arts Ontology"
 authors:

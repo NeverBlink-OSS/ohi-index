@@ -1,11 +1,13 @@
 namespace: saref
 name: saref4ener
 version: "v2.1.1"
+previous: "v1.2.1"
 language: owl
 syntax: turtle
 roots: [saref4ener.ttl]
-licenses: ["BSD-3-Clause"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: BSD-3-Clause
+    file: LICENSE
 dependencies: ["saref/saref-core@v4.1.1"]
 title: "SAREF4ENER"
 authors:

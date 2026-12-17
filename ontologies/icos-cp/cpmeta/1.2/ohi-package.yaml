@@ -1,11 +1,13 @@
 namespace: icos-cp
 name: cpmeta
 version: "1.2"
+previous: "1.0"
 language: owl
 syntax: turtle
 roots: [cpmeta.ttl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Ontology of Integrated Carbon Observation System (ICOS)"
 authors:

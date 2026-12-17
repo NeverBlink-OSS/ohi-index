@@ -1,11 +1,13 @@
 namespace: uflcod
 name: neio
 version: "2024-04-02"
+previous: "2024-04-01"
 language: owl
 syntax: rdfxml
 roots: [neio.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC0-1.0
+    file: LICENSE
 dependencies: []
 title: "Neural Electronic Interface Ontology"
 authors:

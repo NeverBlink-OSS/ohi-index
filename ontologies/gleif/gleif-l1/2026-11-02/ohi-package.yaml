@@ -1,11 +1,13 @@
 namespace: gleif
 name: gleif-l1
 version: "2026-11-02"
+previous: "2019-02-01"
 language: owl
 syntax: turtle
 roots: [gleif-l1.ttl]
-licenses: ["GLEIF LEI Data Terms of Use"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: GLEIF LEI Data Terms of Use
+    file: LICENSE
 dependencies: ["gleif/gleif-base@2026-11-02", "gleif/gleif-elf@2026-11-02", "gleif/gleif-ra@2026-11-02"]
 title: "Global Legal Entity Identifier Foundation Level 1 Ontology - Who Is Who"
 authors:

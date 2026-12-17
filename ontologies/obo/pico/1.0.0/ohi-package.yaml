@@ -4,8 +4,9 @@ version: "1.0.0"
 language: owl
 syntax: rdfxml
 roots: [pico.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["dcmi/dcelements@2026-10-20"]
 title: "Pathogen-related Informed Consent Ontology (PICO：病原体相关知情同意本体)"
 authors:

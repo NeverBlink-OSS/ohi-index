@@ -4,8 +4,9 @@ version: "2026-11-02"
 language: owl
 syntax: rdfxml
 roots: [contenttypes.rdf]
-licenses: ["public domain"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: public domain
+    file: LICENSE
 dependencies: []
 title: "Library of Congress Content Types"
 authors:

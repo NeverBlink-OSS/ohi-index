@@ -1,11 +1,13 @@
 namespace: academie-eau
 name: lexeau
 version: "1.7"
+previous: "1.6"
 language: owl
 syntax: rdfxml
 roots: [lexeau.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "A lexicon of water related textual and geophysicla data - Un lexique de données textuelles et géophysiques sur l'eau"
 authors:

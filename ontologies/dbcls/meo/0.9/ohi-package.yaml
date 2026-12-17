@@ -4,8 +4,9 @@ version: "0.9"
 language: owl
 syntax: turtle
 roots: [meo.ttl]
-licenses: ["CC-BY-SA-2.1-JP"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-SA-2.1-JP
+    file: legalcode.txt
 dependencies: ["dbcls/msv@0.2"]
 title: "MEO: Metagenome/Microbes Environmental Ontology"
 authors:

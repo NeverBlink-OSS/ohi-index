@@ -1,11 +1,13 @@
 namespace: spar
 name: cito
 version: "2.8.1"
+previous: "2.8"
 language: owl
 syntax: rdfxml
 roots: [cito.rdf]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: ["odp/situation@1.1"]
 title: "SPAR Citation Typing Ontology"
 authors:

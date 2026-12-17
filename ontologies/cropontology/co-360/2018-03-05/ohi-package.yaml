@@ -4,8 +4,9 @@ version: "2018-03-05"
 language: owl
 syntax: rdfxml
 roots: [co-360.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Sugar Kelp ontology"
 authors:

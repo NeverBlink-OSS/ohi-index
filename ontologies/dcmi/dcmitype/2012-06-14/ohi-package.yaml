@@ -1,11 +1,13 @@
 namespace: dcmi
 name: dcmitype
 version: "2012-06-14"
+previous: "2010-10-11"
 language: rdfs
 syntax: rdfxml
 roots: [dctype.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "DCMI Type Vocabulary"
 authors:

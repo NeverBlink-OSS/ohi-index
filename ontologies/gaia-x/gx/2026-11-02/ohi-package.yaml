@@ -4,8 +4,9 @@ version: "2026-11-02"
 language: owl
 syntax: turtle
 roots: [gx.ttl]
-licenses: ["EPL-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: EPL-2.0
+    file: LICENSE
 dependencies: []
 title: "Gaia-X Trust Framework Ontology"
 authors:

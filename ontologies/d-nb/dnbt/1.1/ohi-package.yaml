@@ -1,11 +1,13 @@
 namespace: d-nb
 name: dnbt
 version: "1.1"
+previous: "1.0"
 language: owl
 syntax: turtle
 roots: [dnbt.ttl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "DNB Metadata Terms"
 authors:

@@ -4,8 +4,9 @@ version: "1.0"
 language: owl
 syntax: turtle
 roots: [donto.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["geosparql/gsp@1.1", "w3c/time@2016", "w3c/vcard@2014", "w3c/dcat@2", "w3c/prov-o@2013"]
 title: "Dataset Ontology"
 authors:

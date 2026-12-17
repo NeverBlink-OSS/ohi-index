@@ -1,11 +1,13 @@
 namespace: beniculturali
 name: arco-location
 version: "1.2"
+previous: "1.0"
 language: owl
 syntax: turtle
 roots: [arco-location.ttl]
-licenses: ["CC-BY-SA-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
 dependencies: ["beniculturali/arco-core@1.2"]
 title: "Location Ontology (ArCo network)"
 authors:

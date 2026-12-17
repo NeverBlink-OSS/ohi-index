@@ -1,11 +1,13 @@
 namespace: dco
 name: dco
 version: "2026-11-02"
+previous: "1.0"
 language: owl
 syntax: turtle
 roots: [dco.ttl]
-licenses: ["CC-BY-2.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-2.0
+    file: legalcode.txt
 dependencies: []
 title: "domOS Common Ontology"
 authors:

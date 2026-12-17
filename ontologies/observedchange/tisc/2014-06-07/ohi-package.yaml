@@ -1,11 +1,13 @@
 namespace: observedchange
 name: tisc
 version: "2014-06-07"
+previous: "2012-05-02"
 language: owl
 syntax: turtle
 roots: [tisc.ttl]
-licenses: ["CC-BY-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Open Time and Space Core Vocabulary"
 authors:

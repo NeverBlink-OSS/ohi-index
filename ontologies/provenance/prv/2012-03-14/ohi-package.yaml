@@ -4,8 +4,9 @@ version: "2012-03-14"
 language: owl
 syntax: turtle
 roots: [prv.ttl]
-licenses: ["CC-BY-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Provenance Vocabulary Core Ontology"
 authors:

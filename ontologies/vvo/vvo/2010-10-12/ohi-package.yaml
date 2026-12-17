@@ -4,8 +4,9 @@ version: "2010-10-12"
 language: owl
 syntax: turtle
 roots: [vvo.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: ["goodrelations/gr@2011-10-01", "vso/vso@2010-10-02"]
 title: "Volkswagen Vehicles Ontology"
 authors:

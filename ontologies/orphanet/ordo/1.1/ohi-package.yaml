@@ -1,11 +1,13 @@
 namespace: orphanet
 name: ordo
 version: "1.1"
+previous: "1.0"
 language: owl
 syntax: rdfxml
 roots: [ordo.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Orphanet Rare Disease Ontology"
 authors:

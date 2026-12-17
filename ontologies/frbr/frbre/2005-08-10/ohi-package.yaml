@@ -4,8 +4,9 @@ version: "2005-08-10"
 language: owl
 syntax: turtle
 roots: [frbre.ttl]
-licenses: ["CC-BY-2.0-UK"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-2.0-UK
+    file: legalcode.txt
 dependencies: []
 title: "Extended FRBR"
 authors:

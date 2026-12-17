@@ -1,11 +1,13 @@
 namespace: obo
 name: t4fs
 version: "2022-12-05"
+previous: "2022-10-05"
 language: owl
 syntax: rdfxml
 roots: [t4fs.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "terms4FAIRskills"
 authors:

@@ -4,8 +4,9 @@ version: "1.0.1"
 language: owl
 syntax: rdfxml
 roots: [micront.owl]
-licenses: ["GPL-3.0-only"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: GPL-3.0-only
+    file: LICENSE
 dependencies: []
 title: "microntology"
 authors:

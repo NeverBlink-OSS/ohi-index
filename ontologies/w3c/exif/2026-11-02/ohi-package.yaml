@@ -1,11 +1,13 @@
 namespace: w3c
 name: exif
 version: "2026-11-02"
+previous: "2003-08-19"
 language: rdfs
 syntax: rdfxml
 roots: [exif.rdf]
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "Exif data description vocabulary"
 authors:

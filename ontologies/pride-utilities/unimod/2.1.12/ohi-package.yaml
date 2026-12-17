@@ -4,8 +4,9 @@ version: "2.1.12"
 language: owl
 syntax: rdfxml
 roots: [unimod.owl]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
 dependencies: []
 title: "Unimod protein modification database for mass spectrometry"
 authors:

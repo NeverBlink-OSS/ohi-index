@@ -4,8 +4,9 @@ version: "2021-11-10"
 language: owl
 syntax: turtle
 roots: [gvo.ttl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Genome Variation ontology"
 authors:

@@ -1,11 +1,13 @@
 namespace: twc
 name: conversion
 version: "2026-11-02"
+previous: "2013-04-15"
 language: owl
 syntax: turtle
 roots: [conversion.ttl]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
 dependencies: []
 title: "Conversion Ontology"
 authors:

@@ -4,8 +4,9 @@ version: "1.0.1"
 language: owl
 syntax: turtle
 roots: [infection-trans.ttl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE.md]
+licensing:
+  - name: MIT
+    file: LICENSE.md
 dependencies: []
 title: "Infection Transmission Ontology"
 authors:

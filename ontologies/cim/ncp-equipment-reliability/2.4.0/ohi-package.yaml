@@ -4,8 +4,9 @@ version: "2.4.0"
 language: rdfs
 syntax: rdfxml
 roots: [ncp-equipment-reliability.rdf]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE.txt
 copyrightFiles: [NOTICE.txt]
 dependencies: []
 title: "Network Code Profile Equipment Reliability Vocabulary"

@@ -4,8 +4,9 @@ version: "0.2"
 language: owl
 syntax: rdfxml
 roots: [hpont.owl]
-licenses: ["CC-BY-NC-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-NC-4.0
+    file: legalcode.txt
 dependencies: []
 title: "The Heat Pump Ontology (HPOnt)"
 authors:

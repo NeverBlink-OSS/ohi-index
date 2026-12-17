@@ -1,11 +1,13 @@
 namespace: geonames
 name: gn
 version: "2006-10-23"
+previous: "2006-10-19"
 language: owl
 syntax: turtle
 roots: [gn.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "The Geonames ontology"
 authors:

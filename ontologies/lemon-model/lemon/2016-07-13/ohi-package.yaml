@@ -1,11 +1,13 @@
 namespace: lemon-model
 name: lemon
 version: "2016-07-13"
+previous: "2014-05-26"
 language: owl
 syntax: ntriples
 roots: [lemon.nt]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "LExicon Model for ONtologies"
 authors:

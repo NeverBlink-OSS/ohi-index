@@ -1,11 +1,13 @@
 namespace: fairscape
 name: evi
 version: "1.6"
+previous: "1.5"
 language: owl
 syntax: rdfxml
 roots: [evi.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "EVI: Evidence Graph Ontology"
 authors:

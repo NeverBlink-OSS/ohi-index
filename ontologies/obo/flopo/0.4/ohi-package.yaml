@@ -1,11 +1,13 @@
 namespace: obo
 name: flopo
 version: "0.4"
+previous: "0.3"
 language: owl
 syntax: rdfxml
 roots: [flopo.owl]
-licenses: ["BSD-3-Clause"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: BSD-3-Clause
+    file: LICENSE
 dependencies: []
 title: "Flora Phenotype Ontology"
 authors:

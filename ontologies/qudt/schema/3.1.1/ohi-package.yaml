@@ -1,11 +1,13 @@
 namespace: qudt
 name: schema
 version: "3.1.1"
+previous: "3.1.0"
 language: owl
 syntax: turtle
 roots: [schema.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE.md]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.md
 dependencies: ["linkedmodel/dtype@2.1", "linkedmodel/vaem@2.0", "w3c/skos-owl1-dl@2009"]
 title: "QUDT Schema - Version 3.1.1"
 authors:

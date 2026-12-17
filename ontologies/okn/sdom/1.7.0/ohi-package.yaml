@@ -4,8 +4,9 @@ version: "1.7.0"
 language: owl
 syntax: turtle
 roots: [sdom.ttl]
-licenses: ["CC-BY-2.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-2.0
+    file: legalcode.txt
 dependencies: ["okn/sdont@1.8.0"]
 title: "The Software Description Ontology for Models"
 authors:

@@ -1,11 +1,13 @@
 namespace: plasmogenepi
 name: portable-microhaplotype-object
 version: "1.1.0"
+previous: "1.0.0"
 language: linkml
 syntax: yaml
 roots: [portable-microhaplotype-object.yaml]
-licenses: ["GPL-3.0-only"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: GPL-3.0-only
+    file: LICENSE
 dependencies: []
 title: "portable-microhaplotype-object"
 authors:

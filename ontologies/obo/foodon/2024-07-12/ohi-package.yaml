@@ -1,11 +1,13 @@
 namespace: obo
 name: foodon
 version: "2024-07-12"
+previous: "2024-06-17"
 language: owl
 syntax: rdfxml
 roots: [foodon.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Food Ontology"
 authors:

@@ -4,8 +4,9 @@ version: "2011-08-01"
 language: owl
 syntax: turtle
 roots: [reco.ttl]
-licenses: ["CC-BY-SA-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-SA-3.0
+    file: legalcode.txt
 dependencies: []
 title: "RECommendations Ontology"
 authors:

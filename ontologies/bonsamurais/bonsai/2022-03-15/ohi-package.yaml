@@ -4,8 +4,9 @@ version: "2022-03-15"
 language: owl
 syntax: turtle
 roots: [bonsai.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Big Open Network of Sustainability Assessment Information Ontology"
 authors:

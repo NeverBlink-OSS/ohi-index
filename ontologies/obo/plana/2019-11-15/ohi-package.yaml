@@ -1,11 +1,13 @@
 namespace: obo
 name: plana
 version: "2019-11-15"
+previous: "2019-11-13"
 language: owl
 syntax: rdfxml
 roots: [plana.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "planaria-ontology"
 authors:

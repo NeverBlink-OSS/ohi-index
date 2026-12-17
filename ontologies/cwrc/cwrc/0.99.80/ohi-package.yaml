@@ -1,11 +1,13 @@
 namespace: cwrc
 name: cwrc
 version: "0.99.80"
+previous: "0.99.75"
 language: owl
 syntax: turtle
 roots: [cwrc.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "The CWRC Ontology"
 authors:
