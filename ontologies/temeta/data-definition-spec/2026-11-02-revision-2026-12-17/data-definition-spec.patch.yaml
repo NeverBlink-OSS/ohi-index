@@ -1,0 +1,20 @@
+# JSON Patch (RFC 6902) the hub applies to data-definition-spec.yaml before publishing it.
+# README.md says what each change is for.
+- op: replace
+  path: /classes/Relationship/from_schema
+  value: https://cdisc.org/cosmos/sdtm_v1.0#
+- op: replace
+  path: /enums/LinkingPhraseEnum/from_schema
+  value: https://cdisc.org/cosmos/sdtm_v1.0#
+- op: replace
+  path: /enums/PredicateTermEnum/from_schema
+  value: https://cdisc.org/cosmos/sdtm_v1.0#
+# Revision 2026-12-17: fixes the errors ohi LinkML 0.19 reports, see README.md.
+- op: add
+  path: /classes/Any
+  value:
+    class_uri: linkml:Any
+    description: 'Any value: a class, type or enum.'
+- op: add
+  path: /classes/Labelled/attributes/name/range
+  value: Any

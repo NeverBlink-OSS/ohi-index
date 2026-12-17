@@ -1,0 +1,81 @@
+# JSON Patch (RFC 6902) the hub applies to essdivesamplerf.yaml before publishing it.
+# README.md says what each change is for.
+- op: add
+  path: /slots/Environmental Context
+  value:
+    name: Environmental Context
+    description: Group of the slots that name 'Environmental Context' in slot_group.
+    abstract: true
+- op: add
+  path: /slots/Sample Collection Details
+  value:
+    name: Sample Collection Details
+    description: Group of the slots that name 'Sample Collection Details' in slot_group.
+    abstract: true
+- op: add
+  path: /slots/Sample IDs and Related Identifiers
+  value:
+    name: Sample IDs and Related Identifiers
+    description: Group of the slots that name 'Sample IDs and Related Identifiers' in slot_group.
+    abstract: true
+- op: add
+  path: /slots/Sample Description
+  value:
+    name: Sample Description
+    description: Group of the slots that name 'Sample Description' in slot_group.
+    abstract: true
+- op: add
+  path: /slots/Location
+  value:
+    name: Location
+    description: Group of the slots that name 'Location' in slot_group.
+    abstract: true
+- op: add
+  path: /slots/Sample Access
+  value:
+    name: Sample Access
+    description: Group of the slots that name 'Sample Access' in slot_group.
+    abstract: true
+# Revision 2026-12-17: fixes the name clashes (NonUniqueName), see README.md.
+- op: move
+  from: /slots/Sample Description
+  path: /slots/Sample Description section
+- op: replace
+  path: /slots/Sample Description section/name
+  value: Sample Description section
+- op: add
+  path: /slots/Sample Description section/title
+  value: Sample Description
+- op: replace
+  path: /slots/Sample Description section/description
+  value: Group of the slots that name 'Sample Description section' in slot_group.
+- op: replace
+  path: /classes/EssDiveSample/slot_usage/material/slot_group
+  value: Sample Description section
+- op: replace
+  path: /classes/EssDiveSample/slot_usage/field_name_informal_classification/slot_group
+  value: Sample Description section
+- op: replace
+  path: /classes/EssDiveSample/slot_usage/sample_description/slot_group
+  value: Sample Description section
+- op: replace
+  path: /classes/EssDiveSample/slot_usage/purpose/slot_group
+  value: Sample Description section
+- op: replace
+  path: /classes/EssDiveSample/slot_usage/size/slot_group
+  value: Sample Description section
+- op: replace
+  path: /classes/EssDiveSample/slot_usage/size_unit/slot_group
+  value: Sample Description section
+- op: replace
+  path: /classes/EssDiveSample/slot_usage/filter_size/slot_group
+  value: Sample Description section
+- op: replace
+  path: /classes/EssDiveSample/slot_usage/filter_size_unit/slot_group
+  value: Sample Description section
+- op: replace
+  path: /classes/EssDiveSample/slot_usage/scientific_name/slot_group
+  value: Sample Description section
+- op: replace
+  path: /classes/EssDiveSample/slot_usage/comment/slot_group
+  value: Sample Description section

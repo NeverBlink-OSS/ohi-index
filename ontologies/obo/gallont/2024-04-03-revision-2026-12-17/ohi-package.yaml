@@ -1,0 +1,33 @@
+namespace: obo
+name: gallont
+version: "2024-04-03-revision-2026-12-17"
+revision:
+  id: "2026-12-17"
+  original_version: "2024-04-03"
+  revises: "2024-04-03"
+  reason: Give the licenses as licensing, which the hub now requires
+language: owl
+syntax: rdfxml
+roots: [gallont.owl]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
+dependencies: []
+title: "Plant Gall Ontology"
+authors:
+  - name: "Andy Deans"
+    link: "https://github.com/adeans"
+publishers:
+  - name: "Andy Deans"
+    link: "https://github.com/adeans"
+description: "Ontology of plant gall phenotypes."
+keywords: ["phenotype", "OBO"]
+domains: [organisms-and-anatomy]
+originalSources: ["https://github.com/adeans/gallont", "https://adeans.github.io/gallont"]
+sources:
+  - url: https://github.com/adeans/gallont/blob/v2024-04-03/gallont.owl
+    sha256: "768e2a32e508c2fefeb78b76919f2a45f7c2067325539c43000bea4052961f8d"
+    size: 1099229
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

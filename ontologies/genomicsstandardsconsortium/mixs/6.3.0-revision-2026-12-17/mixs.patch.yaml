@@ -1,0 +1,17 @@
+# JSON Patch (RFC 6902) the hub applies to mixs.yaml before publishing it.
+# README.md says what each change is for.
+# Revision 2026-12-17: fixes the name clashes (NonUniqueName), see README.md.
+- op: move
+  from: /enums/ViralGenomeTypeEnum/permissible_values/ssRNA (+)
+  path: /enums/ViralGenomeTypeEnum/permissible_values/ssRNA_positive_sense
+- op: add
+  path: /enums/ViralGenomeTypeEnum/permissible_values/ssRNA_positive_sense/aliases
+  value:
+  - ssRNA (+)
+- op: move
+  from: /enums/ViralGenomeTypeEnum/permissible_values/ssRNA (-)
+  path: /enums/ViralGenomeTypeEnum/permissible_values/ssRNA_negative_sense
+- op: add
+  path: /enums/ViralGenomeTypeEnum/permissible_values/ssRNA_negative_sense/aliases
+  value:
+  - ssRNA (-)

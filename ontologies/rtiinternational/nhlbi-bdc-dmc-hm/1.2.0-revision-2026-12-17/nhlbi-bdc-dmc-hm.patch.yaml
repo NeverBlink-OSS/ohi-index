@@ -1,0 +1,26 @@
+# JSON Patch (RFC 6902) the hub applies to nhlbi-bdc-dmc-hm.yaml before publishing it.
+# README.md says what each change is for.
+- op: replace
+  path: /enums/HistoricalStatusEnum/include
+  value:
+  - permissible_values:
+      HISTORICAL:
+        description: was present in the patient historically.
+# Revision 2026-12-17: fixes the errors ohi LinkML 0.19 reports, see README.md.
+- op: add
+  path: /classes/Any
+  value:
+    class_uri: linkml:Any
+    description: 'Any value: a class, type or enum.'
+- op: replace
+  path: /slots/value/range
+  value: Any
+- op: replace
+  path: /classes/Observation/attributes/observation_type/range
+  value: Any
+- op: replace
+  path: /classes/ObservationSet/attributes/category/range
+  value: Any
+- op: replace
+  path: /classes/Observation/attributes/category/range
+  value: Any

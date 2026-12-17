@@ -1,0 +1,36 @@
+# JSON Patch (RFC 6902) the hub applies to chemrof.yaml before publishing it.
+# README.md says what each change is for.
+- op: replace
+  path: /slots/has_physiologically_stable_form/deprecated
+  value: 'true'
+- op: replace
+  path: /enums/BronstedAcidBaseRoleEnum/permissible_values
+  value:
+    acid:
+      description: CHEBI:39141
+    base:
+      description: CHEBI:39142
+- op: add
+  path: /prefixes/OntoRXN
+  value: http://www.semanticweb.com/OntoRxn#
+- op: add
+  path: /prefixes/edam
+  value: http://edamontology.org/
+- op: test
+  path: /classes/ChemicalEntityOrGrouping/union_of/1
+  value: chemical entity grouping class
+- op: replace
+  path: /classes/ChemicalEntityOrGrouping/union_of/1
+  value: ChemicalGroupingClass
+# Revision 2026-12-17: fixes the errors ohi LinkML 0.19 reports, see README.md.
+- op: add
+  path: /slots/polymer_of/multivalued
+  value: true
+- op: add
+  path: /classes/Any
+  value:
+    class_uri: linkml:Any
+    description: 'Any value: a class, type or enum.'
+- op: replace
+  path: /slots/has_sequence_representation/range
+  value: Any

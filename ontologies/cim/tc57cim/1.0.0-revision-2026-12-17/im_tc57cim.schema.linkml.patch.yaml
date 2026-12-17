@@ -1,0 +1,103 @@
+# JSON Patch (RFC 6902) the hub applies to im_tc57cim.schema.linkml.yml before publishing it.
+# README.md says what each change is for.
+- op: move
+  from: /enums/UOMType/permissible_values/%
+  path: /enums/UOMType/permissible_values/PERCENT
+- op: add
+  path: /enums/UOMType/permissible_values/PERCENT/alias
+  value: '%'
+- op: move
+  from: /enums/OASISMeasType/permissible_values/%
+  path: /enums/OASISMeasType/permissible_values/PERCENT
+- op: add
+  path: /enums/OASISMeasType/permissible_values/PERCENT/alias
+  value: '%'
+# Revision 2026-12-17: fixes the errors ohi LinkML 0.19 reports, see README.md.
+- op: move
+  from: /enums/UnitMultiplier/permissible_values/M
+  path: /enums/UnitMultiplier/permissible_values/mega
+- op: add
+  path: /enums/UnitMultiplier/permissible_values/mega/aliases
+  value:
+  - M
+- op: move
+  from: /enums/UnitMultiplier/permissible_values/P
+  path: /enums/UnitMultiplier/permissible_values/peta
+- op: add
+  path: /enums/UnitMultiplier/permissible_values/peta/aliases
+  value:
+  - P
+- op: move
+  from: /enums/UnitMultiplier/permissible_values/Y
+  path: /enums/UnitMultiplier/permissible_values/yotta
+- op: add
+  path: /enums/UnitMultiplier/permissible_values/yotta/aliases
+  value:
+  - Y
+- op: move
+  from: /enums/UnitMultiplier/permissible_values/Z
+  path: /enums/UnitMultiplier/permissible_values/zetta
+- op: add
+  path: /enums/UnitMultiplier/permissible_values/zetta/aliases
+  value:
+  - Z
+- op: move
+  from: /enums/TimeIntervalKind/permissible_values/M
+  path: /enums/TimeIntervalKind/permissible_values/month
+- op: add
+  path: /enums/TimeIntervalKind/permissible_values/month/aliases
+  value:
+  - M
+- op: move
+  from: /enums/UnitSymbol/permissible_values/H
+  path: /enums/UnitSymbol/permissible_values/henry
+- op: add
+  path: /enums/UnitSymbol/permissible_values/henry/aliases
+  value:
+  - H
+- op: move
+  from: /enums/UnitSymbol/permissible_values/M
+  path: /enums/UnitSymbol/permissible_values/nautical_mile
+- op: add
+  path: /enums/UnitSymbol/permissible_values/nautical_mile/aliases
+  value:
+  - M
+- op: add
+  path: /enums/UnitSymbol/permissible_values/nautical_mile/comments
+  value:
+  - 'The name nautical_mile is the ohi-hub interpretation of the symbol M: the schema does not describe it, and in IEC CIM UnitSymbol M is the nautical mile.'
+- op: move
+  from: /enums/UnitSymbol/permissible_values/S
+  path: /enums/UnitSymbol/permissible_values/siemens
+- op: add
+  path: /enums/UnitSymbol/permissible_values/siemens/aliases
+  value:
+  - S
+- op: move
+  from: /classes/EndDeviceGroup/attributes/DER Function
+  path: /classes/EndDeviceGroup/attributes/DERFunctions
+- op: add
+  path: /classes/EndDeviceGroup/attributes/DERFunctions/aliases
+  value:
+  - DER Function
+- op: move
+  from: /classes/Point/attributes/Quantity
+  path: /classes/Point/attributes/Quantities
+- op: add
+  path: /classes/Point/attributes/Quantities/aliases
+  value:
+  - Quantity
+- op: replace
+  path: /classes/Location/attributes/TroubleTicket/multivalued
+  value: true
+- op: add
+  path: /classes/Any
+  value:
+    class_uri: linkml:Any
+    description: 'Any value: a class, type or enum.'
+- op: replace
+  path: /classes/Asset/attributes/kind/range
+  value: Any
+- op: replace
+  path: /classes/PowerSystemResource/attributes/Controls/range
+  value: IdentifiedObject
