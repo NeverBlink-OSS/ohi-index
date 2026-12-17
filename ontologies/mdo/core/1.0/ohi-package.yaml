@@ -4,8 +4,9 @@ version: "1.0"
 language: owl
 syntax: ntriples
 roots: [core.nt]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "Materials Design Ontology - Core Module"
 authors:

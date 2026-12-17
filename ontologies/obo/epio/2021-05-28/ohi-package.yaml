@@ -4,8 +4,9 @@ version: "2021-05-28"
 language: owl
 syntax: rdfxml
 roots: [EPIO_merged.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Epilepsy Ontology"
 authors:

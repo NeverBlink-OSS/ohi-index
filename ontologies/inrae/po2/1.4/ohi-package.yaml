@@ -5,8 +5,9 @@ previous: "1.3"
 language: owl
 syntax: rdfxml
 roots: [po2.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["bfo/bfo@2019-08-26", "w3c/time@2016"]
 title: "PO² - Process and Observation Ontology"
 authors:

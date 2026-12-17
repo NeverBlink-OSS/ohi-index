@@ -4,8 +4,9 @@ version: "2021-05-05"
 language: owl
 syntax: rdfxml
 roots: [oeev-sunagri.rdf]
-licenses: ["CC-BY-SA-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
 dependencies: []
 title: "OpenSILEX - Ontology of Experimental Events (OEEv)"
 authors:

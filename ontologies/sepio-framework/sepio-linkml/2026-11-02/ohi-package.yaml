@@ -4,8 +4,9 @@ version: "2026-11-02"
 language: linkml
 syntax: yaml
 roots: [sepio-linkml.yaml]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
 dependencies: []
 title: "sepio-linkml"
 authors:

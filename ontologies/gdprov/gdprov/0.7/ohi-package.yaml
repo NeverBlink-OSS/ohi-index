@@ -4,8 +4,9 @@ version: "0.7"
 language: owl
 syntax: turtle
 roots: [gdprov.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["p-plan/p-plan@1.3", "w3c/prov-o@2013"]
 title: "The GDPR Provenance ontology"
 authors:

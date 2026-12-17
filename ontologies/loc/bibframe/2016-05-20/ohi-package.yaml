@@ -4,8 +4,9 @@ version: "2016-05-20"
 language: owl
 syntax: rdfxml
 roots: [bibframe.rdf]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: ["vocabulary/mrel@2026-11-02"]
 title: "BIBFRAME vocabulary"
 authors:

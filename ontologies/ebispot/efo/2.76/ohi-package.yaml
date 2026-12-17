@@ -5,8 +5,9 @@ previous: "2.75"
 language: owl
 syntax: rdfxml
 roots: [efo.owl]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
 dependencies: []
 title: "Experimental Factor Ontology"
 authors:

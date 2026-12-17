@@ -5,8 +5,9 @@ language: linkml
 syntax: yaml
 roots: [standards-schemas.yaml]
 patch: standards-schemas.patch.yaml
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "standards-schema"
 authors:

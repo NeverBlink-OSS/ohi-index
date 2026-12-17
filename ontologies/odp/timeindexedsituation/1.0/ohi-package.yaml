@@ -4,8 +4,9 @@ version: "1.0"
 language: owl
 syntax: rdfxml
 roots: [timeindexedsituation.owl]
-licenses: ["unknown (fair use)"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: unknown (fair use)
+    file: LICENSE
 dependencies: ["odp/situation@1.1", "odp/timeinterval@1.1", "odp/cpannotationschema@2026-10-21"]
 title: "ODP Time-Indexed Situation"
 authors:

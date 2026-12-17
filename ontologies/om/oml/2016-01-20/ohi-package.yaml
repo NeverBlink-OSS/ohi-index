@@ -4,8 +4,9 @@ version: "2016-01-20"
 language: owl
 syntax: turtle
 roots: [oml.ttl]
-licenses: ["CC-BY-3.0-AU"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0-AU
+    file: legalcode.txt
 dependencies: ["dcmi/dcelements@2026-10-20"]
 title: "OWL for Observations"
 authors:

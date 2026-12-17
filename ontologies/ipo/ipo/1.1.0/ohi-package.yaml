@@ -5,8 +5,9 @@ previous: "2014-11-21"
 language: owl
 syntax: turtle
 roots: [ipo.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "IPO - Issue Procedure Ontology"
 authors:

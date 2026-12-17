@@ -5,8 +5,9 @@ previous: "2018-03-24"
 language: owl
 syntax: rdfxml
 roots: [fbbi.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: LICENSE.txt
 dependencies: []
 title: "Biological Imaging Methods Ontology"
 authors:

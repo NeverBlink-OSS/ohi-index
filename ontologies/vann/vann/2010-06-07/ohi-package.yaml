@@ -4,8 +4,9 @@ version: "2010-06-07"
 language: owl
 syntax: turtle
 roots: [vann.ttl]
-licenses: ["CC-BY-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-1.0
+    file: legalcode.txt
 dependencies: []
 title: "VANN: A vocabulary for annotating vocabulary descriptions"
 authors:

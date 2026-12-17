@@ -5,8 +5,9 @@ previous: "2013-11-14"
 language: owl
 syntax: turtle
 roots: [docso.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Document Service Ontology"
 authors:

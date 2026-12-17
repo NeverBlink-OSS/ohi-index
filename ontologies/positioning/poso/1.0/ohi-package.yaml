@@ -4,8 +4,9 @@ version: "1.0"
 language: owl
 syntax: turtle
 roots: [poso.ttl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: ["w3c/ssn-systems@2026-11-30", "w3c/ssn@2017"]
 title: "Positioning System Ontology"
 authors:

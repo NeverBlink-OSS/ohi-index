@@ -4,8 +4,9 @@ version: "2013-11-16"
 language: owl
 syntax: turtle
 roots: [person.ttl]
-licenses: ["ISA Open Metadata Licence 1.1"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: ISA Open Metadata Licence 1.1
+    file: LICENSE
 dependencies: []
 title: "ISA Programme Person Core Vocabulary"
 authors:

@@ -5,8 +5,9 @@ previous: "14.0"
 language: owl
 syntax: turtle
 roots: [transformon.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Transform"
 authors:

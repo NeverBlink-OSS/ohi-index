@@ -5,8 +5,9 @@ previous: "1.0"
 language: owl
 syntax: rdfxml
 roots: [ocd.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "OCD Ontology"
 authors:

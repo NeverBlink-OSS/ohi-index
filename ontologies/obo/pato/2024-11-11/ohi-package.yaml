@@ -5,8 +5,9 @@ previous: "2024-09-04"
 language: owl
 syntax: rdfxml
 roots: [pato.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Phenotype And Trait Ontology"
 authors:

@@ -4,8 +4,9 @@ version: "15926"
 language: owl
 syntax: turtle
 roots: [iso15926.ttl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "ISO 15926-14"
 authors:

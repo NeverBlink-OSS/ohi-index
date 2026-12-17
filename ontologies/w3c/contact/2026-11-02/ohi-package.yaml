@@ -6,8 +6,9 @@ language: owl
 syntax: rdfxml
 roots: [contact.rdf]
 base: http://www.w3.org/2000/10/swap/pim/contact
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "Contact"
 authors:

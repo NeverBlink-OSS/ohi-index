@@ -5,8 +5,9 @@ previous: "2022-10-27"
 language: owl
 syntax: rdfxml
 roots: [oostt.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["d-acts/d-acts@2025-08-27"]
 title: "Ontology of Organizational Structures of Trauma centers and Trauma Systems"
 authors:

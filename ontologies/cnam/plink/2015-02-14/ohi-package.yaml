@@ -4,8 +4,13 @@ version: "2015-02-14"
 language: owl
 syntax: turtle
 roots: [plink.ttl]
-licenses: ["etalab-2.0", "ODC-By-1.0", "CC-BY-2.0"]
-licenseFiles: [LICENSE-etalab-2.0, LICENSE-odc-by-1.0, legalcode.txt]
+licensing:
+  - name: etalab-2.0
+    file: LICENSE-etalab-2.0
+  - name: ODC-By-1.0
+    file: LICENSE-odc-by-1.0
+  - name: CC-BY-2.0
+    file: legalcode.txt
 dependencies: []
 title: "PersonLink Ontology"
 authors:

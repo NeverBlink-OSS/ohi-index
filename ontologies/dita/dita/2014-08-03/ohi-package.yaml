@@ -4,8 +4,9 @@ version: "2014-08-03"
 language: rdfs
 syntax: turtle
 roots: [dita.ttl]
-licenses: ["Unlicense"]
-licenseFiles: [UNLICENSE]
+licensing:
+  - name: Unlicense
+    file: UNLICENSE
 dependencies: []
 title: "DITA RDF ontology"
 authors:

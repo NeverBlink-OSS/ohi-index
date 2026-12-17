@@ -6,8 +6,9 @@ language: linkml
 syntax: yaml
 roots: [mixs.yaml]
 patch: mixs.patch.yaml
-licenses: ["CC0-1.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC0-1.0
+    file: LICENSE
 dependencies: []
 title: "mixs"
 authors:

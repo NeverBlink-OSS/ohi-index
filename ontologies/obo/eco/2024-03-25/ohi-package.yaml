@@ -5,8 +5,9 @@ previous: "2024-02-02"
 language: owl
 syntax: rdfxml
 roots: [eco.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Evidence and Conclusion Ontology"
 authors:

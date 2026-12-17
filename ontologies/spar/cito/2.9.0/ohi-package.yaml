@@ -5,8 +5,9 @@ previous: "2.8.2"
 language: owl
 syntax: rdfxml
 roots: [cito.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE.md]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.md
 dependencies: ["odp/situation@1.1"]
 title: "SPAR Citation Typing Ontology"
 authors:

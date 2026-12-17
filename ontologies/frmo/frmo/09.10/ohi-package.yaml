@@ -5,8 +5,9 @@ previous: "0000"
 language: owl
 syntax: rdfxml
 roots: [frmo.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Fall Risk Management Ontology (FRMO)"
 authors:

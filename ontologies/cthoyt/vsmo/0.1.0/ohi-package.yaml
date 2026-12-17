@@ -4,8 +4,9 @@ version: "0.1.0"
 language: owl
 syntax: rdfxml
 roots: [vsmo.owl]
-licenses: ["BSD-3-Clause"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: BSD-3-Clause
+    file: LICENSE
 dependencies: []
 title: "Ontology for vector surveillance and management"
 authors:

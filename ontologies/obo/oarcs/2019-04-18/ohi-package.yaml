@@ -4,8 +4,9 @@ version: "2019-04-18"
 language: owl
 syntax: rdfxml
 roots: [oarcs.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Ontology of Arthropod Circulatory Systems"
 authors:

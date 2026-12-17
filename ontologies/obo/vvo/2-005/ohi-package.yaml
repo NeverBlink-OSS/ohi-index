@@ -5,8 +5,9 @@ previous: "2-003"
 language: owl
 syntax: turtle
 roots: [vvo.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["bfo/bfo@2019-08-26", "obo/iao@2026-03-30"]
 title: "VVO -- Vitis Vinifera Ontology"
 authors:

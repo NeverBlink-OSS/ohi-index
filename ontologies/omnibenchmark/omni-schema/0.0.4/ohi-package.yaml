@@ -4,8 +4,9 @@ version: "0.0.4"
 language: linkml
 syntax: yaml
 roots: [omni-schema.yaml]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
 dependencies: []
 title: "omni-schema"
 authors:

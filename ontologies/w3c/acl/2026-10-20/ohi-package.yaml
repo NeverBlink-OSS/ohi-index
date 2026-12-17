@@ -5,8 +5,9 @@ language: rdfs
 syntax: turtle
 roots: [acl.ttl]
 base: http://www.w3.org/ns/auth/acl
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "Web Access Control"
 authors:

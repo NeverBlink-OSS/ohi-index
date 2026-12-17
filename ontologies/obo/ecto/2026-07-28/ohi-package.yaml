@@ -5,8 +5,9 @@ previous: "2026-07-12"
 language: owl
 syntax: rdfxml
 roots: [ecto.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Environmental conditions, treatments and exposures ontology"
 authors:

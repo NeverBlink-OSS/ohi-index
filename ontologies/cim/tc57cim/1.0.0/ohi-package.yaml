@@ -5,8 +5,9 @@ language: linkml
 syntax: yaml
 roots: [im_tc57cim.schema.linkml.yml]
 patch: im_tc57cim.schema.linkml.patch.yaml
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
 dependencies: []
 title: "IEC Common Information Model"
 authors:

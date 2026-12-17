@@ -4,8 +4,9 @@ version: "1.2"
 language: owl
 syntax: rdfxml
 roots: [bim.owl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: MIT
+    file: LICENSE.txt
 dependencies: []
 title: "WorldAvatar building information modelling ontology"
 authors:

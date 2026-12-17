@@ -5,8 +5,9 @@ previous: "2014-06-12"
 language: rdfs
 syntax: rdfxml
 roots: [rec54.rdf]
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "Model of the W3C Process"
 authors:

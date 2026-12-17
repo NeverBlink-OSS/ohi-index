@@ -4,8 +4,9 @@ version: "1.0"
 language: owl
 syntax: ntriples
 roots: [mdoprov.nt]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: ["mdo/core@1.0"]
 title: "Materials Design Ontology - Provenance Module"
 authors:

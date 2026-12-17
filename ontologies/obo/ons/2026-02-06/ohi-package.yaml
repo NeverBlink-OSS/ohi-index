@@ -5,8 +5,9 @@ previous: "2.0.0"
 language: owl
 syntax: rdfxml
 roots: [ons.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE
 dependencies: []
 title: "Ontology for Nutritional Studies"
 authors:

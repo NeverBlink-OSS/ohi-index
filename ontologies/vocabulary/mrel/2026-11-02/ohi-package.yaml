@@ -5,8 +5,9 @@ previous: "2014-06-03"
 language: owl
 syntax: rdfxml
 roots: [mrel.rdf]
-licenses: ["public domain"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: public domain
+    file: LICENSE
 dependencies: []
 title: "MARC Code List for Relators"
 authors:

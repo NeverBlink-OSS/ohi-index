@@ -4,8 +4,9 @@ version: "2017"
 language: owl
 syntax: turtle
 roots: [activitystreams-owl.ttl]
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: ["w3c/prov@2013"]
 title: "Activity Streams 2.0"
 authors:

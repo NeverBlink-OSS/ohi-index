@@ -4,8 +4,9 @@ version: "2014-05-20"
 language: owl
 syntax: turtle
 roots: [xkos.ttl]
-licenses: ["CC-BY-NC-SA-3.0-US"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-NC-SA-3.0-US
+    file: legalcode.txt
 dependencies: []
 title: "XKOS"
 authors:

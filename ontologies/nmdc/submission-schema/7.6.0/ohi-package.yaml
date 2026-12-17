@@ -6,8 +6,9 @@ language: linkml
 syntax: yaml
 roots: [submission-schema.yaml]
 patch: submission-schema.patch.yaml
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "submission-schema"
 authors:

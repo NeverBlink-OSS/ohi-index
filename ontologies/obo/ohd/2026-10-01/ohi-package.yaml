@@ -5,8 +5,9 @@ previous: "2026-03-16"
 language: owl
 syntax: rdfxml
 roots: [ohd.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Oral Health and Disease Ontology"
 authors:

@@ -4,8 +4,9 @@ version: "2025-05-27"
 language: owl
 syntax: turtle
 roots: [mife.ttl]
-licenses: ["GPL-3.0-only"]
-licenseFiles: [gpl-3.0.txt]
+licensing:
+  - name: GPL-3.0-only
+    file: gpl-3.0.txt
 dependencies: []
 title: "ExperimentSchema"
 authors:

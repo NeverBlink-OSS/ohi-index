@@ -4,8 +4,9 @@ version: "3"
 language: owl
 syntax: rdfxml
 roots: [brain-cof.rdf]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "A Computational Ontology Framework for the Synthesis of Multi-Level Volumetric Reports for Brain MRI scans"
 authors:

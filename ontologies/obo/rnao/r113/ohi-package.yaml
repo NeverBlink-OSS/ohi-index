@@ -4,8 +4,9 @@ version: "r113"
 language: owl
 syntax: rdfxml
 roots: [rnao.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: ["bfo/bfo@1.1.1"]
 title: "The RNA Ontology (RNAO): An Ontology for Integrating RNA Sequence and Structure Data"
 authors:

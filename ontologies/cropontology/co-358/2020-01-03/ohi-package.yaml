@@ -4,8 +4,9 @@ version: "2020-01-03"
 language: owl
 syntax: rdfxml
 roots: [co-358.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Cotton ontology"
 authors:

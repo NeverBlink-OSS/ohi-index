@@ -4,8 +4,9 @@ version: "1.0.34"
 language: owl
 syntax: rdfxml
 roots: [ovae_merged.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC0-1.0
+    file: LICENSE
 dependencies: []
 title: "Ontology of Vaccine Adverse Events"
 authors:

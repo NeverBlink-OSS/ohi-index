@@ -5,8 +5,9 @@ previous: "2024-04-03"
 language: owl
 syntax: rdfxml
 roots: [gallont.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Plant Gall Ontology"
 authors:

@@ -4,8 +4,9 @@ version: "2019-10-28"
 language: owl
 syntax: rdfxml
 roots: [XLMOD.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "HUPO-PSI cross-linking and derivatization reagents controlled vocabulary"
 authors:

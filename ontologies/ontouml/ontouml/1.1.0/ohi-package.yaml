@@ -4,8 +4,9 @@ version: "1.1.0"
 language: owl
 syntax: ntriples
 roots: [ontouml.nt]
-licenses: ["CC-BY-SA-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
 dependencies: []
 title: "OntoUML Metamodel Vocabulary"
 authors:

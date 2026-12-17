@@ -4,8 +4,9 @@ version: "1.0"
 language: owl
 syntax: rdfxml
 roots: [drpsnpto.owl]
-licenses: ["CC-BY-NC-SA-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-NC-SA-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Dementia-Related Psychotic Symptoms Non-Pharmacological Treatment Ontology (DRPSNPTO)"
 authors:

@@ -4,8 +4,9 @@ version: "2015-01-11"
 language: owl
 syntax: turtle
 roots: [cal.ttl]
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "Internet Calendaring and Scheduling Core Object Specification"
 authors:

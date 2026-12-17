@@ -4,8 +4,9 @@ version: "1.3"
 language: owl
 syntax: rdfxml
 roots: [goal.owl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: MIT
+    file: LICENSE.txt
 dependencies: []
 title: "WorldAvatar goal ontology"
 authors:

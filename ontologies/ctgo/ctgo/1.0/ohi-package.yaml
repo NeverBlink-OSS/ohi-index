@@ -4,8 +4,9 @@ version: "1.0"
 language: owl
 syntax: turtle
 roots: [ctgo.ttl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "Clinical Trials Gov Ontology"
 authors:

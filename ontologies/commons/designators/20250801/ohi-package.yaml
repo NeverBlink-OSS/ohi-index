@@ -5,8 +5,9 @@ previous: "20240801"
 language: owl
 syntax: rdfxml
 roots: [Designators.rdf]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: ["commons/annotation-vocabulary@20250801", "commons/text-datatype@20221101"]
 title: "OMG Commons Designators"
 authors:

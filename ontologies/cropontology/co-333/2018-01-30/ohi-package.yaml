@@ -4,8 +4,9 @@ version: "2018-01-30"
 language: owl
 syntax: ntriples
 roots: [co-333.nt]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Beet Ontology"
 authors:

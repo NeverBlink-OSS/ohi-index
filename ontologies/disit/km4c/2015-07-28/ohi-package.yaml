@@ -4,8 +4,11 @@ version: "2015-07-28"
 language: owl
 syntax: turtle
 roots: [km4c.ttl]
-licenses: ["CC-BY-SA-3.0-IT", "CC-BY-SA-3.0"]
-licenseFiles: [legalcode-cc-by-sa-3.0-it.txt, legalcode-cc-by-sa-3.0.txt]
+licensing:
+  - name: CC-BY-SA-3.0-IT
+    file: legalcode-cc-by-sa-3.0-it.txt
+  - name: CC-BY-SA-3.0
+    file: legalcode-cc-by-sa-3.0.txt
 dependencies: []
 title: "km4city, the DISIT Knowledge Model for City and Mobility"
 authors:

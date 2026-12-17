@@ -4,8 +4,9 @@ version: "2026-11-02"
 language: owl
 syntax: rdfxml
 roots: [ore.rdf]
-licenses: ["CC-BY-SA-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-SA-3.0
+    file: legalcode.txt
 dependencies: []
 title: "The OAI ORE terms vocabulary"
 authors:

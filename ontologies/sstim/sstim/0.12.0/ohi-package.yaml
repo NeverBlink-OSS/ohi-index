@@ -5,8 +5,9 @@ previous: "0.11.0"
 language: owl
 syntax: rdfxml
 roots: [sstim.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Ontologia de Estimulação Sensorial (SSTIM)"
 authors:

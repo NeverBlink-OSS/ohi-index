@@ -5,8 +5,9 @@ previous: "2018-03-24"
 language: owl
 syntax: rdfxml
 roots: [mmusdv.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Mouse Developmental Stages"
 authors:

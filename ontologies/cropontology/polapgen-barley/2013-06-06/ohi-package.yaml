@@ -4,8 +4,9 @@ version: "2013-06-06"
 language: owl
 syntax: ntriples
 roots: [polapgen-barley.nt]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Barley Trait POLAPGEN Ontology"
 authors:

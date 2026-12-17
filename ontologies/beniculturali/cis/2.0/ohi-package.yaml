@@ -4,8 +4,9 @@ version: "2.0"
 language: owl
 syntax: turtle
 roots: [cis.ttl]
-licenses: ["CC-BY-3.0-IT"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0-IT
+    file: legalcode.txt
 dependencies: []
 title: "Cultural-ON (Cultural ONtology): Cultural Institute/Site and Cultural Event Ontology"
 authors:

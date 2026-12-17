@@ -5,8 +5,9 @@ previous: "2010-08-09"
 language: owl
 syntax: rdfxml
 roots: [20140114.rdf]
-licenses: ["CC-BY-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-1.0
+    file: legalcode.txt
 dependencies: []
 title: "FOAF"
 authors:

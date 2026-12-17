@@ -4,8 +4,9 @@ version: "1.0.0"
 language: owl
 syntax: turtle
 roots: [IATA-1R-CL-Ontology.ttl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "IATA ONE Record code lists"
 authors:

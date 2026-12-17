@@ -6,8 +6,11 @@ language: linkml
 syntax: yaml
 roots: [dcat_ap_plus.yaml]
 patch: dcat_ap_plus.patch.yaml
-licenses: ["MIT", "CC-BY-4.0"]
-licenseFiles: [LICENSE, legalcode.txt]
+licensing:
+  - name: MIT
+    file: LICENSE
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "DCAT-AP+"
 authors:

@@ -5,8 +5,9 @@ previous: "2019-11-19"
 language: owl
 syntax: rdfxml
 roots: [ddpheno.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Dictyostelium discoideum phenotype ontology"
 authors:

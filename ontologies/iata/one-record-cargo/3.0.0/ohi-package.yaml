@@ -5,8 +5,9 @@ previous: "2.1.3"
 language: owl
 syntax: turtle
 roots: [IATA-1R-DM-Ontology.ttl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: ["iata/one-record-core-code-lists@1.0.0"]
 title: "IATA ONE Record cargo"
 authors:

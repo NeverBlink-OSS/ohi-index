@@ -4,8 +4,9 @@ version: "20240801"
 language: owl
 syntax: rdfxml
 roots: [Locations.rdf]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: ["commons/annotation-vocabulary@20250801", "commons/classifiers@20240801", "commons/codes-and-code-sets@20221101", "commons/collections@20221101", "commons/designators@20250801", "commons/identifiers@20221101", "commons/quantities-and-units@20240801", "commons/text-datatype@20221101"]
 title: "OMG Commons Locations"
 authors:

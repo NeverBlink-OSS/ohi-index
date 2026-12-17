@@ -5,8 +5,9 @@ previous: "2024-09-06"
 language: owl
 syntax: turtle
 roots: [togoid.ttl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "TogoID Ontology"
 authors:

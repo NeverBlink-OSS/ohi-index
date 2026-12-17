@@ -5,8 +5,9 @@ language: rdfs
 syntax: rdfxml
 roots: [bnf.rdf]
 base: http://www.w3.org/2000/10/swap/grammar/bnf
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "Backus-Naur form"
 authors:

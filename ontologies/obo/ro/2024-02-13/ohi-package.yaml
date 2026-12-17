@@ -5,8 +5,9 @@ previous: "2023-08-18"
 language: owl
 syntax: rdfxml
 roots: [ro.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: CC0-1.0
+    file: LICENSE.txt
 dependencies: []
 title: "Relation Ontology"
 authors:

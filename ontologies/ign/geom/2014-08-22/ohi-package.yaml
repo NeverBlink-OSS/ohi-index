@@ -5,8 +5,13 @@ previous: "2013-11-12"
 language: owl
 syntax: turtle
 roots: [geom.ttl]
-licenses: ["ODC-By-1.0", "etalab-2.0", "CC-BY-2.0"]
-licenseFiles: [LICENSE-odc-by-1.0, LICENSE-etalab-2.0, legalcode.txt]
+licensing:
+  - name: ODC-By-1.0
+    file: LICENSE-odc-by-1.0
+  - name: etalab-2.0
+    file: LICENSE-etalab-2.0
+  - name: CC-BY-2.0
+    file: legalcode.txt
 dependencies: []
 title: "Ontology for geometry"
 authors:

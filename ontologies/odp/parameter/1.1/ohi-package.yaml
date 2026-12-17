@@ -4,8 +4,9 @@ version: "1.1"
 language: owl
 syntax: rdfxml
 roots: [parameter.owl]
-licenses: ["unknown (fair use)"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: unknown (fair use)
+    file: LICENSE
 dependencies: ["odp/cpannotationschema@2026-10-21"]
 title: "ODP Parameter"
 authors:

@@ -4,8 +4,9 @@ version: "0.5.1"
 language: owl
 syntax: turtle
 roots: [ioc.ttl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "IOC: Internet of Construction Ontology"
 authors:

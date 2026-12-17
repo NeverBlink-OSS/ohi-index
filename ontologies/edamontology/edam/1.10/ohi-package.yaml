@@ -5,8 +5,9 @@ previous: "1.9"
 language: owl
 syntax: rdfxml
 roots: [edam.owl]
-licenses: ["CC-BY-SA-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
 dependencies: []
 title: "EDAM: An ontology of bioinformatics operations, types of data and identifiers, data formats, and topics"
 authors:

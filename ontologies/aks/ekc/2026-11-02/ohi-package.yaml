@@ -5,8 +5,9 @@ previous: "2025-07-27"
 language: owl
 syntax: turtle
 roots: [ekc.ttl]
-licenses: ["CC-BY-SA-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
 dependencies: []
 title: "EKC Data Model Vocabulary: Ontology Design for the Encyclopedic Archives of Korean Culture (ekc)"
 authors:

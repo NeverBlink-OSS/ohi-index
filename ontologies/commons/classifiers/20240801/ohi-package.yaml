@@ -5,8 +5,9 @@ previous: "20221101"
 language: owl
 syntax: rdfxml
 roots: [Classifiers.rdf]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: ["commons/annotation-vocabulary@20250801", "commons/collections@20221101", "commons/designators@20250801"]
 title: "OMG Commons Classifiers"
 authors:

@@ -4,8 +4,9 @@ version: "0.2"
 language: owl
 syntax: turtle
 roots: [tb.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["w3c/skos-owl1-dl@2009", "w3c/time@2016", "foaf/foaf@2014-01-14"]
 title: "Timebank Ontology"
 authors:

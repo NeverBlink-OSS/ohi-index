@@ -4,8 +4,9 @@ version: "2025-07-08"
 language: owl
 syntax: rdfxml
 roots: [MF.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Mental Functioning Ontology"
 authors:

@@ -4,8 +4,9 @@ version: "2.0"
 language: owl
 syntax: rdfxml
 roots: [dispersion.owl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: MIT
+    file: LICENSE.txt
 dependencies: []
 title: "WorldAvatar dispersion ontology"
 authors:

@@ -5,8 +5,9 @@ previous: "20170801"
 language: owl
 syntax: rdfxml
 roots: [LanguageRepresentation.rdf]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: ["omg/specification-metadata@20140801"]
 title: "OMG LCC Language Representation"
 authors:

@@ -5,8 +5,9 @@ language: linkml
 syntax: yaml
 roots: [semanticscience-model.yaml]
 patch: semanticscience-model.patch.yaml
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "semanticscience-model"
 authors:

@@ -4,8 +4,9 @@ version: "2026-11-02"
 language: owl
 syntax: rdfxml
 roots: [cim.owl]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
 dependencies: []
 title: "International Electrotechnical Commission Common Information Model Ontology"
 authors:

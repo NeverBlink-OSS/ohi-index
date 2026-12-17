@@ -4,8 +4,9 @@ version: "2.0.0-dev"
 language: owl
 syntax: turtle
 roots: [ONE-Record-API-Ontology.ttl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: ["iata/one-record-cargo@3.0.0"]
 title: "IATA ONE Record API"
 authors:

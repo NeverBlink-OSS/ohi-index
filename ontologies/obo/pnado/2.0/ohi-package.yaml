@@ -5,8 +5,9 @@ previous: "1.0"
 language: owl
 syntax: rdfxml
 roots: [pnado.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["obo/ogms@2021-08-19"]
 title: "Pneumonia Diagnosis Ontology"
 authors:

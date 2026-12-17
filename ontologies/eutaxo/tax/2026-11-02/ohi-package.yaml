@@ -5,8 +5,9 @@ previous: "2022-09-29"
 language: owl
 syntax: rdfxml
 roots: [tax.owl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "EUTaxO - EUdaphobase Taxonomy Ontology"
 authors:

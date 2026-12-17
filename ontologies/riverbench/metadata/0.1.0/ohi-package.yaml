@@ -5,8 +5,9 @@ previous: "0.0.7"
 language: owl
 syntax: turtle
 roots: [metadata.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE
 dependencies: ["w3c/dcat@3"]
 title: "RiverBench metadata"
 authors:

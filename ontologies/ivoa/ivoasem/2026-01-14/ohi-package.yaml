@@ -5,8 +5,9 @@ previous: "2021-06-08"
 language: owl
 syntax: turtle
 roots: [ivoasem.ttl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "IVOA Semantics"
 authors:

@@ -4,8 +4,9 @@ version: "2011-03-23"
 language: owl
 syntax: rdfxml
 roots: [literal.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE.md]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.md
 dependencies: ["odp/region@1.1", "odp/cpannotationschema@2026-10-21"]
 title: "SPAR Literal Reification"
 authors:

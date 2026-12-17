@@ -5,8 +5,9 @@ previous: "2021-04-27"
 language: owl
 syntax: rdfxml
 roots: [bto.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "BRENDA tissue / enzyme source"
 authors:

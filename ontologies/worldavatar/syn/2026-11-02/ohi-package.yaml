@@ -4,8 +4,9 @@ version: "2026-11-02"
 language: owl
 syntax: turtle
 roots: [syn.ttl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: MIT
+    file: LICENSE.txt
 dependencies: []
 title: "WorldAvatar chemical synthesis ontology"
 authors:

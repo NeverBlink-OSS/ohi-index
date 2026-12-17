@@ -5,8 +5,9 @@ previous: "2012-06-08"
 language: owl
 syntax: rdfxml
 roots: [tvc.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE.md]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.md
 dependencies: ["odp/timeindexedsituation@1.0", "w3c/time@2016"]
 title: "SPAR Time-indexed Value in Context"
 authors:

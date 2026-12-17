@@ -4,8 +4,9 @@ version: "2026-10-21"
 language: owl
 syntax: rdfxml
 roots: [cpannotationschema.owl]
-licenses: ["unknown (fair use)"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: unknown (fair use)
+    file: LICENSE
 dependencies: []
 title: "ODP Content Pattern Annotation Schema"
 authors:

@@ -5,8 +5,9 @@ previous: "2024-03-29"
 language: owl
 syntax: rdfxml
 roots: [cdno.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Compositional Dietary Nutrition Ontology"
 authors:

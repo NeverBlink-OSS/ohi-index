@@ -4,8 +4,9 @@ version: "1.4"
 language: owl
 syntax: turtle
 roots: [tiva.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "OECD TIVA Ontology"
 authors:

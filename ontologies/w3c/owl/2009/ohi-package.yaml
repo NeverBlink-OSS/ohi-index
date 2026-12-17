@@ -4,8 +4,9 @@ version: "2009"
 language: owl
 syntax: turtle
 roots: [owl.ttl]
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: ["w3c/rdfs@2026-10-20"]
 title: "OWL 2 vocabulary"
 authors:

@@ -5,8 +5,9 @@ previous: "2004-03-01"
 language: rdfs
 syntax: rdfxml
 roots: [swp.rdf]
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "Graph Authority"
 authors:

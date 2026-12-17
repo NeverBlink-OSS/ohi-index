@@ -5,8 +5,9 @@ previous: "1.4"
 language: owl
 syntax: turtle
 roots: [blt.ttl]
-licenses: ["public domain"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: public domain
+    file: LICENSE
 dependencies: []
 title: "British Library Terms RDF schema"
 authors:

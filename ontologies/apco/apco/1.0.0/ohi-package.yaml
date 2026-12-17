@@ -4,8 +4,9 @@ version: "1.0.0"
 language: owl
 syntax: turtle
 roots: [apco.ttl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "African Public Contract Ontology"
 authors:

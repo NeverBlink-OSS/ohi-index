@@ -5,8 +5,11 @@ language: owl
 syntax: turtle
 roots: [poste.ttl]
 base: http://data.lirmm.fr/ontologies/poste
-licenses: ["CC-BY-SA-3.0", "PDDL-1.0"]
-licenseFiles: [legalcode.txt, pddl-10.txt]
+licensing:
+  - name: CC-BY-SA-3.0
+    file: legalcode.txt
+  - name: PDDL-1.0
+    file: pddl-10.txt
 dependencies: []
 title: "\"La Poste\" Ontology"
 authors:

@@ -5,8 +5,9 @@ previous: "1.0.9"
 language: owl
 syntax: turtle
 roots: [sio.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Semanticscience Integrated Ontology"
 authors:

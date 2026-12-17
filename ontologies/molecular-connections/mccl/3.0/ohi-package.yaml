@@ -4,8 +4,9 @@ version: "3.0"
 language: owl
 syntax: rdfxml
 roots: [mccl.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Cell Line Ontology [by Mahadevan]"
 authors:

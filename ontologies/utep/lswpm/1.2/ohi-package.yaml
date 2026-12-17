@@ -4,8 +4,9 @@ version: "1.2"
 language: owl
 syntax: turtle
 roots: [lswpm.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: ["semanticscience/sio@1.62", "w3c/dcat@2", "w3c/prov-o@2013"]
 title: "ELSEWeb Lifemapper Parameters Ontology"
 authors:

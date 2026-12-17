@@ -4,8 +4,9 @@ version: "2020-10-13"
 language: rdfs
 syntax: turtle
 roots: [acsubtype.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Audubon Core subtype Controlled Vocabulary"
 authors:

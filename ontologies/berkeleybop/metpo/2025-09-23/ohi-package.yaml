@@ -5,8 +5,9 @@ previous: "2025-09-22"
 language: owl
 syntax: rdfxml
 roots: [metpo.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "METPO"
 authors:

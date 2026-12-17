@@ -4,8 +4,11 @@ version: "2.0"
 language: owl
 syntax: turtle
 roots: [tsnc.ttl]
-licenses: ["etalab-2.0", "CC-BY-3.0"]
-licenseFiles: [LICENSE, legalcode.txt]
+licensing:
+  - name: etalab-2.0
+    file: LICENSE
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Territorial Statistical Nomenclature Change Ontology"
 authors:

@@ -4,8 +4,9 @@ version: "0.1"
 language: owl
 syntax: turtle
 roots: [sdm.ttl]
-licenses: ["PDDL-1.0"]
-licenseFiles: [pddl-10.txt]
+licensing:
+  - name: PDDL-1.0
+    file: pddl-10.txt
 dependencies: []
 title: "SPARQL endpoint metadata"
 authors:

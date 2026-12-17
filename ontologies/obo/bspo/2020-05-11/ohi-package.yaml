@@ -5,8 +5,9 @@ previous: "2019-07-24"
 language: owl
 syntax: rdfxml
 roots: [bspo.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC-BY-3.0
+    file: LICENSE
 dependencies: []
 title: "Biological Spatial Ontology"
 authors:

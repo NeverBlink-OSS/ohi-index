@@ -5,8 +5,9 @@ previous: "2021-09-11"
 language: owl
 syntax: rdfxml
 roots: [cob.owl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Core Ontology for Biology and Biomedicine"
 authors:

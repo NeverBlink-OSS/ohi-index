@@ -4,8 +4,9 @@ version: "2.0"
 language: owl
 syntax: rdfxml
 roots: [eupont.owl]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
 dependencies: ["foaf/foaf@2014-01-14"]
 title: "EUPont: an ontology for End User Programming of the IoT"
 authors:

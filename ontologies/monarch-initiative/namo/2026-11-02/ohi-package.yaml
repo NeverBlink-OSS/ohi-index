@@ -6,8 +6,9 @@ language: linkml
 syntax: yaml
 roots: [namo.yaml]
 patch: namo.patch.yaml
-licenses: ["BSD-3-Clause"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: BSD-3-Clause
+    file: LICENSE
 dependencies: []
 title: "namo"
 authors:

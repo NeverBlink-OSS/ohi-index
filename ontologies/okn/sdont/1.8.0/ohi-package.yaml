@@ -4,8 +4,9 @@ version: "1.8.0"
 language: owl
 syntax: rdfxml
 roots: [sdont.owl]
-licenses: ["CC-BY-2.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-2.0
+    file: legalcode.txt
 dependencies: []
 title: "The Software Description Ontology"
 authors:

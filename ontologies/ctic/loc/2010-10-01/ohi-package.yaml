@@ -4,8 +4,9 @@ version: "2010-10-01"
 language: owl
 syntax: turtle
 roots: [loc.ttl]
-licenses: ["CC-BY-NC-SA-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-NC-SA-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Location Vocabulary"
 authors:

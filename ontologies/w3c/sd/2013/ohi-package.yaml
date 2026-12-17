@@ -4,8 +4,9 @@ version: "2013"
 language: owl
 syntax: turtle
 roots: [sparql-service-description.ttl]
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "SPARQL Service Description"
 authors:

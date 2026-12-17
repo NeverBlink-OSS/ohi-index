@@ -4,8 +4,9 @@ version: "0.1"
 language: owl
 syntax: turtle
 roots: [phdd.ttl]
-licenses: ["CC-BY-NC-SA-3.0-US"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-NC-SA-3.0-US
+    file: legalcode.txt
 dependencies: []
 title: "Physical Data Description"
 authors:

@@ -4,8 +4,9 @@ version: "2012-10-11"
 language: owl
 syntax: turtle
 roots: [geod.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Administrative vocabulary for Norway"
 authors:

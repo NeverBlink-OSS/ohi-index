@@ -4,8 +4,9 @@ version: "2015-03-02"
 language: owl
 syntax: turtle
 roots: [san-lod.ttl]
-licenses: ["CC-BY-2.5"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-2.5
+    file: legalcode.txt
 dependencies: []
 title: "SAN Ontologia"
 authors:

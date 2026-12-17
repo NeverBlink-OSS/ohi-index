@@ -5,8 +5,9 @@ previous: "1.2.0"
 language: owl
 syntax: turtle
 roots: [d3fend.ttl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE.md]
+licensing:
+  - name: MIT
+    file: LICENSE.md
 dependencies: []
 title: "MITRE D3FEND"
 authors:

@@ -5,8 +5,9 @@ previous: "1.3"
 language: owl
 syntax: turtle
 roots: [ppdo.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["w3c/prov-o@2013", "w3c/skos-owl1-dl@2009"]
 title: "BBCH-based Plant Phenological Description Ontology"
 authors:

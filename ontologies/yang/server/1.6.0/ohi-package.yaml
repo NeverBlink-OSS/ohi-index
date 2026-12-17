@@ -4,8 +4,9 @@ version: "1.6.0"
 language: owl
 syntax: turtle
 roots: [server.ttl]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
 dependencies: []
 title: "YANG Server Ontology"
 authors:

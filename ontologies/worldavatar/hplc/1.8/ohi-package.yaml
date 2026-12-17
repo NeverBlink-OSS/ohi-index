@@ -4,8 +4,9 @@ version: "1.8"
 language: owl
 syntax: rdfxml
 roots: [hplc.owl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: MIT
+    file: LICENSE.txt
 dependencies: []
 title: "WorldAvatar high performance liquid chromatography ontology"
 authors:

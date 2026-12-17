@@ -4,8 +4,9 @@ version: "1.2"
 language: owl
 syntax: rdfxml
 roots: [ocimido.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Ocular Immune-Mediated Inflammatory Diseases Ontology"
 authors:

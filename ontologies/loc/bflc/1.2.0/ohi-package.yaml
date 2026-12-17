@@ -5,8 +5,9 @@ previous: "2017-05-04"
 language: owl
 syntax: rdfxml
 roots: [bflc.rdf]
-licenses: ["public domain"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: public domain
+    file: LICENSE
 dependencies: ["loc/bibframe@2017-05-04", "vocabulary/mrel@2026-11-02"]
 title: "BIBFRAME vocabulary with LC extensions"
 authors:

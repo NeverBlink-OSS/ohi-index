@@ -4,8 +4,9 @@ version: "2026-11-30"
 language: owl
 syntax: turtle
 roots: [readable-bfo-iris.ttl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: ["bfo/bfo-temporalized-relations@2024-01-29"]
 title: "Readable BFO IRIs"
 authors:

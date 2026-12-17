@@ -5,8 +5,9 @@ previous: "2024-11-13"
 language: owl
 syntax: rdfxml
 roots: [sibo.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Social Insect Behavior Ontology"
 authors:

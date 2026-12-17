@@ -5,8 +5,9 @@ previous: "1.2"
 language: owl
 syntax: rdfxml
 roots: [c4o.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE.md]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.md
 dependencies: ["spar/biro@1.2.1"]
 title: "SPAR Citation Counting and Context Characterization Ontology"
 authors:

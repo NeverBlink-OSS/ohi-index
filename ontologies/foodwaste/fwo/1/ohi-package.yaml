@@ -4,8 +4,9 @@ version: "1"
 language: owl
 syntax: turtle
 roots: [fwo.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["vann/vann@2010-06-07", "w3c/prov-o-inverses@2013-04-30"]
 title: "Food Wastage Ontology"
 authors:

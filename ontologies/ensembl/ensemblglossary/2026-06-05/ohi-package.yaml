@@ -4,8 +4,9 @@ version: "2026-06-05"
 language: owl
 syntax: rdfxml
 roots: [ensemblglossary.owl]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
 dependencies: []
 title: "Ensembl Glossary"
 authors:

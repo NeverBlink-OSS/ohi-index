@@ -5,8 +5,9 @@ previous: "2023-02-01"
 language: owl
 syntax: rdfxml
 roots: [fideo.rdf]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Food Interactions with Drugs Evidence Ontology"
 authors:

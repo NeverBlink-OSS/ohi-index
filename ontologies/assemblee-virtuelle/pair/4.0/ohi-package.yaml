@@ -4,8 +4,9 @@ version: "4.0"
 language: owl
 syntax: rdfxml
 roots: [pair.owl]
-licenses: ["CC-BY-SA-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-SA-3.0
+    file: legalcode.txt
 dependencies: ["foaf/foaf@2014-01-14", "w3c/skos-owl1-dl@2009"]
 title: "Ontologie PAIR (Projet-Acteur-Idée-Ressource)"
 authors:

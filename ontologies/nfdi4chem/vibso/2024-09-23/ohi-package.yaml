@@ -5,8 +5,9 @@ previous: "2023-12-20"
 language: owl
 syntax: rdfxml
 roots: [vibso.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Vibrational Spectroscopy Ontology"
 authors:

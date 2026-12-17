@@ -5,8 +5,9 @@ previous: "2012-06-14"
 language: owl
 syntax: turtle
 roots: [dublin_core_terms.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "DCMI Metadata Terms"
 authors:

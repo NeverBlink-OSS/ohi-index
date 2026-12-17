@@ -6,8 +6,9 @@ language: linkml
 syntax: yaml
 roots: [mifc.yaml]
 patch: mifc.patch.yaml
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "mifc"
 authors:

@@ -5,8 +5,9 @@ previous: "2015-07-01"
 language: owl
 syntax: ntriples
 roots: [co-336.nt]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Soybean Ontology"
 authors:

@@ -4,8 +4,9 @@ version: "2015-09-13"
 language: rdfs
 syntax: turtle
 roots: [st.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "The Stop Times ontology"
 authors:

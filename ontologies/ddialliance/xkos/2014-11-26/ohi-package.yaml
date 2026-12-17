@@ -5,8 +5,9 @@ previous: "2014-05-20"
 language: owl
 syntax: ntriples
 roots: [xkos.nt]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "XKOS"
 authors:

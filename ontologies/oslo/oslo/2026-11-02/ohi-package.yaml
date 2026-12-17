@@ -5,8 +5,9 @@ previous: "2014-05-30"
 language: owl
 syntax: rdfxml
 roots: [oslo.rdf]
-licenses: ["ISA Open Metadata Licence 1.1"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: ISA Open Metadata Licence 1.1
+    file: LICENSE
 dependencies: []
 title: "OSLO Exchange Standard"
 authors:

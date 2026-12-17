@@ -5,8 +5,9 @@ previous: "0.0.1"
 language: linkml
 syntax: yaml
 roots: [gocam-py.yaml]
-licenses: ["BSD-3-Clause"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: BSD-3-Clause
+    file: LICENSE
 dependencies: []
 title: "gocam-py"
 authors:

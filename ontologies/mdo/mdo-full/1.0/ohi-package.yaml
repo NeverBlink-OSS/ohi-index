@@ -4,8 +4,9 @@ version: "1.0"
 language: owl
 syntax: rdfxml
 roots: [mdo-full.owl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: ["mdo/core@1.0", "mdo/mdo-calc@1.0", "mdo/mdo-struc@1.0", "mdo/mdoprov@1.0"]
 title: "Materials Design Ontology - Full"
 authors:

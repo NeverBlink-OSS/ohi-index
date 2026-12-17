@@ -4,8 +4,9 @@ version: "1.4"
 language: owl
 syntax: rdfxml
 roots: [wastemanagement.owl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: MIT
+    file: LICENSE.txt
 dependencies: []
 title: "WorldAvatar waste management ontology"
 authors:

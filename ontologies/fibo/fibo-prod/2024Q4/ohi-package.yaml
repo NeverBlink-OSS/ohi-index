@@ -5,8 +5,9 @@ previous: "2024Q3"
 language: owl
 syntax: turtle
 roots: [prod.fibo-quickstart.ttl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "FIBO production (merged)"
 authors:

@@ -5,8 +5,9 @@ previous: "2014-06-30"
 language: owl
 syntax: turtle
 roots: [holding.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Holding Ontology"
 authors:

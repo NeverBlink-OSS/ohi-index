@@ -4,8 +4,9 @@ version: "2.1.0"
 language: owl
 syntax: rdfxml
 roots: [co.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE.md]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.md
 dependencies: ["spar/error@1.0.1"]
 title: "SPAR Collections Ontology"
 authors:

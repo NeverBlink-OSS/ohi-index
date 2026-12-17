@@ -4,8 +4,9 @@ version: "1.0.2"
 language: owl
 syntax: turtle
 roots: [tsrto.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Tensile Stress Relaxation Test Ontology (TSRTO)"
 authors:

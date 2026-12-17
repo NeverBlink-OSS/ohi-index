@@ -4,8 +4,9 @@ version: "2007-10-25"
 language: owl
 syntax: turtle
 roots: [event.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: ["w3c/time@2016"]
 title: "The Event Ontology"
 authors:

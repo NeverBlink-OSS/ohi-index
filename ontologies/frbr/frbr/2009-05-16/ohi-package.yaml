@@ -4,8 +4,9 @@ version: "2009-05-16"
 language: owl
 syntax: turtle
 roots: [frbr.ttl]
-licenses: ["CC-BY-2.0-UK"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-2.0-UK
+    file: legalcode.txt
 dependencies: []
 title: "Expression of Core FRBR Concepts in RDF"
 authors:

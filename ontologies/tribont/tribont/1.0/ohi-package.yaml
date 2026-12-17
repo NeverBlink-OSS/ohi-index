@@ -4,8 +4,9 @@ version: "1.0"
 language: owl
 syntax: turtle
 roots: [tribont.ttl]
-licenses: ["CC-BY-NC-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-NC-4.0
+    file: legalcode.txt
 dependencies: ["tribont/tribont-equipment@1.0", "tribont/tribont-sample@1.0"]
 title: "TribOnt ontology"
 authors:

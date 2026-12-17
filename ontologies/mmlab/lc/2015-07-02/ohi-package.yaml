@@ -4,8 +4,9 @@ version: "2015-07-02"
 language: rdfs
 syntax: ntriples
 roots: [lc.nt]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "The Linked Connections ontology"
 authors:

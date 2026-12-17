@@ -5,8 +5,9 @@ previous: "2014-08-01"
 language: owl
 syntax: rdfxml
 roots: [co-335.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Common Bean ontology"
 authors:

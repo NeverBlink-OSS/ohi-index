@@ -4,8 +4,9 @@ version: "2022-11-20"
 language: owl
 syntax: rdfxml
 roots: [fso.owl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "Food Safety Monitoring Ontology"
 authors:

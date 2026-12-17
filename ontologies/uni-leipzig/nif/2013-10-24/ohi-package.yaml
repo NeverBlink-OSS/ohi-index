@@ -5,8 +5,11 @@ previous: "2013-10-18"
 language: owl
 syntax: turtle
 roots: [nif.ttl]
-licenses: ["CC-BY-3.0", "Apache-2.0"]
-licenseFiles: [legalcode.txt, LICENSE]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
+  - name: Apache-2.0
+    file: LICENSE
 dependencies: []
 title: "NLP Interchange Format"
 authors:

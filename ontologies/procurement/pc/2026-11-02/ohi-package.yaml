@@ -5,8 +5,9 @@ previous: "2012-10-10"
 language: owl
 syntax: rdfxml
 roots: [pc.rdf]
-licenses: ["CC-BY-3.0-CZ"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0-CZ
+    file: legalcode.txt
 dependencies: []
 title: "Public Contracts Ontology"
 authors:

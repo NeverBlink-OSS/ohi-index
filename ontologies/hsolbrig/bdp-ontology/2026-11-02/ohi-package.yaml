@@ -4,8 +4,9 @@ version: "2026-11-02"
 language: linkml
 syntax: yaml
 roots: [bdp-ontology.yaml]
-licenses: ["CC0-1.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC0-1.0
+    file: LICENSE
 dependencies: []
 title: "BDP-Ontology"
 authors:

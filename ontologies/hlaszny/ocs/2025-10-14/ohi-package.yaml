@@ -4,8 +4,9 @@ version: "2025-10-14"
 language: owl
 syntax: turtle
 roots: [ocs.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["bfo/bfo-temporalized-relations@2024-01-29"]
 title: "OCS -- Ontology for Computational Sociology"
 authors:

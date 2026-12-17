@@ -5,8 +5,9 @@ previous: "20230801"
 language: owl
 syntax: rdfxml
 roots: [DatesAndTimes.rdf]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: ["commons/annotation-vocabulary@20250801"]
 title: "OMG Commons Dates and Times"
 authors:

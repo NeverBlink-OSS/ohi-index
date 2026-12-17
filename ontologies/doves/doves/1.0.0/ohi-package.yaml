@@ -5,8 +5,9 @@ previous: "0.2.2"
 language: owl
 syntax: rdfxml
 roots: [doves.owl]
-licenses: ["CC-BY-SA-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Digital medicine Outcomes Value Set (DOVeS) Ontology"
 authors:

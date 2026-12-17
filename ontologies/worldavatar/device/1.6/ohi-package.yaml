@@ -4,8 +4,9 @@ version: "1.6"
 language: owl
 syntax: rdfxml
 roots: [device.owl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: MIT
+    file: LICENSE.txt
 dependencies: ["saref/saref-core@v3.2.1"]
 title: "WorldAvatar device ontology"
 authors:

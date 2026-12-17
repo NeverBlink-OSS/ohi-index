@@ -4,8 +4,9 @@ version: "1.0"
 language: owl
 syntax: turtle
 roots: [rto.ttl]
-licenses: ["MPL-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MPL-2.0
+    file: LICENSE
 dependencies: ["uwasystemhealth/iso15926@15926"]
 title: "Rail Topology Ontology"
 authors:

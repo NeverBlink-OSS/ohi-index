@@ -5,8 +5,9 @@ previous: "20221101"
 language: owl
 syntax: rdfxml
 roots: [AnnotationVocabulary.rdf]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: []
 title: "OMG Commons Annotation Vocabulary"
 authors:

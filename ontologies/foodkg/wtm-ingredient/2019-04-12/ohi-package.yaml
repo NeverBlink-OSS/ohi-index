@@ -4,8 +4,9 @@ version: "2019-04-12"
 language: owl
 syntax: rdfxml
 roots: [wtm-ingredient.rdf]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: ["foodkg/wtm-food@2019-04-12", "omg/specification-metadata@20140801"]
 title: "What to Make Individuals"
 authors:

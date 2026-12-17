@@ -4,8 +4,9 @@ version: "2004-03-05"
 language: rdfs
 syntax: turtle
 roots: [bio.ttl]
-licenses: ["CC-BY-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-1.0
+    file: legalcode.txt
 dependencies: ["w3c/rdfs@2026-10-20", "w3c/owl@2009", "foaf/foaf@2014-01-14"]
 title: "BIO: A vocabulary for biographical information"
 authors:

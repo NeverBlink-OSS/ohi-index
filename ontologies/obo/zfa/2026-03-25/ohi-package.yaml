@@ -5,8 +5,9 @@ previous: "2025-09-05"
 language: owl
 syntax: rdfxml
 roots: [zfa.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Zebrafish anatomy and development ontology"
 authors:

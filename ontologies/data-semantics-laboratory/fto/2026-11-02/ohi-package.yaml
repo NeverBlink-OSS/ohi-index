@@ -4,8 +4,9 @@ version: "2026-11-02"
 language: owl
 syntax: turtle
 roots: [fto.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [license.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: license.txt
 dependencies: []
 title: "Modular Ontology Modeling for Food Supply Chains"
 authors:

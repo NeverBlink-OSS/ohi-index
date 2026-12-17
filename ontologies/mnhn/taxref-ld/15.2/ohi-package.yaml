@@ -4,8 +4,9 @@ version: "15.2"
 language: owl
 syntax: turtle
 roots: [taxref-ld.ttl]
-licenses: ["CC-BY-3.0-FR"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0-FR
+    file: legalcode.txt
 dependencies: []
 title: "TAXREF-LD Ontology"
 authors:

@@ -5,8 +5,9 @@ previous: "2025-05-29"
 language: owl
 syntax: turtle
 roots: [mifd.ttl]
-licenses: ["GPL-3.0-only"]
-licenseFiles: [gpl-3.0.txt]
+licensing:
+  - name: GPL-3.0-only
+    file: gpl-3.0.txt
 dependencies: []
 title: "MIFD"
 authors:

@@ -5,8 +5,9 @@ previous: "0.12"
 language: owl
 syntax: turtle
 roots: [oso.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["dcmi/dcterms@2026-10-20", "foaf/foaf@2014-01-14", "geosparql/gsp@1.1", "w3c/owl@2009", "w3c/skos-owl1-dl@2009"]
 title: "Observatories of Seas Ontology"
 authors:

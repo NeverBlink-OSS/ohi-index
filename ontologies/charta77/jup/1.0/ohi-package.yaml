@@ -4,8 +4,9 @@ version: "1.0"
 language: owl
 syntax: turtle
 roots: [jup.ttl]
-licenses: ["ODbL-1.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: ODbL-1.0
+    file: LICENSE
 dependencies: []
 title: "Ontology of Building Accessibility"
 authors:

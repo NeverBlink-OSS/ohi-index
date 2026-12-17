@@ -4,8 +4,9 @@ version: "1.0.0"
 language: owl
 syntax: turtle
 roots: [tara-acupoints.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "TARA Acupoints Ontology"
 authors:

@@ -4,8 +4,9 @@ version: "0.2"
 language: owl
 syntax: rdfxml
 roots: [ceon-statement.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Circular Economy Ontology Network (CEON) - Statement Module"
 authors:

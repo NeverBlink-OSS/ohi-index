@@ -4,8 +4,9 @@ version: "2026-12-08"
 language: owl
 syntax: turtle
 roots: [pmo.ttl]
-licenses: ["CC-BY-SA-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
 dependencies: ["w3c/ontolex@1.1"]
 title: "Predicate Model for Ontologies (PreMOn) - Core ontology module"
 authors:

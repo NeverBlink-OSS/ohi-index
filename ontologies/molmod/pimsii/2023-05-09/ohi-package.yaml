@@ -4,8 +4,9 @@ version: "2023-05-09"
 language: owl
 syntax: turtle
 roots: [pimsii.ttl]
-licenses: ["LGPL-3.0-only"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: LGPL-3.0-only
+    file: LICENSE
 dependencies: []
 title: "Physicalistic Interpretation of Modelling and Simulation - Interoperability Infrastructure (PIMS-II)"
 authors:

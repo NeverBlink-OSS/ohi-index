@@ -5,8 +5,9 @@ previous: "2020-12-15"
 language: owl
 syntax: rdfxml
 roots: [ecocore.owl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "An ontology of core ecological entities"
 authors:

@@ -4,8 +4,9 @@ version: "2015-11-17"
 language: owl
 syntax: turtle
 roots: [samfl.ttl]
-licenses: ["CC-BY-3.0-AU"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0-AU
+    file: legalcode.txt
 dependencies: ["dcmi/dcelements@2026-10-20", "w3c/prov@2013"]
 title: "OWL for Sampling Features"
 authors:

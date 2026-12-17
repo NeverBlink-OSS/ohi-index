@@ -5,8 +5,9 @@ previous: "2.2"
 language: owl
 syntax: rdfxml
 roots: [fabio.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE.md]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.md
 dependencies: ["spar/frbr@1.1.0"]
 title: "SPAR FaBiO"
 authors:

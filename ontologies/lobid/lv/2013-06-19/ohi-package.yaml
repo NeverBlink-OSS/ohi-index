@@ -5,8 +5,9 @@ previous: "2013-05-01"
 language: owl
 syntax: turtle
 roots: [lv.ttl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "lobid vocab"
 authors:

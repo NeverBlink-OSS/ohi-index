@@ -5,8 +5,9 @@ previous: "0.0.9"
 language: owl
 syntax: turtle
 roots: [airs.ttl]
-licenses: ["CC0-1.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
 dependencies: []
 title: "Alliance of Information and Referral Services (AIRS) Vocabulary"
 authors:

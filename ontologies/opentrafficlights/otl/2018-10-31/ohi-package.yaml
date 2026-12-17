@@ -4,8 +4,9 @@ version: "2018-10-31"
 language: rdfs
 syntax: turtle
 roots: [otl.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "The Open Traffic Lights ontology"
 authors:

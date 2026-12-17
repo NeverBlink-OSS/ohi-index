@@ -4,8 +4,9 @@ version: "0.5"
 language: owl
 syntax: turtle
 roots: [gcon.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "GConsent - a consent ontology based on the GDPR"
 authors:

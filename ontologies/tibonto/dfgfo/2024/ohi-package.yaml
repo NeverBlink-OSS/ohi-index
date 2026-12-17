@@ -4,8 +4,9 @@ version: "2024"
 language: owl
 syntax: turtle
 roots: [dfgfo.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "DFG Fachsystematik - Ontologie - 2024-2028"
 authors:

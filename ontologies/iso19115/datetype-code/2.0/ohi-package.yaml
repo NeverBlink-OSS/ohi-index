@@ -4,8 +4,9 @@ version: "2.0"
 language: owl
 syntax: rdfxml
 roots: [datetype-code.rdf]
-licenses: ["public domain"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: public domain
+    file: LICENSE
 dependencies: []
 title: "ISO19115 DateType Code"
 authors:

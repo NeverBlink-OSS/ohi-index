@@ -4,8 +4,11 @@ version: "2026-11-30"
 language: owl
 syntax: turtle
 roots: [ssn-systems.ttl]
-licenses: ["OGC-1.0", "W3C-20150513"]
-licenseFiles: [LICENSE-ogc-1.0, LICENSE-w3c-20150513]
+licensing:
+  - name: OGC-1.0
+    file: LICENSE-ogc-1.0
+  - name: W3C-20150513
+    file: LICENSE-w3c-20150513
 dependencies: ["w3c/ssn@2017"]
 title: "System capabilities, operating ranges, and survival ranges ontology"
 authors:

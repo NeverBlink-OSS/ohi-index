@@ -4,8 +4,11 @@ version: "2026-10-20"
 language: owl
 syntax: turtle
 roots: [ext.ttl]
-licenses: ["OGC-1.0", "W3C-20150513"]
-licenseFiles: [LICENSE, LICENSE-OGC]
+licensing:
+  - name: OGC-1.0
+    file: LICENSE-OGC
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: ["w3c/ssn@2017"]
 title: "SSN Extensions"
 authors:

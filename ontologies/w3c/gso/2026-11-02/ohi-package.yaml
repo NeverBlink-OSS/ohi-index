@@ -6,8 +6,9 @@ language: owl
 syntax: rdfxml
 roots: [gso.rdf]
 base: http://www.w3.org/2006/gen/ont
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "Generic Specific Ontology"
 authors:

@@ -4,8 +4,9 @@ version: "20170801"
 language: owl
 syntax: rdfxml
 roots: [CountryRepresentation.rdf]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: ["lcc/language-representation@20211101"]
 title: "OMG LCC Country Representation"
 authors:

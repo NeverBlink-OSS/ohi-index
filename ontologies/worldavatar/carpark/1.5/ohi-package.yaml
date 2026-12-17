@@ -4,8 +4,9 @@ version: "1.5"
 language: owl
 syntax: rdfxml
 roots: [carpark.owl]
-licenses: ["MIT"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: MIT
+    file: LICENSE.txt
 dependencies: []
 title: "WorldAvatar carpark ontology"
 authors:

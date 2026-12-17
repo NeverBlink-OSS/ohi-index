@@ -4,8 +4,9 @@ version: "0.5"
 language: owl
 syntax: turtle
 roots: [ceon-processodp.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Circular Economy Ontology Network (CEON) - Process ODP"
 authors:

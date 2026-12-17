@@ -4,8 +4,9 @@ version: "20221101"
 language: owl
 syntax: rdfxml
 roots: [ContextualIdentifiers.rdf]
-licenses: ["MIT"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: MIT
+    file: LICENSE
 dependencies: ["commons/annotation-vocabulary@20250801", "commons/codes-and-code-sets@20221101", "commons/collections@20221101", "commons/contextual-designators@20250801", "commons/identifiers@20221101"]
 title: "OMG Commons Contextual Identifiers"
 authors:

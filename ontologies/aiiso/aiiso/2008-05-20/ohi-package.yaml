@@ -5,8 +5,9 @@ previous: "2008-05-14"
 language: owl
 syntax: turtle
 roots: [aiiso.ttl]
-licenses: ["CC-BY-2.0-UK"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-2.0-UK
+    file: legalcode.txt
 dependencies: []
 title: "Academic Institution Internal Structure Ontology"
 authors:

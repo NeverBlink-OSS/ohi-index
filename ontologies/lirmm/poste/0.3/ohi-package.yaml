@@ -5,8 +5,11 @@ previous: "0.2"
 language: owl
 syntax: turtle
 roots: [poste.ttl]
-licenses: ["PDDL-1.0", "CC-BY-SA-3.0"]
-licenseFiles: [pddl-10.txt, legalcode.txt]
+licensing:
+  - name: PDDL-1.0
+    file: pddl-10.txt
+  - name: CC-BY-SA-3.0
+    file: legalcode.txt
 dependencies: []
 title: "\"La Poste\" Ontology"
 authors:

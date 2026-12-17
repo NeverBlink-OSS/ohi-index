@@ -4,8 +4,9 @@ version: "0.0.1"
 language: linkml
 syntax: yaml
 roots: [linkml-qudt.yaml]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE
 dependencies: []
 title: "QUDT Ontology in LinkML"
 authors:

@@ -5,8 +5,9 @@ previous: "2013-11-21"
 language: owl
 syntax: rdfxml
 roots: [cold.rdf]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "'Configuration as Linked Data' ontology"
 authors:

@@ -5,8 +5,9 @@ previous: "2015-12-11"
 language: owl
 syntax: turtle
 roots: [triphase.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: []
 title: "Thesaurus for Animal Physiology and Livestock Systems"
 authors:

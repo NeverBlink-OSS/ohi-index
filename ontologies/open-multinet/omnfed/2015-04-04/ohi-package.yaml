@@ -4,8 +4,9 @@ version: "2015-04-04"
 language: owl
 syntax: turtle
 roots: [omnfed.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
 dependencies: ["open-multinet/omn@2015-04-04"]
 title: "Open-Multinet Upper Federation Ontology"
 authors:

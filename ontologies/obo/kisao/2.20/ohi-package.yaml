@@ -5,8 +5,9 @@ previous: "2.19"
 language: owl
 syntax: rdfxml
 roots: [kisao.owl]
-licenses: ["Artistic-2.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: Artistic-2.0
+    file: LICENSE
 dependencies: []
 title: "Kinetic Simulation Algorithm Ontology"
 authors:

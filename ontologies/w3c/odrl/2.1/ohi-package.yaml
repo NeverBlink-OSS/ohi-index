@@ -4,8 +4,9 @@ version: "2.1"
 language: owl
 syntax: turtle
 roots: [ODRL21.ttl]
-licenses: ["W3C Community Final Specification Agreement"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C Community Final Specification Agreement
+    file: LICENSE
 dependencies: []
 title: "ODRL vocabulary"
 authors:

@@ -5,8 +5,9 @@ previous: "1.0"
 language: owl
 syntax: rdfxml
 roots: [amo.rdf]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE.md]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.md
 dependencies: ["spar/cito@2.9.0"]
 title: "SPAR Argument Model Ontology"
 authors:

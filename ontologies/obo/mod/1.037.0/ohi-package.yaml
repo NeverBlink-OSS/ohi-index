@@ -5,8 +5,9 @@ previous: "1.036.0"
 language: owl
 syntax: rdfxml
 roots: [PSI-MOD.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE
 dependencies: []
 title: "Protein modification"
 authors:

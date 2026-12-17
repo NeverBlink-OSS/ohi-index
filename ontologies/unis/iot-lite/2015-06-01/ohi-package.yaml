@@ -4,8 +4,9 @@ version: "2015-06-01"
 language: owl
 syntax: turtle
 roots: [iot-lite.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: []
 title: "Iot-lite ontology"
 authors:

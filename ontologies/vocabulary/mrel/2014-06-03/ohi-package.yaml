@@ -5,8 +5,9 @@ previous: "2014-02-16"
 language: owl
 syntax: turtle
 roots: [mrel.ttl]
-licenses: ["public domain"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: public domain
+    file: LICENSE
 dependencies: []
 title: "MARC Code List for Relators"
 authors:

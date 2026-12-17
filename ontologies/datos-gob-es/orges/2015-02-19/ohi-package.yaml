@@ -4,8 +4,9 @@ version: "2015-02-19"
 language: owl
 syntax: turtle
 roots: [orges.ttl]
-licenses: ["CC-BY-NC-SA-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-NC-SA-3.0
+    file: legalcode.txt
 dependencies: ["vann/vann@2010-06-07", "datosabiertos/territorio@2026-12-08", "w3c/skos@2009", "w3c/org@2014"]
 title: "Ontology about Spanish public organizations"
 authors:

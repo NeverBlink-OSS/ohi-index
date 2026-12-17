@@ -4,8 +4,9 @@ version: "1.0"
 language: owl
 syntax: turtle
 roots: [eclap.ttl]
-licenses: ["CC-BY-3.0"]
-licenseFiles: [legalcode.txt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
 dependencies: ["dcmi/dcterms@2026-10-20", "w3c/skos@2009", "w3c/oa@2016-11-12", "foaf/foaf@2014-01-14"]
 title: "ECLAP, Performing Arts Vocabulary"
 authors:

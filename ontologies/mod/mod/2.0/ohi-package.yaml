@@ -4,8 +4,9 @@ version: "2.0"
 language: owl
 syntax: turtle
 roots: [mod.ttl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE
 dependencies: []
 title: "Metadata for Ontology Description and publication"
 authors:

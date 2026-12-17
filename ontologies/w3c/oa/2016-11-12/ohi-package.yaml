@@ -4,8 +4,9 @@ version: "2016-11-12"
 language: rdfs
 syntax: turtle
 roots: [oa.ttl]
-licenses: ["W3C-20150513"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
 dependencies: []
 title: "Web Annotation vocabulary"
 authors:

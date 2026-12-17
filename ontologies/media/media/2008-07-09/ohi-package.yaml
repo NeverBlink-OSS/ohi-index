@@ -4,8 +4,9 @@ version: "2008-07-09"
 language: owl
 syntax: turtle
 roots: [media.ttl]
-licenses: ["CC-PDDC"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC-PDDC
+    file: LICENSE
 dependencies: []
 title: "The Media RDF Vocabulary"
 authors:

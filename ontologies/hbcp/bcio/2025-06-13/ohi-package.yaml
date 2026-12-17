@@ -4,8 +4,9 @@ version: "2025-06-13"
 language: owl
 syntax: rdfxml
 roots: [bcio.owl]
-licenses: ["CC-BY-4.0"]
-licenseFiles: [LICENSE]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE
 dependencies: []
 title: "Behaviour Change Intervention Ontology"
 authors:

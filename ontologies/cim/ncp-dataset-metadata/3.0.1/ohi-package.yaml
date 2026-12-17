@@ -5,8 +5,9 @@ previous: "3.0.0"
 language: rdfs
 syntax: rdfxml
 roots: [ncp-dataset-metadata.rdf]
-licenses: ["Apache-2.0"]
-licenseFiles: [LICENSE.txt]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE.txt
 copyrightFiles: [NOTICE.txt]
 dependencies: []
 title: "Network Code Profile Dataset metadata vocabulary"
