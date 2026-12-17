@@ -1,6 +1,7 @@
 namespace: inrae
 name: eol
 version: "2020-01-23"
+previous: "2014-10-22"
 language: owl
 syntax: rdfxml
 roots: [eol.owl]

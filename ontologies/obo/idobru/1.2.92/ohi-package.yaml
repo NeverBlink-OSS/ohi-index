@@ -1,6 +1,7 @@
 namespace: obo
 name: idobru
 version: "1.2.92"
+previous: "1.2.70"
 language: owl
 syntax: rdfxml
 roots: [idobru.owl]

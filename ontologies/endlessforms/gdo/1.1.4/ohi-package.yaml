@@ -1,6 +1,7 @@
 namespace: endlessforms
 name: gdo
 version: "1.1.4"
+previous: "1.1.2"
 language: owl
 syntax: rdfxml
 roots: [gdo.owl]

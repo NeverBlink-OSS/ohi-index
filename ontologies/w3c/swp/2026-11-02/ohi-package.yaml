@@ -1,6 +1,7 @@
 namespace: w3c
 name: swp
 version: "2026-11-02"
+previous: "2004-03-01"
 language: rdfs
 syntax: rdfxml
 roots: [swp.rdf]

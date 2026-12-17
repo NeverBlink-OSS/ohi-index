@@ -1,6 +1,7 @@
 namespace: obo
 name: bto
 version: "2020-04-22"
+previous: "2019-11-14"
 language: owl
 syntax: rdfxml
 roots: [bto.owl]

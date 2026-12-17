@@ -1,6 +1,7 @@
 namespace: nfdi
 name: dcat-ap-plus
 version: "0.1.0rc4"
+previous: "0.1.0rc3"
 language: linkml
 syntax: yaml
 roots: [dcat_ap_plus.yaml]

@@ -1,6 +1,7 @@
 namespace: spar
 name: datacite
 version: "1.2.1"
+previous: "1.2"
 language: owl
 syntax: rdfxml
 roots: [datacite.rdf]

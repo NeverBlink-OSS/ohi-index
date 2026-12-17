@@ -1,6 +1,7 @@
 namespace: cropontology
 name: co-367
 version: "2021-08-30"
+previous: "2021-05-23"
 language: owl
 syntax: rdfxml
 roots: [co-367.rdf]

@@ -1,6 +1,7 @@
 namespace: schemaorg
 name: schemaorg
 version: "25.0"
+previous: "24.0"
 language: owl
 syntax: turtle
 roots: [schemaorg-all-https.ttl]

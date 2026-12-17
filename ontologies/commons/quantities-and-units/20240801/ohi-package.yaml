@@ -1,6 +1,7 @@
 namespace: commons
 name: quantities-and-units
 version: "20240801"
+previous: "20230801"
 language: owl
 syntax: rdfxml
 roots: [QuantitiesAndUnits.rdf]

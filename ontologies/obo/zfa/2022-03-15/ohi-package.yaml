@@ -1,6 +1,7 @@
 namespace: obo
 name: zfa
 version: "2022-03-15"
+previous: "2022-02-28"
 language: owl
 syntax: rdfxml
 roots: [zfa.owl]

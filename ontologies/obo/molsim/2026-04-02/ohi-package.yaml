@@ -1,6 +1,7 @@
 namespace: obo
 name: molsim
 version: "2026-04-02"
+previous: "2026-03-11"
 language: owl
 syntax: rdfxml
 roots: [molsim.owl]

@@ -1,6 +1,7 @@
 namespace: nfdi
 name: core
 version: "3.0.4"
+previous: "3.0.3"
 language: owl
 syntax: rdfxml
 roots: [core.owl]

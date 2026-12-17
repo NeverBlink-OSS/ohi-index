@@ -1,6 +1,7 @@
 namespace: dcmi
 name: dcterms
 version: "2012-06-14"
+previous: "2010-10-11"
 language: owl
 syntax: rdfxml
 roots: [dcterms.rdf]

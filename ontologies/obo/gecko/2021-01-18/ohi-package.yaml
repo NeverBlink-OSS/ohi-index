@@ -1,6 +1,7 @@
 namespace: obo
 name: gecko
 version: "2021-01-18"
+previous: "2020-12-03"
 language: owl
 syntax: rdfxml
 roots: [gecko.owl]

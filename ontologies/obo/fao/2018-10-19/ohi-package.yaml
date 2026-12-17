@@ -1,6 +1,7 @@
 namespace: obo
 name: fao
 version: "2018-10-19"
+previous: "2016-08-24"
 language: owl
 syntax: rdfxml
 roots: [fao.owl]

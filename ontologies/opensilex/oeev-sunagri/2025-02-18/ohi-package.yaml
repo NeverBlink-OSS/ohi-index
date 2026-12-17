@@ -1,6 +1,7 @@
 namespace: opensilex
 name: oeev-sunagri
 version: "2025-02-18"
+previous: "2021-05-05"
 language: owl
 syntax: rdfxml
 roots: [oeev-sunagri.rdf]

@@ -1,6 +1,7 @@
 namespace: d-nb
 name: gndo
 version: "1.10-revision-2026-12-17"
+previous: "1.9"
 revision:
   id: "2026-12-17"
   original_version: "1.10"

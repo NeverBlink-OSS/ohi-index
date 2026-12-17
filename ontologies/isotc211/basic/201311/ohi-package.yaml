@@ -1,6 +1,7 @@
 namespace: isotc211
 name: basic
 version: "201311"
+previous: "201305"
 language: owl
 syntax: turtle
 roots: [basic.ttl]

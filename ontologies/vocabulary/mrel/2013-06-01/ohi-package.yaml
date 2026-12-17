@@ -1,6 +1,7 @@
 namespace: vocabulary
 name: mrel
 version: "2013-06-01"
+previous: "2013-03-17"
 language: owl
 syntax: turtle
 roots: [mrel.ttl]

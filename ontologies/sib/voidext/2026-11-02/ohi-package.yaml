@@ -1,6 +1,7 @@
 namespace: sib
 name: voidext
 version: "2026-11-02"
+previous: "2019-01-30"
 language: owl
 syntax: turtle
 roots: [voidext.ttl]

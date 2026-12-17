@@ -1,6 +1,7 @@
 namespace: doves
 name: doves
 version: "0.2.2"
+previous: "0.1.0"
 language: owl
 syntax: rdfxml
 roots: [doves.owl]

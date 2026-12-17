@@ -1,6 +1,7 @@
 namespace: w3c
 name: person
 version: "2013-12-21"
+previous: "2013-11-16"
 language: owl
 syntax: turtle
 roots: [person.ttl]

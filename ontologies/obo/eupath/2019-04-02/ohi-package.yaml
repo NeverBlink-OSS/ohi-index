@@ -1,6 +1,7 @@
 namespace: obo
 name: eupath
 version: "2019-04-02"
+previous: "2019-01-08"
 language: owl
 syntax: rdfxml
 roots: [eupath.owl]

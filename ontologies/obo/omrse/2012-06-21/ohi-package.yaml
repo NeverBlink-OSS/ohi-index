@@ -1,6 +1,7 @@
 namespace: obo
 name: omrse
 version: "2012-06-21"
+previous: "2011-02-22"
 language: owl
 syntax: rdfxml
 roots: [omrse.owl]

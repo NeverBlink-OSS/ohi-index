@@ -1,6 +1,7 @@
 namespace: w3c
 name: rec54
 version: "2026-11-02"
+previous: "2014-06-12"
 language: rdfs
 syntax: rdfxml
 roots: [rec54.rdf]

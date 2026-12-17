@@ -1,6 +1,7 @@
 namespace: gvo
 name: gvo
 version: "2021-11-18"
+previous: "2021-11-10"
 language: owl
 syntax: turtle
 roots: [gvo.ttl]

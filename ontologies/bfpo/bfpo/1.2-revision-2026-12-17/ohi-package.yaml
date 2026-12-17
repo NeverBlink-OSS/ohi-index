@@ -1,6 +1,7 @@
 namespace: bfpo
 name: bfpo
 version: "1.2-revision-2026-12-17"
+previous: "2026-07-16"
 revision:
   id: "2026-12-17"
   original_version: "1.2"

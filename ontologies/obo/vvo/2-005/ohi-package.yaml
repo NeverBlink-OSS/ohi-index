@@ -1,6 +1,7 @@
 namespace: obo
 name: vvo
 version: "2-005"
+previous: "2-003"
 language: owl
 syntax: turtle
 roots: [vvo.ttl]

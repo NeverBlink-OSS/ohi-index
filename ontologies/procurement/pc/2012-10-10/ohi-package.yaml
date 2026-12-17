@@ -1,6 +1,7 @@
 namespace: procurement
 name: pc
 version: "2012-10-10"
+previous: "2011-11-18"
 language: owl
 syntax: turtle
 roots: [pc.ttl]

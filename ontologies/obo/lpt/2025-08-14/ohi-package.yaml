@@ -1,6 +1,7 @@
 namespace: obo
 name: lpt
 version: "2025-08-14"
+previous: "2025-08-13"
 language: owl
 syntax: rdfxml
 roots: [lpt.owl]

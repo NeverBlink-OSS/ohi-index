@@ -1,6 +1,7 @@
 namespace: commons
 name: locations
 version: "20250801"
+previous: "20240801"
 language: owl
 syntax: rdfxml
 roots: [Locations.rdf]

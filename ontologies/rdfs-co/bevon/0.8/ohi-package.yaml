@@ -1,6 +1,7 @@
 namespace: rdfs-co
 name: bevon
 version: "0.8"
+previous: "0.7"
 language: owl
 syntax: turtle
 roots: [bevon.ttl]

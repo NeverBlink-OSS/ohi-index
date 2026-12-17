@@ -1,6 +1,7 @@
 namespace: uflcod
 name: icop
 version: "2026-09-25"
+previous: "2026-04-03"
 language: owl
 syntax: rdfxml
 roots: [icop.owl]

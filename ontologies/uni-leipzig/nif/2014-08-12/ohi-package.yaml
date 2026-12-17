@@ -1,6 +1,7 @@
 namespace: uni-leipzig
 name: nif
 version: "2014-08-12"
+previous: "2014-08-07"
 language: owl
 syntax: turtle
 roots: [nif.ttl]

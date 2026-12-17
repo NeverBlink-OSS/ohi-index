@@ -1,6 +1,7 @@
 namespace: sioc
 name: sioc
 version: "2026-11-02"
+previous: "2010-03-25"
 language: owl
 syntax: rdfxml
 roots: [sioc.rdf]

@@ -1,6 +1,7 @@
 namespace: bfpo
 name: bfpo
 version: "1.2"
+previous: "2026-07-16"
 language: owl
 syntax: rdfxml
 roots: [bfpo.owl]

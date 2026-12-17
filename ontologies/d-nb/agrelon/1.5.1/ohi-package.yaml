@@ -1,6 +1,7 @@
 namespace: d-nb
 name: agrelon
 version: "1.5.1"
+previous: "1.5"
 language: owl
 syntax: turtle
 roots: [agrelon.ttl]

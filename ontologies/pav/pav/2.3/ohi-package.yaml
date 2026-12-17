@@ -1,6 +1,7 @@
 namespace: pav
 name: pav
 version: "2.3"
+previous: "2.2"
 language: owl
 syntax: turtle
 roots: [pav.ttl]

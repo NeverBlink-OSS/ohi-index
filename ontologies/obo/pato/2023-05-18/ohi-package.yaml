@@ -1,6 +1,7 @@
 namespace: obo
 name: pato
 version: "2023-05-18"
+previous: "2023-02-17"
 language: owl
 syntax: rdfxml
 roots: [pato.owl]

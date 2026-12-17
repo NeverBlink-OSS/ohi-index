@@ -1,6 +1,7 @@
 namespace: fairsharing
 name: srao
 version: "2025-06-01"
+previous: "2025-02-23"
 language: owl
 syntax: rdfxml
 roots: [srao.owl]

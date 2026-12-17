@@ -1,6 +1,7 @@
 namespace: evora
 name: evorao
 version: "1.0.10806"
+previous: "1.0.10769"
 language: owl
 syntax: turtle
 roots: [evorao.ttl]

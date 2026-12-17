@@ -1,6 +1,7 @@
 namespace: ctic
 name: ctorg
 version: "2013-04-24"
+previous: "2010-10-01"
 language: owl
 syntax: turtle
 roots: [ctorg.ttl]

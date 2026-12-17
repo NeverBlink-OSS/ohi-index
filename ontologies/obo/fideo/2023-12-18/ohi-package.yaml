@@ -1,6 +1,7 @@
 namespace: obo
 name: fideo
 version: "2023-12-18"
+previous: "2023-02-01"
 language: owl
 syntax: rdfxml
 roots: [fideo.rdf]

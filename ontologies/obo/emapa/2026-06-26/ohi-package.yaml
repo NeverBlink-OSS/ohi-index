@@ -1,6 +1,7 @@
 namespace: obo
 name: emapa
 version: "2026-06-26"
+previous: "2026-06-08"
 language: owl
 syntax: rdfxml
 roots: [emapa.owl]

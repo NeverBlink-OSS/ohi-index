@@ -1,6 +1,7 @@
 namespace: mads
 name: mads
 version: "2015-10-28"
+previous: "2012-05-10"
 language: owl
 syntax: turtle
 roots: [mads.ttl]

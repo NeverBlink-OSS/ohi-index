@@ -1,6 +1,7 @@
 namespace: vpa
 name: vpa
 version: "1.2"
+previous: "1.0"
 language: owl
 syntax: turtle
 roots: [vpa.ttl]

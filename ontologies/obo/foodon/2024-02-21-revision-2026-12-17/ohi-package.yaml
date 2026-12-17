@@ -1,6 +1,7 @@
 namespace: obo
 name: foodon
 version: "2024-02-21-revision-2026-12-17"
+previous: "2024-02-03"
 revision:
   id: "2026-12-17"
   original_version: "2024-02-21"

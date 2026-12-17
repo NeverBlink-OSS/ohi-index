@@ -1,6 +1,7 @@
 namespace: obo
 name: slso
 version: "2025-08-18"
+previous: "2025-02-07"
 language: owl
 syntax: rdfxml
 roots: [slso.owl]

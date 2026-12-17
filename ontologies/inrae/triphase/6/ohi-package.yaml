@@ -1,6 +1,7 @@
 namespace: inrae
 name: triphase
 version: "6"
+previous: "2015-12-11"
 language: owl
 syntax: turtle
 roots: [triphase.ttl]

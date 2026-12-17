@@ -1,6 +1,7 @@
 namespace: obo
 name: ecto
 version: "2026-07-28"
+previous: "2026-07-12"
 language: owl
 syntax: rdfxml
 roots: [ecto.owl]

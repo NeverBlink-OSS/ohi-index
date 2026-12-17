@@ -1,6 +1,7 @@
 namespace: obo
 name: pso
 version: "2025-12-16"
+previous: "2023-11-14"
 language: owl
 syntax: rdfxml
 roots: [pso.owl]

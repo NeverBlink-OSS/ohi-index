@@ -1,6 +1,7 @@
 namespace: obo
 name: ocmr
 version: "1.0.11"
+previous: "1.0.9"
 language: owl
 syntax: rdfxml
 roots: [ocmr.owl]

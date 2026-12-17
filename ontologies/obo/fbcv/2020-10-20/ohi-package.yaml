@@ -1,6 +1,7 @@
 namespace: obo
 name: fbcv
 version: "2020-10-20"
+previous: "2020-08-14"
 language: owl
 syntax: rdfxml
 roots: [fbcv.owl]

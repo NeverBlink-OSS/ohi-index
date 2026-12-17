@@ -1,6 +1,7 @@
 namespace: decide-project
 name: lho
 version: "1.5"
+previous: "1.4"
 language: owl
 syntax: rdfxml
 roots: [lho.owl]

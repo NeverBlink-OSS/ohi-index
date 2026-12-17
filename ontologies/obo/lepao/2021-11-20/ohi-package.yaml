@@ -1,6 +1,7 @@
 namespace: obo
 name: lepao
 version: "2021-11-20"
+previous: "2021-11-17"
 language: owl
 syntax: rdfxml
 roots: [lepao.owl]

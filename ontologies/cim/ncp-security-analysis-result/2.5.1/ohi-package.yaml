@@ -1,6 +1,7 @@
 namespace: cim
 name: ncp-security-analysis-result
 version: "2.5.1"
+previous: "2.5.0"
 language: rdfs
 syntax: rdfxml
 roots: [ncp-security-analysis-result.rdf]

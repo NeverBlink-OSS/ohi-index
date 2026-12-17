@@ -1,6 +1,7 @@
 namespace: biointerchange
 name: gfvo
 version: "0.9.42"
+previous: "0.9.41"
 language: owl
 syntax: rdfxml
 roots: [gfvo.rdf]

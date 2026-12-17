@@ -1,6 +1,7 @@
 namespace: geneontology
 name: gocam-py
 version: "0.5.3"
+previous: "0.5.2"
 language: linkml
 syntax: yaml
 roots: [gocam-py.yaml]

@@ -1,6 +1,7 @@
 namespace: obo
 name: cdno
 version: "2022-12-23"
+previous: "2022-09-22"
 language: owl
 syntax: rdfxml
 roots: [cdno.owl]

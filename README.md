@@ -40,6 +40,7 @@ Consider an example manifest for `acme/widgets@1.0.0`:
 namespace: acme
 name: widgets
 version: "1.0.0"
+previous: "0.9.0"
 language: owl                # owl | rdfs | linkml | ossie
 syntax: turtle               # turtle | rdfxml | ntriples | jsonld | yaml
 roots: [widgets.ttl]
@@ -62,6 +63,7 @@ originalSources: ["https://ontology.acme.example/widgets"]
 ```
 
 - Match `namespace`, `name` and `version` to the folder path
+- Set `previous` version, usually the current latest. It must already be published on ohi. Leave it out only for the package's first version.
 - List exactly one ontology entry file in `roots`.
 - Use [SPDX license identifiers](https://spdx.org/licenses/) where available.
 - Use `licenseFiles` for paths to full license texts and `copyrightFiles` for paths to separate copyright notices.

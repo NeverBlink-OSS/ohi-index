@@ -1,6 +1,7 @@
 namespace: obo
 name: wbbt
 version: "2020-01-24"
+previous: "2019-10-25"
 language: owl
 syntax: rdfxml
 roots: [wbbt.owl]

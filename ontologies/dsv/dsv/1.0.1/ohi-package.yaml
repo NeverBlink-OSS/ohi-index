@@ -1,6 +1,7 @@
 namespace: dsv
 name: dsv
 version: "1.0.1"
+previous: "1.0"
 language: owl
 syntax: turtle
 roots: [dsv.ttl]

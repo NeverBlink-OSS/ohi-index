@@ -1,6 +1,7 @@
 namespace: cvrg
 name: ecg
 version: "0.1.7"
+previous: "0.1.6"
 language: owl
 syntax: rdfxml
 roots: [ecg.owl]

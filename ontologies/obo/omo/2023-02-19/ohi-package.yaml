@@ -1,6 +1,7 @@
 namespace: obo
 name: omo
 version: "2023-02-19"
+previous: "2022-04-27"
 language: owl
 syntax: rdfxml
 roots: [omo.owl]

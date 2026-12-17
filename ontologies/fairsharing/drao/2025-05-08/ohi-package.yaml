@@ -1,6 +1,7 @@
 namespace: fairsharing
 name: drao
 version: "2025-05-08"
+previous: "2025-05-06"
 language: owl
 syntax: rdfxml
 roots: [drao.owl]

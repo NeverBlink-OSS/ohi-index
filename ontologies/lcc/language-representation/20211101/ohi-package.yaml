@@ -1,6 +1,7 @@
 namespace: lcc
 name: language-representation
 version: "20211101"
+previous: "20190201"
 language: owl
 syntax: rdfxml
 roots: [LanguageRepresentation.rdf]

@@ -1,6 +1,7 @@
 namespace: eu
 name: eurio
 version: "2.5.0"
+previous: "2.4"
 language: owl
 syntax: ntriples
 roots: [eurio.nt]

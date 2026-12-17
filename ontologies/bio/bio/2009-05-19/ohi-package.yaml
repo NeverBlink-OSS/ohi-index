@@ -1,6 +1,7 @@
 namespace: bio
 name: bio
 version: "2009-05-19"
+previous: "2005-04-01"
 language: rdfs
 syntax: turtle
 roots: [bio.ttl]

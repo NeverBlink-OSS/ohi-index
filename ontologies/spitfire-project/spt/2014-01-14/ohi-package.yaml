@@ -1,6 +1,7 @@
 namespace: spitfire-project
 name: spt
 version: "2014-01-14"
+previous: "2013-11-06"
 language: owl
 syntax: turtle
 roots: [spt.ttl]

@@ -1,6 +1,7 @@
 namespace: w3c
 name: hydra
 version: "2014-06-20"
+previous: "2014-05-16"
 language: rdfs
 syntax: turtle
 roots: [hydra.ttl]

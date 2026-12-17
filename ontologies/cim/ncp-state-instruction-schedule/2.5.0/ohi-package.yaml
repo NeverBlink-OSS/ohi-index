@@ -1,6 +1,7 @@
 namespace: cim
 name: ncp-state-instruction-schedule
 version: "2.5.0"
+previous: "2.4.0"
 language: rdfs
 syntax: rdfxml
 roots: [ncp-state-instruction-schedule.rdf]

@@ -1,6 +1,7 @@
 namespace: fairscape
 name: evi
 version: "1.5"
+previous: "1.4"
 language: owl
 syntax: rdfxml
 roots: [evi.owl]

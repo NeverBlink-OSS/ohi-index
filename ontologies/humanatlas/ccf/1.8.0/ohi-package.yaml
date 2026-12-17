@@ -1,6 +1,7 @@
 namespace: humanatlas
 name: ccf
 version: "1.8.0"
+previous: "1.5.0"
 language: owl
 syntax: rdfxml
 roots: [ccf.owl]

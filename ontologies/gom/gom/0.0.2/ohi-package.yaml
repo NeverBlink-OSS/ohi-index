@@ -1,6 +1,7 @@
 namespace: gom
 name: gom
 version: "0.0.2"
+previous: "0.0.1"
 language: owl
 syntax: turtle
 roots: [gom.ttl]

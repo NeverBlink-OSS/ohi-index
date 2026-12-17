@@ -1,6 +1,7 @@
 namespace: lirmm
 name: poste
 version: "0.3"
+previous: "0.2"
 language: owl
 syntax: turtle
 roots: [poste.ttl]

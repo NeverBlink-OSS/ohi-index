@@ -1,6 +1,7 @@
 namespace: obo
 name: zeco
 version: "2022-02-14"
+previous: "2021-06-04"
 language: owl
 syntax: rdfxml
 roots: [zeco.owl]

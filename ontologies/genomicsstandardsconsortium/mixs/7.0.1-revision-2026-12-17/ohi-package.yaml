@@ -1,6 +1,7 @@
 namespace: genomicsstandardsconsortium
 name: mixs
 version: "7.0.1-revision-2026-12-17"
+previous: "7.0.0"
 revision:
   id: "2026-12-17"
   original_version: "7.0.1"

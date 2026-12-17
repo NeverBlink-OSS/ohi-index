@@ -1,6 +1,7 @@
 namespace: ign
 name: ignf
 version: "2015-05-05"
+previous: "2014-04-09"
 language: owl
 syntax: turtle
 roots: [ignf.ttl]

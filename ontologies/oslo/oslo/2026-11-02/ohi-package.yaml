@@ -1,6 +1,7 @@
 namespace: oslo
 name: oslo
 version: "2026-11-02"
+previous: "2014-05-30"
 language: owl
 syntax: rdfxml
 roots: [oslo.rdf]

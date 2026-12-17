@@ -1,6 +1,7 @@
 namespace: obo
 name: agro
 version: "2022-11-02"
+previous: "2021-11-05"
 language: owl
 syntax: rdfxml
 roots: [agro.owl]

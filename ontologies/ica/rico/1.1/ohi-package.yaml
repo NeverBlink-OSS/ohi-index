@@ -1,6 +1,7 @@
 namespace: ica
 name: rico
 version: "1.1"
+previous: "2021-02-12"
 language: owl
 syntax: rdfxml
 roots: [rico.rdf]

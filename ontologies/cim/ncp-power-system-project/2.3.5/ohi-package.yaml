@@ -1,6 +1,7 @@
 namespace: cim
 name: ncp-power-system-project
 version: "2.3.5"
+previous: "2.3.4"
 language: rdfs
 syntax: rdfxml
 roots: [ncp-power-system-project.rdf]

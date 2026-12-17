@@ -1,6 +1,7 @@
 namespace: cwrc
 name: cwrc
 version: "0.99.7"
+previous: "0.99.6"
 language: owl
 syntax: turtle
 roots: [cwrc.ttl]

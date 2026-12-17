@@ -1,6 +1,7 @@
 namespace: metadata
 name: ebucore
 version: "2015-01-22"
+previous: "2014-09-02"
 language: owl
 syntax: ntriples
 roots: [ebucore.nt]

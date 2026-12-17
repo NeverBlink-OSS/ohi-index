@@ -1,6 +1,7 @@
 namespace: obo
 name: stato
 version: "2026-04-20"
+previous: "2025-02-23"
 language: owl
 syntax: rdfxml
 roots: [stato.owl]

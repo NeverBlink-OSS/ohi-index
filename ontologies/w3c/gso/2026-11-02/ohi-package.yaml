@@ -1,6 +1,7 @@
 namespace: w3c
 name: gso
 version: "2026-11-02"
+previous: "2009-04-20"
 language: owl
 syntax: rdfxml
 roots: [gso.rdf]

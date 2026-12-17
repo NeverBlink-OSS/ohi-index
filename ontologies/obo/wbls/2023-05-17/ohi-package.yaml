@@ -1,6 +1,7 @@
 namespace: obo
 name: wbls
 version: "2023-05-17"
+previous: "2023-04-11"
 language: owl
 syntax: rdfxml
 roots: [wbls.owl]

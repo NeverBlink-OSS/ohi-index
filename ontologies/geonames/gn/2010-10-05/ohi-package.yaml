@@ -1,6 +1,7 @@
 namespace: geonames
 name: gn
 version: "2010-10-05"
+previous: "2010-09-22"
 language: owl
 syntax: turtle
 roots: [gn.ttl]

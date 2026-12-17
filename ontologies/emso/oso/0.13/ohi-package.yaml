@@ -1,6 +1,7 @@
 namespace: emso
 name: oso
 version: "0.13"
+previous: "0.12"
 language: owl
 syntax: turtle
 roots: [oso.ttl]

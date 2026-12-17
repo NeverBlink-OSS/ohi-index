@@ -1,6 +1,7 @@
 namespace: acco
 name: acco
 version: "2013-03-25"
+previous: "2012-05-31"
 language: owl
 syntax: turtle
 roots: [acco.ttl]

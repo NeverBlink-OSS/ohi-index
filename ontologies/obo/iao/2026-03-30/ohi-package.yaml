@@ -1,6 +1,7 @@
 namespace: obo
 name: iao
 version: "2026-03-30"
+previous: "2022-11-07"
 language: owl
 syntax: rdfxml
 roots: [iao.owl]

@@ -1,6 +1,7 @@
 namespace: bl
 name: blt
 version: "1.41"
+previous: "1.4"
 language: owl
 syntax: turtle
 roots: [blt.ttl]

@@ -1,6 +1,7 @@
 namespace: inrae
 name: po2
 version: "2.0"
+previous: "1.5"
 language: owl
 syntax: turtle
 roots: [po2.ttl]

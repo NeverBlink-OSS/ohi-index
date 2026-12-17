@@ -1,6 +1,7 @@
 namespace: frmo
 name: frmo
 version: "09.10"
+previous: "0000"
 language: owl
 syntax: rdfxml
 roots: [frmo.owl]

@@ -1,6 +1,7 @@
 namespace: nutritional-epidemiology
 name: one
 version: "1.1"
+previous: "1.0"
 language: owl
 syntax: turtle
 roots: [one.ttl]

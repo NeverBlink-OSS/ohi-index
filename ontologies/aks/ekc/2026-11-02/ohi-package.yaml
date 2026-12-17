@@ -1,6 +1,7 @@
 namespace: aks
 name: ekc
 version: "2026-11-02"
+previous: "2025-07-27"
 language: owl
 syntax: turtle
 roots: [ekc.ttl]

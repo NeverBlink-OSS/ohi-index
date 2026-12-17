@@ -1,6 +1,7 @@
 namespace: spar
 name: frbr
 version: "1.0.1"
+previous: "1.0"
 language: owl
 syntax: rdfxml
 roots: [frbr.rdf]

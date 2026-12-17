@@ -1,6 +1,7 @@
 namespace: bfo
 name: bfo
 version: "2019-08-26"
+previous: "2019-02-21"
 language: owl
 syntax: rdfxml
 roots: [bfo_classes_only.owl]

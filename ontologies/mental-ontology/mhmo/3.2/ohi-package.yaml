@@ -1,6 +1,7 @@
 namespace: mental-ontology
 name: mhmo
 version: "3.2"
+previous: "3.0"
 language: owl
 syntax: rdfxml
 roots: [mhmo.owl]

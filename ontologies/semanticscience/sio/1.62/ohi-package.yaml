@@ -1,6 +1,7 @@
 namespace: semanticscience
 name: sio
 version: "1.62"
+previous: "1.34.0"
 language: owl
 syntax: rdfxml
 roots: [sio.owl]

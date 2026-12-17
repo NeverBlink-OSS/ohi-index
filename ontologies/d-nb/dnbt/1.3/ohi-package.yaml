@@ -1,6 +1,7 @@
 namespace: d-nb
 name: dnbt
 version: "1.3"
+previous: "1.2"
 language: owl
 syntax: turtle
 roots: [dnbt.ttl]

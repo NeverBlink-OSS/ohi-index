@@ -1,6 +1,7 @@
 namespace: obo
 name: ohd
 version: "2025-06-28"
+previous: "2025-06-26"
 language: owl
 syntax: rdfxml
 roots: [ohd.owl]

@@ -1,6 +1,7 @@
 namespace: microbiology
 name: bipon
 version: "2017-11-08-bis"
+previous: "2017-11-08"
 language: owl
 syntax: rdfxml
 roots: [bipon.owl]

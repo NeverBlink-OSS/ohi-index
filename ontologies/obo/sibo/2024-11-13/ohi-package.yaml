@@ -1,6 +1,7 @@
 namespace: obo
 name: sibo
 version: "2024-11-13"
+previous: "2015-06-15"
 language: owl
 syntax: rdfxml
 roots: [sibo.owl]

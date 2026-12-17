@@ -1,6 +1,7 @@
 namespace: obo
 name: bspo
 version: "2022-06-28"
+previous: "2021-10-13"
 language: owl
 syntax: rdfxml
 roots: [bspo.owl]

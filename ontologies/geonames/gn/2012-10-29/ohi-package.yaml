@@ -1,6 +1,7 @@
 namespace: geonames
 name: gn
 version: "2012-10-29"
+previous: "2012-02-14"
 language: owl
 syntax: rdfxml
 roots: [gn.rdf]

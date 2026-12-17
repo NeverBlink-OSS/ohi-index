@@ -1,6 +1,7 @@
 namespace: obo
 name: fbbi
 version: "2026-01-23"
+previous: "2020-11-06"
 language: owl
 syntax: rdfxml
 roots: [fbbi.owl]

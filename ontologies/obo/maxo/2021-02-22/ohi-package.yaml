@@ -1,6 +1,7 @@
 namespace: obo
 name: maxo
 version: "2021-02-22"
+previous: "2021-02-09"
 language: owl
 syntax: rdfxml
 roots: [maxo.owl]

@@ -1,6 +1,7 @@
 namespace: qudt
 name: coordinatesystems
 version: "3.5.4"
+previous: "3.5.3"
 language: owl
 syntax: turtle
 roots: [coordinatesystems.ttl]

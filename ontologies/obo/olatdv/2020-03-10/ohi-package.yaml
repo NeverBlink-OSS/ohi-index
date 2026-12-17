@@ -1,6 +1,7 @@
 namespace: obo
 name: olatdv
 version: "2020-03-10"
+previous: "2020-02-06"
 language: owl
 syntax: rdfxml
 roots: [olatdv.owl]

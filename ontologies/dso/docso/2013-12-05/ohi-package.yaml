@@ -1,6 +1,7 @@
 namespace: dso
 name: docso
 version: "2013-12-05"
+previous: "2013-11-14"
 language: owl
 syntax: turtle
 roots: [docso.ttl]

@@ -1,6 +1,7 @@
 namespace: ghga-de
 name: ghga-metadata-schema
 version: "2.2.1"
+previous: "2.2.0"
 language: linkml
 syntax: yaml
 roots: [ghga-metadata-schema.yaml]

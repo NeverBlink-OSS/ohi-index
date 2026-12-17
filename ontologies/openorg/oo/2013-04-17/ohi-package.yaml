@@ -1,6 +1,7 @@
 namespace: openorg
 name: oo
 version: "2013-04-17"
+previous: "2013-01-28"
 language: owl
 syntax: turtle
 roots: [oo.ttl]

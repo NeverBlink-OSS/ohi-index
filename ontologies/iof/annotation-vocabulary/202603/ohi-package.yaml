@@ -1,6 +1,7 @@
 namespace: iof
 name: annotation-vocabulary
 version: "202603"
+previous: "202401"
 language: owl
 syntax: rdfxml
 roots: [annotation-vocabulary.rdf]

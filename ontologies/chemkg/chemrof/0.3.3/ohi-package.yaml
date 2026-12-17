@@ -1,6 +1,7 @@
 namespace: chemkg
 name: chemrof
 version: "0.3.3"
+previous: "0.3.2"
 language: linkml
 syntax: yaml
 roots: [chemrof.yaml]

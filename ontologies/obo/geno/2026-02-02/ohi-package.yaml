@@ -1,6 +1,7 @@
 namespace: obo
 name: geno
 version: "2026-02-02"
+previous: "2025-07-25"
 language: owl
 syntax: rdfxml
 roots: [geno.owl]

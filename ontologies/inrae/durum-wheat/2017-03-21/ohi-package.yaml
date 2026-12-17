@@ -1,6 +1,7 @@
 namespace: inrae
 name: durum-wheat
 version: "2017-03-21"
+previous: "2016-02-17"
 language: owl
 syntax: rdfxml
 roots: [durum-wheat.owl]

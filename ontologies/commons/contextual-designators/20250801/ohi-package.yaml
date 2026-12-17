@@ -1,6 +1,7 @@
 namespace: commons
 name: contextual-designators
 version: "20250801"
+previous: "20221101"
 language: owl
 syntax: rdfxml
 roots: [ContextualDesignators.rdf]

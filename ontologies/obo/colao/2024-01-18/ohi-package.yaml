@@ -1,6 +1,7 @@
 namespace: obo
 name: colao
 version: "2024-01-18"
+previous: "2023-04-08"
 language: owl
 syntax: rdfxml
 roots: [colao.owl]

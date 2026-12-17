@@ -1,6 +1,7 @@
 namespace: mapping-commons
 name: semapv
 version: "2026-06-10"
+previous: "2026-06-02"
 language: owl
 syntax: rdfxml
 roots: [semapv.owl]

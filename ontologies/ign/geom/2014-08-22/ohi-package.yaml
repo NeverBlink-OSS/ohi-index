@@ -1,6 +1,7 @@
 namespace: ign
 name: geom
 version: "2014-08-22"
+previous: "2013-11-12"
 language: owl
 syntax: turtle
 roots: [geom.ttl]

@@ -1,6 +1,7 @@
 namespace: nanbyodata
 name: nando
 version: "0.4.3"
+previous: "0.4.2"
 language: owl
 syntax: turtle
 roots: [nando.ttl]

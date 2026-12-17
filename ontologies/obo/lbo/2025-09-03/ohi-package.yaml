@@ -1,6 +1,7 @@
 namespace: obo
 name: lbo
 version: "2025-09-03"
+previous: "2025-07-30"
 language: owl
 syntax: rdfxml
 roots: [lbo.owl]

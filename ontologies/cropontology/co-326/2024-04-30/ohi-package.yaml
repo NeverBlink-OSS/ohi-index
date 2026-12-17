@@ -1,6 +1,7 @@
 namespace: cropontology
 name: co-326
 version: "2024-04-30"
+previous: "1.0"
 language: owl
 syntax: rdfxml
 roots: [co-326.rdf]

@@ -1,6 +1,7 @@
 namespace: obo
 name: phipo
 version: "2023-09-07"
+previous: "2023-08-03"
 language: owl
 syntax: rdfxml
 roots: [phipo.owl]

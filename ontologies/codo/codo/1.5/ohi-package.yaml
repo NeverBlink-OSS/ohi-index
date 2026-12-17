@@ -1,6 +1,7 @@
 namespace: codo
 name: codo
 version: "1.5"
+previous: "1.3"
 language: owl
 syntax: rdfxml
 roots: [codo.rdf]

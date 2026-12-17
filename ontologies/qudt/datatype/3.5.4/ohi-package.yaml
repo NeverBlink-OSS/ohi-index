@@ -1,6 +1,7 @@
 namespace: qudt
 name: datatype
 version: "3.5.4"
+previous: "3.5.3"
 language: owl
 syntax: turtle
 roots: [datatype.ttl]

@@ -1,6 +1,7 @@
 namespace: obo
 name: symp
 version: "2024-02-09"
+previous: "2022-11-30"
 language: owl
 syntax: rdfxml
 roots: [symp.owl]

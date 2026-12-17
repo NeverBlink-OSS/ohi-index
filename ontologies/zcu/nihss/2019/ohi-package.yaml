@@ -1,6 +1,7 @@
 namespace: zcu
 name: nihss
 version: "2019"
+previous: "2016"
 language: owl
 syntax: rdfxml
 roots: [nihss.owl]

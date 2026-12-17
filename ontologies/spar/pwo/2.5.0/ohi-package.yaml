@@ -1,6 +1,7 @@
 namespace: spar
 name: pwo
 version: "2.5.0"
+previous: "2.4"
 language: owl
 syntax: rdfxml
 roots: [pwo.rdf]

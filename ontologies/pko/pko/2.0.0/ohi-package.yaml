@@ -1,6 +1,7 @@
 namespace: pko
 name: pko
 version: "2.0.0"
+previous: "1.0.0"
 language: owl
 syntax: turtle
 roots: [pko.ttl]

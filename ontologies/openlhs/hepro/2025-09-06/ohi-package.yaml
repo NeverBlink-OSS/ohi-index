@@ -1,6 +1,7 @@
 namespace: openlhs
 name: hepro
 version: "2025-09-06"
+previous: "2023-04-27"
 language: owl
 syntax: rdfxml
 roots: [hepro.owl]

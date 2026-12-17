@@ -1,6 +1,7 @@
 namespace: lcc
 name: country-representation
 version: "20211101"
+previous: "20190201"
 language: owl
 syntax: rdfxml
 roots: [CountryRepresentation.rdf]

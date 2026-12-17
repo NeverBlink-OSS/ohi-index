@@ -1,6 +1,7 @@
 namespace: ontogsn
 name: gsn
 version: "1.2.4"
+previous: "1.2"
 language: owl
 syntax: turtle
 roots: [gsn.ttl]

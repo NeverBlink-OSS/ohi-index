@@ -1,6 +1,7 @@
 namespace: bot
 name: bot
 version: "0.3.2"
+previous: "0.2.0"
 language: owl
 syntax: turtle
 roots: [bot.ttl]

@@ -1,6 +1,7 @@
 namespace: obo
 name: pnado
 version: "2.0"
+previous: "1.0"
 language: owl
 syntax: rdfxml
 roots: [pnado.owl]

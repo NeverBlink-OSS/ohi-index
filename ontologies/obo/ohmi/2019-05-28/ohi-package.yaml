@@ -1,6 +1,7 @@
 namespace: obo
 name: ohmi
 version: "2019-05-28"
+previous: "2019-01-24"
 language: owl
 syntax: rdfxml
 roots: [ohmi.owl]

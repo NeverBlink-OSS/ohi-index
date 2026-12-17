@@ -1,6 +1,7 @@
 namespace: gleif
 name: gleif-base
 version: "2026-11-02"
+previous: "2019-07-11"
 language: owl
 syntax: turtle
 roots: [gleif-base.ttl]

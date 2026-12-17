@@ -1,6 +1,7 @@
 namespace: obo
 name: t4fs
 version: "2023-03-02"
+previous: "2022-12-05"
 language: owl
 syntax: rdfxml
 roots: [t4fs.owl]

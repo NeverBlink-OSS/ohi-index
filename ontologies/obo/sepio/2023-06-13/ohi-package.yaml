@@ -1,6 +1,7 @@
 namespace: obo
 name: sepio
 version: "2023-06-13"
+previous: "2023-02-21"
 language: owl
 syntax: rdfxml
 roots: [sepio.owl]

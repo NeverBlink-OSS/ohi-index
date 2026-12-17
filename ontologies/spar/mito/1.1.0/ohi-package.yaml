@@ -1,6 +1,7 @@
 namespace: spar
 name: mito
 version: "1.1.0"
+previous: "2024-05-09"
 language: owl
 syntax: rdfxml
 roots: [mito.rdf]

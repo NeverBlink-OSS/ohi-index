@@ -1,6 +1,7 @@
 namespace: commoncoreontology
 name: cco
 version: "1.7"
+previous: "1.6"
 language: owl
 syntax: turtle
 roots: [CommonCoreOntologiesMerged.ttl]

@@ -1,6 +1,7 @@
 namespace: obo
 name: flopo
 version: "0.3"
+previous: "0.2"
 language: owl
 syntax: rdfxml
 roots: [flopo.owl]

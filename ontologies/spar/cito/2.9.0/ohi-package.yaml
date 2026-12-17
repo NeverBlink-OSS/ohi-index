@@ -1,6 +1,7 @@
 namespace: spar
 name: cito
 version: "2.9.0"
+previous: "2.8.2"
 language: owl
 syntax: rdfxml
 roots: [cito.rdf]

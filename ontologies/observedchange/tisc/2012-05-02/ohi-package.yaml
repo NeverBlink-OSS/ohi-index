@@ -1,6 +1,7 @@
 namespace: observedchange
 name: tisc
 version: "2012-05-02"
+previous: "2011-08-16"
 language: owl
 syntax: turtle
 roots: [tisc.ttl]

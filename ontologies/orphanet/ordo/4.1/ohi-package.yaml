@@ -1,6 +1,7 @@
 namespace: orphanet
 name: ordo
 version: "4.1"
+previous: "4.0"
 language: owl
 syntax: rdfxml
 roots: [ordo.owl]

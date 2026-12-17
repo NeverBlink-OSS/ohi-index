@@ -1,6 +1,7 @@
 namespace: obo
 name: poro
 version: "2013-07-01"
+previous: "2012-07-17"
 language: owl
 syntax: rdfxml
 roots: [poro.owl]

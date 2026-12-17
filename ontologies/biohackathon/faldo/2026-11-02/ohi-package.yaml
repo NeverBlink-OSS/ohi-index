@@ -1,6 +1,7 @@
 namespace: biohackathon
 name: faldo
 version: "2026-11-02"
+previous: "2012-09-07"
 language: owl
 syntax: turtle
 roots: [faldo.ttl]

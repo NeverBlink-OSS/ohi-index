@@ -1,6 +1,7 @@
 namespace: obo
 name: actan
 version: "2026-10-13"
+previous: "2026-06-30"
 language: owl
 syntax: rdfxml
 roots: [actan.owl]

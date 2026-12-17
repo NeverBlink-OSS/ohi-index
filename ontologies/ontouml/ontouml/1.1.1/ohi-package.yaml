@@ -1,6 +1,7 @@
 namespace: ontouml
 name: ontouml
 version: "1.1.1"
+previous: "1.1.0"
 language: owl
 syntax: turtle
 roots: [ontouml.ttl]

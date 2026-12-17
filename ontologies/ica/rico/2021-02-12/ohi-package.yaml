@@ -1,6 +1,7 @@
 namespace: ica
 name: rico
 version: "2021-02-12"
+previous: "2019-12-12"
 language: owl
 syntax: turtle
 roots: [rico.ttl]

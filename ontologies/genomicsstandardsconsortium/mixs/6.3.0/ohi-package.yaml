@@ -1,6 +1,7 @@
 namespace: genomicsstandardsconsortium
 name: mixs
 version: "6.3.0"
+previous: "6.2.3"
 language: linkml
 syntax: yaml
 roots: [mixs.yaml]

@@ -1,6 +1,7 @@
 namespace: spar
 name: fabio
 version: "2.3.0"
+previous: "2.2"
 language: owl
 syntax: rdfxml
 roots: [fabio.rdf]

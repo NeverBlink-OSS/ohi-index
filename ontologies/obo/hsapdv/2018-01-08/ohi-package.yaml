@@ -1,6 +1,7 @@
 namespace: obo
 name: hsapdv
 version: "2018-01-08"
+previous: "2017-10-22"
 language: owl
 syntax: rdfxml
 roots: [hsapdv.owl]

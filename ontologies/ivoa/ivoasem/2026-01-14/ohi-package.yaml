@@ -1,6 +1,7 @@
 namespace: ivoa
 name: ivoasem
 version: "2026-01-14"
+previous: "2021-06-08"
 language: owl
 syntax: turtle
 roots: [ivoasem.ttl]

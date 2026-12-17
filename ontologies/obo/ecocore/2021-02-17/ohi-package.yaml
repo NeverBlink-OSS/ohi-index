@@ -1,6 +1,7 @@
 namespace: obo
 name: ecocore
 version: "2021-02-17"
+previous: "2020-12-18"
 language: owl
 syntax: rdfxml
 roots: [ecocore.owl]

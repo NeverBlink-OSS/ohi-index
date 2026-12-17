@@ -1,6 +1,7 @@
 namespace: obo
 name: exo
 version: "2025-08-29"
+previous: "2022-06-29"
 language: owl
 syntax: rdfxml
 roots: [exo.owl]

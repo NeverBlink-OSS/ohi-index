@@ -1,6 +1,7 @@
 namespace: ign
 name: topo
 version: "2019-02-12"
+previous: "2014-04-16"
 language: owl
 syntax: turtle
 roots: [topo.ttl]

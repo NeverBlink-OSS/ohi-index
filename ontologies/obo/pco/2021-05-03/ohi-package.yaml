@@ -1,6 +1,7 @@
 namespace: obo
 name: pco
 version: "2021-05-03"
+previous: "2020-08-26"
 language: owl
 syntax: rdfxml
 roots: [pco.owl]

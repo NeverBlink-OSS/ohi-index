@@ -1,6 +1,7 @@
 namespace: commons
 name: annotation-vocabulary
 version: "20250801"
+previous: "20221101"
 language: owl
 syntax: rdfxml
 roots: [AnnotationVocabulary.rdf]

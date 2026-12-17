@@ -1,6 +1,7 @@
 namespace: healtheconomics
 name: helo
 version: "0.2.0"
+previous: "0.1.0"
 language: owl
 syntax: rdfxml
 roots: [helo.owl]

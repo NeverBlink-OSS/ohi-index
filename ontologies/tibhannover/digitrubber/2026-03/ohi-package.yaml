@@ -1,6 +1,7 @@
 namespace: tibhannover
 name: digitrubber
 version: "2026-03"
+previous: "2025-10-22"
 language: owl
 syntax: rdfxml
 roots: [digitrubber.owl]

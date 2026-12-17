@@ -1,6 +1,7 @@
 namespace: beniculturali
 name: arco-location
 version: "1.2"
+previous: "1.0"
 language: owl
 syntax: turtle
 roots: [arco-location.ttl]

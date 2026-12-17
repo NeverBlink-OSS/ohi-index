@@ -1,6 +1,7 @@
 namespace: pan-science
 name: panet
 version: "0.3.4"
+previous: "0.3"
 language: owl
 syntax: rdfxml
 roots: [panet.owl]

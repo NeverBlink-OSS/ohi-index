@@ -1,6 +1,7 @@
 namespace: vivoweb
 name: vivo
 version: "2014-07-12"
+previous: "2013-12-17"
 language: owl
 syntax: turtle
 roots: [vivo.ttl]

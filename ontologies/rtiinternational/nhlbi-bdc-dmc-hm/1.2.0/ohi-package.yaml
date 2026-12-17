@@ -1,6 +1,7 @@
 namespace: rtiinternational
 name: nhlbi-bdc-dmc-hm
 version: "1.2.0"
+previous: "1.1.0"
 language: linkml
 syntax: yaml
 roots: [nhlbi-bdc-dmc-hm.yaml]

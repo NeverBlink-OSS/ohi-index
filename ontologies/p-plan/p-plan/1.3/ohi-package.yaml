@@ -1,6 +1,7 @@
 namespace: p-plan
 name: p-plan
 version: "1.3"
+previous: "1.2"
 language: owl
 syntax: turtle
 roots: [p-plan.ttl]

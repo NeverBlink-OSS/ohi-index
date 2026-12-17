@@ -1,6 +1,7 @@
 namespace: commons
 name: designators
 version: "20240801"
+previous: "20221101"
 language: owl
 syntax: rdfxml
 roots: [Designators.rdf]

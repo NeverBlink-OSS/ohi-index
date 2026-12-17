@@ -1,6 +1,7 @@
 namespace: d3fend
 name: d3fend
 version: "1.5.0"
+previous: "1.4.0"
 language: owl
 syntax: turtle
 roots: [d3fend.ttl]

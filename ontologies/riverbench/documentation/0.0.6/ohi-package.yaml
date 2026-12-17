@@ -1,6 +1,7 @@
 namespace: riverbench
 name: documentation
 version: "0.0.6"
+previous: "0.0.5"
 language: owl
 syntax: turtle
 roots: [documentation.ttl]

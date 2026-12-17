@@ -1,6 +1,7 @@
 namespace: obo
 name: xlmod
 version: "2025-11-07"
+previous: "2019-10-28"
 language: owl
 syntax: rdfxml
 roots: [XLMOD.owl]

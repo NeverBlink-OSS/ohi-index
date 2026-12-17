@@ -1,6 +1,7 @@
 namespace: icos-cp
 name: cpmeta
 version: "1.2"
+previous: "1.0"
 language: owl
 syntax: turtle
 roots: [cpmeta.ttl]

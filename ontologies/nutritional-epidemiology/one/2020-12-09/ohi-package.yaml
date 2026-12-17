@@ -1,6 +1,7 @@
 namespace: nutritional-epidemiology
 name: one
 version: "2020-12-09"
+previous: "2.1"
 language: owl
 syntax: rdfxml
 roots: [one.owl]

@@ -1,6 +1,7 @@
 namespace: raras
 name: rdao
 version: "3.3"
+previous: "3.2"
 language: owl
 syntax: rdfxml
 roots: [rdao.rdf]

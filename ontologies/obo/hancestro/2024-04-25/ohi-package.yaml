@@ -1,6 +1,7 @@
 namespace: obo
 name: hancestro
 version: "2024-04-25"
+previous: "2024-02-07"
 language: owl
 syntax: rdfxml
 roots: [hancestro.owl]

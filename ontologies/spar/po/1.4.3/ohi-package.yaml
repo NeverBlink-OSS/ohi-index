@@ -1,6 +1,7 @@
 namespace: spar
 name: po
 version: "1.4.3"
+previous: "1.4.2"
 language: owl
 syntax: rdfxml
 roots: [po.rdf]

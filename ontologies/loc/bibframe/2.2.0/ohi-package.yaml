@@ -1,6 +1,7 @@
 namespace: loc
 name: bibframe
 version: "2.2.0"
+previous: "2.1.0"
 language: owl
 syntax: rdfxml
 roots: [bibframe.rdf]

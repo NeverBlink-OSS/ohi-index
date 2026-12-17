@@ -1,6 +1,7 @@
 namespace: obo
 name: plana
 version: "2021-09-29"
+previous: "2021-04-05"
 language: owl
 syntax: rdfxml
 roots: [plana.owl]

@@ -1,6 +1,7 @@
 namespace: materialdigital
 name: vto
 version: "3.0.0"
+previous: "2.2.3"
 language: owl
 syntax: turtle
 roots: [vto.ttl]

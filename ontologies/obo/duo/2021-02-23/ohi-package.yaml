@@ -1,6 +1,7 @@
 namespace: obo
 name: duo
 version: "2021-02-23"
+previous: "2020-02-03"
 language: owl
 syntax: rdfxml
 roots: [duo.owl]

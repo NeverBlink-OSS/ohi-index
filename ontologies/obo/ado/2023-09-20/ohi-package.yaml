@@ -1,6 +1,7 @@
 namespace: obo
 name: ado
 version: "2023-09-20"
+previous: "2022-06-11"
 language: owl
 syntax: rdfxml
 roots: [ado.owl]

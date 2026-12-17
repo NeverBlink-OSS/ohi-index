@@ -1,6 +1,7 @@
 namespace: obo
 name: emro
 version: "2026-08-24"
+previous: "2026-06-22"
 language: owl
 syntax: rdfxml
 roots: [emro.owl]

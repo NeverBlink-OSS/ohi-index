@@ -1,6 +1,7 @@
 namespace: obo
 name: psdo
 version: "2020-09-29"
+previous: "2020-02-25"
 language: owl
 syntax: rdfxml
 roots: [psdo.owl]

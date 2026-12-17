@@ -1,6 +1,7 @@
 namespace: semanticscience
 name: sio
 version: "1.0.13"
+previous: "1.0.9"
 language: owl
 syntax: turtle
 roots: [sio.ttl]

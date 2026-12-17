@@ -1,6 +1,7 @@
 namespace: spar
 name: pro
 version: "1.6.1"
+previous: "1.5.4"
 language: owl
 syntax: rdfxml
 roots: [pro.rdf]

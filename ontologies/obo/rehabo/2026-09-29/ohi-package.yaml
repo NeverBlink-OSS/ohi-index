@@ -1,6 +1,7 @@
 namespace: obo
 name: rehabo
 version: "2026-09-29"
+previous: "2026-04-22"
 language: owl
 syntax: rdfxml
 roots: [rehabo.owl]

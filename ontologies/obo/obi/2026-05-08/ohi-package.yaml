@@ -1,6 +1,7 @@
 namespace: obo
 name: obi
 version: "2026-05-08"
+previous: "2026-03-19"
 language: owl
 syntax: rdfxml
 roots: [obi.owl]

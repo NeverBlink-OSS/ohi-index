@@ -1,6 +1,7 @@
 namespace: obo
 name: proco
 version: "2022-04-11"
+previous: "2022-02-10"
 language: owl
 syntax: rdfxml
 roots: [proco.owl]

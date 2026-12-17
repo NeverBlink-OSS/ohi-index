@@ -1,6 +1,7 @@
 namespace: cim
 name: ncp-remedial-action-schedule
 version: "2.4.1"
+previous: "2.4.0"
 language: rdfs
 syntax: rdfxml
 roots: [ncp-remedial-action-schedule.rdf]

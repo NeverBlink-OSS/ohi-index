@@ -1,6 +1,7 @@
 namespace: riverbench
 name: metadata
 version: "0.0.5"
+previous: "0.0.4"
 language: owl
 syntax: turtle
 roots: [metadata.ttl]

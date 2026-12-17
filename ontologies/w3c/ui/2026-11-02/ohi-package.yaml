@@ -1,6 +1,7 @@
 namespace: w3c
 name: ui
 version: "2026-11-02"
+previous: "2020-03-22"
 language: owl
 syntax: turtle
 roots: [ui.ttl]

@@ -1,6 +1,7 @@
 namespace: codo
 name: codo
 version: "1.2"
+previous: "1.0"
 language: owl
 syntax: turtle
 roots: [codo.ttl]

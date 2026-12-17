@@ -1,6 +1,7 @@
 namespace: urban-iot
 name: uiote
 version: "1.0.1"
+previous: "1.0.0"
 language: owl
 syntax: turtle
 roots: [uiote.ttl]

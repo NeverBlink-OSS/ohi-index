@@ -1,6 +1,7 @@
 namespace: incf-nidash
 name: pynidm
 version: "4.5.7"
+previous: "4.3.1"
 language: linkml
 syntax: yaml
 roots: [pynidm.yaml]

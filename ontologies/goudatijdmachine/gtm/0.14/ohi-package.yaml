@@ -1,6 +1,7 @@
 namespace: goudatijdmachine
 name: gtm
 version: "0.14"
+previous: "2024-12-10"
 language: owl
 syntax: turtle
 roots: [gtm.ttl]

@@ -1,6 +1,7 @@
 namespace: schemaorg
 name: schemaorg
 version: "18.0"
+previous: "17.0"
 language: owl
 syntax: turtle
 roots: [schemaorg-all-https.ttl]

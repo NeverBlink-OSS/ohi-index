@@ -1,6 +1,7 @@
 namespace: monarch-initiative
 name: namo
 version: "2026-11-02"
+previous: "2026-08-01"
 language: linkml
 syntax: yaml
 roots: [namo.yaml]

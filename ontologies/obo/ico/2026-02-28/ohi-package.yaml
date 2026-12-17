@@ -1,6 +1,7 @@
 namespace: obo
 name: ico
 version: "2026-02-28"
+previous: "2025-03-15"
 language: owl
 syntax: rdfxml
 roots: [ico.owl]

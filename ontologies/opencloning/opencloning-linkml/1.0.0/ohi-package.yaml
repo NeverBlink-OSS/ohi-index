@@ -1,6 +1,7 @@
 namespace: opencloning
 name: opencloning-linkml
 version: "1.0.0"
+previous: "0.4.9"
 language: linkml
 syntax: yaml
 roots: [opencloning-linkml.yaml]

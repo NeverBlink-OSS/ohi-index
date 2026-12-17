@@ -1,6 +1,7 @@
 namespace: obo
 name: taxrank
 version: "2024-11-28"
+previous: "2016-04-15"
 language: owl
 syntax: rdfxml
 roots: [taxrank.owl]

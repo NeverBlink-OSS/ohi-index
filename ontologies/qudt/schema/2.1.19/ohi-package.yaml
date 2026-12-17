@@ -1,6 +1,7 @@
 namespace: qudt
 name: schema
 version: "2.1.19"
+previous: "2.1.18"
 language: owl
 syntax: turtle
 roots: [schema.ttl]

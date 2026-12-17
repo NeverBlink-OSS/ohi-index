@@ -1,6 +1,7 @@
 namespace: iata
 name: one-record-cargo
 version: "3.0.0"
+previous: "2.1.3"
 language: owl
 syntax: turtle
 roots: [IATA-1R-DM-Ontology.ttl]

@@ -1,6 +1,7 @@
 namespace: obo
 name: fovt
 version: "2021-10-29"
+previous: "2021-06-02"
 language: owl
 syntax: rdfxml
 roots: [fovt.owl]

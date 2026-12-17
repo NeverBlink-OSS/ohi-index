@@ -1,6 +1,7 @@
 namespace: dcmi
 name: dcelements
 version: "2012-06-14"
+previous: "2010-10-11"
 language: rdfs
 syntax: rdfxml
 roots: [dcelements.rdf]

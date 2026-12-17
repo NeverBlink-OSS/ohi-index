@@ -1,6 +1,7 @@
 namespace: obo
 name: mod
 version: "1.034.0"
+previous: "1.033.0"
 language: owl
 syntax: rdfxml
 roots: [PSI-MOD.owl]

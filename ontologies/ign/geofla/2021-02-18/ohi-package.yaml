@@ -1,6 +1,7 @@
 namespace: ign
 name: geofla
 version: "2021-02-18"
+previous: "2014-08-22"
 language: owl
 syntax: turtle
 roots: [geofla.ttl]

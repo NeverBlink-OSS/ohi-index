@@ -1,6 +1,7 @@
 namespace: ibisba
 name: mife
 version: "2025-05-29"
+previous: "2025-05-27"
 language: owl
 syntax: turtle
 roots: [mife.ttl]

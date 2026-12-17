@@ -1,6 +1,7 @@
 namespace: okn
 name: sdont
 version: "1.9.0"
+previous: "1.8.0"
 language: owl
 syntax: turtle
 roots: [sdont.ttl]

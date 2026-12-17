@@ -1,6 +1,7 @@
 namespace: unige
 name: tok
 version: "0.2.1"
+previous: "0.2"
 language: owl
 syntax: rdfxml
 roots: [tok.owl]

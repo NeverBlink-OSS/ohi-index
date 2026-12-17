@@ -1,6 +1,7 @@
 namespace: commons
 name: regulatory-agencies
 version: "20250801"
+previous: "20240801"
 language: owl
 syntax: rdfxml
 roots: [RegulatoryAgencies.rdf]

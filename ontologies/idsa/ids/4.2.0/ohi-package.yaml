@@ -1,6 +1,7 @@
 namespace: idsa
 name: ids
 version: "4.2.0"
+previous: "4.0.0"
 language: owl
 syntax: turtle
 roots: [ids.ttl]

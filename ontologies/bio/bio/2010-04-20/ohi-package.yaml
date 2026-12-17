@@ -1,6 +1,7 @@
 namespace: bio
 name: bio
 version: "2010-04-20"
+previous: "2009-05-19"
 language: owl
 syntax: turtle
 roots: [bio.ttl]

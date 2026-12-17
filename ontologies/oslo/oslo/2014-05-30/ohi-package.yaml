@@ -1,6 +1,7 @@
 namespace: oslo
 name: oslo
 version: "2014-05-30"
+previous: "2013-09-30"
 language: owl
 syntax: turtle
 roots: [oslo.ttl]

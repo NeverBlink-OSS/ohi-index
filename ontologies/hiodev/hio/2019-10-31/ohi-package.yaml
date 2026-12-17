@@ -1,6 +1,7 @@
 namespace: hiodev
 name: hio
 version: "2019-10-31"
+previous: "2019-09-09"
 language: owl
 syntax: rdfxml
 roots: [hio.owl]

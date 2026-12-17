@@ -1,6 +1,7 @@
 namespace: cim
 name: ncp-availability-schedule
 version: "2.4.0"
+previous: "2.3.3"
 language: rdfs
 syntax: rdfxml
 roots: [ncp-availability-schedule.rdf]

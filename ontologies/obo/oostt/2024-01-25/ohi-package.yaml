@@ -1,6 +1,7 @@
 namespace: obo
 name: oostt
 version: "2024-01-25"
+previous: "2023-03-30"
 language: owl
 syntax: rdfxml
 roots: [oostt.owl]

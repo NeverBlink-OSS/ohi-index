@@ -1,6 +1,7 @@
 namespace: buffalo-ontology-group
 name: phases
 version: "2025-12-23"
+previous: "2025-05-16"
 language: owl
 syntax: rdfxml
 roots: [phases.owl]

@@ -1,6 +1,7 @@
 namespace: evora
 name: evorao
 version: "1.0.10936-revision-2026-12-17"
+previous: "1.0.10806"
 revision:
   id: "2026-12-17"
   original_version: "1.0.10936"

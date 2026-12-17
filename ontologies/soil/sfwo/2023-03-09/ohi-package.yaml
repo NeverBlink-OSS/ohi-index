@@ -1,6 +1,7 @@
 namespace: soil
 name: sfwo
 version: "2023-03-09"
+previous: "2022-02-15"
 language: owl
 syntax: rdfxml
 roots: [sfwo.owl]

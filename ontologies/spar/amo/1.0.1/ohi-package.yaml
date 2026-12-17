@@ -1,6 +1,7 @@
 namespace: spar
 name: amo
 version: "1.0.1"
+previous: "1.0"
 language: owl
 syntax: rdfxml
 roots: [amo.rdf]

@@ -1,6 +1,7 @@
 namespace: nanbyodata
 name: nando
 version: "2024-11-21"
+previous: "2023-11-28"
 language: owl
 syntax: turtle
 roots: [nando.ttl]

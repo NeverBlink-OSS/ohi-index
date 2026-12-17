@@ -1,6 +1,7 @@
 namespace: smart-protocols
 name: sp
 version: "3.0"
+previous: "2.0"
 language: owl
 syntax: rdfxml
 roots: [sp.owl]

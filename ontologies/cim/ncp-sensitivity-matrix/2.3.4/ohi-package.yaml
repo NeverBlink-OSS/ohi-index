@@ -1,6 +1,7 @@
 namespace: cim
 name: ncp-sensitivity-matrix
 version: "2.3.4"
+previous: "2.3.3"
 language: rdfs
 syntax: rdfxml
 roots: [ncp-sensitivity-matrix.rdf]

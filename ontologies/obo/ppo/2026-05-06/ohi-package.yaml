@@ -1,6 +1,7 @@
 namespace: obo
 name: ppo
 version: "2026-05-06"
+previous: "2025-06-16"
 language: owl
 syntax: rdfxml
 roots: [ppo.owl]

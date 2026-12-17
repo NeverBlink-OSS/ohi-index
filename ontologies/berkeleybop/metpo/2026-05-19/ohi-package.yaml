@@ -1,6 +1,7 @@
 namespace: berkeleybop
 name: metpo
 version: "2026-05-19"
+previous: "2026-03-24"
 language: owl
 syntax: rdfxml
 roots: [metpo.owl]

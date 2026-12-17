@@ -1,6 +1,7 @@
 namespace: cardiff
 name: ocd
 version: "1.3"
+previous: "1.2"
 language: owl
 syntax: rdfxml
 roots: [ocd.owl]

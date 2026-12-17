@@ -1,6 +1,7 @@
 namespace: obo
 name: vvo
 version: "2-007"
+previous: "2-005"
 language: owl
 syntax: rdfxml
 roots: [vvo.owl]

@@ -1,6 +1,7 @@
 namespace: obo
 name: vario
 version: "2017-02-06"
+previous: "2015-08-20"
 language: owl
 syntax: rdfxml
 roots: [vario.owl]

@@ -1,6 +1,7 @@
 namespace: obo
 name: gallont
 version: "2024-04-03"
+previous: "2024-03-27"
 language: owl
 syntax: rdfxml
 roots: [gallont.owl]

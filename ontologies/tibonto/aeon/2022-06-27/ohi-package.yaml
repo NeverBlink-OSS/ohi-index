@@ -1,6 +1,7 @@
 namespace: tibonto
 name: aeon
 version: "2022-06-27"
+previous: "0.4.3"
 language: owl
 syntax: rdfxml
 roots: [aeon.owl]

@@ -1,6 +1,7 @@
 namespace: fair-genomes
 name: fg
 version: "1.2-Minor"
+previous: "1.1-Minor"
 language: owl
 syntax: turtle
 roots: [fg.ttl]

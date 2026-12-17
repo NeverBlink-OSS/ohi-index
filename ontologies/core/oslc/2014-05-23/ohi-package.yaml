@@ -1,6 +1,7 @@
 namespace: core
 name: oslc
 version: "2014-05-23"
+previous: "2013-03-03"
 language: rdfs
 syntax: turtle
 roots: [oslc.ttl]

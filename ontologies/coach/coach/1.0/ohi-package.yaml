@@ -1,6 +1,7 @@
 namespace: coach
 name: coach
 version: "1.0"
+previous: "0.9.0"
 language: owl
 syntax: turtle
 roots: [coach.ttl]

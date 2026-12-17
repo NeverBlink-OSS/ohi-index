@@ -1,6 +1,7 @@
 namespace: stax
 name: rdf-stax
 version: "1.0.1"
+previous: "1.0.0"
 language: owl
 syntax: turtle
 roots: [stax.ttl]

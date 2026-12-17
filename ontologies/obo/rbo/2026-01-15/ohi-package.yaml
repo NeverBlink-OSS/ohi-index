@@ -1,6 +1,7 @@
 namespace: obo
 name: rbo
 version: "2026-01-15"
+previous: "2025-12-11"
 language: owl
 syntax: rdfxml
 roots: [rbo.owl]

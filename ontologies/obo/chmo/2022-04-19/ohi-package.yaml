@@ -1,6 +1,7 @@
 namespace: obo
 name: chmo
 version: "2022-04-19"
+previous: "2021-06-16"
 language: owl
 syntax: rdfxml
 roots: [chmo.owl]

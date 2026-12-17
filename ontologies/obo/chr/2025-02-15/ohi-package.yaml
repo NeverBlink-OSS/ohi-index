@@ -1,6 +1,7 @@
 namespace: obo
 name: chr
 version: "2025-02-15"
+previous: "2024-08-06"
 language: owl
 syntax: rdfxml
 roots: [chr.owl]

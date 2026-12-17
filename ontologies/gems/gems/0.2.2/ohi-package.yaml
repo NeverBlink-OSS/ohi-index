@@ -1,6 +1,7 @@
 namespace: gems
 name: gems
 version: "0.2.2"
+previous: "0.2.0"
 language: owl
 syntax: turtle
 roots: [gems.ttl]

@@ -1,6 +1,7 @@
 namespace: obo
 name: cido
 version: "1.0.337"
+previous: "1.0.298"
 language: owl
 syntax: rdfxml
 roots: [cido.owl]

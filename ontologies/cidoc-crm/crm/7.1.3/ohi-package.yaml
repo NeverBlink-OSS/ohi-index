@@ -1,6 +1,7 @@
 namespace: cidoc-crm
 name: crm
 version: "7.1.3"
+previous: "6.2"
 language: owl
 syntax: rdfxml
 roots: [crm.rdf]

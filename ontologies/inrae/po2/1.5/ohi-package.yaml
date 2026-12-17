@@ -1,6 +1,7 @@
 namespace: inrae
 name: po2
 version: "1.5"
+previous: "1.4"
 language: owl
 syntax: rdfxml
 roots: [po2.rdf]

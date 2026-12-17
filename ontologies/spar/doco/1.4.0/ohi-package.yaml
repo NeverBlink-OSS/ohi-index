@@ -1,6 +1,7 @@
 namespace: spar
 name: doco
 version: "1.4.0"
+previous: "1.3"
 language: owl
 syntax: rdfxml
 roots: [doco.rdf]

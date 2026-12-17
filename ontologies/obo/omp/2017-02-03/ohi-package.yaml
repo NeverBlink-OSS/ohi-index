@@ -1,6 +1,7 @@
 namespace: obo
 name: omp
 version: "2017-02-03"
+previous: "2017-01-09"
 language: owl
 syntax: rdfxml
 roots: [omp.owl]

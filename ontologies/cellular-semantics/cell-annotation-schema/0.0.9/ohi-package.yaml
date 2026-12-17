@@ -1,6 +1,7 @@
 namespace: cellular-semantics
 name: cell-annotation-schema
 version: "0.0.9"
+previous: "0.0.1"
 language: linkml
 syntax: yaml
 roots: [cell-annotation-schema.yaml]

@@ -1,6 +1,7 @@
 namespace: edamontology
 name: edam
 version: "1.7"
+previous: "1.6"
 language: owl
 syntax: rdfxml
 roots: [edam.owl]

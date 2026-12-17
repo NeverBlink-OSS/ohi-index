@@ -1,6 +1,7 @@
 namespace: obo
 name: amphx
 version: "2020-11-10"
+previous: "2020-11-09"
 language: owl
 syntax: rdfxml
 roots: [amphx.owl]

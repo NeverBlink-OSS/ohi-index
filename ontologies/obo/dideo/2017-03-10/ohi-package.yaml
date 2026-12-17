@@ -1,6 +1,7 @@
 namespace: obo
 name: dideo
 version: "2017-03-10"
+previous: "2016-10-24"
 language: owl
 syntax: rdfxml
 roots: [dideo.owl]

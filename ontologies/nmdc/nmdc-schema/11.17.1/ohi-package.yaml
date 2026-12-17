@@ -1,6 +1,7 @@
 namespace: nmdc
 name: nmdc-schema
 version: "11.17.1"
+previous: "11.17.0"
 language: linkml
 syntax: yaml
 roots: [nmdc_materialized_patterns.yaml]

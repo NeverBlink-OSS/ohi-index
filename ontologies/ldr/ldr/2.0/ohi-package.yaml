@@ -1,6 +1,7 @@
 namespace: ldr
 name: ldr
 version: "2.0"
+previous: "1.0"
 language: owl
 syntax: turtle
 roots: [ldr.ttl]

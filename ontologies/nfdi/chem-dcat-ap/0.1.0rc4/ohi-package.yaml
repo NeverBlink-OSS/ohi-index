@@ -1,6 +1,7 @@
 namespace: nfdi
 name: chem-dcat-ap
 version: "0.1.0rc4"
+previous: "0.1.0rc3"
 language: linkml
 syntax: yaml
 roots: [chem_dcat_ap.yaml]

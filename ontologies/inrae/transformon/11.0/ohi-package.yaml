@@ -1,6 +1,7 @@
 namespace: inrae
 name: transformon
 version: "11.0"
+previous: "10.0"
 language: owl
 syntax: turtle
 roots: [transformon.ttl]

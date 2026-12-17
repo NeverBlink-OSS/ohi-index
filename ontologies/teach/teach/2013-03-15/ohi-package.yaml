@@ -1,6 +1,7 @@
 namespace: teach
 name: teach
 version: "2013-03-15"
+previous: "2012-06-27"
 language: owl
 syntax: turtle
 roots: [teach.ttl]

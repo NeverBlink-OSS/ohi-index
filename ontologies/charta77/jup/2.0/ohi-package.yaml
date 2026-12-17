@@ -1,6 +1,7 @@
 namespace: charta77
 name: jup
 version: "2.0"
+previous: "1.0"
 language: owl
 syntax: turtle
 roots: [jup.ttl]

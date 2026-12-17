@@ -1,6 +1,7 @@
 namespace: configurationontology
 name: cold
 version: "2013-11-21"
+previous: "2013-06-06"
 language: owl
 syntax: turtle
 roots: [cold.ttl]

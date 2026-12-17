@@ -1,6 +1,7 @@
 namespace: loc
 name: bflc
 version: "1.2.0"
+previous: "2017-05-04"
 language: owl
 syntax: rdfxml
 roots: [bflc.rdf]

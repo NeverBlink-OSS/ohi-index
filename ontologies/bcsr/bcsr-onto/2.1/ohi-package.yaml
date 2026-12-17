@@ -1,6 +1,7 @@
 namespace: bcsr
 name: bcsr-onto
 version: "2.1"
+previous: "2.0"
 language: owl
 syntax: rdfxml
 roots: [bcsr-onto.owl]

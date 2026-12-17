@@ -1,6 +1,7 @@
 namespace: nasa-impact
 name: sddo
 version: "2023-01-31"
+previous: "2022-04-21"
 language: owl
 syntax: rdfxml
 roots: [sddo.owl]

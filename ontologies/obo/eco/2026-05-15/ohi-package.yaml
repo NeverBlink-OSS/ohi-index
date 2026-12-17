@@ -1,6 +1,7 @@
 namespace: obo
 name: eco
 version: "2026-05-15"
+previous: "2026-04-05"
 language: owl
 syntax: rdfxml
 roots: [eco.owl]

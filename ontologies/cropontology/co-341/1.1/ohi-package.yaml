@@ -1,6 +1,7 @@
 namespace: cropontology
 name: co-341
 version: "1.1"
+previous: "2015-07-01"
 language: owl
 syntax: rdfxml
 roots: [co-341.rdf]

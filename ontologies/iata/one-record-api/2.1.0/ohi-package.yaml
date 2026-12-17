@@ -1,6 +1,7 @@
 namespace: iata
 name: one-record-api
 version: "2.1.0"
+previous: "2.0.0-dev"
 language: owl
 syntax: turtle
 roots: [ONE-Record-API-Ontology.ttl]

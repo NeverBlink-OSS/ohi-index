@@ -1,6 +1,7 @@
 namespace: ghga-de
 name: ghga-metadata-schema
 version: "2.0.0-revision-2026-12-17"
+previous: "1.1.1"
 revision:
   id: "2026-12-17"
   original_version: "2.0.0"

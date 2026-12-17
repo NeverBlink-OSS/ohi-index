@@ -1,6 +1,7 @@
 namespace: scicrunch
 name: tara-acupoints
 version: "1.7.0"
+previous: "1.5.0"
 language: owl
 syntax: turtle
 roots: [tara-acupoints.ttl]

@@ -1,6 +1,7 @@
 namespace: nfdi
 name: chem-dcat-ap
 version: "0.1.0rc3-revision-2026-12-17"
+previous: "0.1.0rc2"
 revision:
   id: "2026-12-17"
   original_version: "0.1.0rc3"

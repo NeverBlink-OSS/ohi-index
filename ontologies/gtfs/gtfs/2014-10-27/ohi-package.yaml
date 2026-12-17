@@ -1,6 +1,7 @@
 namespace: gtfs
 name: gtfs
 version: "2014-10-27"
+previous: "2014-10-23"
 language: owl
 syntax: turtle
 roots: [gtfs.ttl]

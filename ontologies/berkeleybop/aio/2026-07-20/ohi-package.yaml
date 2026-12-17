@@ -1,6 +1,7 @@
 namespace: berkeleybop
 name: aio
 version: "2026-07-20"
+previous: "2024-11-11"
 language: owl
 syntax: rdfxml
 roots: [aio.owl]

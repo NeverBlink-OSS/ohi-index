@@ -1,6 +1,7 @@
 namespace: sssom
 name: sssom-schema
 version: "1.0.0"
+previous: "0.15.2"
 language: linkml
 syntax: yaml
 roots: [sssom_schema.yaml]

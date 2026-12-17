@@ -1,6 +1,7 @@
 namespace: dco
 name: dco
 version: "2026-11-02"
+previous: "1.0"
 language: owl
 syntax: turtle
 roots: [dco.ttl]

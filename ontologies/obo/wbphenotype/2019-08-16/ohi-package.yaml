@@ -1,6 +1,7 @@
 namespace: obo
 name: wbphenotype
 version: "2019-08-16"
+previous: "2019-07-23"
 language: owl
 syntax: rdfxml
 roots: [wbphenotype.owl]

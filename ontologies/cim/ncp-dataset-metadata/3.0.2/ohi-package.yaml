@@ -1,6 +1,7 @@
 namespace: cim
 name: ncp-dataset-metadata
 version: "3.0.2"
+previous: "3.0.1"
 language: rdfs
 syntax: rdfxml
 roots: [ncp-dataset-metadata.rdf]

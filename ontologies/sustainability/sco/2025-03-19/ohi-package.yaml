@@ -1,6 +1,7 @@
 namespace: sustainability
 name: sco
 version: "2025-03-19"
+previous: "2025-02-26"
 language: owl
 syntax: turtle
 roots: [sco.ttl]

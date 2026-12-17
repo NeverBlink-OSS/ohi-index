@@ -1,6 +1,7 @@
 namespace: obo
 name: xlmod
 version: "1.5.3-revision-2026-12-17"
+previous: "1.5.2"
 revision:
   id: "2026-12-17"
   original_version: "1.5.3"

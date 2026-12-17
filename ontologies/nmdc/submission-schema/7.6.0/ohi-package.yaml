@@ -1,6 +1,7 @@
 namespace: nmdc
 name: submission-schema
 version: "7.6.0"
+previous: "1.0.2"
 language: linkml
 syntax: yaml
 roots: [submission-schema.yaml]

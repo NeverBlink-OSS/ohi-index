@@ -1,6 +1,7 @@
 namespace: commons
 name: dates-and-times
 version: "20230801"
+previous: "20221101"
 language: owl
 syntax: rdfxml
 roots: [DatesAndTimes.rdf]

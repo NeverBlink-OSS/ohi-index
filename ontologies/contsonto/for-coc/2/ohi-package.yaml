@@ -1,6 +1,7 @@
 namespace: contsonto
 name: for-coc
 version: "2"
+previous: "1.6"
 language: owl
 syntax: rdfxml
 roots: [for-coc.owl]

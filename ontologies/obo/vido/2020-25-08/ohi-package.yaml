@@ -1,6 +1,7 @@
 namespace: obo
 name: vido
 version: "2020-25-08"
+previous: "2020-03-08"
 language: owl
 syntax: turtle
 roots: [vido.ttl]

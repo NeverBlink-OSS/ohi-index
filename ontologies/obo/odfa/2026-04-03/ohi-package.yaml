@@ -1,6 +1,7 @@
 namespace: obo
 name: odfa
 version: "2026-04-03"
+previous: "2026-03-16"
 language: owl
 syntax: rdfxml
 roots: [odfa.owl]

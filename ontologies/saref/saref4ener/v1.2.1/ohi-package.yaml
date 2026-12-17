@@ -1,6 +1,7 @@
 namespace: saref
 name: saref4ener
 version: "v1.2.1"
+previous: "v1.1.2"
 language: owl
 syntax: turtle
 roots: [saref4ener.ttl]

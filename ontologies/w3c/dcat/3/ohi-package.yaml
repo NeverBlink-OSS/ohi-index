@@ -1,6 +1,7 @@
 namespace: w3c
 name: dcat
 version: "3"
+previous: "2"
 language: owl
 syntax: turtle
 roots: [dcat3.ttl]

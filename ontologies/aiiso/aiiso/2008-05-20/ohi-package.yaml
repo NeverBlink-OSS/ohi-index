@@ -1,6 +1,7 @@
 namespace: aiiso
 name: aiiso
 version: "2008-05-20"
+previous: "2008-05-14"
 language: owl
 syntax: turtle
 roots: [aiiso.ttl]

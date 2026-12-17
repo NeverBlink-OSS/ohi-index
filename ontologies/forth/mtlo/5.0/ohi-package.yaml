@@ -1,6 +1,7 @@
 namespace: forth
 name: mtlo
 version: "5.0"
+previous: "4"
 language: owl
 syntax: rdfxml
 roots: [mtlo.owl]

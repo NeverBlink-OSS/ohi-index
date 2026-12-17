@@ -1,6 +1,7 @@
 namespace: obo
 name: kisao
 version: "2.30"
+previous: "2.29"
 language: owl
 syntax: rdfxml
 roots: [kisao.owl]

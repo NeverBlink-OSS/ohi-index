@@ -1,6 +1,7 @@
 namespace: nfdi4chem
 name: vibso
 version: "2023-01-10"
+previous: "2022-10-19"
 language: owl
 syntax: rdfxml
 roots: [vibso.owl]

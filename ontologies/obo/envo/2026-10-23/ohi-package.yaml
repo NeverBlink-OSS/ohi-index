@@ -1,6 +1,7 @@
 namespace: obo
 name: envo
 version: "2026-10-23"
+previous: "2026-06-26"
 language: owl
 syntax: rdfxml
 roots: [envo.owl]

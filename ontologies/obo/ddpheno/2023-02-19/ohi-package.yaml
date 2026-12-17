@@ -1,6 +1,7 @@
 namespace: obo
 name: ddpheno
 version: "2023-02-19"
+previous: "2022-01-19"
 language: owl
 syntax: rdfxml
 roots: [ddpheno.owl]

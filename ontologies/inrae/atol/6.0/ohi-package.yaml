@@ -1,6 +1,7 @@
 namespace: inrae
 name: atol
 version: "6.0"
+previous: "2019-11-14"
 language: owl
 syntax: rdfxml
 roots: [atol.owl]

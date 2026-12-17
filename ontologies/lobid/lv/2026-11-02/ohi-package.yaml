@@ -1,6 +1,7 @@
 namespace: lobid
 name: lv
 version: "2026-11-02"
+previous: "2015-02-09"
 language: owl
 syntax: turtle
 roots: [lv.ttl]

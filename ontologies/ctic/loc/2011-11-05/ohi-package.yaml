@@ -1,6 +1,7 @@
 namespace: ctic
 name: loc
 version: "2011-11-05"
+previous: "2010-10-01"
 language: owl
 syntax: turtle
 roots: [loc.ttl]

@@ -1,6 +1,7 @@
 namespace: obo
 name: omit
 version: "2.1"
+previous: "0.2"
 language: owl
 syntax: rdfxml
 roots: [omit.rdf]

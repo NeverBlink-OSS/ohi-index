@@ -1,6 +1,7 @@
 namespace: commons
 name: organizations
 version: "20250801"
+previous: "20240801"
 language: owl
 syntax: rdfxml
 roots: [Organizations.rdf]

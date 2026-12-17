@@ -1,6 +1,7 @@
 namespace: fibo
 name: fibo-prod
 version: "2025Q3"
+previous: "2025Q2"
 language: owl
 syntax: turtle
 roots: [prod.fibo-quickstart.ttl]

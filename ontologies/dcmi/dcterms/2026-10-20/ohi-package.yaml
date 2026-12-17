@@ -1,6 +1,7 @@
 namespace: dcmi
 name: dcterms
 version: "2026-10-20"
+previous: "2012-06-14"
 language: owl
 syntax: turtle
 roots: [dublin_core_terms.ttl]

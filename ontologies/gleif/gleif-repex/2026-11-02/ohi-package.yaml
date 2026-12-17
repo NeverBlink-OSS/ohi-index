@@ -1,6 +1,7 @@
 namespace: gleif
 name: gleif-repex
 version: "2026-11-02"
+previous: "2019-02-01"
 language: owl
 syntax: turtle
 roots: [gleif-repex.ttl]

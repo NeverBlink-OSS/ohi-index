@@ -1,6 +1,7 @@
 namespace: obo
 name: pain
 version: "2026-09-25"
+previous: "2026-08-13"
 language: owl
 syntax: rdfxml
 roots: [pain.owl]

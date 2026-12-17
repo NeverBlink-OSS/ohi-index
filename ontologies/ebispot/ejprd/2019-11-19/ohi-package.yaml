@@ -1,6 +1,7 @@
 namespace: ebispot
 name: ejprd
 version: "2019-11-19"
+previous: "19-11-2019"
 language: owl
 syntax: rdfxml
 roots: [ejprd.owl]

@@ -1,6 +1,7 @@
 namespace: dataone
 name: mosaic
 version: "1.0.1"
+previous: "1.0.0"
 language: owl
 syntax: rdfxml
 roots: [mosaic.owl]

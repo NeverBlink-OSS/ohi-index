@@ -1,6 +1,7 @@
 namespace: sstim
 name: sstim
 version: "0.9.0"
+previous: "0.8.0"
 language: owl
 syntax: rdfxml
 roots: [sstim.owl]

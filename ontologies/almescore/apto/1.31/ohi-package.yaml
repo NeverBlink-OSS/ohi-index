@@ -1,6 +1,7 @@
 namespace: almescore
 name: apto
 version: "1.31"
+previous: "1.2"
 language: owl
 syntax: turtle
 roots: [apto.ttl]

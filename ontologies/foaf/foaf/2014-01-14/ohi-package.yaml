@@ -1,6 +1,7 @@
 namespace: foaf
 name: foaf
 version: "2014-01-14"
+previous: "2010-08-09"
 language: owl
 syntax: rdfxml
 roots: [20140114.rdf]

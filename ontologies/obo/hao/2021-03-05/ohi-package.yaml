@@ -1,6 +1,7 @@
 namespace: obo
 name: hao
 version: "2021-03-05"
+previous: "2016-05-18"
 language: owl
 syntax: rdfxml
 roots: [hao.owl]

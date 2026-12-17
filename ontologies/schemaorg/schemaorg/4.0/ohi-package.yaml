@@ -1,6 +1,7 @@
 namespace: schemaorg
 name: schemaorg
 version: "4.0"
+previous: "3.3"
 language: owl
 syntax: turtle
 roots: [all-layers.ttl]

@@ -1,6 +1,7 @@
 namespace: lync-cyber
 name: cataforge
 version: "0.19.0"
+previous: "0.17.0"
 language: linkml
 syntax: yaml
 roots: [cataforge.yaml]

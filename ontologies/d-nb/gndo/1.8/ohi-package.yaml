@@ -1,6 +1,7 @@
 namespace: d-nb
 name: gndo
 version: "1.8"
+previous: "1.7"
 language: owl
 syntax: turtle
 roots: [gndo.ttl]

@@ -1,6 +1,7 @@
 namespace: cropontology
 name: co-335
 version: "2022-01-04"
+previous: "2014-08-01"
 language: owl
 syntax: rdfxml
 roots: [co-335.rdf]

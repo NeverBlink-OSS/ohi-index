@@ -1,6 +1,7 @@
 namespace: biolink
 name: information-resource-registry
 version: "0.2.9"
+previous: "0.2.3"
 language: linkml
 syntax: yaml
 roots: [information-resource-registry.yaml]

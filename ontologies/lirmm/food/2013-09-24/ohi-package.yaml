@@ -1,6 +1,7 @@
 namespace: lirmm
 name: food
 version: "2013-09-24"
+previous: "2013-06-23"
 language: owl
 syntax: turtle
 roots: [food.ttl]

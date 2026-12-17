@@ -1,6 +1,7 @@
 namespace: commons
 name: parties-and-situations
 version: "20250801"
+previous: "20230801"
 language: owl
 syntax: rdfxml
 roots: [PartiesAndSituations.rdf]

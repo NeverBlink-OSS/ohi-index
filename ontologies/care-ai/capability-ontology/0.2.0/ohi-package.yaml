@@ -1,6 +1,7 @@
 namespace: care-ai
 name: capability-ontology
 version: "0.2.0"
+previous: "0.1.0"
 language: owl
 syntax: turtle
 roots: [capability-ontology.ttl]

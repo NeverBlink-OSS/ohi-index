@@ -1,6 +1,7 @@
 namespace: academie-eau
 name: lexeau
 version: "1.8"
+previous: "1.7"
 language: owl
 syntax: rdfxml
 roots: [lexeau.owl]

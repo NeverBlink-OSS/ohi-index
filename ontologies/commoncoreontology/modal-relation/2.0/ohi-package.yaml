@@ -1,6 +1,7 @@
 namespace: commoncoreontology
 name: modal-relation
 version: "2.0"
+previous: "1.3"
 language: owl
 syntax: turtle
 roots: [ModalRelationOntology.ttl]

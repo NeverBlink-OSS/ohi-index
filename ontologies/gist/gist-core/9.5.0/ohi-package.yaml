@@ -1,6 +1,7 @@
 namespace: gist
 name: gist-core
 version: "9.5.0"
+previous: "9.4.0"
 language: owl
 syntax: turtle
 roots: [gistCore.ttl]

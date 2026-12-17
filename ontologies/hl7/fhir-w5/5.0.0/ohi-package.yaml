@@ -1,6 +1,7 @@
 namespace: hl7
 name: fhir-w5
 version: "5.0.0"
+previous: "4.3.0"
 language: owl
 syntax: turtle
 roots: [w5.ttl]

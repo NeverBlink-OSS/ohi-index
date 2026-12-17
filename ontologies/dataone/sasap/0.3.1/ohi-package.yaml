@@ -1,6 +1,7 @@
 namespace: dataone
 name: sasap
 version: "0.3.1"
+previous: "0.3"
 language: owl
 syntax: turtle
 roots: [sasap.ttl]

@@ -1,6 +1,7 @@
 namespace: inrae
 name: ahol
 version: "2025-01-31"
+previous: "1.0"
 language: owl
 syntax: rdfxml
 roots: [ahol.owl]

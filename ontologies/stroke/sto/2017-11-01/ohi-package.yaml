@@ -1,6 +1,7 @@
 namespace: stroke
 name: sto
 version: "2017-11-01"
+previous: "1.0"
 language: owl
 syntax: rdfxml
 roots: [sto.owl]

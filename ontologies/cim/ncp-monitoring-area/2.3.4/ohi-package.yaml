@@ -1,6 +1,7 @@
 namespace: cim
 name: ncp-monitoring-area
 version: "2.3.4"
+previous: "2.3.3"
 language: rdfs
 syntax: rdfxml
 roots: [ncp-monitoring-area.rdf]

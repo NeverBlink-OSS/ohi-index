@@ -1,6 +1,7 @@
 namespace: togoid
 name: togoid
 version: "2025-12-15"
+previous: "2025-11-26"
 language: owl
 syntax: turtle
 roots: [togoid.ttl]

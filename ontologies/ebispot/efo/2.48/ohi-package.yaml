@@ -1,6 +1,7 @@
 namespace: ebispot
 name: efo
 version: "2.48"
+previous: "2.47"
 language: owl
 syntax: rdfxml
 roots: [efo.rdf]

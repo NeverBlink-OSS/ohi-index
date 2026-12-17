@@ -1,6 +1,7 @@
 namespace: open-multinet
 name: omn
 version: "2015-04-04"
+previous: "2015-03-05"
 language: owl
 syntax: turtle
 roots: [omn.ttl]

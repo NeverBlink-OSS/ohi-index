@@ -1,6 +1,7 @@
 namespace: virtualflybrain
 name: vfb-drivers
 version: "2023-01-09"
+previous: "2023-01-02"
 language: owl
 syntax: rdfxml
 roots: [vfb-drivers.owl]

@@ -1,6 +1,7 @@
 namespace: obo
 name: aism
 version: "2022-03-17"
+previous: "2021-12-13"
 language: owl
 syntax: rdfxml
 roots: [aism.owl]

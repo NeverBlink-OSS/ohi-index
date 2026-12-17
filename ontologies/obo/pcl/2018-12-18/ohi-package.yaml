@@ -1,6 +1,7 @@
 namespace: obo
 name: pcl
 version: "2018-12-18"
+previous: "2018-12-07"
 language: owl
 syntax: rdfxml
 roots: [pcl.owl]

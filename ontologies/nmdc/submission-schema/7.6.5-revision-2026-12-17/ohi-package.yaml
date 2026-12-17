@@ -1,6 +1,7 @@
 namespace: nmdc
 name: submission-schema
 version: "7.6.5-revision-2026-12-17"
+previous: "7.6.0"
 revision:
   id: "2026-12-17"
   original_version: "7.6.5"

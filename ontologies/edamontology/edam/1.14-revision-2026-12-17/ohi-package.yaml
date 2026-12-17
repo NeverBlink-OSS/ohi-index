@@ -1,6 +1,7 @@
 namespace: edamontology
 name: edam
 version: "1.14-revision-2026-12-17"
+previous: "1.13"
 revision:
   id: "2026-12-17"
   original_version: "1.14"

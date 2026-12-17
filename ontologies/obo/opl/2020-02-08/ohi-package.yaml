@@ -1,6 +1,7 @@
 namespace: obo
 name: opl
 version: "2020-02-08"
+previous: "2019-07-12"
 language: owl
 syntax: rdfxml
 roots: [opl.owl]

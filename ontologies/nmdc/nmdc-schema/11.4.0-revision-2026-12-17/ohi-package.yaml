@@ -1,6 +1,7 @@
 namespace: nmdc
 name: nmdc-schema
 version: "11.4.0-revision-2026-12-17"
+previous: "11.3.0"
 revision:
   id: "2026-12-17"
   original_version: "11.4.0"

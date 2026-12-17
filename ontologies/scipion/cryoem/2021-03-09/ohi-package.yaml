@@ -1,6 +1,7 @@
 namespace: scipion
 name: cryoem
 version: "2021-03-09"
+previous: "2020-07-23"
 language: owl
 syntax: rdfxml
 roots: [cryoem.owl]

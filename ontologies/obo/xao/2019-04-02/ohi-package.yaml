@@ -1,6 +1,7 @@
 namespace: obo
 name: xao
 version: "2019-04-02"
+previous: "2018-06-14"
 language: owl
 syntax: rdfxml
 roots: [xenopus_anatomy.owl]

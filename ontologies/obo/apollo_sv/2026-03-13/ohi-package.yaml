@@ -1,6 +1,7 @@
 namespace: obo
 name: apollo_sv
 version: "2026-03-13"
+previous: "2024-12-24"
 language: owl
 syntax: rdfxml
 roots: [apollo_sv.owl]

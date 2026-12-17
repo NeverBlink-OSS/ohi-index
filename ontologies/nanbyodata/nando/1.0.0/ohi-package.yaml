@@ -1,6 +1,7 @@
 namespace: nanbyodata
 name: nando
 version: "1.0.0"
+previous: "0.4.3"
 language: owl
 syntax: rdfxml
 roots: [nando.rdf]

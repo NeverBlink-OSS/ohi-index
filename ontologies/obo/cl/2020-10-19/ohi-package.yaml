@@ -1,6 +1,7 @@
 namespace: obo
 name: cl
 version: "2020-10-19"
+previous: "2020-10-02"
 language: owl
 syntax: rdfxml
 roots: [cl.owl]

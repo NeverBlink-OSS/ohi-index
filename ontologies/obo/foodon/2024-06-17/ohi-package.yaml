@@ -1,6 +1,7 @@
 namespace: obo
 name: foodon
 version: "2024-06-17"
+previous: "2024-03-26"
 language: owl
 syntax: rdfxml
 roots: [foodon.owl]

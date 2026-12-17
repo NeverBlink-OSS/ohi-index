@@ -1,6 +1,7 @@
 namespace: cim
 name: ncp-object-registry
 version: "2.2.6"
+previous: "2.2.5"
 language: rdfs
 syntax: rdfxml
 roots: [ncp-object-registry.rdf]

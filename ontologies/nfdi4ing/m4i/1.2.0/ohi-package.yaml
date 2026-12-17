@@ -1,6 +1,7 @@
 namespace: nfdi4ing
 name: m4i
 version: "1.2.0"
+previous: "1.0.0"
 language: owl
 syntax: ntriples
 roots: [m4i.nt]

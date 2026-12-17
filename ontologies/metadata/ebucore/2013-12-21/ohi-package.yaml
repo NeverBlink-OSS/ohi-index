@@ -1,6 +1,7 @@
 namespace: metadata
 name: ebucore
 version: "2013-12-21"
+previous: "2013-02-01"
 language: owl
 syntax: turtle
 roots: [ebucore.ttl]

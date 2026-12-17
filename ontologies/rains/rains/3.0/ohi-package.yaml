@@ -1,6 +1,7 @@
 namespace: rains
 name: rains
 version: "3.0"
+previous: "2.0"
 language: owl
 syntax: turtle
 roots: [rains.ttl]

@@ -1,6 +1,7 @@
 namespace: cim
 name: ncp-equipment-reliability
 version: "2.4.1"
+previous: "2.4.0"
 language: rdfs
 syntax: rdfxml
 roots: [ncp-equipment-reliability.rdf]
