@@ -1,0 +1,30 @@
+# JSON Patch (RFC 6902) the hub applies to nwb-linkml.yaml before publishing it.
+# README.md says what each change is for.
+- op: move
+  from: /enums/QuantityEnum/permissible_values/*
+  path: /enums/QuantityEnum/permissible_values/asterisk
+- op: add
+  path: /enums/QuantityEnum/permissible_values/asterisk/aliases
+  value:
+  - '*'
+- op: move
+  from: /enums/QuantityEnum/permissible_values/?
+  path: /enums/QuantityEnum/permissible_values/question_mark
+- op: add
+  path: /enums/QuantityEnum/permissible_values/question_mark/aliases
+  value:
+  - '?'
+- op: move
+  from: /enums/QuantityEnum/permissible_values/+
+  path: /enums/QuantityEnum/permissible_values/plus_sign
+- op: add
+  path: /enums/QuantityEnum/permissible_values/plus_sign/aliases
+  value:
+  - +
+# Revision 2026-12-17: fixes the name clashes (NonUniqueName), see README.md.
+- op: remove
+  path: /enums/FlatDtype/permissible_values/utf-8
+- op: add
+  path: /enums/FlatDtype/permissible_values/utf8/aliases
+  value:
+  - utf-8

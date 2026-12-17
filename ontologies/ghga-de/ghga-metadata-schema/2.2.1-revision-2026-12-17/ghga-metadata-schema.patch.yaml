@@ -1,0 +1,10 @@
+# JSON Patch (RFC 6902) the hub applies to ghga-metadata-schema.yaml before publishing it.
+# README.md says what each change is for.
+# Revision 2026-12-17: fixes the name clashes (NonUniqueName), see README.md.
+- op: move
+  from: /enums/InstrumentModelEnum/permissible_values/454_GS_FLX+
+  path: /enums/InstrumentModelEnum/permissible_values/454_GS_FLX_Plus
+- op: add
+  path: /enums/InstrumentModelEnum/permissible_values/454_GS_FLX_Plus/aliases
+  value:
+  - 454_GS_FLX+
