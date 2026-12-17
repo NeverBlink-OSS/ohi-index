@@ -4,6 +4,7 @@ version: "2026-12-08"
 language: owl
 syntax: rdfxml
 roots: [game.rdf]
+base: http://data.totl.net/game/
 licensing:
   - name: CC0-1.0
     file: legalcode.txt

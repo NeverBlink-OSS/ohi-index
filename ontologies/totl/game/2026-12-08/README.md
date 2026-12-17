@@ -14,7 +14,7 @@ Notes:
 - 11 classes, 23 properties in its own namespace, http://data.totl.net/game/.
 - The file states no version, so the version is the download date.
 - Keywords picked by hand: board games, game state, turn-based games (from the vocabulary's title and description), and LOV's tags: Games.
-- How the file states its license: on the file itself, as the file has no description of the vocabulary.
+- How the file states its license: on `rdf:about=""`, which the base makes the vocabulary's IRI, http://data.totl.net/game/.
 
 # Copyright
 
@@ -22,7 +22,7 @@ Licensed under CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/ (as s
 
 # Changes
 
-None. The file is kept as published.
+`base: http://data.totl.net/game/` in `ohi-package.yaml` adds `xml:base="http://data.totl.net/game/"` to `rdf:RDF` when the package is published, so that its relative IRIs resolve to the IRIs the file means. Nothing else changed.
 
 # License file
 
