@@ -1,0 +1,51 @@
+# JSON Patch (RFC 6902) the hub applies to ak-schema.yaml before publishing it.
+# README.md says what each change is for.
+- op: move
+  from: /enums/StrandEnum/permissible_values/+
+  path: /enums/StrandEnum/permissible_values/plus_sign
+- op: replace
+  path: /enums/StrandEnum/permissible_values/plus_sign/text
+  value: plus_sign
+- op: add
+  path: /enums/StrandEnum/permissible_values/plus_sign/aliases
+  value:
+  - +
+- op: move
+  from: /enums/StrandEnum/permissible_values/-
+  path: /enums/StrandEnum/permissible_values/hyphen_minus
+- op: replace
+  path: /enums/StrandEnum/permissible_values/hyphen_minus/text
+  value: hyphen_minus
+- op: add
+  path: /enums/StrandEnum/permissible_values/hyphen_minus/aliases
+  value:
+  - '-'
+# Revision 2026-12-17: fixes the errors ohi LinkML 0.19 reports, see README.md.
+- op: move
+  from: /enums/StrainEnum/permissible_values/LDLR+~1+
+  path: /enums/StrainEnum/permissible_values/LDLR_plus_plus
+- op: replace
+  path: /enums/StrainEnum/permissible_values/LDLR_plus_plus/text
+  value: LDLR_plus_plus
+- op: add
+  path: /enums/StrainEnum/permissible_values/LDLR_plus_plus/aliases
+  value:
+  - LDLR+/+
+- op: move
+  from: /enums/StrainEnum/permissible_values/LDLR-~1-
+  path: /enums/StrainEnum/permissible_values/LDLR_minus_minus
+- op: replace
+  path: /enums/StrainEnum/permissible_values/LDLR_minus_minus/text
+  value: LDLR_minus_minus
+- op: add
+  path: /enums/StrainEnum/permissible_values/LDLR_minus_minus/aliases
+  value:
+  - LDLR-/-
+- op: add
+  path: /classes/Any
+  value:
+    class_uri: linkml:Any
+    description: 'Any value: a class, type or enum.'
+- op: replace
+  path: /slots/measurement_category/range
+  value: Any
