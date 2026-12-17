@@ -62,6 +62,10 @@
   path: /enums/UnitSymbol/permissible_values/nautical_mile/aliases
   value:
   - M
+- op: add
+  path: /enums/UnitSymbol/permissible_values/nautical_mile/comments
+  value:
+  - 'The name nautical_mile is the ohi-hub interpretation of the symbol M: the schema does not describe it, and in IEC CIM UnitSymbol M is the nautical mile.'
 - op: move
   from: /enums/UnitSymbol/permissible_values/S
   path: /enums/UnitSymbol/permissible_values/siemens
