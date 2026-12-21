@@ -1,0 +1,29 @@
+namespace: cyber-terrain-ontology
+name: stones
+version: "0.3.1"
+language: owl
+syntax: turtle
+roots: ["stones-merged.ttl"]
+licensing:
+  - name: MIT
+    file: LICENSE
+dependencies: ["w3c/skos@2009"]
+title: "STONES — STIX ONtology Expression System"
+authors:
+  - name: "Hohimer Intelligence Strategies LLC"
+publishers:
+  - name: Cyber-Terrain-Ontology
+    link: "https://github.com/Cyber-Terrain-Ontology"
+maintainers:
+  - name: "Ryan Hohimer"
+    link: "https://github.com/rhohimer"
+description: "An OWL 2 ontology that models the STIX 2.1 specification, providing machine-interpretable classes and properties for cyber threat intelligence objects and relationships. This submission uses the project's generated single-file ontology."
+keywords: ["STIX", "cyber threat intelligence", "cybersecurity", "OWL"]
+originalSources: ["https://github.com/Cyber-Terrain-Ontology/stones", "https://github.com/Cyber-Terrain-Ontology/stones/blob/8aa456345d9090c3cb648d9b7d9e784cd4ec2d6e/CHANGELOG.md"]
+sources:
+  - url: "https://raw.githubusercontent.com/Cyber-Terrain-Ontology/stones/8aa456345d9090c3cb648d9b7d9e784cd4ec2d6e/ontologies/stones-merged.ttl"
+    sha256: "2b854154d11133d0d1b173c61c6164551a9476fd3f0804255fdd7db762654bed"
+    size: 176203
+  - url: "https://raw.githubusercontent.com/Cyber-Terrain-Ontology/stones/8aa456345d9090c3cb648d9b7d9e784cd4ec2d6e/LICENSE"
+    sha256: "df187a29b2f8229cfb661bf46792503eca54963c4fc7c904b0a1c375efe19504"
+    size: 1077
