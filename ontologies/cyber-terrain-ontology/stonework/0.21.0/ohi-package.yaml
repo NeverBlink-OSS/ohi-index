@@ -1,0 +1,29 @@
+namespace: cyber-terrain-ontology
+name: stonework
+version: "0.21.0"
+language: owl
+syntax: turtle
+roots: ["stonework.ttl"]
+licensing:
+  - name: MIT
+    file: LICENSE
+dependencies: []
+title: "STONEWORK — Semantic Threat Ontology and Research Framework"
+authors:
+  - name: "Hohimer Intelligence Strategies LLC"
+publishers:
+  - name: Cyber-Terrain-Ontology
+    link: "https://github.com/Cyber-Terrain-Ontology"
+maintainers:
+  - name: "Ryan Hohimer"
+    link: "https://github.com/rhohimer"
+description: "An OWL 2 cyber ontology for reasoning across threats, weaknesses, defenses, assets, activities, hypotheses, investigations, and evidence. This submission covers the standalone core vocabulary."
+keywords: ["cyber threat intelligence", "cybersecurity", "ontology", "knowledge graphs"]
+originalSources: ["https://github.com/Cyber-Terrain-Ontology/stonework", "https://github.com/Cyber-Terrain-Ontology/stonework/releases/tag/v0.21.0"]
+sources:
+  - url: "https://raw.githubusercontent.com/Cyber-Terrain-Ontology/stonework/8a02fe06303b6468ece7e33c6f31ec6cde1ec12c/ontologies/stonework.ttl"
+    sha256: "fc44afbb28f10245a9d724ad6ebd723ada7a1e9022ff5937d9939084d7388cb4"
+    size: 296704
+  - url: "https://raw.githubusercontent.com/Cyber-Terrain-Ontology/stonework/8a02fe06303b6468ece7e33c6f31ec6cde1ec12c/LICENSE"
+    sha256: "df187a29b2f8229cfb661bf46792503eca54963c4fc7c904b0a1c375efe19504"
+    size: 1077
