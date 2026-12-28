@@ -1,0 +1,29 @@
+namespace: posccaesar
+name: lis
+version: "4.0"
+language: owl
+syntax: turtle
+roots: [lis.ttl]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Industrial Data Ontology (LIS-14)"
+authors:
+  - name: "Johan Wilhelm Klüwer"
+    link: "https://orcid.org/0000-0002-7167-7321"
+publishers:
+  - name: "POSC Caesar Association"
+    link: "https://www.posccaesar.org"
+description: "The Industrial Data Ontology is an upper ontology for industrial data, inspired by the ISO 15926-2 data model and Basic Formal Ontology."
+keywords: ["LIS-14", "Industrial Data Ontology", "IDO", "ISO 15926", "industrial data", "upper ontology", "POSC Caesar", "engineering", "nfdi4ing"]
+domains: [manufacturing-and-engineering, foundational-ontologies]
+originalSources: ["https://rds.posccaesar.org/ontology/lis14/ont/core/"]
+sources:
+  - url: https://rds.posccaesar.org/ontology/lis14/ont/core/4.0/LIS-14.ttl
+    name: lis.ttl
+    sha256: "60b67b242ee10755a6aee75bf1950c8265fd9b460eb606bd754c3c90afc6c517"
+    size: 181175
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

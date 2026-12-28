@@ -1,0 +1,35 @@
+namespace: obo
+name: hao
+version: "2026-12-17"
+previous: "2023-06-01"
+language: owl
+syntax: rdfxml
+roots: [hao.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Hymenoptera Anatomy Ontology (HAO)"
+authors:
+  - name: "Matthew Yoder"
+    link: "https://orcid.org/0000-0002-5640-5491"
+publishers:
+  - name: "Hymenoptera Anatomy Ontology"
+    link: "http://hymao.org"
+contributors:
+  - name: "Davide Dal Pos (DDP) https://orcid.org/0000-0002-9122-934X"
+  - name: "István Mikó (IM) https://orcid.org/0000-0003-2938-9075"
+  - name: "James P. Balhoff (JBalhoff) https://orcid.org/0000-0002-8688-6599"
+  - name: "Jennifer C. Girón (jgiron) https://orcid.org/0000-0002-0851-6883"
+  - name: "Sergei Tarasov (STarasov) https://orcid.org/0000-0001-5237-2330"
+description: "A structured controlled vocabulary of the anatomy of the Hymenoptera (bees, wasps, and ants)."
+keywords: ["HAO", "Hymenoptera Anatomy Ontology", "Hymenoptera", "insect anatomy", "bees", "wasps", "ants", "anatomy and development", "OBO"]
+domains: [organisms-and-anatomy]
+originalSources: ["https://github.com/hymao/hao", "http://hymao.org"]
+sources:
+  - url: https://raw.githubusercontent.com/hymao/hao/4d87f3c607a8dc5e963d8e037168c92c8225af90/hao.owl
+    sha256: "462aee13afd28bda5793daeecfeef854825e111abc852783db8e08339b3e24ef"
+    size: 8850961
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

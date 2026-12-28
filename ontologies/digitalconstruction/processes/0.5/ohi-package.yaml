@@ -1,0 +1,28 @@
+namespace: digitalconstruction
+name: processes
+version: "0.5"
+language: owl
+syntax: turtle
+roots: [processes.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: ["digitalconstruction/entities@0.5"]
+title: "Digital Construction Processes"
+authors:
+  - name: "Seppo Törmä"
+  - name: "Yuan Zheng"
+publishers:
+  - name: "Seppo Törmä"
+  - name: "Yuan Zheng"
+description: "Process ontology for digital construction."
+keywords: ["Digital Construction", "DiCon", "processes", "activities", "construction"]
+domains: [built-environment]
+originalSources: ["https://github.com/digitalconstruction/Processes"]
+sources:
+  - url: https://raw.githubusercontent.com/digitalconstruction/Processes/bfc97ed0d72a70ada63f8f87c10cced34bce281d/v/0.5/processes.ttl
+    sha256: "6f9571b327eafc990090601d28b6c92b91a71991d98629b3f2d084cb7a575b06"
+    size: 26638
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

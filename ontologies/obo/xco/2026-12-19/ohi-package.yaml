@@ -1,0 +1,33 @@
+namespace: obo
+name: xco
+version: "2026-12-19"
+previous: "2026-10-31"
+language: owl
+syntax: rdfxml
+roots: [xco.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Experimental Condition Ontology (XCO)"
+authors:
+  - name: "Carissa A. Park"
+  - name: "Jennifer R. Smith"
+  - name: "Mary Shimoyama"
+  - name: "Shur-Jen Wang"
+  - name: "Stanley J. F. Laulederkind"
+publishers:
+  - name: "Rat Genome Database"
+    link: "https://rgd.mcw.edu/"
+description: "Conditions under which physiological and morphological measurements are made both in the clinic and in studies involving humans or model organisms."
+keywords: ["XCO", "Experimental Condition Ontology", "experimental conditions", "Rat Genome Database", "phenotype studies", "health", "clinical", "OBO"]
+domains: [health-and-medicine]
+originalSources: ["https://rgd.mcw.edu/rgdweb/ontology/view.html?acc_id=XCO:0000000", "https://github.com/rat-genome-database/XCO-experimental-condition-ontology"]
+sources:
+  - url: https://download.rgd.mcw.edu/ontology/experimental_condition/experimental_condition.owl
+    name: xco.owl
+    sha256: "321ea762b1354bc4c177f1b58c3a8c9225cb308ef9e1c7fbc0580a44172fff5d"
+    size: 4521462
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

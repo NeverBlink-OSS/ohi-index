@@ -1,0 +1,29 @@
+namespace: nobelprize
+name: nobel
+version: "2026-12-23"
+language: owl
+syntax: rdfxml
+roots: [nobel.rdf]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Nobel Prize Vocabulary (Linked Nobelprizes)"
+authors:
+  - name: "Nobel Prize Outreach"
+    link: "https://www.nobelprize.org/"
+publishers:
+  - name: "Nobel Prize Outreach"
+    link: "https://www.nobelprize.org/"
+description: "RDF Vocabulary for expressing Nobel Prizes as Linked Data."
+keywords: ["Nobel Prize", "Nobel laureates", "awards", "prizes", "laureates"]
+domains: [science-and-research, people-and-organizations]
+originalSources: ["https://data.nobelprize.org/specification/2.0/"]
+sources:
+  - url: https://data.nobelprize.org/terms/
+    name: nobel.rdf
+    sha256: "dd8c700505145a2a484eca0669866076fe02942fba25d0010bb2610d8f2c3bec"
+    size: 7306
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

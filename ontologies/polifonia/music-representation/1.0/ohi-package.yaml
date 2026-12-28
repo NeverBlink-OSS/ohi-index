@@ -1,0 +1,30 @@
+namespace: polifonia
+name: music-representation
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [music-representation.owl]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
+dependencies: ["polifonia/core@2026-12-23"]
+title: "Polifonia Music Representation Ontology"
+authors:
+  - name: "Andrea Poltronieri"
+  - name: "Jacopo De Bernardinis"
+  - name: "Nicolas Lazzari"
+publishers:
+  - name: "Andrea Poltronieri"
+  - name: "Jacopo De Bernardinis"
+  - name: "Nicolas Lazzari"
+description: "The Music Representation Ontology provides a comprehensive schema to describe the analysis of musical objects (a score, an audio track, etc.) interpreted in the context of an existing theory."
+keywords: ["Polifonia", "music representation", "scores", "symbolic music", "notation"]
+domains: [arts-and-music]
+originalSources: ["https://github.com/polifonia-project/music-representation-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/polifonia-project/music-representation-ontology/c0ac44e7075ce4b6515e95e3635cc53fbefef146/ontology/music-representation.owl
+    sha256: "be8622de9d8b401f553d1890fc9b2e75e21b5961cf3eba9441df3622f7a5b347"
+    size: 47628
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

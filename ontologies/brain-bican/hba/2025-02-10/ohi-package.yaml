@@ -1,0 +1,29 @@
+namespace: brain-bican
+name: hba
+version: "2025-02-10"
+language: owl
+syntax: rdfxml
+roots: [hba.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Human Brain Atlas Ontology (HBA)"
+authors:
+  - name: "BRAIN Initiative Cell Atlas Network (BICAN)"
+    link: "https://github.com/brain-bican"
+publishers:
+  - name: "BRAIN Initiative Cell Atlas Network (BICAN)"
+    link: "https://github.com/brain-bican"
+description: "A controlled vocabulary to support the study of transcription in the human brain."
+keywords: ["HBA", "Human Brain Atlas", "Allen Institute", "human brain", "neuroanatomy", "Uberon", "BICAN", "ontology"]
+domains: [organisms-and-anatomy]
+originalSources: ["https://github.com/brain-bican/human_brain_atlas_ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/brain-bican/human_brain_atlas_ontology/9595bc30e8168bd7ebd3963da631508a66e2d383/hbao.owl
+    name: hba.owl
+    sha256: "3b131a0eb57d9bfdbf14ec897a3bdde4b42ea09c5010deeaf902ec3090d9ea23"
+    size: 18945390
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

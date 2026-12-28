@@ -1,0 +1,34 @@
+namespace: prima
+name: core
+version: "3.0"
+language: owl
+syntax: turtle
+roots: [core.ttl]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
+dependencies: []
+title: "Provenance Information for Materials Science Ontology, Core Module (PRIMA Core)"
+authors:
+  - name: "Ahmad Zainul Ihsan"
+  - name: "Mehrdad Jalali"
+  - name: "Rossella Aversa"
+publishers:
+  - name: "Ahmad Zainul Ihsan"
+  - name: "Mehrdad Jalali"
+  - name: "Rossella Aversa"
+contributors:
+  - name: "Elda Osmenaj"
+  - name: "Mirco Panighel"
+description: "This is the Provenance Information for Materials Science (PRIMA) Ontology, version 3.0, aligned with PMDco v3 and based on BFO (Basic Formal Ontology)."
+keywords: ["PRIMA", "Provenance Information for Materials Science", "provenance", "research data", "PMDco", "BFO", "engineering", "material science", "materials science", "nfdi-matwerk"]
+domains: [materials, data-and-metadata]
+originalSources: ["https://github.com/materials-data-science-and-informatics/MDMC-NEP-top-level-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/materials-data-science-and-informatics/MDMC-NEP-top-level-ontology/5ed5a42b0d29e53493c5dc8f873b9c697e977d9b/PRIMA/core/ver_3_0/prima-core.ttl
+    name: core.ttl
+    sha256: "a8a4e7ca5a96bc9a0533ea32e6e70d2a386b09e6fa3a21ea145da9bea66523bb"
+    size: 112375
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

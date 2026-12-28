@@ -1,0 +1,28 @@
+namespace: obo
+name: mpio
+version: "2023-10-17"
+language: owl
+syntax: turtle
+roots: [mpio.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: ["obo/iao@2015-02-23"]
+title: "Minimum PDDI Information Ontology (MPIO)"
+authors:
+  - name: "Maria Herrero-Zazo"
+  - name: "Mathias Brochhausen"
+publishers:
+  - name: "Maria Herrero-Zazo"
+  - name: "Mathias Brochhausen"
+contributors:
+  - name: "Richard D. Boyce"
+  - name: "Sarah Bost"
+description: "An ontology of minimum information regarding potential drug-drug interaction information."
+keywords: ["MPIO", "Minimum PDDI Information Ontology", "potential drug-drug interactions", "PDDI", "drug interactions", "pharmacology", "minimum information", "health", "OBO"]
+domains: [health-and-medicine]
+originalSources: ["https://github.com/MPIO-Developers/MPIO"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

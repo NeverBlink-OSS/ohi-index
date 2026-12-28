@@ -1,0 +1,25 @@
+namespace: obo
+name: fobi
+version: "2026-12-23"
+language: owl
+syntax: turtle
+roots: [fobi.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Food-Biomarker Ontology (FOBI)"
+authors:
+  - name: "Pol Castellano Escuder"
+    link: "https://orcid.org/0000-0001-6466-877X"
+publishers:
+  - name: "Pol Castellano Escuder"
+    link: "https://orcid.org/0000-0001-6466-877X"
+description: "FOBI (Food-Biomarker Ontology) is an ontology to represent food intake data and associate it with metabolomic data."
+keywords: ["FOBI", "Food-Biomarker Ontology", "food intake", "biomarkers", "metabolomics", "nutrition", "diet, metabolomics, and nutrition", "OBO"]
+domains: [agriculture-and-food, health-and-medicine]
+originalSources: ["https://github.com/pcastellanoescuder/FoodBiomarkerOntology"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

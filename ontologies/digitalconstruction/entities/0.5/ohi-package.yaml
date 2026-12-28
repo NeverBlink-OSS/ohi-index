@@ -1,0 +1,28 @@
+namespace: digitalconstruction
+name: entities
+version: "0.5"
+language: owl
+syntax: turtle
+roots: [entities.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: ["digitalconstruction/contexts@0.5", "digitalconstruction/variables@0.5"]
+title: "Digital Construction Entities"
+authors:
+  - name: "Seppo Törmä"
+  - name: "Yuan Zheng"
+publishers:
+  - name: "Seppo Törmä"
+  - name: "Yuan Zheng"
+description: "Digital Construction Entities Ontology defines the basic classes and properties needed for the representation of construction and renovation projects."
+keywords: ["Digital Construction", "DiCon", "building objects", "locations", "materials", "equipment", "construction", "renovation"]
+domains: [built-environment]
+originalSources: ["https://github.com/digitalconstruction/Entities"]
+sources:
+  - url: https://raw.githubusercontent.com/digitalconstruction/Entities/9a77e5c5ad5523719a74a72b7f978fa7e69a870f/v/0.5/entities.ttl
+    sha256: "ab4b632fe24166027a2708960550fd0095e76f26049af885fb4b3fe6b36aedad"
+    size: 74981
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

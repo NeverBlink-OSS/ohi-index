@@ -1,0 +1,27 @@
+namespace: pokemonkg
+name: pokemonkg
+version: "1.0.0"
+language: owl
+syntax: turtle
+roots: [pokemonkg.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Pokémon Ontology"
+authors:
+  - name: "Kevin Haller"
+publishers:
+  - name: "Kevin Haller"
+description: "Ontology covering the Pokémon world as it is presented in games and anime television series."
+keywords: ["Pokémon", "PokémonKG", "video games", "anime", "species", "knowledge graph"]
+domains: [media-and-entertainment]
+originalSources: ["https://pokemonkg.org/", "https://github.com/pokemon-kg/ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/pokemon-kg/ontology/v1.0.0/pokemon.ttl
+    name: pokemonkg.ttl
+    sha256: "b659b80abd3e036727acc34c20326daea69d42fc4094f4c75ca9c1faf49856ac"
+    size: 46298
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

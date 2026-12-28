@@ -1,0 +1,28 @@
+namespace: patxidiaz
+name: the-simpsons
+version: "2026-12-23"
+language: owl
+syntax: rdfxml
+roots: [the-simpsons.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "The Simpsons Ontology"
+authors:
+  - name: "patxidiaz"
+    link: "https://github.com/patxidiaz"
+publishers:
+  - name: "patxidiaz"
+    link: "https://github.com/patxidiaz"
+description: "The Simpsons ontology describes the characters their relationships in \"The Simpsons\" cartoon series."
+keywords: ["The Simpsons", "television series", "animation", "fiction", "characters"]
+domains: [media-and-entertainment]
+originalSources: ["https://github.com/patxidiaz/the-simpsons-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/patxidiaz/the-simpsons-ontology/1e9d0f5c60078f4db647053edac38509a2db9678/the-simpsons.owl
+    sha256: "984914df9f7fc341d5897cea453e33324eb768757553846811cb84057bedb229"
+    size: 59853
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,29 @@
+namespace: obo
+name: ms
+version: "4.2.24"
+language: owl
+syntax: rdfxml
+roots: [ms.owl]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
+dependencies: []
+title: "Mass Spectrometry Ontology (PSI-MS)"
+authors:
+  - name: "HUPO Proteomics Standards Initiative"
+    link: "http://www.psidev.info/"
+publishers:
+  - name: "HUPO Proteomics Standards Initiative"
+    link: "http://www.psidev.info/"
+description: "A structured controlled vocabulary for the annotation of experiments concerned with proteomics mass spectrometry."
+keywords: ["PSI-MS", "Mass Spectrometry Ontology", "mass spectrometry", "proteomics", "mzML", "HUPO-PSI", "instruments", "investigations", "MS experiments", "OBO"]
+domains: [chemistry, science-and-research]
+originalSources: ["https://github.com/HUPO-PSI/psi-ms-CV", "http://www.psidev.info/groups/controlled-vocabularies"]
+sources:
+  - url: https://raw.githubusercontent.com/HUPO-PSI/psi-ms-CV/v4.2.24/psi-ms.owl
+    name: ms.owl
+    sha256: "9a779d6a969e6fe1cb2242d9bd87263998e7cffaaef7eb134745383f224b2671"
+    size: 7923045
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

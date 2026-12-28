@@ -1,0 +1,35 @@
+namespace: obo
+name: rxno
+version: "2026-10-29"
+previous: "2021-12-16"
+language: owl
+syntax: rdfxml
+roots: [rxno.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Name Reaction Ontology (RXNO)"
+authors:
+  - name: "Royal Society of Chemistry"
+    link: "https://www.rsc.org/"
+publishers:
+  - name: "Royal Society of Chemistry"
+    link: "https://www.rsc.org/"
+contributors:
+  - name: "Colin Batchelor"
+  - name: "Philip Strömert"
+  - name: "Johannes Hunold"
+  - name: "Charles Tapley Hoyt"
+  - name: "Noura Rayya"
+description: "Connects organic name reactions to their roles in an organic synthesis and to processes in MOP."
+keywords: ["RXNO", "Name Reaction Ontology", "name reactions", "organic reactions", "organic chemistry", "chemistry and biochemistry", "OBO"]
+domains: [chemistry]
+originalSources: ["https://github.com/rsc-ontology/rxno"]
+sources:
+  - url: https://raw.githubusercontent.com/rsc-ontologies/rxno/v2026-10-29/rxno.owl
+    sha256: "bcf72b06480ec9226238397c157a9b995da38884cf559796a8f7da4a402b07fa"
+    size: 2710835
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

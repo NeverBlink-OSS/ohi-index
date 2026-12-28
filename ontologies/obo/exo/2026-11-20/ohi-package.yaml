@@ -1,0 +1,29 @@
+namespace: obo
+name: exo
+version: "2026-11-20"
+previous: "2025-08-29"
+language: owl
+syntax: rdfxml
+roots: [exo.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Exposure Ontology (ExO)"
+authors:
+  - name: "Comparative Toxicogenomics Database"
+    link: "https://ctdbase.org/"
+publishers:
+  - name: "Comparative Toxicogenomics Database"
+    link: "https://ctdbase.org/"
+description: "Vocabularies for describing exposure data to inform understanding of environmental health."
+keywords: ["ExO", "Exposure Ontology", "exposure science", "environmental health", "toxicology", "epidemiology", "health", "OBO"]
+domains: [health-and-medicine, earth-and-environment]
+originalSources: ["https://github.com/CTDbase/exposure-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/CTDbase/exposure-ontology/v2026-11-20/exo.owl
+    sha256: "0eeccc91355e63f060eb82293683c55c1d28195171e7e627d15129f9ea0701db"
+    size: 207349
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

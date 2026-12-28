@@ -1,0 +1,2073 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix oboInOwl: <http://www.geneontology.org/formats/oboInOwl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+obo:BFO_0000179 a owl:AnnotationProperty ;
+    rdfs:label "BFO OWL specification label"@en ;
+    obo:IAO_0000115 "Relates an entity in the ontology to the name of the variable that is used to represent it in the code that generates the BFO OWL file from the lispy specification."@en ;
+    obo:IAO_0000232 "Really of interest to developers only"@en .
+
+obo:BFO_0000180 a owl:AnnotationProperty ;
+    rdfs:label "BFO CLIF specification label"@en ;
+    obo:IAO_0000115 "Relates an entity in the ontology to the term that is used to represent it in the the CLIF specification of BFO2"@en ;
+    obo:IAO_0000119 "Person:Alan Ruttenberg" ;
+    obo:IAO_0000232 "Really of interest to developers only"@en .
+
+obo:CRO_0000004 a owl:Class ;
+    rdfs:label "translator role" ;
+    obo:IAO_0000115 "Translating words or text from one language to another." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T19:49:51Z"^^xsd:dateTime ;
+    rdfs:subClassOf <http://purl.org/credit/ontology#CREDIT_00000008> .
+
+obo:CRO_0000006 a owl:Class ;
+    rdfs:label "background and literature search role" ;
+    obo:IAO_0000115 "Includes literature searches and contributions to review activities (systematic reviews, scoping reviews, etc.)" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T19:51:01Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000111 .
+
+obo:CRO_0000014 a owl:Class ;
+    rdfs:label "technical documentation role" ;
+    obo:IAO_0000115 "Creation of software documentation." ;
+    obo:IAO_0000118 "software documentation role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:26:05Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000001 .
+
+obo:CRO_0000019 a owl:Class ;
+    rdfs:label "software testing role" ;
+    obo:IAO_0000115 "Verification that software meets requirements; validation that software meets users' needs, identification of software bugs, assessment of software performance and usability." ;
+    obo:IAO_0000118 "Software Quality Assurance Role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:26:00Z"^^xsd:dateTime ;
+    rdfs:subClassOf <http://purl.org/credit/ontology#CREDIT_00000009> .
+
+obo:CRO_0000022 a owl:Class ;
+    rdfs:label "policy development role" ;
+    obo:IAO_0000115 "Policy development generally involves research, analysis, consultation and synthesis of information to produce recommendations for action by an individual or an organization. It should also involve an evaluation of options against a set of criteria used to assess each option." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:04:29Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:CRO_0000025 a owl:Class ;
+    rdfs:label "regulatory and compliance role" ;
+    obo:IAO_0000115 "Manage regulatory and compliance issues for the research project." ;
+    obo:IAO_0000118 "regulatory administration role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:05:56Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000078 .
+
+obo:CRO_0000027 a owl:Class ;
+    rdfs:label "curator role" ;
+    obo:IAO_0000115 "Management activities to annotate, maintain, research, and preserve physical objects to maximize their use for research and education now and into the future." ;
+    obo:IAO_0000234 "https://orcid.org/0000-0002-2908-3327" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:subClassOf obo:CRO_0000023 .
+
+obo:CRO_0000031 a owl:Class ;
+    rdfs:label "team management role" ;
+    obo:IAO_0000115 "Coordination of diverse team members, often across different disciplines and locations." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:06:26Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000078 .
+
+obo:CRO_0000045 a owl:Class ;
+    rdfs:label "training material role" ;
+    obo:IAO_0000115 "An educational role in which a person develops educational or training materials that are intended to transfer knowledge, for use in a classroom, indpendent learning or other settings." ;
+    obo:IAO_0000118 "educational material development role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:15:18Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000016 .
+
+obo:CRO_0000046 a owl:Class ;
+    rdfs:label "training program development role" ;
+    obo:IAO_0000115 "An educational role in which a person participates in the development of an educational program, designed for learners to achieve a set of compentencies around a given topic or area of focus." ;
+    obo:IAO_0000118 "educational program development role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:15:23Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000016 .
+
+obo:CRO_0000055 a owl:Class ;
+    rdfs:label "study design role" ;
+    obo:IAO_0000115 "Detailed design of study components including data collection, analysis, and dissemination." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:20:06Z"^^xsd:dateTime ;
+    rdfs:subClassOf <http://purl.org/credit/ontology#CREDIT_00000006> .
+
+obo:CRO_0000060 a owl:Class ;
+    rdfs:label "code review role" ;
+    obo:IAO_0000115 "Examination of software code to identify build-breaking changes prior to acceptance into a codebase." ;
+    obo:IAO_0000118 "software code review role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:25:30Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000101,
+        <http://purl.org/credit/ontology#CREDIT_00000009> .
+
+obo:CRO_0000061 a owl:Class ;
+    rdfs:label "obsolete computer programming role" ;
+    obo:IAO_0000115 "Algorithm development and implementation of software in a computer programming language." ;
+    obo:IAO_0100001 obo:CRO_0000064 ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:25:35Z"^^xsd:dateTime ;
+    rdfs:subClassOf owl:Thing ;
+    owl:deprecated true .
+
+obo:CRO_0000062 a owl:Class ;
+    rdfs:label "software architecture role" ;
+    obo:IAO_0000115 "Creation of high-level structures of a software system." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:25:40Z"^^xsd:dateTime ;
+    rdfs:subClassOf <http://purl.org/credit/ontology#CREDIT_00000009> .
+
+obo:CRO_0000065 a owl:Class ;
+    rdfs:label "project management role" ;
+    obo:IAO_0000115 "Planning, management, and monitoring of projects." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:25:55Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000078 .
+
+obo:CRO_0000071 a owl:Class ;
+    rdfs:label "contributorship" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-15T16:29:43Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000070 .
+
+obo:CRO_0000072 a owl:Class ;
+    rdfs:label "data transformation role" ;
+    obo:IAO_0000115 "Aggregation, integration, manipulation of data." ;
+    obo:IAO_0000118 "data manipulation role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-10-01T20:32:37Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000015 .
+
+obo:CRO_0000074 a owl:Class ;
+    rdfs:label "data validation role" ;
+    obo:IAO_0000115 "Verification, whether as a part of the activity or separate, of the overall replication/reproducibility of results/experiments and other research outputs." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-10-01T20:35:43Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000015 .
+
+obo:CRO_0000075 a owl:Class ;
+    rdfs:label "educational training role" ;
+    obo:IAO_0000118 "formal training role" ;
+    obo:IAO_0100001 obo:CRO_0000047 ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-10-01T20:42:52Z"^^xsd:dateTime ;
+    rdfs:subClassOf owl:Thing ;
+    owl:deprecated true .
+
+obo:CRO_0000077 a owl:Class ;
+    rdfs:label "systems administration role" ;
+    obo:IAO_0100001 obo:CRO_0000051 ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-10-01T20:44:21Z"^^xsd:dateTime ;
+    rdfs:subClassOf owl:Thing ;
+    owl:deprecated true .
+
+obo:CRO_0000080 a owl:Class ;
+    rdfs:label "obsolete program administration role" ;
+    obo:IAO_0000115 "An infrastructure role that is accountable for management and coordination of a program, to help achieve the program goals." ;
+    obo:IAO_0100001 <http://purl.org/credit/ontology#CREDIT_00000007> ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-10-01T20:48:37Z"^^xsd:dateTime ;
+    rdfs:subClassOf owl:Thing ;
+    owl:deprecated true .
+
+obo:CRO_0000082 a owl:Class ;
+    rdfs:label "supervisory role" ;
+    obo:IAO_0000115 "Oversight and leadership responsibility for the research activity planning and execution, including mentorship external to the core team." ;
+    obo:IAO_0100001 <http://purl.org/credit/ontology#CREDIT_00000010> ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-10-01T20:49:54Z"^^xsd:dateTime ;
+    rdfs:subClassOf owl:Thing ;
+    owl:deprecated true .
+
+obo:CRO_0000084 a owl:Class ;
+    rdfs:label "outreach materials development role" ;
+    obo:IAO_0000115 "A communication role that involves development or production of materials, such as brochures, websites, flyers, presentations, etc., for the purposes of promotion of a entity, like a project, group or organization." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-10-01T20:56:18Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000007 .
+
+obo:CRO_0000086 a owl:Class ;
+    rdfs:label "research conceptualization role" ;
+    obo:IAO_0000118 "Ideas; formulation or evolution of overarching research goals and aims." ;
+    obo:IAO_0100001 <http://purl.org/credit/ontology#CREDIT_00000001> ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-10-01T20:57:53Z"^^xsd:dateTime ;
+    rdfs:subClassOf owl:Thing ;
+    owl:deprecated true .
+
+obo:CRO_0000088 a owl:Class ;
+    rdfs:label "original draft preparation role" ;
+    obo:IAO_0000115 "Creation and/or presentation of the published work, specifically writing the initial draft (including substantive translation)." ;
+    obo:IAO_0100001 <http://purl.org/credit/ontology#CREDIT_00000013> ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-10-01T21:03:36Z"^^xsd:dateTime ;
+    rdfs:subClassOf owl:Thing ;
+    owl:deprecated true .
+
+obo:CRO_0000089 a owl:Class ;
+    rdfs:label "lay summary role" ;
+    obo:IAO_0000115 "A role in which one provides a summary of a research output, such as a journal article, that is understandable by a lay person or non-expert audience." ;
+    obo:IAO_0000118 "lay synthesis of research output role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-10-01T21:04:14Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000001 .
+
+obo:CRO_0000094 a owl:Class ;
+    rdfs:label "primary collector role" ;
+    obo:IAO_0000115 "In botany, this is the collector listed first for a particular specimen. Each specimen has one primary collector. The primary collector assigns a number to that specimen from his/her own number series." ;
+    obo:IAO_0000234 "http://orcid.org/0000-0002-2908-3327" ;
+    oboInOwl:created_by <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:subClassOf obo:CRO_0000093 .
+
+obo:CRO_0000095 a owl:Class ;
+    rdfs:label "grant peer review role" ;
+    obo:IAO_0000115 "Evaluation of grant applications by others working in the same field." ;
+    obo:IAO_0000234 "https://orcid.org/0000-0001-9114-8737" ;
+    oboInOwl:created_by <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:subClassOf obo:CRO_0000101 .
+
+obo:CRO_0000096 a owl:Class ;
+    rdfs:label "acquisition role" ;
+    obo:IAO_0000115 "Selecting, ordering, and receiving materials or physical objects for research, scholarly, library or archival collections." ;
+    obo:IAO_0000234 "https://orcid.org/0000-0002-2908-3327" ;
+    oboInOwl:created_by <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:subClassOf obo:CRO_0000028 .
+
+obo:CRO_0000110 a owl:Class ;
+    rdfs:label "community research partner" ;
+    obo:IAO_0000234 "https://orcid.org/0000-0001-8420-5254" ;
+    oboInOwl:created_by <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:subClassOf <http://purl.org/credit/ontology#CREDIT_00000005> .
+
+obo:IAO_0000111 a owl:AnnotationProperty ;
+    rdfs:label "editor preferred term"@en ;
+    obo:IAO_0000111 "editor preferred term"@en ;
+    obo:IAO_0000114 obo:IAO_0000122 ;
+    obo:IAO_0000115 "The concise, meaningful, and human-friendly name for a class or property preferred by the ontology developers. (US-English)"@en ;
+    obo:IAO_0000117 "PERSON:Daniel Schober"@en ;
+    obo:IAO_0000119 "GROUP:OBI:<http://purl.obolibrary.org/obo/obi>"@en ;
+    rdfs:isDefinedBy obo:iao.owl .
+
+obo:IAO_0000112 a owl:AnnotationProperty ;
+    rdfs:label "example of usage"@en ;
+    obo:IAO_0000111 "example"@en ;
+    obo:IAO_0000114 obo:IAO_0000122 ;
+    obo:IAO_0000115 "A phrase describing how a term should be used and/or a citation to a work which uses it. May also include other kinds of examples that facilitate immediate understanding, such as widely know prototypes or instances of a class, or cases where a relation is said to hold."@en ;
+    obo:IAO_0000117 "PERSON:Daniel Schober"@en ;
+    obo:IAO_0000119 "GROUP:OBI:<http://purl.obolibrary.org/obo/obi>"@en ;
+    rdfs:isDefinedBy obo:iao.owl .
+
+obo:IAO_0000114 a owl:AnnotationProperty ;
+    rdfs:label "has curation status"@en ;
+    obo:IAO_0000111 "has curation status"@en ;
+    obo:IAO_0000117 "PERSON:Alan Ruttenberg"@en,
+        "PERSON:Bill Bug"@en,
+        "PERSON:Melanie Courtot"@en ;
+    obo:IAO_0000119 "OBI_0000281"@en .
+
+obo:IAO_0000117 a owl:AnnotationProperty ;
+    rdfs:label "term editor"@en ;
+    obo:IAO_0000111 "term editor"@en ;
+    obo:IAO_0000114 obo:IAO_0000122 ;
+    obo:IAO_0000115 "Name of editor entering the term in the file. The term editor is a point of contact for information regarding the term. The term editor may be, but is not always, the author of the definition, which may have been worked upon by several people"@en ;
+    obo:IAO_0000116 "20110707, MC: label update to term editor and definition modified accordingly. See https://github.com/information-artifact-ontology/IAO/issues/115."@en ;
+    obo:IAO_0000117 "PERSON:Daniel Schober"@en ;
+    obo:IAO_0000119 "GROUP:OBI:<http://purl.obolibrary.org/obo/obi>"@en ;
+    rdfs:isDefinedBy obo:iao.owl .
+
+obo:IAO_0000118 a owl:AnnotationProperty ;
+    rdfs:label "alternative term"@en ;
+    obo:IAO_0000111 "alternative term"@en ;
+    obo:IAO_0000114 obo:IAO_0000125 ;
+    obo:IAO_0000115 "An alternative name for a class or property which means the same thing as the preferred name (semantically equivalent)"@en ;
+    obo:IAO_0000117 "PERSON:Daniel Schober"@en ;
+    obo:IAO_0000119 "GROUP:OBI:<http://purl.obolibrary.org/obo/obi>"@en ;
+    rdfs:isDefinedBy obo:iao.owl .
+
+obo:IAO_0000119 a owl:AnnotationProperty ;
+    rdfs:label "definition source"@en ;
+    obo:IAO_0000111 "definition source"@en ;
+    obo:IAO_0000114 obo:IAO_0000122 ;
+    obo:IAO_0000115 "formal citation, e.g. identifier in external database to indicate / attribute source(s) for the definition. Free text indicate / attribute source(s) for the definition. EXAMPLE: Author Name, URI, MeSH Term C04, PUBMED ID, Wiki uri on 31.01.2007"@en ;
+    obo:IAO_0000117 "PERSON:Daniel Schober"@en ;
+    obo:IAO_0000119 "Discussion on obo-discuss mailing-list, see http://bit.ly/hgm99w"^^xsd:string,
+        "GROUP:OBI:<http://purl.obolibrary.org/obo/obi>"@en ;
+    rdfs:isDefinedBy obo:iao.owl .
+
+obo:IAO_0000230 a obo:IAO_0000225,
+        owl:NamedIndividual ;
+    rdfs:label "other"@en ;
+    obo:IAO_0000116 "This is to be used if none of the existing instances cover the reason for obsolescence. An editor note should indicate this new reason."@en,
+        "We expect to be able to mine these new reasons and add instances as required."@en ;
+    owl:deprecated true .
+
+obo:IAO_0000232 a owl:AnnotationProperty ;
+    rdfs:label "curator note"@en ;
+    obo:IAO_0000111 "curator note"@en ;
+    obo:IAO_0000114 obo:IAO_0000122 ;
+    obo:IAO_0000115 "An administrative note of use for a curator but of no use for a user"@en ;
+    obo:IAO_0000117 "PERSON:Alan Ruttenberg"@en ;
+    rdfs:isDefinedBy obo:iao.owl .
+
+obo:IAO_0000234 a owl:AnnotationProperty ;
+    rdfs:label "ontology term requester",
+        "ontology term requester"@en ;
+    obo:IAO_0000114 obo:IAO_0000125 ;
+    obo:IAO_0000115 "The name of the person, project, or organization that motivated inclusion of an ontology term by requesting its addition." ;
+    obo:IAO_0000117 "Person: Jie Zheng, Chris Stoeckert, Alan Ruttenberg" ;
+    obo:IAO_0000119 "Person: Jie Zheng, Chris Stoeckert, Alan Ruttenberg" ;
+    rdfs:comment "The 'term requester' can credit the person, organization or project who request the ontology term." .
+
+obo:IAO_0000412 a owl:AnnotationProperty ;
+    rdfs:label "imported from"@en ;
+    obo:IAO_0000111 "imported from"@en ;
+    obo:IAO_0000114 obo:IAO_0000125 ;
+    obo:IAO_0000115 "For external terms/classes, the ontology from which the term was imported"@en ;
+    obo:IAO_0000117 "PERSON:Alan Ruttenberg"@en,
+        "PERSON:Melanie Courtot"@en ;
+    obo:IAO_0000119 "GROUP:OBI:<http://purl.obolibrary.org/obo/obi>"@en ;
+    rdfs:isDefinedBy obo:iao.owl .
+
+obo:IAO_0010000 a owl:AnnotationProperty ;
+    rdfs:label "has axiom label"@en ;
+    obo:IAO_0000111 "has axiom id"@en ;
+    obo:IAO_0000117 "Person:Alan Ruttenberg"@en ;
+    obo:IAO_0000119 "Person:Alan Ruttenberg"@en ;
+    obo:IAO_0000600 "A URI that is intended to be unique label for an axiom used for tracking change to the ontology. For an axiom expressed in different languages, each expression is given the same URI"@en ;
+    rdfs:isDefinedBy obo:iao.owl .
+
+obo:IAO_0100001 a owl:AnnotationProperty ;
+    rdfs:label "term replaced by",
+        "term replaced by"@en ;
+    obo:IAO_0000111 "term replaced by"@en ;
+    obo:IAO_0000114 obo:IAO_0000125 ;
+    obo:IAO_0000115 "Add as annotation triples in the granting ontology"@en,
+        "Use on obsolete terms, relating the term to another term that can be used as a substitute"@en ;
+    obo:IAO_0000117 "Person:Alan Ruttenberg"@en ;
+    obo:IAO_0000119 "Person:Alan Ruttenberg"@en .
+
+obo:RO_0001900 a owl:AnnotationProperty ;
+    rdfs:label "temporal interpretation"@en ;
+    foaf:page "https://github.com/oborel/obo-relations/wiki/ROAndTime"^^xsd:anyURI .
+
+obo:cro.owl a owl:Ontology ;
+    rdfs:comment "Contributor Role Ontology" ;
+    owl:imports <http://purl.obolibrary.org/obo/bfo/2019-08-26/bfo.owl> ;
+    owl:versionIRI <http://purl.obolibrary.org/obo/cro/releases/2019-12-11/cro.owl> .
+
+<http://purl.org/credit/ontology#CREDIT_00000002> a owl:Class ;
+    rdfs:label "data curation role"@en ;
+    obo:IAO_0000111 "data curation role" ;
+    obo:IAO_0000114 "http://purl.obolibrary.org/obo/IAO_0000120" ;
+    obo:IAO_0000115 "Management activities to annotate (produce metadata), scrub data and maintain research data (including software code, where it is necessary for interpreting the data itself) for initial use and later re-use." ;
+    obo:IAO_0000117 "https://orcid.org/0000-0001-5059-4132" ;
+    obo:IAO_0000119 "http://dictionary.casrai.org/Contributor_Roles/Data_curation" ;
+    obo:IAO_0000412 "http://purl.org/credit/ontology" ;
+    oboInOwl:hasDbXref "f93e0f44-f2a4-4ea1-824a-4e0853b05c9d" ;
+    rdfs:subClassOf obo:CRO_0000015 .
+
+<http://purl.org/credit/ontology#CREDIT_00000004> a owl:Class ;
+    rdfs:label "funding acquisition role"@en ;
+    obo:IAO_0000111 "funding acquisition role" ;
+    obo:IAO_0000114 "http://purl.obolibrary.org/obo/IAO_0000120" ;
+    obo:IAO_0000115 "Acquisition of the financial support for the project leading to this publication." ;
+    obo:IAO_0000117 "https://orcid.org/0000-0001-5059-4132" ;
+    obo:IAO_0000118 "grant acquisition role" ;
+    obo:IAO_0000119 "http://dictionary.casrai.org/Contributor_Roles/Funding_acquisition" ;
+    obo:IAO_0000412 "http://purl.org/credit/ontology" ;
+    oboInOwl:hasDbXref "34ff6d68-132f-4438-a1f4-fba61ccf364" ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+<http://purl.org/credit/ontology#CREDIT_00000011> a owl:Class ;
+    rdfs:label "validation role"@en ;
+    obo:IAO_0000111 "validation role" ;
+    obo:IAO_0000114 "http://purl.obolibrary.org/obo/IAO_0000120" ;
+    obo:IAO_0000115 "Verification, whether as a part of the activity or separate, of the overall replication/reproducibility of results/experiments and other research outputs." ;
+    obo:IAO_0000117 "https://orcid.org/0000-0001-5059-4132" ;
+    obo:IAO_0000119 "http://dictionary.casrai.org/Contributor_Roles/Validation" ;
+    obo:IAO_0000412 "http://purl.org/credit/ontology" ;
+    oboInOwl:hasDbXref "4b1bf348-faf2-4fc4-bd66-4cd3a84b9d44" ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+<http://purl.org/credit/ontology#CREDIT_00000014> a owl:Class ;
+    rdfs:label "writing review and editing role"@en ;
+    obo:IAO_0000111 "writing review and editing role" ;
+    obo:IAO_0000114 "http://purl.obolibrary.org/obo/IAO_0000123" ;
+    obo:IAO_0000115 "Preparation, creation and/or presentation of the published work by those from the original research group, specifically critical review, commentary or revision – including pre- or post-publication stages." ;
+    obo:IAO_0000117 "https://orcid.org/0000-0001-5059-4132" ;
+    obo:IAO_0000119 "http://dictionary.casrai.org/Contributor_Roles/Writing_%E2%80%93_review_%26_editing" ;
+    obo:IAO_0000412 "http://purl.org/credit/ontology" ;
+    oboInOwl:hasDbXref "d3aead86-f2a2-47f7-bb99-79de6421164d" ;
+    rdfs:subClassOf obo:CRO_0000001 .
+
+dc:creator a owl:AnnotationProperty .
+
+dc:date a owl:AnnotationProperty .
+
+oboInOwl:created_by a owl:AnnotationProperty .
+
+oboInOwl:hasDbXref a owl:AnnotationProperty .
+
+oboInOwl:hasSynonym a owl:AnnotationProperty .
+
+foaf:page a owl:AnnotationProperty .
+
+obo:CRO_0000003 a owl:Class ;
+    rdfs:label "figure development role" ;
+    obo:IAO_0000115 "Preparation, creation and/or presentation of figures for a manuscript, presentation or other use." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T19:49:22Z"^^xsd:dateTime ;
+    rdfs:subClassOf <http://purl.org/credit/ontology#CREDIT_00000012> .
+
+obo:CRO_0000009 a owl:Class ;
+    rdfs:label "obsolete networking facilitation role" ;
+    obo:IAO_0000115 "A communication role that encompasses facilitate co-operation between people or organizations." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T19:52:02Z"^^xsd:dateTime ;
+    rdfs:subClassOf owl:Thing ;
+    owl:deprecated true .
+
+obo:CRO_0000010 a owl:Class ;
+    rdfs:label "obsolete marketing role" ;
+    obo:IAO_0000115 "A communication role that involves the activity, set of institutions, and processes for creating, communicating, delivering, and exchanging offerings that have value for customers, clients, partners, and society at large." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T19:52:12Z"^^xsd:dateTime ;
+    rdfs:subClassOf owl:Thing ;
+    owl:deprecated true .
+
+obo:CRO_0000012 a owl:Class ;
+    rdfs:label "graphic design role" ;
+    obo:IAO_0000115 "A communication role that utilizes the art or profession of using design elements (such as typography and images) to convey information, create visualizations, or create an effect." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T19:52:27Z"^^xsd:dateTime ;
+    rdfs:subClassOf <http://purl.org/credit/ontology#CREDIT_00000012> .
+
+obo:CRO_0000018 a owl:Class ;
+    rdfs:label "obsolete information technology systems role" ;
+    obo:IAO_0000115 "A role that involves the development, management, and use of computer-based information systems." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T19:56:05Z"^^xsd:dateTime ;
+    rdfs:subClassOf owl:Thing ;
+    owl:deprecated true .
+
+obo:CRO_0000020 a owl:Class ;
+    rdfs:label "intellectual property role" ;
+    obo:IAO_0000115 "A role related to creations of the mind, such as inventions; literary and artistic works; designs; and symbols, names and images used in commerce. from." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T19:56:34Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000078 .
+
+obo:CRO_0000033 a owl:Class ;
+    rdfs:label "obsolete data aggregation role" ;
+    obo:IAO_0000115 "The compiling of information with intent to prepare combined datasets for data processing." ;
+    obo:IAO_0100001 obo:CRO_0000036 ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:11:23Z"^^xsd:dateTime ;
+    rdfs:subClassOf owl:Thing ;
+    owl:deprecated true .
+
+obo:CRO_0000035 a owl:Class ;
+    rdfs:label "statistical analysis role" ;
+    obo:IAO_0000115 "Statistical aspects of research, including data collection, organization, analysis, interpretation and presentation of data from surveys and experiments" ;
+    obo:IAO_0000118 "statistical data analysis role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:11:35Z"^^xsd:dateTime ;
+    rdfs:subClassOf <http://purl.org/credit/ontology#CREDIT_00000003> .
+
+obo:CRO_0000038 a owl:Class ;
+    rdfs:label "metadata role" ;
+    obo:IAO_0000115 "The annotation of data with descriptive information that describes the data (metadata), with the goal of making the data more usuable or reusable for future use." ;
+    obo:IAO_0000118 "metadata application role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:11:50Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000015 .
+
+obo:CRO_0000039 a owl:Class ;
+    rdfs:label "data entry role" ;
+    obo:IAO_0000115 "The process of inputting data into a computerized form." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:11:54Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000015 .
+
+obo:CRO_0000040 a owl:Class ;
+    rdfs:label "data integration role" ;
+    obo:IAO_0000115 "The process of combining data from different sources to provide a standardized or unified view." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:12:00Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000015 .
+
+obo:CRO_0000041 a owl:Class ;
+    rdfs:label "data modeling role" ;
+    obo:IAO_0000115 "The process of creating a data model for an information system by applying certain formal techniques." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:12:07Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000015 .
+
+obo:CRO_0000042 a owl:Class ;
+    rdfs:label "data quality assurance role" ;
+    obo:IAO_0000115 "A procedure intended to verify the efficiency and reliability of data." ;
+    obo:IAO_0000118 "Data Scrubbing Role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:12:14Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000015 .
+
+obo:CRO_0000043 a owl:Class ;
+    rdfs:label "obsolete data standards developer role" ;
+    obo:IAO_0000115 "The process of creating data standards, which are the rules by which data are described and recorded in order to share, exchange, and understand data. Examples include development of an ontology, terminology, code lists, etc." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:12:25Z"^^xsd:dateTime ;
+    rdfs:subClassOf owl:Thing ;
+    owl:deprecated true .
+
+obo:CRO_0000048 a owl:Class ;
+    rdfs:label "hardware role" ;
+    obo:IAO_0000115 "An information technology systems role that specifically focuses on the computer hardware, the physical components of a computer system." ;
+    obo:IAO_0000118 "hardware systems role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:17:16Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:CRO_0000049 a owl:Class ;
+    rdfs:label "obsolete software systems role" ;
+    obo:IAO_0000115 "An information technology systems role that specifically focuses on the computer software, the non-tangible executable component of a computer." ;
+    obo:IAO_0100001 <http://purl.org/credit/ontology#CREDIT_00000009> ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:17:20Z"^^xsd:dateTime ;
+    rdfs:subClassOf owl:Thing ;
+    owl:deprecated true .
+
+obo:CRO_0000050 a owl:Class ;
+    rdfs:label "database administrator role" ;
+    obo:IAO_0000115 "A role usually within the Information Technology department, charged with the creation, maintenance, backups, querying, tuning, user rights assignment and security of an organization's databases." ;
+    obo:IAO_0000118 "database administration role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:17:25Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000108 .
+
+obo:CRO_0000053 a owl:Class ;
+    rdfs:label "protocol creation role" ;
+    obo:IAO_0000115 "A methodology role that involves creation of a detailed plan of a scientific or medical experiment, treatment, or procedure." ;
+    obo:IAO_0000118 "protocol development role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:19:56Z"^^xsd:dateTime ;
+    rdfs:subClassOf <http://purl.org/credit/ontology#CREDIT_00000006> .
+
+obo:CRO_0000054 a owl:Class ;
+    rdfs:label "obsolete standard operating procedure development role" ;
+    obo:IAO_0000115 "A methodology role that involves the development or creation of an established or prescribed methods to be followed routinely for the performance of designated operations or in designated situations." ;
+    obo:IAO_0100001 obo:CRO_0000052 ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:20:02Z"^^xsd:dateTime ;
+    rdfs:subClassOf owl:Thing ;
+    owl:deprecated true .
+
+obo:CRO_0000056 a owl:Class ;
+    rdfs:label "technique development role" ;
+    obo:IAO_0000115 "A methodology role that involves the creation or refinement of a manner or method by which an activity is performed." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:20:11Z"^^xsd:dateTime ;
+    rdfs:subClassOf <http://purl.org/credit/ontology#CREDIT_00000006> .
+
+obo:CRO_0000057 a owl:Class ;
+    rdfs:label "device development role" ;
+    obo:IAO_0000115 "A role charged with conceptualization, design, development and marketing of complex equipment." ;
+    obo:IAO_0000118 "instrument development role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:23:39Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000026 .
+
+obo:CRO_0000058 a owl:Class ;
+    rdfs:label "equipment technician role" ;
+    obo:IAO_0000115 "A person that is responsible for operating equipment or instrumentation and/or that ensures equipment is well-maintained, properly configured, and safely functional." ;
+    obo:IAO_0000118 "instrument technician role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:23:44Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000026 .
+
+obo:CRO_0000059 a owl:Class ;
+    rdfs:label "survey and questionnaire development role" ;
+    obo:IAO_0000115 "Creation or refinement of a survey or questionnaire, a list of questions aimed at extracting specific data from a particular group of people." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:23:49Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000106 .
+
+obo:CRO_0000063 a owl:Class ;
+    rdfs:label "software design role" ;
+    obo:IAO_0000115 "Creation of low-level software component and algorithm design." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:25:45Z"^^xsd:dateTime ;
+    rdfs:subClassOf <http://purl.org/credit/ontology#CREDIT_00000009> .
+
+obo:CRO_0000064 a owl:Class ;
+    rdfs:label "software engineering role" ;
+    obo:IAO_0000115 "Systematic application of scientific and technological knowledge, methods, and experience to the design, implementation, testing, and documentation of software." ;
+    obo:IAO_0000118 "computer programming role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:25:49Z"^^xsd:dateTime ;
+    rdfs:subClassOf <http://purl.org/credit/ontology#CREDIT_00000009> .
+
+obo:CRO_0000067 a owl:Class ;
+    rdfs:label "archivist role" ;
+    obo:IAO_0000115 "A professional who assesses, collects, organizes, preserves, maintains control over, and provides access to information determined to have long-term value." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-15T16:25:54Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000023 .
+
+obo:CRO_0000068 a owl:Class ;
+    rdfs:label "conservator role" ;
+    obo:IAO_0000115 "A person responsible for the preservation of artistic and cultural artifacts." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-15T16:26:00Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000023 .
+
+obo:CRO_0000069 a owl:Class ;
+    rdfs:label "digital preservation role" ;
+    obo:IAO_0000115 "A role that includes the formal endeavor to ensure that digital information of continuing value remains accessible, trustworthy, and usable." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-15T16:26:05Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000023 .
+
+obo:CRO_0000070 a owl:Class ;
+    rdfs:label "relationship" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-15T16:29:29Z"^^xsd:dateTime ;
+    rdfs:subClassOf owl:Thing .
+
+obo:CRO_0000073 a owl:Class ;
+    rdfs:label "standards development role" ;
+    obo:IAO_0000115 "The process of creating standards, which aare an established norm or requirement in regard to technical systems. It is usually a formal document that establishes uniform engineering or technical criteria, methods, processes, and practices." ;
+    obo:IAO_0000118 "standard development role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-10-01T20:33:58Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:CRO_0000076 a owl:Class ;
+    rdfs:label "obsolete IT hardware systems design and implementation role" ;
+    obo:IAO_0000115 "A role that includes the design and implementation of the physical components of a computer system." ;
+    obo:IAO_0000118 "information technology hardware systems design and implementation role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-10-01T20:43:37Z"^^xsd:dateTime ;
+    rdfs:subClassOf owl:Thing ;
+    owl:deprecated true .
+
+obo:CRO_0000079 a owl:Class ;
+    rdfs:label "project, policy or program evaluation role" ;
+    obo:IAO_0000115 "Evaluation is a systematic method for collecting, analyzing, and using information to answer questions about projects, policies and programs, particularly about their effectiveness and efficiency." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-10-01T20:48:24Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000078 .
+
+obo:CRO_0000081 a owl:Class ;
+    rdfs:label "coordination role" ;
+    obo:IAO_0000115 "The organization of the different elements needed to implement a study." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-10-01T20:49:10Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000078 .
+
+obo:CRO_0000083 a owl:Class ;
+    rdfs:label "community engagement role" ;
+    obo:IAO_0000115 "A communication role which involves the dynamic relational process that facilitates communication, interaction, involvement, and exchange between an organization and a community for a range of social and organizational outcomes." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-10-01T20:55:22Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000007 .
+
+obo:CRO_0000085 a owl:Class ;
+    rdfs:label "obsolete participant recruitment role" ;
+    obo:IAO_0000115 "Role that involves identifying eligible participants, explaining the study to potential participants, recruiting an adequate sample based on study goals and design, obtaining informed consent/maintaining ethical standards, and retaining participants until study completion." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-10-01T20:57:17Z"^^xsd:dateTime ;
+    rdfs:subClassOf owl:Thing ;
+    owl:deprecated true .
+
+obo:CRO_0000087 a owl:Class ;
+    rdfs:label "technician role" ;
+    obo:IAO_0000115 "One who is proficient in the relevant skill and technique, with a relatively practical understanding of the theoretical principles." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-10-01T20:58:59Z"^^xsd:dateTime ;
+    rdfs:subClassOf <http://purl.org/credit/ontology#CREDIT_00000005> .
+
+obo:CRO_0000090 a owl:Class ;
+    rdfs:label "obsolete website maintenance role" ;
+    obo:IAO_0000115 "A method or steps that maintain, update content, clean up, or repair a website." ;
+    obo:IAO_0100001 obo:CRO_0000008 ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-10-01T21:13:13Z"^^xsd:dateTime ;
+    rdfs:subClassOf owl:Thing ;
+    owl:deprecated true .
+
+obo:CRO_0000091 a owl:Class ;
+    rdfs:label "technical writing role" ;
+    obo:IAO_0000115 "A documentation role that involves preparation of instruction manuals, journal articles, and other supporting documents to communicate complex and technical information more easily." ;
+    oboInOwl:created_by <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:subClassOf obo:CRO_0000011 .
+
+obo:CRO_0000092 a owl:Class ;
+    rdfs:label "requirements analysis role" ;
+    obo:IAO_0000115 "The tasks that go into determining the needs or conditions to meet for a new or altered software product or project, taking account of the possibly conflicting requirements of the various stakeholders, analyzing, documenting, validating and managing software or system requirements." ;
+    oboInOwl:created_by <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:subClassOf <http://purl.org/credit/ontology#CREDIT_00000009> .
+
+obo:CRO_0000093 a owl:Class ;
+    rdfs:label "specimen collection role" ;
+    obo:IAO_0000115 "Obtaining a material entity for potential use as an input during an investigation." ;
+    obo:IAO_0000234 "https://orcid.org/0000-0002-2908-3327" ;
+    oboInOwl:created_by <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:subClassOf obo:CRO_0000028 .
+
+obo:CRO_0000097 a owl:Class ;
+    rdfs:label "funding source role" ;
+    obo:IAO_0000115 "The person or organization that provides money for a particular purpose, such as a grant to perform research." ;
+    obo:IAO_0000118 "funder role" ;
+    oboInOwl:created_by <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:CRO_0000098 a owl:Class ;
+    rdfs:label "discovery role" ;
+    obo:IAO_0000115 "The person or organization that is responsible for a new or novel discovery, i.e., the process of finding information, a place, or an object, especially for the first time, or the thing that is found. For example, a researcher discovering a new gene mutation that contributes to a disease." ;
+    oboInOwl:created_by <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:CRO_0000099 a owl:Class ;
+    rdfs:label "patient advocate role" ;
+    obo:IAO_0000115 "A person or organization who helps guide a patient through the healthcare system. This includes help going through the screening, diagnosis, treatment (including clinical trials), and follow-up of a medical condition, such as cancer." ;
+    oboInOwl:created_by <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:CRO_0000100 a owl:Class ;
+    rdfs:label "presenter role" ;
+    obo:IAO_0000115 "Oral presentation intended to present information or teach people about a particular subject, such as a talk or poster presentation at a conference." ;
+    obo:IAO_0000118 "lecture role",
+        "lecturer role",
+        "presentation role",
+        "speaker role" ;
+    oboInOwl:created_by <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:CRO_0000102 a owl:Class ;
+    rdfs:label "advisory role" ;
+    obo:IAO_0000115 "A role that involves giving advice in a particular field." ;
+    obo:IAO_0000234 "https://orcid.org/0000-0001-8420-5254" ;
+    oboInOwl:created_by <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:CRO_0000103 a owl:Class ;
+    rdfs:label "modifier role" ;
+    obo:IAO_0000115 "A role that is realized through the modification of an existing artifact (e.g. adding or removing content to/from a document, updating information in a data record, fixing errors in a manuscript, etc.)" ;
+    obo:IAO_0000118 "updater role" ;
+    obo:IAO_0000234 "https://orcid.org/0000-0002-1048-5019" ;
+    oboInOwl:created_by <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:comment "The nature of a modification will vary depending on the type of artifact being modified, and more specific terms may exist in the CRO to describe certain types of modification." ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:CRO_0000104 a owl:Class ;
+    rdfs:label "acceptor role" ;
+    obo:IAO_0000115 "A role that is realized through the act of formally accepting an artifact for inclusion in some larger resource (e.g. database, registry, collection, etc.)" ;
+    obo:IAO_0000234 "https://orcid.org/0000-0002-1048-5019" ;
+    oboInOwl:created_by <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:comment "An agent accepting an artifact possesses the authority to decide if it belongs in a particular resource or collection. This agent may or may not also have directly evaluated it themselves - but if they did, an 'evaluator role' could additionally be captured." ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:CRO_0000105 a owl:Class ;
+    rdfs:label "submitter role" ;
+    obo:IAO_0000115 "A role that is realized through the act of formally submitting or depositing an artifact to be included in some larger resource (e.g. database, registry, collection, etc.)" ;
+    obo:IAO_0000118 "depositor role" ;
+    obo:IAO_0000234 "https://orcid.org/0000-0002-1048-5019" ;
+    oboInOwl:created_by <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:comment "An agent submitting an artifact may or may not also have contributed to its creation. If they did, and additional ‘creator role’ can be applied." ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:CRO_0000107 a owl:Class ;
+    rdfs:label "creator role" ;
+    obo:IAO_0000115 "A role used to indicate that an agent was the creator of an artifact (i.e. had significant or sole responsibility for its initial generation)." ;
+    obo:IAO_0000234 "https://orcid.org/0000-0002-1048-5019" ;
+    oboInOwl:created_by <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:comment "This is a generic role to be used when a more specific term suitable for the contribution scenario is not available or warranted. For example, the 'author role' term describes creator roles for published works, and should be used to describe creation of things like books or journal articles." ;
+    rdfs:subClassOf obo:CRO_0000023 .
+
+obo:CRO_0000108 a owl:Class ;
+    rdfs:label "database role" ;
+    obo:IAO_0000115 "A role that involves creation, maintenance or administration of a database." ;
+    obo:IAO_0000234 "https://orcid.org/0000-0001-8420-5254" ;
+    oboInOwl:created_by <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:subClassOf obo:CRO_0000015 .
+
+obo:IAO_0000027 a owl:Class ;
+    rdfs:label "data item"@en ;
+    obo:IAO_0000111 "data item"@en ;
+    obo:IAO_0000112 "Data items include counts of things, analyte concentrations, and statistical summaries."@en ;
+    obo:IAO_0000114 obo:IAO_0000125 ;
+    obo:IAO_0000115 "a data item is an information content entity that is intended to be a truthful statement about something (modulo, e.g., measurement precision or other systematic errors) and is constructed/acquired by a method which reliably tends to produce (approximately) truthful statements."@en ;
+    obo:IAO_0000116 "2014-03-31: See discussion at http://odontomachus.wordpress.com/2014/03/30/aboutness-objects-propositions/",
+        "2/2/2009 Alan and Bjoern discussing FACS run output data. This is a data item because it is about the cell population. Each element records an event and is typically further composed a set of measurment data items that record the fluorescent intensity stimulated by one of the lasers."@en,
+        "2009-03-16: data item deliberatly ambiguous: we merged data set and datum to be one entity, not knowing how to define singular versus plural. So data item is more general than datum."@en,
+        "2009-03-16: removed datum as alternative term as datum specifically refers to singular form, and is thus not an exact synonym."@en,
+        """JAR: datum     -- well, this will be very tricky to define, but maybe some 
+information-like stuff that might be put into a computer and that is 
+meant, by someone, to denote and/or to be interpreted by some 
+process... I would include lists, tables, sentences... I think I might 
+defer to Barry, or to Brian Cantwell Smith
+
+JAR: A data item is an approximately justified approximately true approximate belief"""@en ;
+    obo:IAO_0000117 "PERSON: Alan Ruttenberg"@en,
+        "PERSON: Chris Stoeckert"@en,
+        "PERSON: Jonathan Rees"@en ;
+    obo:IAO_0000118 "data"@en ;
+    rdfs:subClassOf obo:IAO_0000030 .
+
+<http://purl.org/credit/ontology#CREDIT_00000001> a owl:Class ;
+    rdfs:label "conceptualization role"@en ;
+    obo:IAO_0000111 "conceptualization role" ;
+    obo:IAO_0000114 "http://purl.obolibrary.org/obo/IAO_0000120" ;
+    obo:IAO_0000115 "Ideas; formulation or evolution of overarching research goals and aims." ;
+    obo:IAO_0000117 "https://orcid.org/0000-0001-5059-4132" ;
+    obo:IAO_0000118 "research conceptualization role" ;
+    obo:IAO_0000119 "http://dictionary.casrai.org/Contributor_Roles/Conceptualization" ;
+    obo:IAO_0000412 "http://purl.org/credit/ontology" ;
+    oboInOwl:hasDbXref "8b73531f-db56-4914-9502-4cc4d4d8ed73" ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+<http://purl.org/credit/ontology#CREDIT_00000003> a owl:Class ;
+    rdfs:label "formal analysis role"@en ;
+    obo:IAO_0000111 "formal analysis role" ;
+    obo:IAO_0000114 "http://purl.obolibrary.org/obo/IAO_0000120" ;
+    obo:IAO_0000115 "Application of statistical, mathematical, computational, or other formal techniques to analyse or synthesize study data." ;
+    obo:IAO_0000117 "https://orcid.org/0000-0001-5059-4132" ;
+    obo:IAO_0000118 "data analysis role" ;
+    obo:IAO_0000119 "http://dictionary.casrai.org/Contributor_Roles/Formal_analysis" ;
+    obo:IAO_0000412 "http://purl.org/credit/ontology" ;
+    oboInOwl:hasDbXref "95394cbd-4dc8-4735-b589-7e5f9e622b3f" ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+<http://purl.org/credit/ontology#CREDIT_00000007> a owl:Class ;
+    rdfs:label "project administration role"@en ;
+    obo:IAO_0000111 "project administration role" ;
+    obo:IAO_0000114 obo:IAO_0000120 ;
+    obo:IAO_0000115 "Management and coordination responsibility for the research activity planning and execution." ;
+    obo:IAO_0000117 "https://orcid.org/0000-0001-5059-4132" ;
+    obo:IAO_0000118 "program administration role" ;
+    obo:IAO_0000119 "http://dictionary.casrai.org/Contributor_Roles/Project_administration" ;
+    obo:IAO_0000412 "http://purl.org/credit/ontology" ;
+    oboInOwl:hasDbXref "a693fe76-ea33-49ad-9dcc-5e4f3ac5f938" ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+<http://purl.org/credit/ontology#CREDIT_00000008> a owl:Class ;
+    rdfs:label "resources role"@en ;
+    obo:IAO_0000111 "resources role" ;
+    obo:IAO_0000114 obo:IAO_0000120 ;
+    obo:IAO_0000115 "Provision of study materials, reagents, materials, patients, laboratory samples, animals, instrumentation, computing resources, or other analysis tools." ;
+    obo:IAO_0000117 "https://orcid.org/0000-0001-5059-4132" ;
+    obo:IAO_0000118 "resource provision role" ;
+    obo:IAO_0000119 "http://dictionary.casrai.org/Contributor_Roles/Resources" ;
+    obo:IAO_0000412 "http://purl.org/credit/ontology" ;
+    oboInOwl:hasDbXref "ebd781f0-bf79-492c-ac21-b31b9c3c990c" ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+<http://purl.org/credit/ontology#CREDIT_00000010> a owl:Class ;
+    rdfs:label "supervision role"@en ;
+    obo:IAO_0000111 "supervision role" ;
+    obo:IAO_0000114 "http://purl.obolibrary.org/obo/IAO_0000120" ;
+    obo:IAO_0000115 "Oversight and leadership responsibility for the research activity planning and execution, including mentorship external to the core team." ;
+    obo:IAO_0000117 "https://orcid.org/0000-0001-5059-4132" ;
+    obo:IAO_0000118 "supervisory role" ;
+    obo:IAO_0000119 "http://dictionary.casrai.org/Contributor_Roles/Supervision" ;
+    obo:IAO_0000412 "http://purl.org/credit/ontology" ;
+    oboInOwl:hasDbXref "0c8ca7d4-06ad-4527-9cea-a8801fcb8746" ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+<http://purl.org/credit/ontology#CREDIT_00000013> a owl:Class ;
+    rdfs:label "writing original draft role"@en ;
+    obo:IAO_0000111 "writing original draft role" ;
+    obo:IAO_0000114 "http://purl.obolibrary.org/obo/IAO_0000123" ;
+    obo:IAO_0000115 "Preparation, creation and/or presentation of the published work, specifically writing the initial draft (including substantive translation)." ;
+    obo:IAO_0000117 "https://orcid.org/0000-0001-5059-4132" ;
+    obo:IAO_0000118 "original draft preparation role" ;
+    obo:IAO_0000119 "http://dictionary.casrai.org/Contributor_Roles/Writing_%E2%80%93_original_draft" ;
+    obo:IAO_0000412 "http://purl.org/credit/ontology" ;
+    oboInOwl:hasDbXref "43ebbd94-98b4-42f1-866b-c930cef228ca" ;
+    rdfs:subClassOf obo:CRO_0000001 .
+
+oboInOwl:Subset a owl:Class ;
+    rdfs:subClassOf obo:IAO_0000102 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:oneOf ( obo:IAO_0000224 ) ],
+        [ a owl:Class ;
+            owl:oneOf ( obo:IAO_0000224 ) ] .
+
+rdfs:label a owl:AnnotationProperty .
+
+obo:BFO_0000050 a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "part of"@en ;
+    obo:IAO_0000111 "is part of"@en ;
+    obo:IAO_0000112 "my brain is part of my body (continuant parthood, two material entities)"@en,
+        "my stomach cavity is part of my stomach (continuant parthood, immaterial entity is part of material entity)"@en,
+        "this day is part of this year (occurrent parthood)"@en ;
+    obo:IAO_0000115 "a core relation that holds between a part and its whole"@en ;
+    obo:IAO_0000116 "Everything is part of itself. Any part of any part of a thing is itself part of that thing. Two distinct things cannot be part of each other."@en,
+        "Occurrents are not subject to change and so parthood between occurrents holds for all the times that the part exists. Many continuants are subject to change, so parthood between continuants will only hold at certain times, but this is difficult to specify in OWL. See https://code.google.com/p/obo-relations/wiki/ROAndTime"@en,
+        """Parthood requires the part and the whole to have compatible classes: only an occurrent can be part of an occurrent; only a process can be part of a process; only a continuant can be part of a continuant; only an independent continuant can be part of an independent continuant; only an immaterial entity can be part of an immaterial entity; only a specifically dependent continuant can be part of a specifically dependent continuant; only a generically dependent continuant can be part of a generically dependent continuant. (This list is not exhaustive.)
+
+A continuant cannot be part of an occurrent: use 'participates in'. An occurrent cannot be part of a continuant: use 'has participant'. A material entity cannot be part of an immaterial entity: use 'has location'. A specifically dependent continuant cannot be part of an independent continuant: use 'inheres in'. An independent continuant cannot be part of a specifically dependent continuant: use 'bearer of'."""@en ;
+    obo:IAO_0000118 "part_of"@en ;
+    obo:RO_0001900 obo:RO_0001901 ;
+    rdfs:seeAlso "http://www.obofoundry.org/ro/#OBO_REL:part_of" ;
+    owl:equivalentProperty [ owl:inverseOf obo:BFO_0000051 ],
+        [ owl:inverseOf obo:BFO_0000051 ] ;
+    owl:inverseOf obo:BFO_0000051 .
+
+obo:CRO_0000008 a owl:Class ;
+    rdfs:label "website role" ;
+    obo:IAO_0000115 "Creation or refinement of a website, a set of related web pages served from a single web domain." ;
+    obo:IAO_0000118 "website development role",
+        "website maintenance role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T19:51:53Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000007 .
+
+obo:CRO_0000011 a owl:Class ;
+    rdfs:label "documentation role" ;
+    obo:IAO_0000115 "A communication role in which one records the details of an event, a process, a workflow, etc." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T19:52:17Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000007 .
+
+obo:CRO_0000026 a owl:Class ;
+    rdfs:label "instrumentation role" ;
+    obo:IAO_0000115 "A person that is responsible for usage of instrumentation, such as equipment or devices, or instruments like a survey or questionnaire." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:06:00Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:CRO_0000028 a owl:Class ;
+    rdfs:label "collection role" ;
+    obo:IAO_0000115 "Activities to obtain physical objects for research or scholarly purposes or to add to a collection." ;
+    obo:IAO_0000234 "https://orcid.org/0000-0002-2908-3327" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:CRO_0000036 a owl:Class ;
+    rdfs:label "data collection role" ;
+    obo:IAO_0000115 "The process of gathering and measuring data, information or any variables of interest in a standardized and established manner that enables the collector to answer or test hypothesis and evaluate outcomes of the particular collection." ;
+    obo:IAO_0000118 "data aggregation role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:11:40Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000015 .
+
+obo:CRO_0000047 a owl:Class ;
+    rdfs:label "instruction role" ;
+    obo:IAO_0000115 "An educational role in which knowledge and skills are transferred through teaching." ;
+    obo:IAO_0000116 "This may be equivalent to vivo:Teacher Role." ;
+    obo:IAO_0000118 "educational instruction role",
+        "educational training role",
+        "teaching role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:15:29Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000016 .
+
+obo:CRO_0000051 a owl:Class ;
+    rdfs:label "system administrator role" ;
+    obo:IAO_0000115 "A software systems role that involves maintenance and operation of a computer system and/or network." ;
+    obo:IAO_0000118 "sysadmin role",
+        "systems administration role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:17:32Z"^^xsd:dateTime ;
+    rdfs:subClassOf <http://purl.org/credit/ontology#CREDIT_00000009> .
+
+obo:CRO_0000052 a owl:Class ;
+    rdfs:label "standards role" ;
+    obo:IAO_0000115 "A methodology role that involves development of information that suggests how something should be done." ;
+    obo:IAO_0000118 "Best Practices Role",
+        "guideline development role",
+        "standard operating procedure development role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:19:52Z"^^xsd:dateTime ;
+    rdfs:subClassOf <http://purl.org/credit/ontology#CREDIT_00000006> .
+
+obo:CRO_0000106 a owl:Class ;
+    rdfs:label "evaluator role" ;
+    obo:IAO_0000115 "A role that is realized through the review and evaluation of an artifact - generally to assess its quality, completeness, relevance, or other characteristics." ;
+    obo:IAO_0000118 "assessor role",
+        "reviewer role" ;
+    obo:IAO_0000234 "https://orcid.org/0000-0002-1048-5019" ;
+    oboInOwl:created_by <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:comment "Evaluating an artifact does not involve modification of the assessed artifact - however the suggestion of alterations can be a separate outcome of an evaluation. If the artifact is modified by the agent during or subsequent to the evaluation, a 'modifier role' should additionally be applied." ;
+    rdfs:subClassOf obo:CRO_0000078 .
+
+obo:CRO_0000111 a owl:Class ;
+    rdfs:label "librarian role" ;
+    obo:IAO_0000115 "A person who deals with provision and maintenance of information in many formats, including: books; electronic resources; magazines; newspapers; audio and video recordings; maps; manuscripts; photographs and other graphic material; bibliographic databases; and web-based and digital resources. A librarian may also provide other information services, including: information literacy instruction; computer provision and training; coordination with community groups to host public programs; assistive technology for people with disabilities; and assistance locating community resources. Librarians often work in a library, but can also work in other physical settings or virtual environments." ;
+    obo:IAO_0000234 "https://orcid.org/0000-0001-8420-5254" ;
+    oboInOwl:created_by <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:IAO_0000002 a obo:IAO_0000078,
+        owl:NamedIndividual ;
+    rdfs:label "example to be eventually removed"@en .
+
+obo:IAO_0000030 a owl:Class ;
+    rdfs:label "information content entity"@en ;
+    obo:IAO_0000111 "information content entity"@en ;
+    obo:IAO_0000112 "Examples of information content entites include journal articles, data, graphical layouts, and graphs."@en ;
+    obo:IAO_0000114 obo:IAO_0000122 ;
+    obo:IAO_0000115 "A generically dependent continuant that is about some thing."@en ;
+    obo:IAO_0000116 "2014-03-10: The use of \"thing\" is intended to be general enough to include universals and configurations (see https://groups.google.com/d/msg/information-ontology/GBxvYZCk1oc/-L6B5fSBBTQJ)."@en,
+        """information_content_entity 'is_encoded_in' some digital_entity in obi before split (040907). information_content_entity 'is_encoded_in' some physical_document in obi before split (040907).
+
+Previous. An information content entity is a non-realizable information entity that 'is encoded in' some digital or physical entity."""@en ;
+    obo:IAO_0000117 "PERSON: Chris Stoeckert"@en ;
+    obo:IAO_0000119 "OBI_0000142"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:IAO_0000136 ;
+            owl:someValuesFrom obo:BFO_0000001 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:IAO_0000136 ;
+            owl:someValuesFrom obo:BFO_0000001 ],
+        obo:BFO_0000031 .
+
+obo:IAO_0000103 a obo:IAO_0000225,
+        owl:NamedIndividual ;
+    rdfs:label "failed exploratory term"@en ;
+    obo:IAO_0000115 "The term was used in an attempt to structure part of the ontology but in retrospect failed to do a good job"@en ;
+    obo:IAO_0000117 "Person:Alan Ruttenberg"^^xsd:string .
+
+obo:IAO_0000136 a owl:ObjectProperty ;
+    rdfs:label "is about"@en ;
+    obo:IAO_0000112 "This document is about information artifacts and their representations"@en ;
+    obo:IAO_0000114 obo:IAO_0000125 ;
+    obo:IAO_0000115 "is_about is a (currently) primitive relation that relates an information artifact to an entity."@en ;
+    obo:IAO_0000116 """7/6/2009 Alan Ruttenberg. Following discussion with Jonathan Rees, and introduction of "mentions" relation. Weaken the is_about relationship to be primitive. 
+
+We will try to build it back up by elaborating the various subproperties that are more precisely defined.
+
+Some currently missing phenomena that should be considered "about" are predications - "The only person who knows the answer is sitting beside me" , Allegory, Satire, and other literary forms that can be topical without explicitly mentioning the topic."""@en ;
+    obo:IAO_0000117 "person:Alan Ruttenberg"@en ;
+    obo:IAO_0000119 "Smith, Ceusters, Ruttenberg, 2000 years of philosophy"@en ;
+    rdfs:domain obo:IAO_0000030 .
+
+obo:IAO_0000224 a oboInOwl:Subset,
+        owl:NamedIndividual ;
+    rdfs:label "core"@en ;
+    obo:IAO_0000115 "Core is an instance of a grouping of terms from an ontology or ontologies. It is used by the ontology to identify main classes."@en ;
+    obo:IAO_0000117 "PERSON: Alan Ruttenberg"@en,
+        "PERSON: Melanie Courtot"@en .
+
+obo:IAO_0000410 a obo:IAO_0000409,
+        owl:NamedIndividual ;
+    rdfs:label "universal"^^xsd:string ;
+    obo:IAO_0000116 "Hard to give a definition for. Intuitively a \"natural kind\" rather than a collection of any old things, which a class is able to be, formally. At the meta level, universals are defined as positives, are disjoint with their siblings, have single asserted parents."^^xsd:string ;
+    obo:IAO_0000117 "Alan Ruttenberg"^^xsd:string ;
+    obo:IAO_0000119 "A Formal Theory of Substances, Qualities, and Universals, http://ontology.buffalo.edu/bfo/SQU.pdf"^^xsd:string .
+
+obo:IAO_0000420 a obo:IAO_0000409,
+        owl:NamedIndividual ;
+    rdfs:label "defined class"^^xsd:string ;
+    obo:IAO_0000115 "A defined class is a class that is defined by a set of logically necessary and sufficient conditions but is not a universal"^^xsd:string ;
+    obo:IAO_0000116 "\"definitions\", in some readings, always are given by necessary and sufficient conditions. So one must be careful (and this is difficult sometimes) to distinguish between defined classes and universal."^^xsd:string ;
+    obo:IAO_0000117 "Alan Ruttenberg"^^xsd:string .
+
+obo:IAO_0000421 a obo:IAO_0000409,
+        owl:NamedIndividual ;
+    rdfs:label "named class expression"^^xsd:string ;
+    obo:IAO_0000115 "A named class expression is a logical expression that is given a name. The name can be used in place of the expression."^^xsd:string ;
+    obo:IAO_0000116 "named class expressions are used in order to have more concise logical definition but their extensions may not be interesting classes on their own. In languages such as OWL, with no provisions for macros, these show up as actuall classes. Tools may with to not show them as such, and to replace uses of the macros with their expansions"^^xsd:string ;
+    obo:IAO_0000117 "Alan Ruttenberg"^^xsd:string .
+
+obo:RO_0000052 a owl:ObjectProperty ;
+    rdfs:label "inheres in"@en ;
+    obo:IAO_0000111 "inheres in"@en ;
+    obo:IAO_0000112 "this fragility inheres in this vase"@en,
+        "this red color inheres in this apple"@en ;
+    obo:IAO_0000115 "a relation between a specifically dependent continuant (the dependent) and an independent continuant (the bearer), in which the dependent specifically depends on the bearer for its existence"@en ;
+    obo:IAO_0000116 "A dependent inheres in its bearer at all times for which the dependent exists."@en ;
+    obo:IAO_0000118 "inheres_in"@en ;
+    obo:RO_0001900 obo:RO_0001901 ;
+    owl:equivalentProperty [ owl:inverseOf obo:RO_0000053 ],
+        [ owl:inverseOf obo:RO_0000053 ] ;
+    owl:inverseOf obo:RO_0000053 .
+
+<http://purl.org/credit/ontology#CREDIT_00000005> a owl:Class ;
+    rdfs:label "investigation role"@en ;
+    obo:IAO_0000111 "investigation role" ;
+    obo:IAO_0000114 "http://purl.obolibrary.org/obo/IAO_0000120" ;
+    obo:IAO_0000115 "Conducting a research and investigation process, specifically performing the experiments, or data/evidence collection." ;
+    obo:IAO_0000117 "https://orcid.org/0000-0001-5059-4132" ;
+    obo:IAO_0000119 "http://dictionary.casrai.org/Contributor_Roles/Investigation" ;
+    obo:IAO_0000412 "http://purl.org/credit/ontology" ;
+    oboInOwl:hasDbXref "2451924d-425e-4778-9f4c-36c848ca70c2" ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+<http://purl.org/credit/ontology#CREDIT_00000012> a owl:Class ;
+    rdfs:label "visualization role"@en ;
+    obo:IAO_0000111 "visualization role" ;
+    obo:IAO_0000114 "http://purl.obolibrary.org/obo/IAO_0000120" ;
+    obo:IAO_0000115 "Preparation, creation and/or presentation of the published work, specifically visualization/data presentation." ;
+    obo:IAO_0000117 "https://orcid.org/0000-0001-5059-4132" ;
+    obo:IAO_0000119 "http://dictionary.casrai.org/Contributor_Roles/Visualization" ;
+    obo:IAO_0000412 "http://purl.org/credit/ontology" ;
+    oboInOwl:hasDbXref "76b9d56a-e430-4e0a-84c9-59c11be343ae" ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:BFO_0000051 a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "has part"@en ;
+    obo:IAO_0000111 "has part"@en ;
+    obo:IAO_0000112 "my body has part my brain (continuant parthood, two material entities)"@en,
+        "my stomach has part my stomach cavity (continuant parthood, material entity has part immaterial entity)"@en,
+        "this year has part this day (occurrent parthood)"@en ;
+    obo:IAO_0000115 "a core relation that holds between a whole and its part"@en ;
+    obo:IAO_0000116 "Everything has itself as a part. Any part of any part of a thing is itself part of that thing. Two distinct things cannot have each other as a part."@en,
+        "Occurrents are not subject to change and so parthood between occurrents holds for all the times that the part exists. Many continuants are subject to change, so parthood between continuants will only hold at certain times, but this is difficult to specify in OWL. See https://code.google.com/p/obo-relations/wiki/ROAndTime"@en,
+        """Parthood requires the part and the whole to have compatible classes: only an occurrent have an occurrent as part; only a process can have a process as part; only a continuant can have a continuant as part; only an independent continuant can have an independent continuant as part; only a specifically dependent continuant can have a specifically dependent continuant as part; only a generically dependent continuant can have a generically dependent continuant as part. (This list is not exhaustive.)
+
+A continuant cannot have an occurrent as part: use 'participates in'. An occurrent cannot have a continuant as part: use 'has participant'. An immaterial entity cannot have a material entity as part: use 'location of'. An independent continuant cannot have a specifically dependent continuant as part: use 'bearer of'. A specifically dependent continuant cannot have an independent continuant as part: use 'inheres in'."""@en ;
+    obo:IAO_0000118 "has_part"@en ;
+    obo:RO_0001900 obo:RO_0001901 ;
+    owl:equivalentProperty [ owl:inverseOf obo:BFO_0000050 ],
+        [ owl:inverseOf obo:BFO_0000050 ] .
+
+obo:CRO_0000016 a owl:Class ;
+    rdfs:label "education and training role" ;
+    obo:IAO_0000115 "A role in which a person participates in the transfer of knowledge and skills, through teaching, development of educational materials or curriculum, through program development or other means." ;
+    obo:IAO_0000118 "educational role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T19:55:45Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:CRO_0000101 a owl:Class ;
+    rdfs:label "peer review role" ;
+    obo:IAO_0000115 "Evaluation of scientific, academic, or professional work, such as manuscripts or grants by others working in the same field." ;
+    obo:IAO_0000118 "manuscript review role" ;
+    oboInOwl:created_by <http://orcid.org/0000-0001-5208-3432> ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:IAO_0000409 a owl:Class ;
+    rdfs:label "denotator type"^^xsd:string ;
+    obo:IAO_0000112 "The Basic Formal Ontology ontology makes a distinction between Universals and defined classes, where the formal are \"natural kinds\" and the latter arbitrary collections of entities."^^xsd:string ;
+    obo:IAO_0000115 "A denotator type indicates how a term should be interpreted from an ontological perspective."^^xsd:string ;
+    obo:IAO_0000117 "Alan Ruttenberg"^^xsd:string ;
+    obo:IAO_0000119 "Barry Smith, Werner Ceusters"^^xsd:string ;
+    rdfs:subClassOf obo:IAO_0000102 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:oneOf ( obo:IAO_0000410 obo:IAO_0000420 obo:IAO_0000421 ) ],
+        [ a owl:Class ;
+            owl:oneOf ( obo:IAO_0000410 obo:IAO_0000420 obo:IAO_0000421 ) ] .
+
+obo:RO_0000053 a owl:ObjectProperty ;
+    rdfs:label "bearer of"@en ;
+    obo:IAO_0000111 "bearer of"@en ;
+    obo:IAO_0000112 "this apple is bearer of this red color"@en,
+        "this vase is bearer of this fragility"@en ;
+    obo:IAO_0000115 "a relation between an independent continuant (the bearer) and a specifically dependent continuant (the dependent), in which the dependent specifically depends on the bearer for its existence"@en ;
+    obo:IAO_0000116 "A bearer can have many dependents, and its dependents can exist for different periods of time, but none of its dependents can exist when the bearer does not exist."@en ;
+    obo:IAO_0000118 "bearer_of"@en,
+        "is bearer of"@en ;
+    obo:RO_0001900 obo:RO_0001901 ;
+    rdfs:range obo:BFO_0000020 ;
+    owl:equivalentProperty [ owl:inverseOf obo:RO_0000052 ],
+        [ owl:inverseOf obo:RO_0000052 ] .
+
+obo:CRO_0000007 a owl:Class ;
+    rdfs:label "marketing and communication role" ;
+    obo:IAO_0000115 "Coordination of research dissemination through popular media and the press, as well as community outreach and liaising of project directly to the community." ;
+    obo:IAO_0000116 "Similar to vivo:OutreachProviderRole?" ;
+    obo:IAO_0000118 "communication role",
+        "outreach role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T19:51:26Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:IAO_0000102 a owl:Class ;
+    rdfs:label "data about an ontology part"@en ;
+    obo:IAO_0000115 "data about an ontology part is a data item about a part of an ontology, for example a term"@en ;
+    obo:IAO_0000117 "Person:Alan Ruttenberg"^^xsd:string ;
+    rdfs:subClassOf obo:IAO_0000027 .
+
+obo:IAO_0000121 a obo:IAO_0000078,
+        owl:NamedIndividual ;
+    rdfs:label "organizational term"@en ;
+    obo:IAO_0000115 "term created to ease viewing/sort terms for development purpose, and will not be included in a release"@en .
+
+obo:IAO_0000123 a obo:IAO_0000078,
+        owl:NamedIndividual ;
+    rdfs:label "metadata incomplete"@en ;
+    obo:IAO_0000115 "Class is being worked on; however, the metadata (including definition) are not complete or sufficiently clear to the branch editors."@en .
+
+obo:IAO_0000124 a obo:IAO_0000078,
+        owl:NamedIndividual ;
+    rdfs:label "uncurated"@en ;
+    obo:IAO_0000115 "Nothing done yet beyond assigning a unique class ID and proposing a preferred term."@en .
+
+obo:IAO_0000226 a obo:IAO_0000225,
+        owl:NamedIndividual ;
+    rdfs:label "placeholder removed"@en .
+
+obo:IAO_0000227 a obo:IAO_0000225,
+        owl:NamedIndividual ;
+    rdfs:label "terms merged"@en ;
+    obo:IAO_0000116 "An editor note should explain what were the merged terms and the reason for the merge."@en .
+
+obo:IAO_0000228 a obo:IAO_0000225,
+        owl:NamedIndividual ;
+    rdfs:label "term imported"@en ;
+    obo:IAO_0000116 "This is to be used when the original term has been replaced by a term imported from an other ontology. An editor note should indicate what is the URI of the new term to use."@en .
+
+obo:IAO_0000229 a obo:IAO_0000225,
+        owl:NamedIndividual ;
+    rdfs:label "term split"@en ;
+    obo:IAO_0000116 "This is to be used when a term has been split in two or more new terms. An editor note should indicate the reason for the split and indicate the URIs of the new terms created."@en .
+
+obo:IAO_0000423 a obo:IAO_0000078,
+        owl:NamedIndividual ;
+    rdfs:label "to be replaced with external ontology term"@en ;
+    obo:IAO_0000115 "Terms with this status should eventually replaced with a term from another ontology."@en ;
+    obo:IAO_0000117 "Alan Ruttenberg"@en ;
+    obo:IAO_0000119 "group:OBI"@en .
+
+obo:IAO_0000428 a obo:IAO_0000078,
+        owl:NamedIndividual ;
+    rdfs:label "requires discussion"@en ;
+    obo:IAO_0000115 "A term that is metadata complete, has been reviewed, and problems have been identified that require discussion before release. Such a term requires editor note(s) to identify the outstanding issues."@en ;
+    obo:IAO_0000117 "Alan Ruttenberg"@en ;
+    obo:IAO_0000119 "group:OBI"@en .
+
+obo:IAO_0000600 a owl:AnnotationProperty ;
+    rdfs:label "elucidation"@en ;
+    obo:IAO_0000111 "elucidation"@en ;
+    obo:IAO_0000117 "person:Alan Ruttenberg"@en ;
+    obo:IAO_0000119 "Person:Barry Smith"@en ;
+    obo:IAO_0000600 "Primitive terms in a highest-level ontology such as BFO are terms which are so basic to our understanding of reality that there is no way of defining them in a non-circular fashion. For these, therefore, we can provide only elucidations, supplemented by examples and by axioms"@en ;
+    rdfs:isDefinedBy obo:iao.owl .
+
+obo:RO_0001901 a owl:NamedIndividual ;
+    rdfs:label "axiom holds for all times"@en ;
+    obo:IAO_0000115 """
+
+## Elucidation
+
+This is used when the statement/axiom is assumed to hold true 'eternally'
+
+## How to interpret (informal)
+
+First the "atemporal" FOL is derived from the OWL using the standard
+interpretation. This axiom is temporalized by embedding the axiom
+within a for-all-times quantified sentence. The t argument is added to
+all instantiation predicates and predicates that use this relation.
+
+## Example
+
+    Class: nucleus
+    SubClassOf: part_of some cell
+
+    forall t :
+      forall n :
+        instance_of(n,Nucleus,t)
+         implies
+        exists c :
+          instance_of(c,Cell,t)
+          part_of(n,c,t)
+
+## Notes
+
+This interpretation is *not* the same as an at-all-times relation
+
+""" .
+
+<http://purl.org/credit/ontology#CREDIT_00000006> a owl:Class ;
+    rdfs:label "methodology role"@en ;
+    obo:IAO_0000111 "methodology role" ;
+    obo:IAO_0000114 "http://purl.obolibrary.org/obo/IAO_0000120" ;
+    obo:IAO_0000115 "Development or design of methodology; creation of models." ;
+    obo:IAO_0000117 "https://orcid.org/0000-0001-5059-4132" ;
+    obo:IAO_0000119 "http://dictionary.casrai.org/Contributor_Roles/Methodology" ;
+    obo:IAO_0000412 "http://purl.org/credit/ontology" ;
+    oboInOwl:hasDbXref "f21e2be9-4e38-4ab7-8691-d6f72d5d5843" ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:CRO_0000001 a owl:Class ;
+    rdfs:label "author role" ;
+    obo:IAO_0000115 "Creation and/or presentation of a published research object, such as books, journal articles, and other publications like technical documentation, web sites, code, ontologies, or data models." ;
+    obo:IAO_0000118 "writer role" ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T19:47:01Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:BFO_0000031 a owl:Class ;
+    rdfs:label "generically dependent continuant"@en ;
+    obo:BFO_0000179 "gdc" ;
+    obo:BFO_0000180 "GenericallyDependentContinuant" ;
+    obo:IAO_0000112 "The entries in your database are patterns instantiated as quality instances in your hard drive. The database itself is an aggregate of such patterns. When you create the database you create a particular instance of the generically dependent continuant type database. Each entry in the database is an instance of the generically dependent continuant type IAO: information content entity."@en,
+        "the pdf file on your laptop, the pdf file that is a copy thereof on my laptop"@en,
+        "the sequence of this protein molecule; the sequence that is a copy thereof in that protein molecule."@en ;
+    obo:IAO_0000115 "A continuant that is dependent on one or other independent continuant bearers. For every instance of A requires some instance of (an independent continuant type) B but which instance of B serves can change from time to time."@en,
+        "b is a generically dependent continuant = Def. b is a continuant that g-depends_on one or more other entities. (axiom label in BFO2 Reference: [074-001])"@en ;
+    obo:IAO_0000602 "(iff (GenericallyDependentContinuant a) (and (Continuant a) (exists (b t) (genericallyDependsOnAt a b t)))) // axiom label in BFO2 CLIF: [074-001] " ;
+    rdfs:isDefinedBy obo:bfo.owl ;
+    rdfs:subClassOf obo:BFO_0000002 .
+
+obo:CRO_0000023 a owl:Class ;
+    rdfs:label "preservation role" ;
+    obo:IAO_0000115 "Set of activities aimed at prolonging the life of a record." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T20:04:39Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:IAO_0000116 a owl:AnnotationProperty ;
+    rdfs:label "editor note"@en ;
+    obo:IAO_0000111 "editor note"@en ;
+    obo:IAO_0000114 obo:IAO_0000122 ;
+    obo:IAO_0000115 "An administrative note intended for its editor. It may not be included in the publication version of the ontology, so it should contain nothing necessary for end users to understand the ontology."@en ;
+    obo:IAO_0000117 "PERSON:Daniel Schober"@en ;
+    obo:IAO_0000119 "GROUP:OBI:<http://purl.obfoundry.org/obo/obi>"@en ;
+    rdfs:isDefinedBy obo:iao.owl .
+
+obo:IAO_0000225 a owl:Class ;
+    rdfs:label "obsolescence reason specification"@en ;
+    obo:IAO_0000111 "obsolescence reason specification"@en ;
+    obo:IAO_0000114 obo:IAO_0000125 ;
+    obo:IAO_0000115 "The reason for which a term has been deprecated. The allowed values come from an enumerated list of predefined terms. See the specification of these instances for more detailed definitions of each enumerated value."@en ;
+    obo:IAO_0000116 "The creation of this class has been inspired in part by Werner Ceusters' paper, Applying evolutionary terminology auditing to the Gene Ontology."@en ;
+    obo:IAO_0000117 "PERSON: Alan Ruttenberg"@en,
+        "PERSON: Melanie Courtot"@en ;
+    rdfs:subClassOf obo:IAO_0000102 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:oneOf ( obo:IAO_0000103 obo:IAO_0000226 obo:IAO_0000227 obo:IAO_0000228 obo:IAO_0000229 ) ],
+        [ a owl:Class ;
+            owl:oneOf ( obo:IAO_0000103 obo:IAO_0000226 obo:IAO_0000227 obo:IAO_0000228 obo:IAO_0000229 ) ] .
+
+obo:IAO_0000601 a owl:AnnotationProperty ;
+    rdfs:label "has associated axiom(nl)"@en ;
+    obo:IAO_0000111 "has associated axiom(nl)"@en ;
+    obo:IAO_0000117 "Person:Alan Ruttenberg"@en ;
+    obo:IAO_0000119 "Person:Alan Ruttenberg"@en ;
+    obo:IAO_0000600 "An axiom associated with a term expressed using natural language"@en ;
+    rdfs:isDefinedBy obo:iao.owl .
+
+obo:BFO_0000001 a owl:Class ;
+    rdfs:label "entity"@en ;
+    obo:BFO_0000179 "entity" ;
+    obo:BFO_0000180 "Entity" ;
+    obo:IAO_0000112 "Julius Caesar"@en,
+        "Verdi’s Requiem"@en,
+        "the Second World War"@en,
+        "your body mass index"@en ;
+    obo:IAO_0000116 "BFO 2 Reference: In all areas of empirical inquiry we encounter general terms of two sorts. First are general terms which refer to universals or types:animaltuberculosissurgical procedurediseaseSecond, are general terms used to refer to groups of entities which instantiate a given universal but do not correspond to the extension of any subuniversal of that universal because there is nothing intrinsic to the entities in question by virtue of which they – and only they – are counted as belonging to the given group. Examples are: animal purchased by the Emperortuberculosis diagnosed on a Wednesdaysurgical procedure performed on a patient from Stockholmperson identified as candidate for clinical trial #2056-555person who is signatory of Form 656-PPVpainting by Leonardo da VinciSuch terms, which represent what are called ‘specializations’ in [81"@en,
+        "Entity doesn't have a closure axiom because the subclasses don't necessarily exhaust all possibilites. For example Werner Ceusters 'portions of reality' include 4 sorts, entities (as BFO construes them), universals, configurations, and relations. It is an open question as to whether entities as construed in BFO will at some point also include these other portions of reality. See, for example, 'How to track absolutely everything' at http://www.referent-tracking.com/_RTU/papers/CeustersICbookRevised.pdf"@en ;
+    obo:IAO_0000600 "An entity is anything that exists or has existed or will exist. (axiom label in BFO2 Reference: [001-001])"@en ;
+    rdfs:isDefinedBy obo:bfo.owl ;
+    rdfs:subClassOf owl:Thing .
+
+obo:BFO_0000020 a owl:Class ;
+    rdfs:label "specifically dependent continuant"@en ;
+    obo:BFO_0000179 "sdc" ;
+    obo:BFO_0000180 "SpecificallyDependentContinuant" ;
+    obo:IAO_0000112 "Reciprocal specifically dependent continuants: the function of this key to open this lock and the mutually dependent disposition of this lock: to be opened by this key"@en,
+        "of one-sided specifically dependent continuants: the mass of this tomato"@en,
+        "of relational dependent continuants (multiple bearers): John’s love for Mary, the ownership relation between John and this statue, the relation of authority between John and his subordinates."@en,
+        "the disposition of this fish to decay"@en,
+        "the function of this heart: to pump blood"@en,
+        "the mutual dependence of proton donors and acceptors in chemical reactions [79"@en,
+        "the mutual dependence of the role predator and the role prey as played by two organisms in a given interaction"@en,
+        "the pink color of a medium rare piece of grilled filet mignon at its center"@en,
+        "the role of being a doctor"@en,
+        "the shape of this hole."@en,
+        "the smell of this portion of mozzarella"@en ;
+    obo:IAO_0000115 "A continuant that inheres in or is borne by other entities. Every instance of A requires some specific instance of B which must always be the same."@en,
+        "b is a specifically dependent continuant = Def. b is a continuant & there is some independent continuant c which is not a spatial region and which is such that b s-depends_on c at every time t during the course of b’s existence. (axiom label in BFO2 Reference: [050-003])"@en ;
+    obo:IAO_0000116 "Specifically dependent continuant doesn't have a closure axiom because the subclasses don't necessarily exhaust all possibilites. We're not sure what else will develop here, but for example there are questions such as what are promises, obligation, etc."@en ;
+    obo:IAO_0000602 "(iff (SpecificallyDependentContinuant a) (and (Continuant a) (forall (t) (if (existsAt a t) (exists (b) (and (IndependentContinuant b) (not (SpatialRegion b)) (specificallyDependsOnAt a b t))))))) // axiom label in BFO2 CLIF: [050-003] " ;
+    rdfs:isDefinedBy obo:bfo.owl ;
+    rdfs:subClassOf obo:BFO_0000002 ;
+    owl:disjointWith obo:BFO_0000031 .
+
+obo:IAO_0000120 a obo:IAO_0000078,
+        owl:NamedIndividual ;
+    rdfs:label "metadata complete"@en ;
+    obo:IAO_0000115 "Class has all its metadata, but is either not guaranteed to be in its final location in the asserted IS_A hierarchy or refers to another class that is not complete."@en .
+
+obo:CRO_0000078 a owl:Class ;
+    rdfs:label "infrastructure role" ;
+    obo:IAO_0000115 "Contribution to the basic, underlying framework or features of a system or organization." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-10-01T20:48:11Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+<http://purl.org/credit/ontology#CREDIT_00000009> a owl:Class ;
+    rdfs:label "software role"@en ;
+    obo:IAO_0000111 "software role" ;
+    obo:IAO_0000114 obo:IAO_0000120 ;
+    obo:IAO_0000115 "Programming, software development; designing computer programs; implementation of the computer code and supporting algorithms; testing of existing code components." ;
+    obo:IAO_0000117 "https://orcid.org/0000-0001-5059-4132" ;
+    obo:IAO_0000118 "software systems role" ;
+    obo:IAO_0000119 "http://dictionary.casrai.org/Contributor_Roles/Software" ;
+    obo:IAO_0000412 "http://purl.org/credit/ontology" ;
+    oboInOwl:hasDbXref "f89c5233-01b0-4778-93e9-cc7d107aa2c8" ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:IAO_0000078 a owl:Class ;
+    rdfs:label "curation status specification"@en ;
+    obo:IAO_0000111 "curation status specification"@en ;
+    obo:IAO_0000114 obo:IAO_0000125 ;
+    obo:IAO_0000115 "The curation status of the term. The allowed values come from an enumerated list of predefined terms. See the specification of these instances for more detailed definitions of each enumerated value."@en ;
+    obo:IAO_0000116 "Better to represent curation as a process with parts and then relate labels to that process (in IAO meeting)"@en ;
+    obo:IAO_0000117 "PERSON:Bill Bug"@en ;
+    obo:IAO_0000119 "GROUP:OBI:<http://purl.obolibrary.org/obo/obi>"@en,
+        "OBI_0000266"@en ;
+    rdfs:subClassOf obo:IAO_0000102 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:oneOf ( obo:IAO_0000002 obo:IAO_0000120 obo:IAO_0000121 obo:IAO_0000122 obo:IAO_0000123 obo:IAO_0000124 obo:IAO_0000125 obo:IAO_0000423 obo:IAO_0000428 ) ],
+        [ a owl:Class ;
+            owl:oneOf ( obo:IAO_0000002 obo:IAO_0000120 obo:IAO_0000121 obo:IAO_0000122 obo:IAO_0000123 obo:IAO_0000124 obo:IAO_0000125 obo:IAO_0000423 obo:IAO_0000428 ) ] .
+
+obo:CRO_0000015 a owl:Class ;
+    rdfs:label "data role" ;
+    obo:IAO_0000115 "A role that encompasses effective and efficient operation and usage of data, including, but not limited to management, handling, or manipulation." ;
+    dc:creator <http://orcid.org/0000-0001-5208-3432> ;
+    dc:date "2018-09-14T19:55:34Z"^^xsd:dateTime ;
+    rdfs:subClassOf obo:CRO_0000000 .
+
+obo:IAO_0000122 a obo:IAO_0000078,
+        owl:NamedIndividual ;
+    rdfs:label "ready for release"@en ;
+    obo:IAO_0000115 "Class has undergone final review, is ready for use, and will be included in the next release. Any class lacking \"ready_for_release\" should be considered likely to change place in hierarchy, have its definition refined, or be obsoleted in the next release.  Those classes deemed \"ready_for_release\" will also derived from a chain of ancestor classes that are also \"ready_for_release.\""@en .
+
+obo:IAO_0000125 a obo:IAO_0000078,
+        owl:NamedIndividual ;
+    rdfs:label "pending final vetting"@en ;
+    obo:IAO_0000115 "All definitions, placement in the asserted IS_A hierarchy and required minimal metadata are complete. The class is awaiting a final review by someone other than the term editor."@en .
+
+obo:IAO_0000602 a owl:AnnotationProperty ;
+    rdfs:label "has associated axiom(fol)"@en ;
+    obo:IAO_0000111 "has associated axiom(fol)"@en ;
+    obo:IAO_0000117 "Person:Alan Ruttenberg"@en ;
+    obo:IAO_0000119 "Person:Alan Ruttenberg"@en ;
+    obo:IAO_0000600 "An axiom expressed in first order logic using CLIF syntax"@en ;
+    rdfs:isDefinedBy obo:iao.owl .
+
+obo:iao.owl a owl:NamedIndividual .
+
+obo:BFO_0000002 a owl:Class ;
+    rdfs:label "continuant"@en ;
+    obo:BFO_0000179 "continuant" ;
+    obo:BFO_0000180 "Continuant" ;
+    obo:IAO_0000115 "An entity that exists in full at any time in which it exists at all, persists through time while maintaining its identity and has no temporal parts."@en ;
+    obo:IAO_0000116 "BFO 2 Reference: Continuant entities are entities which can be sliced to yield parts only along the spatial dimension, yielding for example the parts of your table which we call its legs, its top, its nails. ‘My desk stretches from the window to the door. It has spatial parts, and can be sliced (in space) in two. With respect to time, however, a thing is a continuant.’ [60, p. 240"@en,
+        "Continuant doesn't have a closure axiom because the subclasses don't necessarily exhaust all possibilites. For example, in an expansion involving bringing in some of Ceuster's other portions of reality, questions are raised as to whether universals are continuants"@en ;
+    obo:IAO_0000600 "A continuant is an entity that persists, endures, or continues to exist through time while maintaining its identity. (axiom label in BFO2 Reference: [008-002])"@en ;
+    obo:IAO_0000601 "if b is a continuant and if, for some t, c has_continuant_part b at t, then c is a continuant. (axiom label in BFO2 Reference: [126-001])"@en,
+        "if b is a continuant and if, for some t, cis continuant_part of b at t, then c is a continuant. (axiom label in BFO2 Reference: [009-002])"@en,
+        "if b is a material entity, then there is some temporal interval (referred to below as a one-dimensional temporal region) during which b exists. (axiom label in BFO2 Reference: [011-002])"@en ;
+    obo:IAO_0000602 "(forall (x y) (if (and (Continuant x) (exists (t) (continuantPartOfAt y x t))) (Continuant y))) // axiom label in BFO2 CLIF: [009-002] ",
+        "(forall (x y) (if (and (Continuant x) (exists (t) (hasContinuantPartOfAt y x t))) (Continuant y))) // axiom label in BFO2 CLIF: [126-001] ",
+        "(forall (x) (if (Continuant x) (Entity x))) // axiom label in BFO2 CLIF: [008-002] ",
+        "(forall (x) (if (Material Entity x) (exists (t) (and (TemporalRegion t) (existsAt x t))))) // axiom label in BFO2 CLIF: [011-002] " ;
+    rdfs:isDefinedBy obo:bfo.owl ;
+    rdfs:subClassOf obo:BFO_0000001 .
+
+obo:CRO_0000000 a owl:Class ;
+    rdfs:label "contributor role"@en ;
+    obo:IAO_0000111 "contributor role" ;
+    obo:IAO_0000114 "http://purl.obolibrary.org/obo/IAO_0000120" ;
+    obo:IAO_0000115 "A high-level classification of the diverse roles performed in the work leading to a published research output in the sciences. Its purpose to provide transparency in contributions to scholarly published work, to enable improved systems of attribution, credit, and accountability." ;
+    obo:IAO_0000117 "https://orcid.org/0000-0001-5059-4132" ;
+    obo:IAO_0000119 "http://dictionary.casrai.org/Contributor_Roles" ;
+    oboInOwl:hasDbXref "9dbb95f4-55ed-4e43-9301-a9f0e3e17afe" ;
+    oboInOwl:hasSynonym <http://purl.org/credit/ontology#CREDIT_00000000> ;
+    rdfs:subClassOf owl:Thing .
+
+obo:IAO_0000115 a owl:AnnotationProperty ;
+    rdfs:label "definition"^^xsd:string,
+        "definition"@en ;
+    obo:IAO_0000111 "definition"@en ;
+    obo:IAO_0000114 obo:IAO_0000122 ;
+    obo:IAO_0000115 "The official definition, explaining the meaning of a class or property. Shall be Aristotelian, formalized and normalized. Can be augmented with colloquial definitions."@en ;
+    obo:IAO_0000116 """2012-04-05: 
+Barry Smith
+
+The official OBI definition, explaining the meaning of a class or property: 'Shall be Aristotelian, formalized and normalized. Can be augmented with colloquial definitions'  is terrible.
+
+Can you fix to something like:
+
+A statement of necessary and sufficient conditions explaining the meaning of an expression referring to a class or property.
+
+Alan Ruttenberg
+
+Your proposed definition is a reasonable candidate, except that it is very common that necessary and sufficient conditions are not given. Mostly they are necessary, occasionally they are necessary and sufficient or just sufficient. Often they use terms that are not themselves defined and so they effectively can't be evaluated by those criteria. 
+
+On the specifics of the proposed definition:
+
+We don't have definitions of 'meaning' or 'expression' or 'property'. For 'reference' in the intended sense I think we use the term 'denotation'. For 'expression', I think we you mean symbol, or identifier. For 'meaning' it differs for class and property. For class we want documentation that let's the intended reader determine whether an entity is instance of the class, or not. For property we want documentation that let's the intended reader determine, given a pair of potential relata, whether the assertion that the relation holds is true. The 'intended reader' part suggests that we also specify who, we expect, would be able to understand the definition, and also generalizes over human and computer reader to include textual and logical definition. 
+
+Personally, I am more comfortable weakening definition to documentation, with instructions as to what is desirable. 
+
+We also have the outstanding issue of how to aim different definitions to different audiences. A clinical audience reading chebi wants a different sort of definition documentation/definition from a chemistry trained audience, and similarly there is a need for a definition that is adequate for an ontologist to work with.  """@en ;
+    obo:IAO_0000117 "PERSON:Daniel Schober"@en ;
+    obo:IAO_0000119 "GROUP:OBI:<http://purl.obolibrary.org/obo/obi>"@en ;
+    rdfs:isDefinedBy obo:iao.owl .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.wikidata.org/wiki/Q3966" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000048 ;
+    owl:annotatedTarget "An information technology systems role that specifically focuses on the computer hardware, the physical components of a computer system." .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/126-001> ;
+    owl:annotatedProperty obo:IAO_0000601 ;
+    owl:annotatedSource obo:BFO_0000002 ;
+    owl:annotatedTarget "if b is a continuant and if, for some t, c has_continuant_part b at t, then c is a continuant. (axiom label in BFO2 Reference: [126-001])"@en .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/0000005> ;
+    rdfs:comment "per discussion with Barry Smith" ;
+    owl:annotatedProperty obo:IAO_0000116 ;
+    owl:annotatedSource obo:BFO_0000020 ;
+    owl:annotatedTarget "Specifically dependent continuant doesn't have a closure axiom because the subclasses don't necessarily exhaust all possibilites. We're not sure what else will develop here, but for example there are questions such as what are promises, obligation, etc."@en .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/0000005> ;
+    rdfs:comment "per discussion with Barry Smith" ;
+    owl:annotatedProperty obo:IAO_0000116 ;
+    owl:annotatedSource obo:BFO_0000020 ;
+    owl:annotatedTarget "Specifically dependent continuant doesn't have a closure axiom because the subclasses don't necessarily exhaust all possibilites. We're not sure what else will develop here, but for example there are questions such as what are promises, obligation, etc."@en .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.techopedia.com/definition/14653/data-quality" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000042 ;
+    owl:annotatedTarget "A procedure intended to verify the efficiency and reliability of data." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.dictionary.com/browse/infrastructure" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000078 ;
+    owl:annotatedTarget "Contribution to the basic, underlying framework or features of a system or organization." .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/008-002> ;
+    owl:annotatedProperty obo:IAO_0000600 ;
+    owl:annotatedSource obo:BFO_0000002 ;
+    owl:annotatedTarget "A continuant is an entity that persists, endures, or continues to exist through time while maintaining its identity. (axiom label in BFO2 Reference: [008-002])"@en .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.merriam-webster.com/dictionary/standard%20operating%20procedure" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000054 ;
+    owl:annotatedTarget "A methodology role that involves the development or creation of an established or prescribed methods to be followed routinely for the performance of designated operations or in designated situations." .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/126-001> ;
+    owl:annotatedProperty obo:IAO_0000602 ;
+    owl:annotatedSource obo:BFO_0000002 ;
+    owl:annotatedTarget "(forall (x y) (if (and (Continuant x) (exists (t) (hasContinuantPartOfAt y x t))) (Continuant y))) // axiom label in BFO2 CLIF: [126-001] " .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://en.wikipedia.org/wiki/Statistics" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000035 ;
+    owl:annotatedTarget "Statistical aspects of research, including data collection, organization, analysis, interpretation and presentation of data from surveys and experiments" .
+
+[] a owl:AllDifferent ;
+    owl:distinctMembers ( obo:IAO_0000226 obo:IAO_0000227 obo:IAO_0000228 obo:IAO_0000229 ) .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.wikidata.org/wiki/Q446966" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000068 ;
+    owl:annotatedTarget "A person responsible for the preservation of artistic and cultural artifacts." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.wikidata.org/wiki/Q632897" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000069 ;
+    owl:annotatedTarget "A role that includes the formal endeavor to ensure that digital information of continuing value remains accessible, trustworthy, and usable." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.wikidata.org/wiki/Q3966" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000076 ;
+    owl:annotatedTarget "A role that includes the design and implementation of the physical components of a computer system." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.wikidata.org/wiki/Q603773" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000100 ;
+    owl:annotatedTarget "Oral presentation intended to present information or teach people about a particular subject, such as a talk or poster presentation at a conference." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://orcid.org/0000-0002-1048-5019" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000105 ;
+    owl:annotatedTarget "A role that is realized through the act of formally submitting or depositing an artifact to be included in some larger resource (e.g. database, registry, collection, etc.)" .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/050-003> ;
+    owl:annotatedProperty obo:IAO_0000602 ;
+    owl:annotatedSource obo:BFO_0000020 ;
+    owl:annotatedTarget "(iff (SpecificallyDependentContinuant a) (and (Continuant a) (forall (t) (if (existsAt a t) (exists (b) (and (IndependentContinuant b) (not (SpatialRegion b)) (specificallyDependsOnAt a b t))))))) // axiom label in BFO2 CLIF: [050-003] " .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/050-003> ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:BFO_0000020 ;
+    owl:annotatedTarget "b is a specifically dependent continuant = Def. b is a continuant & there is some independent continuant c which is not a spatial region and which is such that b s-depends_on c at every time t during the course of b’s existence. (axiom label in BFO2 Reference: [050-003])"@en .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/0000007> ;
+    owl:annotatedProperty obo:IAO_0000116 ;
+    owl:annotatedSource obo:BFO_0000002 ;
+    owl:annotatedTarget "Continuant doesn't have a closure axiom because the subclasses don't necessarily exhaust all possibilites. For example, in an expansion involving bringing in some of Ceuster's other portions of reality, questions are raised as to whether universals are continuants"@en .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.cancer.gov/publications/dictionaries/cancer-terms/def/patient-advocate" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000099 ;
+    owl:annotatedTarget "A person or organization who helps guide a patient through the healthcare system. This includes help going through the screening, diagnosis, treatment (including clinical trials), and follow-up of a medical condition, such as cancer." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.wikidata.org/wiki/Q2695280" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000056 ;
+    owl:annotatedTarget "A methodology role that involves the creation or refinement of a manner or method by which an activity is performed." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.merriam-webster.com/dictionary/protocol" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000053 ;
+    owl:annotatedTarget "A methodology role that involves creation of a detailed plan of a scientific or medical experiment, treatment, or procedure." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.wikidata.org/wiki/Q7257997" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000059 ;
+    owl:annotatedTarget "Creation or refinement of a survey or questionnaire, a list of questions aimed at extracting specific data from a particular group of people." .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/050-003> ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:BFO_0000020 ;
+    owl:annotatedTarget "b is a specifically dependent continuant = Def. b is a continuant & there is some independent continuant c which is not a spatial region and which is such that b s-depends_on c at every time t during the course of b’s existence. (axiom label in BFO2 Reference: [050-003])"@en .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://en.wikipedia.org/wiki/Low-level_design" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000063 ;
+    owl:annotatedTarget "Creation of low-level software component and algorithm design." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://en.wikipedia.org/wiki/Biomedical_equipment_technician" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000058 ;
+    owl:annotatedTarget "A person that is responsible for operating equipment or instrumentation and/or that ensures equipment is well-maintained, properly configured, and safely functional." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.wikidata.org/wiki/Q11661" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000018 ;
+    owl:annotatedTarget "A role that involves the development, management, and use of computer-based information systems." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "Johnston, K. A. (2018). Toward a theory of social engagement. In K. A. Johnston & M. Taylor (Eds.), The Handbook of Communication Engagement (pp. 19-32). Hoboken, NJ: Wiley." ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000083 ;
+    owl:annotatedTarget "A communication role which involves the dynamic relational process that facilitates communication, interaction, involvement, and exchange between an organization and a community for a range of social and organizational outcomes." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.usgs.gov/products/data-and-tools/data-management/data-standards" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000043 ;
+    owl:annotatedTarget "The process of creating data standards, which are the rules by which data are described and recorded in order to share, exchange, and understand data. Examples include development of an ontology, terminology, code lists, etc." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://dictionary.cambridge.org/us/dictionary/english/discovery" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000098 ;
+    owl:annotatedTarget "The person or organization that is responsible for a new or novel discovery, i.e., the process of finding information, a place, or an object, especially for the first time, or the thing that is found. For example, a researcher discovering a new gene mutation that contributes to a disease." .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/008-002> ;
+    owl:annotatedProperty obo:IAO_0000602 ;
+    owl:annotatedSource obo:BFO_0000002 ;
+    owl:annotatedTarget "(forall (x) (if (Continuant x) (Entity x))) // axiom label in BFO2 CLIF: [008-002] " .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/008-002> ;
+    owl:annotatedProperty obo:IAO_0000600 ;
+    owl:annotatedSource obo:BFO_0000002 ;
+    owl:annotatedTarget "A continuant is an entity that persists, endures, or continues to exist through time while maintaining its identity. (axiom label in BFO2 Reference: [008-002])"@en .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.wikidata.org/wiki/Q386824" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000040 ;
+    owl:annotatedTarget "The process of combining data from different sources to provide a standardized or unified view." .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/0000004> ;
+    rdfs:comment "per discussion with Barry Smith" ;
+    rdfs:seeAlso <http://www.referent-tracking.com/_RTU/papers/CeustersICbookRevised.pdf> ;
+    owl:annotatedProperty obo:IAO_0000116 ;
+    owl:annotatedSource obo:BFO_0000001 ;
+    owl:annotatedTarget "Entity doesn't have a closure axiom because the subclasses don't necessarily exhaust all possibilites. For example Werner Ceusters 'portions of reality' include 4 sorts, entities (as BFO construes them), universals, configurations, and relations. It is an open question as to whether entities as construed in BFO will at some point also include these other portions of reality. See, for example, 'How to track absolutely everything' at http://www.referent-tracking.com/_RTU/papers/CeustersICbookRevised.pdf"@en .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://orcid.org/0000-0002-1048-5019" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000104 ;
+    owl:annotatedTarget "A role that is realized through the act of formally accepting an artifact for inclusion in some larger resource (e.g. database, registry, collection, etc.)" .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.wikidata.org/wiki/Q17634596" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000090 ;
+    owl:annotatedTarget "A method or steps that maintain, update content, clean up, or repair a website." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.wikidata.org/wiki/Q830393" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000023 ;
+    owl:annotatedTarget "Set of activities aimed at prolonging the life of a record." .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/009-002> ;
+    owl:annotatedProperty obo:IAO_0000601 ;
+    owl:annotatedSource obo:BFO_0000002 ;
+    owl:annotatedTarget "if b is a continuant and if, for some t, cis continuant_part of b at t, then c is a continuant. (axiom label in BFO2 Reference: [009-002])"@en .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.wikidata.org/wiki/Q327353" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000051 ;
+    owl:annotatedTarget "A software systems role that involves maintenance and operation of a computer system and/or network." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://orcid.org/0000-0002-1048-5019" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000103 ;
+    owl:annotatedTarget "A role that is realized through the modification of an existing artifact (e.g. adding or removing content to/from a document, updating information in a data record, fixing errors in a manuscript, etc.)" .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/001-001> ;
+    owl:annotatedProperty obo:IAO_0000600 ;
+    owl:annotatedSource obo:BFO_0000001 ;
+    owl:annotatedTarget "An entity is anything that exists or has existed or will exist. (axiom label in BFO2 Reference: [001-001])"@en .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/001-001> ;
+    owl:annotatedProperty obo:IAO_0000600 ;
+    owl:annotatedSource obo:BFO_0000001 ;
+    owl:annotatedTarget "An entity is anything that exists or has existed or will exist. (axiom label in BFO2 Reference: [001-001])"@en .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/0000004> ;
+    rdfs:comment "per discussion with Barry Smith" ;
+    rdfs:seeAlso <http://www.referent-tracking.com/_RTU/papers/CeustersICbookRevised.pdf> ;
+    owl:annotatedProperty obo:IAO_0000116 ;
+    owl:annotatedSource obo:BFO_0000001 ;
+    owl:annotatedTarget "Entity doesn't have a closure axiom because the subclasses don't necessarily exhaust all possibilites. For example Werner Ceusters 'portions of reality' include 4 sorts, entities (as BFO construes them), universals, configurations, and relations. It is an open question as to whether entities as construed in BFO will at some point also include these other portions of reality. See, for example, 'How to track absolutely everything' at http://www.referent-tracking.com/_RTU/papers/CeustersICbookRevised.pdf"@en .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.truity.com/career-profile/technical-writer" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000091 ;
+    owl:annotatedTarget "A documentation role that involves preparation of instruction manuals, journal articles, and other supporting documents to communicate complex and technical information more easily." .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/126-001> ;
+    owl:annotatedProperty obo:IAO_0000601 ;
+    owl:annotatedSource obo:BFO_0000002 ;
+    owl:annotatedTarget "if b is a continuant and if, for some t, c has_continuant_part b at t, then c is a continuant. (axiom label in BFO2 Reference: [126-001])"@en .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.lexico.com/en/definition/adviser" ;
+    owl:annotatedProperty rdfs:label ;
+    owl:annotatedSource obo:CRO_0000102 ;
+    owl:annotatedTarget "advisory role" .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://dictionary.cambridge.org/us/dictionary/english/document" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000011 ;
+    owl:annotatedTarget "A communication role in which one records the details of an event, a process, a workflow, etc." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://orcid.org/0000-0002-1048-5019" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000106 ;
+    owl:annotatedTarget "A role that is realized through the review and evaluation of an artifact - generally to assess its quality, completeness, relevance, or other characteristics." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://en.wikipedia.org/wiki/Technical_standard" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000073 ;
+    owl:annotatedTarget "The process of creating standards, which aare an established norm or requirement in regard to technical systems. It is usually a formal document that establishes uniform engineering or technical criteria, methods, processes, and practices." .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/009-002> ;
+    owl:annotatedProperty obo:IAO_0000602 ;
+    owl:annotatedSource obo:BFO_0000002 ;
+    owl:annotatedTarget "(forall (x y) (if (and (Continuant x) (exists (t) (continuantPartOfAt y x t))) (Continuant y))) // axiom label in BFO2 CLIF: [009-002] " .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/009-002> ;
+    owl:annotatedProperty obo:IAO_0000602 ;
+    owl:annotatedSource obo:BFO_0000002 ;
+    owl:annotatedTarget "(forall (x y) (if (and (Continuant x) (exists (t) (continuantPartOfAt y x t))) (Continuant y))) // axiom label in BFO2 CLIF: [009-002] " .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/074-001> ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:BFO_0000031 ;
+    owl:annotatedTarget "b is a generically dependent continuant = Def. b is a continuant that g-depends_on one or more other entities. (axiom label in BFO2 Reference: [074-001])"@en .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.wipo.int/about-ip/en/" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000020 ;
+    owl:annotatedTarget "A role related to creations of the mind, such as inventions; literary and artistic works; designs; and symbols, names and images used in commerce. from." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "(2009) The functions and roles of network facilitators. In: Franz HW., Sarcina R. (eds) Building Leadership in Project and Network Management. Springer, Berlin, Heidelberg" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000009 ;
+    owl:annotatedTarget "A communication role that encompasses facilitate co-operation between people or organizations." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://whatis.techtarget.com/definition/metadata-management" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000038 ;
+    owl:annotatedTarget "The annotation of data with descriptive information that describes the data (metadata), with the goal of making the data more usuable or reusable for future use." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://en.wikipedia.org/wiki/Program_evaluation" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000079 ;
+    owl:annotatedTarget "Evaluation is a systematic method for collecting, analyzing, and using information to answer questions about projects, policies and programs, particularly about their effectiveness and efficiency." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "http://dictionary.casrai.org/Contributor_Roles/Visualization" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000003 ;
+    owl:annotatedTarget "Preparation, creation and/or presentation of figures for a manuscript, presentation or other use." .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/009-002> ;
+    owl:annotatedProperty obo:IAO_0000601 ;
+    owl:annotatedSource obo:BFO_0000002 ;
+    owl:annotatedTarget "if b is a continuant and if, for some t, cis continuant_part of b at t, then c is a continuant. (axiom label in BFO2 Reference: [009-002])"@en .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.techopedia.com/definition/30318/data-collection" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000036 ;
+    owl:annotatedTarget "The process of gathering and measuring data, information or any variables of interest in a standardized and established manner that enables the collector to answer or test hypothesis and evaluate outcomes of the particular collection." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "Kotonya, G. and Sommerville, I. 1998. Requirements Engineering: Processes and Techniques Chichester, UK: John Wiley and Sons." ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000092 ;
+    owl:annotatedTarget "The tasks that go into determining the needs or conditions to meet for a new or altered software product or project, taking account of the possibly conflicting requirements of the various stakeholders, analyzing, documenting, validating and managing software or system requirements." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.lexico.com/en/definition/funder" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000097 ;
+    owl:annotatedTarget "The person or organization that provides money for a particular purpose, such as a grant to perform research." .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/074-001> ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:BFO_0000031 ;
+    owl:annotatedTarget "b is a generically dependent continuant = Def. b is a continuant that g-depends_on one or more other entities. (axiom label in BFO2 Reference: [074-001])"@en .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/126-001> ;
+    owl:annotatedProperty obo:IAO_0000602 ;
+    owl:annotatedSource obo:BFO_0000002 ;
+    owl:annotatedTarget "(forall (x y) (if (and (Continuant x) (exists (t) (hasContinuantPartOfAt y x t))) (Continuant y))) // axiom label in BFO2 CLIF: [126-001] " .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/011-002> ;
+    owl:annotatedProperty obo:IAO_0000601 ;
+    owl:annotatedSource obo:BFO_0000002 ;
+    owl:annotatedTarget "if b is a material entity, then there is some temporal interval (referred to below as a one-dimensional temporal region) during which b exists. (axiom label in BFO2 Reference: [011-002])"@en .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/0000007> ;
+    owl:annotatedProperty obo:IAO_0000116 ;
+    owl:annotatedSource obo:BFO_0000002 ;
+    owl:annotatedTarget "Continuant doesn't have a closure axiom because the subclasses don't necessarily exhaust all possibilites. For example, in an expansion involving bringing in some of Ceuster's other portions of reality, questions are raised as to whether universals are continuants"@en .
+
+[] a owl:AllDifferent ;
+    owl:distinctMembers ( obo:IAO_0000226 obo:IAO_0000227 obo:IAO_0000228 obo:IAO_0000229 ) .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://learn.nursing.jhu.edu/face-to-face/courses/research-coordinator/index.html" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000081 ;
+    owl:annotatedTarget "The organization of the different elements needed to implement a study." .
+
+[] a owl:AllDifferent ;
+    owl:distinctMembers ( obo:IAO_0000120 obo:IAO_0000121 obo:IAO_0000122 obo:IAO_0000123 obo:IAO_0000124 obo:IAO_0000125 obo:IAO_0000423 obo:IAO_0000428 ) .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.wikidata.org/wiki/Q367664" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000041 ;
+    owl:annotatedTarget "The process of creating a data model for an information system by applying certain formal techniques." .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/074-001> ;
+    owl:annotatedProperty obo:IAO_0000602 ;
+    owl:annotatedSource obo:BFO_0000031 ;
+    owl:annotatedTarget "(iff (GenericallyDependentContinuant a) (and (Continuant a) (exists (b t) (genericallyDependsOnAt a b t)))) // axiom label in BFO2 CLIF: [074-001] " .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.wikidata.org/wiki/Q7397" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000049 ;
+    owl:annotatedTarget "An information technology systems role that specifically focuses on the computer software, the non-tangible executable component of a computer." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://healthit.ahrq.gov/ahrq-funded-projects/emerging-lessons/participant-recruitment-research" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000085 ;
+    owl:annotatedTarget "Role that involves identifying eligible participants, explaining the study to potential participants, recruiting an adequate sample based on study goals and design, obtaining informed consent/maintaining ethical standards, and retaining participants until study completion." .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/011-002> ;
+    owl:annotatedProperty obo:IAO_0000602 ;
+    owl:annotatedSource obo:BFO_0000002 ;
+    owl:annotatedTarget "(forall (x) (if (Material Entity x) (exists (t) (and (TemporalRegion t) (existsAt x t))))) // axiom label in BFO2 CLIF: [011-002] " .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/011-002> ;
+    owl:annotatedProperty obo:IAO_0000602 ;
+    owl:annotatedSource obo:BFO_0000002 ;
+    owl:annotatedTarget "(forall (x) (if (Material Entity x) (exists (t) (and (TemporalRegion t) (existsAt x t))))) // axiom label in BFO2 CLIF: [011-002] " .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://dictionary.cambridge.org/us/dictionary/english/guideline" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000052 ;
+    owl:annotatedTarget "A methodology role that involves development of information that suggests how something should be done." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://orcid.org/0000-0002-1048-5019" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000107 ;
+    owl:annotatedTarget "A role used to indicate that an agent was the creator of an artifact (i.e. had significant or sole responsibility for its initial generation)." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://orcid.org/0000-0002-1048-5019" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000001 ;
+    owl:annotatedTarget "Creation and/or presentation of a published research object, such as books, journal articles, and other publications like technical documentation, web sites, code, ontologies, or data models." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.wikidata.org/wiki/Q635734" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000067 ;
+    owl:annotatedTarget "A professional who assesses, collects, organizes, preserves, maintains control over, and provides access to information determined to have long-term value." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://en.wikipedia.org/wiki/Technician" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000087 ;
+    owl:annotatedTarget "One who is proficient in the relevant skill and technique, with a relatively practical understanding of the theoretical principles." .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/074-001> ;
+    owl:annotatedProperty obo:IAO_0000602 ;
+    owl:annotatedSource obo:BFO_0000031 ;
+    owl:annotatedTarget "(iff (GenericallyDependentContinuant a) (and (Continuant a) (exists (b t) (genericallyDependsOnAt a b t)))) // axiom label in BFO2 CLIF: [074-001] " .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.merriam-webster.com/dictionary/graphic%20design" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000012 ;
+    owl:annotatedTarget "A communication role that utilizes the art or profession of using design elements (such as typography and images) to convey information, create visualizations, or create an effect." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.dictionary.com/browse/data-entry" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000039 ;
+    owl:annotatedTarget "The process of inputting data into a computerized form." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.techopedia.com/definition/1187/database-administrator-dba" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000050 ;
+    owl:annotatedTarget "A role usually within the Information Technology department, charged with the creation, maintenance, backups, querying, tuning, user rights assignment and security of an organization's databases." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.wikidata.org/wiki/Q8434" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000047 ;
+    owl:annotatedTarget "An educational role in which knowledge and skills are transferred through teaching." .
+
+[] a owl:AllDifferent ;
+    owl:distinctMembers ( obo:IAO_0000120 obo:IAO_0000121 obo:IAO_0000122 obo:IAO_0000123 obo:IAO_0000124 obo:IAO_0000125 obo:IAO_0000423 obo:IAO_0000428 ) .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/011-002> ;
+    owl:annotatedProperty obo:IAO_0000601 ;
+    owl:annotatedSource obo:BFO_0000002 ;
+    owl:annotatedTarget "if b is a material entity, then there is some temporal interval (referred to below as a one-dimensional temporal region) during which b exists. (axiom label in BFO2 Reference: [011-002])"@en .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/050-003> ;
+    owl:annotatedProperty obo:IAO_0000602 ;
+    owl:annotatedSource obo:BFO_0000020 ;
+    owl:annotatedTarget "(iff (SpecificallyDependentContinuant a) (and (Continuant a) (forall (t) (if (existsAt a t) (exists (b) (and (IndependentContinuant b) (not (SpatialRegion b)) (specificallyDependsOnAt a b t))))))) // axiom label in BFO2 CLIF: [050-003] " .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.ama.org/the-definition-of-marketing/" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000010 ;
+    owl:annotatedTarget "A communication role that involves the activity, set of institutions, and processes for creating, communicating, delivering, and exchanging offerings that have value for customers, clients, partners, and society at large." .
+
+[] a owl:Axiom ;
+    obo:IAO_0010000 <http://purl.obolibrary.org/obo/bfo/axiom/008-002> ;
+    owl:annotatedProperty obo:IAO_0000602 ;
+    owl:annotatedSource obo:BFO_0000002 ;
+    owl:annotatedTarget "(forall (x) (if (Continuant x) (Entity x))) // axiom label in BFO2 CLIF: [008-002] " .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.lexico.com/en/definition/peer_review" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000101 ;
+    owl:annotatedTarget "Evaluation of scientific, academic, or professional work, such as manuscripts or grants by others working in the same field." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "Stanley, Jay; Steinhardt, Barry (January 2003). \"Bigger Monster, Weaker Chains: The Growth of an American Surveillance Society\". American Civil Liberties Union." ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000033 ;
+    owl:annotatedTarget "The compiling of information with intent to prepare combined datasets for data processing." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://www.wikidata.org/wiki/Q35127" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000008 ;
+    owl:annotatedTarget "Creation or refinement of a website, a set of related web pages served from a single web domain." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://en.wikipedia.org/wiki/Librarian" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000111 ;
+    owl:annotatedTarget "A person who deals with provision and maintenance of information in many formats, including: books; electronic resources; magazines; newspapers; audio and video recordings; maps; manuscripts; photographs and other graphic material; bibliographic databases; and web-based and digital resources. A librarian may also provide other information services, including: information literacy instruction; computer provision and training; coordination with community groups to host public programs; assistive technology for people with disabilities; and assistance locating community resources. Librarians often work in a library, but can also work in other physical settings or virtual environments." .
+
+[] a owl:Axiom ;
+    obo:IAO_0000119 "https://searchcio.techtarget.com/definition/product-development-or-new-product-development-NPD" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CRO_0000057 ;
+    owl:annotatedTarget "A role charged with conceptualization, design, development and marketing of complex equipment." .
+

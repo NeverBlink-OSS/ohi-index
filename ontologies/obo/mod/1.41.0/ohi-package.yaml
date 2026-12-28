@@ -1,0 +1,30 @@
+namespace: obo
+name: mod
+version: "1.41.0"
+previous: "1.039.0"
+language: owl
+syntax: rdfxml
+roots: [mod.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE
+dependencies: []
+title: "Protein Modification Ontology (PSI-MOD)"
+authors:
+  - name: "HUPO Proteomics Standards Initiative"
+    link: "http://www.psidev.info/"
+publishers:
+  - name: "HUPO Proteomics Standards Initiative"
+    link: "http://www.psidev.info/"
+description: "PSI-MOD is an ontology consisting of terms that describe protein chemical modifications."
+keywords: ["PSI-MOD", "Protein Modification Ontology", "protein modifications", "post-translational modifications", "proteomics", "HUPO-PSI", "chemistry and biochemistry", "proteins", "OBO"]
+domains: [molecular-and-cell-biology, chemistry]
+originalSources: ["https://github.com/HUPO-PSI/psi-mod-CV", "http://www.psidev.info/MOD"]
+sources:
+  - url: https://raw.githubusercontent.com/HUPO-PSI/psi-mod-CV/v1.41.0/PSI-MOD.owl
+    name: mod.owl
+    sha256: "99373e4fe8d80943e4e0b0a3260310af04748ea04e8e44db9c4123bda31651c5"
+    size: 7704225
+  - url: https://github.com/HUPO-PSI/psi-mod-CV/blob/701fda943f096fff78eb35269ebc284cc8d397d8/LICENSE
+    sha256: "f5b745ef98087f531e719ee8ca6a96809444573ecc7173c6fa68eaad39b3cc3f"
+    size: 18658

@@ -1,0 +1,4802 @@
+@prefix core: <http://purl.obolibrary.org/obo/core#> .
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix oboInOwl: <http://www.geneontology.org/formats/oboInOwl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix tax: <http://purl.obolibrary.org/obo/tax#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+obo:BSPO_0000000 rdfs:subClassOf obo:BSPO_0000054 .
+
+obo:BSPO_0000001 rdfs:subClassOf obo:BSPO_0000054 .
+
+obo:BSPO_0000002 rdfs:subClassOf obo:BSPO_0000054 .
+
+obo:BSPO_00000021 rdfs:subClassOf owl:Thing .
+
+obo:BSPO_0000003 rdfs:subClassOf obo:BSPO_0000054 .
+
+obo:BSPO_0000004 rdfs:subClassOf obo:BSPO_0000054 .
+
+obo:BSPO_0000007 rdfs:subClassOf obo:BSPO_0000054 .
+
+obo:BSPO_0000008 rdfs:subClassOf obo:BSPO_0000417 .
+
+obo:BSPO_0000009 rdfs:subClassOf obo:BSPO_0000417 .
+
+obo:BSPO_0000011 rdfs:subClassOf obo:BSPO_0000010 .
+
+obo:BSPO_0000012 rdfs:subClassOf obo:BSPO_0000010 .
+
+obo:BSPO_0000013 rdfs:subClassOf obo:BSPO_0000010 .
+
+obo:BSPO_0000014 rdfs:subClassOf obo:BSPO_0000010 .
+
+obo:BSPO_0000015 rdfs:subClassOf obo:BSPO_0000010 .
+
+obo:BSPO_0000016 rdfs:subClassOf obo:BSPO_0000010 .
+
+obo:BSPO_0000017 rdfs:subClassOf obo:BSPO_0000010 .
+
+obo:BSPO_0000018 rdfs:subClassOf obo:BSPO_0000400 .
+
+obo:BSPO_0000019 rdfs:subClassOf obo:BSPO_0000400 .
+
+obo:BSPO_0000020 rdfs:subClassOf obo:BSPO_0000051 .
+
+obo:BSPO_0000021 rdfs:subClassOf obo:BSPO_0000051 .
+
+obo:BSPO_0000022 rdfs:subClassOf obo:BSPO_0000054 .
+
+obo:BSPO_0000023 rdfs:subClassOf obo:BSPO_0000051 .
+
+obo:BSPO_0000024 rdfs:subClassOf obo:BSPO_0000051 .
+
+obo:BSPO_0000025 rdfs:subClassOf obo:BSPO_0000054 .
+
+obo:BSPO_0000031 rdfs:subClassOf obo:BSPO_0000070 .
+
+obo:BSPO_0000032 rdfs:subClassOf obo:BSPO_0000070 .
+
+obo:BSPO_0000033 rdfs:subClassOf obo:BSPO_0000070 .
+
+obo:BSPO_0000034 rdfs:subClassOf obo:BSPO_0000070 .
+
+obo:BSPO_0000036 rdfs:subClassOf obo:BSPO_0000071 .
+
+obo:BSPO_0000037 rdfs:subClassOf obo:BSPO_0000072 .
+
+obo:BSPO_0000038 rdfs:subClassOf obo:BSPO_0000079 .
+
+obo:BSPO_0000039 rdfs:subClassOf obo:BSPO_0000084 .
+
+obo:BSPO_0000040 rdfs:subClassOf obo:BSPO_0000092 .
+
+obo:BSPO_0000041 rdfs:subClassOf obo:BSPO_0000092 .
+
+obo:BSPO_0000042 rdfs:subClassOf obo:BSPO_0000050,
+        obo:BSPO_0000671,
+        obo:BSPO_0000683 .
+
+obo:BSPO_0000043 rdfs:subClassOf obo:BSPO_0000092 .
+
+obo:BSPO_0000044 rdfs:subClassOf obo:BSPO_0000092 .
+
+obo:BSPO_0000045 rdfs:subClassOf obo:BSPO_0000029,
+        obo:BSPO_0000671,
+        obo:BSPO_0000682 .
+
+obo:BSPO_0000046 rdfs:subClassOf obo:BSPO_0000064,
+        obo:BSPO_0000672,
+        obo:BSPO_0000683 .
+
+obo:BSPO_0000047 rdfs:subClassOf obo:BSPO_0000028,
+        obo:BSPO_0000672,
+        obo:BSPO_0000682 .
+
+obo:BSPO_0000048 rdfs:subClassOf obo:BSPO_0000069,
+        obo:BSPO_0000679,
+        obo:BSPO_0000683 .
+
+obo:BSPO_0000049 rdfs:subClassOf obo:BSPO_0000112,
+        obo:BSPO_0000683,
+        obo:BSPO_0000684 .
+
+obo:BSPO_0000052 rdfs:subClassOf obo:BSPO_0000051 .
+
+obo:BSPO_0000053 rdfs:subClassOf obo:BSPO_0000051 .
+
+obo:BSPO_0000055 rdfs:subClassOf obo:BSPO_0000054,
+        obo:BSPO_0000072 .
+
+obo:BSPO_0000056 rdfs:subClassOf obo:BSPO_0000054 .
+
+obo:BSPO_0000057 rdfs:subClassOf obo:BSPO_0000054,
+        obo:BSPO_0000074 .
+
+obo:BSPO_0000058 rdfs:subClassOf obo:BSPO_0000054 .
+
+obo:BSPO_0000059 rdfs:subClassOf obo:BSPO_0000054 .
+
+obo:BSPO_0000060 rdfs:subClassOf obo:BSPO_0000054 .
+
+obo:BSPO_0000061 rdfs:subClassOf obo:BSPO_0000054,
+        obo:BSPO_0000078 .
+
+obo:BSPO_0000062 rdfs:subClassOf obo:BSPO_0000054 .
+
+obo:BSPO_0000063 rdfs:subClassOf obo:BSPO_0000054,
+        obo:BSPO_0000084 .
+
+obo:BSPO_0000065 rdfs:subClassOf obo:BSPO_0000054 .
+
+obo:BSPO_0000066 rdfs:subClassOf obo:BSPO_0000054 .
+
+obo:BSPO_0000067 rdfs:subClassOf obo:BSPO_0000054 .
+
+obo:BSPO_0000068 rdfs:subClassOf obo:BSPO_0000054 .
+
+obo:BSPO_0000075 rdfs:subClassOf obo:BSPO_0000070 .
+
+obo:BSPO_0000076 rdfs:subClassOf obo:BSPO_0000070 .
+
+obo:BSPO_0000081 rdfs:subClassOf obo:BSPO_0000070 .
+
+obo:BSPO_0000087 rdfs:subClassOf obo:BSPO_0000086 .
+
+obo:BSPO_0000088 rdfs:subClassOf obo:BSPO_0000086 .
+
+obo:BSPO_0000089 rdfs:subClassOf obo:BSPO_0000086 .
+
+obo:BSPO_0000090 rdfs:subClassOf obo:BSPO_0000086 .
+
+obo:BSPO_0000091 rdfs:subClassOf obo:BSPO_0000086 .
+
+obo:BSPO_0000093 rdfs:subClassOf obo:BSPO_0000092 .
+
+obo:BSPO_0000094 rdfs:subClassOf obo:BSPO_0000092 .
+
+obo:BSPO_0000127 rdfs:subClassOf obo:BSPO_0000070 .
+
+obo:BSPO_0000128 rdfs:subClassOf obo:BSPO_0000070 .
+
+obo:BSPO_0000129 rdfs:subClassOf obo:BSPO_0000054 .
+
+obo:BSPO_0000130 rdfs:subClassOf obo:BSPO_0000054 .
+
+obo:BSPO_0000195 rdfs:subClassOf obo:BSPO_0000010 .
+
+obo:BSPO_0000197 rdfs:subClassOf obo:BSPO_0000196 .
+
+obo:BSPO_0000198 rdfs:subClassOf obo:BSPO_0000010 .
+
+obo:BSPO_0000199 rdfs:subClassOf obo:BSPO_0000010 .
+
+obo:BSPO_0000200 rdfs:subClassOf obo:BSPO_0000010 .
+
+obo:BSPO_0000201 rdfs:subClassOf obo:BSPO_0000400 .
+
+obo:BSPO_0000202 rdfs:subClassOf obo:BSPO_0000400 .
+
+obo:BSPO_0000371 rdfs:subClassOf obo:BSPO_0000005 .
+
+obo:BSPO_0000372 rdfs:subClassOf obo:BSPO_0000005 .
+
+obo:BSPO_0000373 rdfs:subClassOf obo:BSPO_0000005 .
+
+obo:BSPO_0000374 rdfs:subClassOf obo:BSPO_0000005 .
+
+obo:BSPO_0000376 rdfs:subClassOf obo:BSPO_0000005 .
+
+obo:BSPO_0000377 rdfs:subClassOf obo:BSPO_0000005 .
+
+obo:BSPO_0000378 rdfs:subClassOf obo:BSPO_0000005 .
+
+obo:BSPO_0000379 rdfs:subClassOf obo:BSPO_0000005 .
+
+obo:BSPO_0000381 rdfs:subClassOf obo:BSPO_0000005 .
+
+obo:BSPO_0000382 rdfs:subClassOf obo:BSPO_0000005 .
+
+obo:BSPO_0000383 rdfs:subClassOf obo:BSPO_0000005 .
+
+obo:BSPO_0000384 rdfs:subClassOf obo:BSPO_0000005 .
+
+obo:BSPO_0000673 rdfs:subClassOf obo:BSPO_0000006,
+        obo:BSPO_0000073 .
+
+obo:BSPO_0000674 rdfs:subClassOf obo:BSPO_0000006,
+        obo:BSPO_0000074 .
+
+obo:BSPO_0000677 rdfs:subClassOf obo:BSPO_0000006,
+        obo:BSPO_0000077 .
+
+obo:BSPO_0000678 rdfs:subClassOf obo:BSPO_0000006,
+        obo:BSPO_0000078 .
+
+obo:BSPO_0000680 rdfs:subClassOf obo:BSPO_0000080,
+        obo:BSPO_0000679,
+        obo:BSPO_0000682 .
+
+obo:BSPO_0000685 rdfs:subClassOf obo:BSPO_0000085,
+        obo:BSPO_0000682,
+        obo:BSPO_0000684 .
+
+obo:BSPO_0000686 rdfs:subClassOf obo:BSPO_0000026,
+        obo:BSPO_0000671,
+        obo:BSPO_0000679 .
+
+obo:BSPO_0000687 rdfs:subClassOf obo:BSPO_0000030,
+        obo:BSPO_0000672,
+        obo:BSPO_0000679 .
+
+obo:BSPO_0000688 rdfs:subClassOf obo:BSPO_0000027,
+        obo:BSPO_0000671,
+        obo:BSPO_0000684 .
+
+obo:BSPO_0000689 rdfs:subClassOf obo:BSPO_0000035,
+        obo:BSPO_0000672,
+        obo:BSPO_0000684 .
+
+obo:BSPO_0001001 rdfs:subClassOf obo:BSPO_0000196 .
+
+obo:CL_0000067 a owl:Class ;
+    rdfs:label "ciliated epithelial cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002104 ;
+            owl:someValuesFrom obo:GO_0005929 ],
+        obo:CL_0000064,
+        obo:CL_0000075 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000075 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002104 ;
+                        owl:someValuesFrom obo:GO_0005929 ] ) ] .
+
+obo:CL_0000225 a owl:Class ;
+    rdfs:label "anucleate cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0000053 ;
+            owl:someValuesFrom obo:PATO_0001405 ],
+        obo:CL_0000003 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000003 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0000053 ;
+                        owl:someValuesFrom obo:PATO_0001405 ] ) ] .
+
+obo:CL_0002078 a owl:Class ;
+    rdfs:label "meso-epithelial cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CL_0000222 ],
+        obo:BFO_0000004,
+        obo:CL_0000066,
+        obo:CL_0002371 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000066 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002202 ;
+                        owl:someValuesFrom obo:CL_0000222 ] ) ] .
+
+obo:CL_0002242 a owl:Class ;
+    rdfs:label "nucleate cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000051 ;
+            owl:someValuesFrom obo:GO_0005634 ],
+        obo:CL_0000003 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000003 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000051 ;
+                        owl:someValuesFrom obo:GO_0005634 ] ) ] .
+
+obo:CL_2000029 a owl:Class ;
+    rdfs:label "central nervous system neuron"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001017 ],
+        obo:CL_0000540 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000540 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0001017 ] ) ] .
+
+obo:CTENO_0000002 a owl:Class ;
+    rdfs:label "outer epidermis"@en ;
+    rdfs:subClassOf obo:UBERON_0000483 .
+
+obo:CTENO_0000005 a owl:Class ;
+    rdfs:label "comb plate cilium"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000001 ],
+        obo:GO_0005929 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:GO_0005929 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:CTENO_0000001 ] ) ] .
+
+obo:CTENO_0000007 a owl:Class ;
+    rdfs:label "tentacle sheath cilium"@en ;
+    rdfs:subClassOf obo:GO_0005929 .
+
+obo:CTENO_0000008 a owl:Class ;
+    rdfs:label "polar field cilium"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000145 ],
+        obo:GO_0005929 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:GO_0005929 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:CTENO_0000145 ] ) ] .
+
+obo:CTENO_0000009 a owl:Class ;
+    rdfs:label "auricular cilium"@en ;
+    rdfs:subClassOf obo:GO_0005929 .
+
+obo:CTENO_0000010 a owl:Class ;
+    rdfs:label "pharyngeal cilium"@en ;
+    rdfs:subClassOf obo:GO_0005929 .
+
+obo:CTENO_0000011 a owl:Class ;
+    rdfs:label "good groove cilium"@en ;
+    rdfs:subClassOf obo:GO_0005929 .
+
+obo:CTENO_0000013 a owl:Class ;
+    rdfs:label "dome cilium"@en ;
+    rdfs:comment "The statocyst is protected by a transparent dome made of long, immobile cilia." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000017 ],
+        obo:GO_0005929 .
+
+obo:CTENO_0000014 a owl:Class ;
+    rdfs:label "aboral groove cilium"@en ;
+    rdfs:subClassOf obo:GO_0005929 .
+
+obo:CTENO_0000015 a owl:Class ;
+    rdfs:label "extracellular matrix of mesoglea"@en ;
+    oboInOwl:hasExactSynonym "mesogleal extracellular matrix"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000004 ],
+        obo:GO_0031012 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:GO_0031012 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:CTENO_0000004 ] ) ] .
+
+obo:CTENO_0000016 a owl:Class ;
+    rdfs:label "polster cell"@en ;
+    rdfs:subClassOf obo:CL_0000000,
+        obo:GO_0005623 .
+
+obo:CTENO_0000020 a owl:Class ;
+    rdfs:label "colloblast"@en ;
+    obo:IAO_0000115 "A specialized adhesive cell found in ctenophores"@en ;
+    rdfs:seeAlso "https://en.wikipedia.org/wiki/Colloblast"^^xsd:anyURI ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000018 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CTENO_0000104 ],
+        obo:CL_0000000,
+        obo:GO_0005623 .
+
+obo:CTENO_0000021 a owl:Class ;
+    rdfs:label "oral lobe"@en ;
+    obo:IAO_0000115 "A conspicuous lobed structure used for feeding, characteristic of the Lobata (\"sea walnuts\")"@en ;
+    rdfs:subClassOf obo:UBERON_0000062 .
+
+obo:CTENO_0000027 a owl:Class ;
+    rdfs:label "nurse cell"@en ;
+    obo:UBPROP_0000008 "In Bolinopsis microptera each oocyte is associated with as many as 100 nurse cells."@en ;
+    rdfs:comment "connected to the oocyte by cytoplasmic bridges that transport cytoplasm and yolk to the oocyte (Dunlap Pianka 1974)"@en ;
+    rdfs:subClassOf obo:CL_0000000,
+        obo:GO_0005623 .
+
+obo:CTENO_0000030 a owl:Class ;
+    rdfs:label "subcortical plasm"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002220 ;
+            owl:someValuesFrom obo:CTENO_0000029 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002220 ;
+            owl:someValuesFrom obo:CTENO_0000028 ],
+        obo:GO_0005575 .
+
+obo:CTENO_0000031 a owl:Class ;
+    rdfs:label "periodic acid Schiff positive yolk particles"@en ;
+    rdfs:subClassOf obo:GO_0005575 .
+
+obo:CTENO_0000032 a owl:Class ;
+    rdfs:label "gonadopore"@en ;
+    rdfs:subClassOf obo:UBERON_0000161 .
+
+obo:CTENO_0000034 a owl:Class ;
+    rdfs:label "ctenophore anal canal"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000142 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CTENO_0000067 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002176 ;
+            owl:someValuesFrom obo:CTENO_0000033 ],
+        obo:UBERON_0004111 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0004111 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002176 ;
+                        owl:someValuesFrom obo:CTENO_0000033 ] ) ] .
+
+obo:CTENO_0000035 a owl:Class ;
+    rdfs:label "epitheliomuscular cell"@en ;
+    rdfs:comment "To be ceded to cnidarian anatomy ontology"@en ;
+    rdfs:subClassOf obo:CL_0000066 .
+
+obo:CTENO_0000036 a owl:Class ;
+    rdfs:label "parietal muscle"@en ;
+    obo:IAO_0000115 "Ribbon-shaped smooth muscle that resides between the glandular epithelial cells and the basal lamina"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0002416 ],
+        obo:UBERON_0001135 .
+
+obo:CTENO_0000040 a owl:Class ;
+    rdfs:label "circumferential mesogleal muscle"@en ;
+    rdfs:subClassOf obo:CTENO_0000038 .
+
+obo:CTENO_0000042 a owl:Class ;
+    rdfs:label "tentacular muscle"@en ;
+    oboInOwl:editor_notes "Within the tentacles themselves are mesogleal muscles that are constantly being produced from cells at the base of the tentacle. We need to distinguish between muscles that are part of the tentacle proper and the mesogleal component (see mesogleal muscles)"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000018 ],
+        obo:UBERON_0014892 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0001630 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:CTENO_0000018 ] ) ] .
+
+obo:CTENO_0000044 a owl:Class ;
+    rdfs:label "tentilla"@en ;
+    rdfs:subClassOf obo:UBERON_0000026 .
+
+obo:CTENO_0000045 a owl:Class ;
+    rdfs:label "striated muscle of tentilla"@en ;
+    obo:UBPROP_0000008 "The only description of striated muscle is in the tentilla of Euplokamis (Chun 1880)"@en ;
+    rdfs:subClassOf obo:UBERON_0002036 .
+
+obo:CTENO_0000048 a owl:Class ;
+    rdfs:label "gastrodermal nerve"@en ;
+    oboInOwl:hasExactSynonym "subgastrodermal nerve"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002134 ;
+            owl:someValuesFrom obo:CTENO_0000019 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0001025 ;
+            owl:someValuesFrom obo:CTENO_0000026 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0001025 ;
+            owl:someValuesFrom obo:CTENO_0000003 ],
+        obo:UBERON_0001021 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0001021 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0001025 ;
+                        owl:someValuesFrom obo:CTENO_0000003 ] ) ] .
+
+obo:CTENO_0000049 a owl:Class ;
+    rdfs:label "mesoglea of tentacle"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000018 ],
+        obo:CTENO_0000004 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000004 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:CTENO_0000018 ] ) ] .
+
+obo:CTENO_0000050 a owl:Class ;
+    rdfs:label "tastborsten cell"@en ;
+    rdfs:comment "characterized by a single thin ciliary projection"@en ;
+    rdfs:subClassOf obo:CTENO_0000052 .
+
+obo:CTENO_0000051 a owl:Class ;
+    rdfs:label "taststiften cell"@en ;
+    oboInOwl:hasExactSynonym "hoplocyst"@en ;
+    rdfs:comment "possess one or several short pointed pegs"@en ;
+    rdfs:subClassOf obo:CTENO_0000052 .
+
+obo:CTENO_0000053 a owl:Class ;
+    rdfs:label "nerve fiber of mesoglea of tentacle"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000051 ;
+            owl:someValuesFrom [ a owl:Restriction ;
+                    owl:onProperty obo:RO_0001025 ;
+                    owl:someValuesFrom [ a owl:Class ;
+                            owl:intersectionOf ( obo:CTENO_0000004 [ a owl:Restriction ;
+                                        owl:onProperty obo:BFO_0000050 ;
+                                        owl:someValuesFrom obo:CTENO_0000018 ] ) ] ] ],
+        obo:CTENO_0000046 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0006134 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000051 ;
+                        owl:someValuesFrom [ a owl:Restriction ;
+                                owl:onProperty obo:RO_0001025 ;
+                                owl:someValuesFrom [ a owl:Class ;
+                                        owl:intersectionOf ( obo:CTENO_0000004 [ a owl:Restriction ;
+                                                    owl:onProperty obo:BFO_0000050 ;
+                                                    owl:someValuesFrom obo:CTENO_0000018 ] ) ] ] ] ) ] .
+
+obo:CTENO_0000054 a owl:Class ;
+    rdfs:label "oral pole"@en ;
+    rdfs:subClassOf obo:UBERON_0000475 .
+
+obo:CTENO_0000058 a owl:Class ;
+    rdfs:label "apical organ statolith"@en ;
+    rdfs:comment "covered by a dome of nonmotile cilia"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000017 ],
+        obo:UBERON_0006582 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0006582 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:CTENO_0000017 ] ) ] .
+
+obo:CTENO_0000059 a owl:Class ;
+    rdfs:label "tentacular nerve"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002176 ;
+            owl:someValuesFrom obo:CTENO_0000018 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002176 ;
+            owl:someValuesFrom obo:CTENO_0000017 ],
+        obo:UBERON_0001021 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0001021 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002176 ;
+                        owl:someValuesFrom obo:CTENO_0000017 ] [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002176 ;
+                        owl:someValuesFrom obo:CTENO_0000018 ] ) ] .
+
+obo:CTENO_0000060 a owl:Class ;
+    rdfs:label "epithelial papilla"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000017 ],
+        obo:CL_0000006,
+        obo:CL_0000098,
+        obo:CL_0000199,
+        obo:CL_0000710 .
+
+obo:CTENO_0000061 a owl:Class ;
+    rdfs:label "photoprotein"@en ;
+    oboInOwl:hasRelatedSynonym "mnemiopsin" ;
+    rdfs:comment "emits light in the presence of calcium ions (Ward and Seliger 1974)."@en ;
+    rdfs:subClassOf obo:CHEBI_36080 .
+
+obo:CTENO_0000069 a owl:Class ;
+    rdfs:label "circumpharyngeal muscle cell"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CTENO_0000092 ],
+        obo:CL_0000187 .
+
+obo:CTENO_0000074 a owl:Class ;
+    rdfs:label "M-blackslash blastomere"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CTENO_0000072 ],
+        obo:CTENO_0000065 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000065 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002202 ;
+                        owl:someValuesFrom obo:CTENO_0000072 ] ) ] .
+
+obo:CTENO_0000084 a owl:Class ;
+    rdfs:label "M-slash macromere"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000071 ],
+        obo:CTENO_0000081 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000081 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002207 ;
+                        owl:someValuesFrom obo:CTENO_0000071 ] ) ] .
+
+obo:CTENO_0000094 a owl:Class ;
+    rdfs:label "3M-slash macromere, 60 cell stage"@en ;
+    rdfs:subClassOf obo:CTENO_0000079 .
+
+obo:CTENO_0000095 a owl:Class ;
+    rdfs:label "3M-backslash macromere, 30 cell stage"@en ;
+    rdfs:subClassOf obo:CTENO_0000079 .
+
+obo:CTENO_0000105 a owl:Class ;
+    rdfs:label "e11 micromere"@en ;
+    rdfs:comment "e11 and m11 lie closest to sagittal plane" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000099 ],
+        obo:CTENO_0000097 .
+
+obo:CTENO_0000106 a owl:Class ;
+    rdfs:label "e12 micromere"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000099 ],
+        obo:CTENO_0000097 .
+
+obo:CTENO_0000107 a owl:Class ;
+    rdfs:label "m21 micromere"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000101 ],
+        obo:CTENO_0000098 .
+
+obo:CTENO_0000108 a owl:Class ;
+    rdfs:label "m22 micromere"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000101 ],
+        obo:CTENO_0000098 .
+
+obo:CTENO_0000109 a owl:Class ;
+    rdfs:label "m121 micromere"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000103 ],
+        obo:CTENO_0000098 .
+
+obo:CTENO_0000110 a owl:Class ;
+    rdfs:label "m122 micromere"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000103 ],
+        obo:CTENO_0000098 .
+
+obo:CTENO_0000111 a owl:Class ;
+    rdfs:label "e3 micromere"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000078 ],
+        obo:CTENO_0000098 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000098 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002207 ;
+                        owl:someValuesFrom obo:CTENO_0000078 ] ) ] .
+
+obo:CTENO_0000112 a owl:Class ;
+    rdfs:label "e22 micromere"@en ;
+    rdfs:subClassOf obo:CTENO_0000098 .
+
+obo:CTENO_0000113 a owl:Class ;
+    rdfs:label "e21 micromere"@en ;
+    rdfs:subClassOf obo:CTENO_0000098 .
+
+obo:CTENO_0000114 a owl:Class ;
+    rdfs:label "m111 micromere"@en ;
+    rdfs:subClassOf obo:CTENO_0000098 .
+
+obo:CTENO_0000115 a owl:Class ;
+    rdfs:label "m112 micromere"@en ;
+    rdfs:subClassOf obo:CTENO_0000098 .
+
+obo:CTENO_0000119 a owl:Class ;
+    rdfs:label "micromere, formed during gastulation"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000068 ;
+            owl:someValuesFrom obo:UBERON_0000109 ],
+        obo:CTENO_0000066 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000066 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000068 ;
+                        owl:someValuesFrom obo:UBERON_0000109 ] ) ] .
+
+obo:CTENO_0000120 a owl:Class ;
+    rdfs:label "tentacle epithelium"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002254 ;
+            owl:someValuesFrom obo:CTENO_0000099 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000018 ],
+        obo:UBERON_0000483 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000483 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:CTENO_0000018 ] ) ] .
+
+obo:CTENO_0000123 a owl:Class ;
+    rdfs:label "tentacle sheath cell"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CTENO_0000099 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000121 ],
+        obo:CL_0000000,
+        obo:GO_0005623 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000000 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:CTENO_0000121 ] ) ] .
+
+obo:CTENO_0000124 a owl:Class ;
+    rdfs:label "longitudinal mesogleal muscle cell"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000039 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CTENO_0000068 ],
+        obo:CL_0000187 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000000 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:CTENO_0000039 ] ) ] .
+
+obo:CTENO_0000125 a owl:Class ;
+    rdfs:label "radial mesogleal muscle cell"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CTENO_0000068 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000041 ],
+        obo:CL_0000187 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000000 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:CTENO_0000041 ] ) ] .
+
+obo:CTENO_0000126 a owl:Class ;
+    rdfs:label "stellate mesenchymal cell"@en ;
+    obo:IAO_0000115 "A multipolar mesenchymal cell found in the stellate mesenchyme. May be phagocytic. absent in derivatives of 2M? macromeres." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom [ a owl:Class ;
+                    owl:unionOf ( obo:CTENO_0000067 obo:CTENO_0000068 ) ] ],
+        obo:CL_0000134 .
+
+obo:CTENO_0000127 a owl:Class ;
+    rdfs:label "tentacle muscle cell"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000018 ],
+        obo:CL_0000187 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000187 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:CTENO_0000018 ] ) ] .
+
+obo:CTENO_0000128 a owl:Class ;
+    rdfs:label "longitudinal pharyngeal muscle cell"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CTENO_0000068 ],
+        obo:CL_0000187 .
+
+obo:CTENO_0000130 a owl:Class ;
+    rdfs:label "trans-tentacular muscle cell"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000043 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CTENO_0000067 ],
+        obo:CL_0000187 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000000 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:CTENO_0000043 ] ) ] .
+
+obo:CTENO_0000131 a owl:Class ;
+    rdfs:label "apical organ ctene row muscle"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CTENO_0000068 ],
+        obo:CL_0000187 .
+
+obo:CTENO_0000132 a owl:Class ;
+    rdfs:label "E-lineage cell"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CTENO_0000064 ],
+        obo:CL_0000000,
+        obo:GO_0005623 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000000 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002202 ;
+                        owl:someValuesFrom obo:CTENO_0000064 ] ) ] .
+
+obo:CTENO_0000133 a owl:Class ;
+    rdfs:label "M-lineage cell"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CTENO_0000081 ],
+        obo:CL_0000000,
+        obo:GO_0005623 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000000 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002202 ;
+                        owl:someValuesFrom obo:CTENO_0000081 ] ) ] .
+
+obo:CTENO_0000136 a owl:Class ;
+    rdfs:label "tentacular axis"@en ;
+    rdfs:comment "The plane of second cleavage includes the tentacular axis" ;
+    rdfs:subClassOf obo:BSPO_0000010 .
+
+obo:CTENO_0000138 a owl:Class ;
+    rdfs:label "apical organ statocyst"@en ;
+    rdfs:comment "a balance sensor consisting of a statolith, a solid particle supported on four bundles of cilia, called \"balancers\", that sense its orientation" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000017 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000051 ;
+            owl:someValuesFrom obo:CTENO_0000056 ],
+        obo:UBERON_0006583 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0006583 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:CTENO_0000017 ] ) ] .
+
+obo:CTENO_0000139 a owl:Class ;
+    rdfs:label "ciliated groove"@en ;
+    obo:IAO_0000115 "A groove that runs along the surface of the animal to each of the eight ctene rows" ;
+    oboInOwl:hasExactSynonym "ciliated furrow" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002150 ;
+            owl:someValuesFrom obo:CTENO_0000137 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002254 ;
+            owl:someValuesFrom obo:CTENO_0000099 ],
+        obo:UBERON_0006846 .
+
+obo:CTENO_0000146 a owl:Class ;
+    rdfs:label "polar field cell"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CTENO_0000102 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000145 ],
+        obo:CL_0000000,
+        obo:GO_0005623 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000000 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:CTENO_0000145 ] ) ] .
+
+obo:CTENO_0000147 a owl:Class ;
+    rdfs:label "esophague-tentacle muscle cell"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CTENO_0000093 ],
+        obo:CL_0000187 .
+
+obo:CTENO_0000148 a owl:Class ;
+    rdfs:label "anal canal cell"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000159 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CTENO_0000093 ],
+        obo:CL_0000000,
+        obo:GO_0005623 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000000 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0000159 ] ) ] .
+
+obo:CTENO_0000149 a owl:Class ;
+    rdfs:label "tentacle-apical organ muscle cell"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CTENO_0000092 ],
+        obo:CL_0000187 .
+
+obo:CTENO_0000150 a owl:Class ;
+    rdfs:label "oral side of organism"@en ;
+    rdfs:subClassOf obo:UBERON_0000475 .
+
+obo:CTENO_0000153 a owl:Class ;
+    rdfs:label "endodermal canal"@en ;
+    rdfs:subClassOf obo:UBERON_0004111 .
+
+obo:CTENO_0000155 a owl:Class ;
+    rdfs:label "pharyngeal muscle"@en ;
+    rdfs:subClassOf obo:UBERON_0001630 .
+
+obo:GO_0032838 a owl:Class ;
+    rdfs:label "cell projection cytoplasm"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:GO_0042995 ],
+        obo:GO_0044463,
+        obo:GO_0099568 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:GO_0005737 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:GO_0042995 ] ) ] .
+
+obo:GO_0043230 a owl:Class ;
+    rdfs:label "extracellular organelle"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:GO_0005576 ],
+        obo:GO_0043226,
+        obo:GO_0044421 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:GO_0043226 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:GO_0005576 ] ) ] .
+
+obo:GO_0044420 a owl:Class ;
+    rdfs:label "extracellular matrix component"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:GO_0031012 ],
+        obo:GO_0044421 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:GO_0005575 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:GO_0031012 ] ) ] .
+
+obo:GO_0044441 a owl:Class ;
+    rdfs:label "ciliary part"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:GO_0005929 ],
+        obo:GO_0044422,
+        obo:GO_0044463 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:GO_0005575 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:GO_0005929 ] ) ] .
+
+obo:NCBITaxon_10200 a owl:Class ;
+    rdfs:label "Beroe mitrata"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:10200"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_10199 .
+
+obo:NCBITaxon_10201 a owl:Class ;
+    rdfs:label "Beroe ovata"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:10201"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_10199 .
+
+obo:NCBITaxon_127145 a owl:Class ;
+    rdfs:label "Lampocteis cruentiventer"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:127145"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_127144 .
+
+obo:NCBITaxon_140453 a owl:Class ;
+    rdfs:label "Beroe forskalii"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:140453"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_10199 .
+
+obo:NCBITaxon_140454 a owl:Class ;
+    rdfs:label "Beroe gracilis"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:140454"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_10199 .
+
+obo:NCBITaxon_140455 a owl:Class ;
+    rdfs:label "Bolinopsis infundibulum"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:140455"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_51106 .
+
+obo:NCBITaxon_140456 a owl:Class ;
+    rdfs:label "Hormiphora plumosa"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:140456"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_86009 .
+
+obo:NCBITaxon_140457 a owl:Class ;
+    rdfs:label "Pleurobrachia pileus"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:140457"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_34498 .
+
+obo:NCBITaxon_140462 a owl:Class ;
+    rdfs:label "Charistephane fugiens"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:140462"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140461 .
+
+obo:NCBITaxon_140464 a owl:Class ;
+    rdfs:label "Callianira cristata"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:140464"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140463 .
+
+obo:NCBITaxon_140467 a owl:Class ;
+    rdfs:label "Aulacoctena acuminata"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:140467"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140466 .
+
+obo:NCBITaxon_140469 a owl:Class ;
+    rdfs:label "Haeckelia beehleri"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:140469"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140468 .
+
+obo:NCBITaxon_140470 a owl:Class ;
+    rdfs:label "Haeckelia rubra"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:140470"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140468 .
+
+obo:NCBITaxon_140477 a owl:Class ;
+    rdfs:label "Leucothea pulchra"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:140477"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140476 .
+
+obo:NCBITaxon_140481 a owl:Class ;
+    rdfs:label "Ocyropsis crystallina crystallina"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_subspecies ;
+    oboInOwl:id "NCBITaxon:140481"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140480 .
+
+obo:NCBITaxon_140482 a owl:Class ;
+    rdfs:label "Ocyropsis crystallina guttata"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_subspecies ;
+    oboInOwl:id "NCBITaxon:140482"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140480 .
+
+obo:NCBITaxon_140483 a owl:Class ;
+    rdfs:label "Ocyropsis maculata"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:140483"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140479 .
+
+obo:NCBITaxon_140487 a owl:Class ;
+    rdfs:label "Thalassocalyce inconstans"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:140487"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140486 .
+
+obo:NCBITaxon_140491 a owl:Class ;
+    rdfs:label "Velamen parallelum"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:140491"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140490 .
+
+obo:NCBITaxon_140496 a owl:Class ;
+    rdfs:label "Mertensia ovum"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:140496"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140495 .
+
+obo:NCBITaxon_158797 a owl:Class ;
+    rdfs:label "Mnemiopsis sp. RFW-2001"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:158797"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_27922 .
+
+obo:NCBITaxon_168726 a owl:Class ;
+    rdfs:label "Coeloplana agniae"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:168726"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140473 .
+
+obo:NCBITaxon_220132 a owl:Class ;
+    rdfs:label "Beroe sp. SL-2003"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:220132"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_10199 .
+
+obo:NCBITaxon_27923 a owl:Class ;
+    rdfs:label "Mnemiopsis leidyi"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:27923"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_27922 .
+
+obo:NCBITaxon_31167 a owl:Class ;
+    rdfs:label "Beroe cucumis"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:31167"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_10199 .
+
+obo:NCBITaxon_320166 a owl:Class ;
+    rdfs:label "Beroe abyssicola"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:320166"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_10199 .
+
+obo:NCBITaxon_354105 a owl:Class ;
+    rdfs:label "Coeloplana willeyi"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:354105"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140473 .
+
+obo:NCBITaxon_499920 a owl:Class ;
+    rdfs:label "Cestum sp. SC-2008"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:499920"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_12996 .
+
+obo:NCBITaxon_499921 a owl:Class ;
+    rdfs:label "Beroe sp. KUR20"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:499921"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_10199 .
+
+obo:NCBITaxon_499922 a owl:Class ;
+    rdfs:label "Beroe sp. KUR21"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:499922"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_10199 .
+
+obo:NCBITaxon_499923 a owl:Class ;
+    rdfs:label "Thalassocalyce sp. KUR22"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:499923"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140486 .
+
+obo:NCBITaxon_499924 a owl:Class ;
+    rdfs:label "Thalassocalyce sp. KUR23"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:499924"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140486 .
+
+obo:NCBITaxon_500091 a owl:Class ;
+    rdfs:label "Cydippida sp. KUR30"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:500091"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_500090 .
+
+obo:NCBITaxon_51107 a owl:Class ;
+    rdfs:label "Bolinopsis sp."^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:51107"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_51106 .
+
+obo:NCBITaxon_541220 a owl:Class ;
+    rdfs:label "Ctenellidae"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_family ;
+    oboInOwl:id "NCBITaxon:541220"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_50341 .
+
+obo:NCBITaxon_624130 a owl:Class ;
+    rdfs:label "Ctenophora environmental sample"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:624130"^^xsd:string ;
+    rdfs:subClassOf owl:Thing .
+
+obo:NCBITaxon_86010 a owl:Class ;
+    rdfs:label "Hormiphora sp."^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:86010"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_86009 .
+
+obo:UBERON_0003329 a owl:Class ;
+    rdfs:label "submucosa of anal canal"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000159 ],
+        obo:UBERON_0001208,
+        obo:UBERON_0004121 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000009 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0000159 ] ) ] .
+
+obo:UBERON_0003342 a owl:Class ;
+    rdfs:label "mucosa of anal canal"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000159 ],
+        obo:UBERON_0001207,
+        obo:UBERON_0004121 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000344 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0000159 ] ) ] .
+
+obo:UBERON_0003353 a owl:Class ;
+    rdfs:label "epithelium of hindgut"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001046 ],
+        obo:UBERON_0003929 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000483 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0001046 ] ) ] .
+
+obo:UBERON_0004220 a owl:Class ;
+    rdfs:label "large intestine smooth muscle"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001169 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000059 ],
+        obo:UBERON_0004221 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0001135 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0000059 ] ) ] .
+
+obo:UBERON_0004231 a owl:Class ;
+    rdfs:label "anal region smooth muscle"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001353 ],
+        obo:UBERON_0001135 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0001135 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0001353 ] ) ] .
+
+obo:UBERON_0004906 a owl:Class ;
+    rdfs:label "ectodermal part of digestive tract"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0000924 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001555 ],
+        obo:UBERON_0004121,
+        obo:UBERON_0004921 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0004921 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0001555 ] [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002202 ;
+                        owl:someValuesFrom obo:UBERON_0000924 ] ) ] .
+
+obo:UBERON_0007271 a owl:Class ;
+    rdfs:label "appendage musculature"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000026 ],
+        obo:UBERON_0001015 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0001015 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0000026 ] ) ] .
+
+obo:UBERON_0008876 a owl:Class ;
+    rdfs:label "hypodermis skeletal muscle layer"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0002072 ],
+        obo:UBERON_0004253,
+        obo:UBERON_0014892 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0014892 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0002072 ] ) ] .
+
+obo:UBERON_0009503 a owl:Class ;
+    rdfs:label "mesenchyme of hindgut"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001046 ],
+        obo:UBERON_0003104 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0003104 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0001046 ] ) ] .
+
+obo:UBERON_0011215 a owl:Class ;
+    rdfs:label "central nervous system cell part cluster"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001017 ],
+        obo:UBERON_0005162 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0005162 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0001017 ] ) ] .
+
+obo:UBERON_0015716 a owl:Class ;
+    rdfs:label "anal canal epithelium"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000159 ],
+        obo:UBERON_0001278,
+        obo:UBERON_0014703 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000483 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0000159 ] ) ] .
+
+obo:UBERON_0015783 a owl:Class ;
+    rdfs:label "smooth muscle layer in fatty layer of subcutaneous tissue"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0002072 ],
+        obo:UBERON_0001135 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0001135 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0002072 ] ) ] .
+
+obo:UBERON_0019304 a owl:Class ;
+    rdfs:label "sensory organ epithelium"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000020 ],
+        obo:UBERON_0000483 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000483 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0000020 ] ) ] .
+
+obo:UBERON_3000961 a owl:Class ;
+    rdfs:label "external integument structure"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0002199 ],
+        obo:UBERON_0003102 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0003102 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0002199 ] ) ] .
+
+core:source a owl:AnnotationProperty .
+
+obo:cteno.owl a owl:Ontology ;
+    rdfs:comment "CTENO is an ontology describing the anatomy and developmet of ctenophores."^^xsd:string ;
+    owl:imports obo:bspo.owl ;
+    owl:versionIRI <http://purl.obolibrary.org/obo/cteno/releases/2016-10-19/cteno.owl> .
+
+tax:acronym a owl:AnnotationProperty ;
+    rdfs:label "acronym"^^xsd:string ;
+    oboInOwl:hasScope oboInOwl:broad ;
+    rdfs:subPropertyOf oboInOwl:SynonymTypeProperty .
+
+tax:anamorph a owl:AnnotationProperty ;
+    rdfs:label "anamorph"^^xsd:string ;
+    oboInOwl:hasScope oboInOwl:related ;
+    rdfs:subPropertyOf oboInOwl:SynonymTypeProperty .
+
+tax:equivalent_name a owl:AnnotationProperty ;
+    rdfs:label "equivalent name"^^xsd:string ;
+    oboInOwl:hasScope oboInOwl:exact ;
+    rdfs:subPropertyOf oboInOwl:SynonymTypeProperty .
+
+tax:genbank_acronym a owl:AnnotationProperty ;
+    rdfs:label "genbank acronym"^^xsd:string ;
+    oboInOwl:hasScope oboInOwl:broad ;
+    rdfs:subPropertyOf oboInOwl:SynonymTypeProperty .
+
+tax:genbank_anamorph a owl:AnnotationProperty ;
+    rdfs:label "genbank anamorph"^^xsd:string ;
+    oboInOwl:hasScope oboInOwl:related ;
+    rdfs:subPropertyOf oboInOwl:SynonymTypeProperty .
+
+tax:genbank_synonym a owl:AnnotationProperty ;
+    rdfs:label "genbank synonym"^^xsd:string ;
+    oboInOwl:hasScope oboInOwl:related ;
+    rdfs:subPropertyOf oboInOwl:SynonymTypeProperty .
+
+tax:has_rank a owl:AnnotationProperty .
+
+tax:misnomer a owl:AnnotationProperty ;
+    rdfs:label "misnomer"^^xsd:string ;
+    oboInOwl:hasScope oboInOwl:related ;
+    rdfs:subPropertyOf oboInOwl:SynonymTypeProperty .
+
+tax:scientific_name a owl:AnnotationProperty ;
+    rdfs:label "scientific name"^^xsd:string ;
+    oboInOwl:hasScope oboInOwl:exact ;
+    rdfs:subPropertyOf oboInOwl:SynonymTypeProperty .
+
+tax:teleomorph a owl:AnnotationProperty ;
+    rdfs:label "teleomorph"^^xsd:string ;
+    oboInOwl:hasScope oboInOwl:related ;
+    rdfs:subPropertyOf oboInOwl:SynonymTypeProperty .
+
+oboInOwl:editor_notes a owl:AnnotationProperty .
+
+oboInOwl:hasBroadSynonym a owl:AnnotationProperty .
+
+oboInOwl:hasDbXref a owl:AnnotationProperty .
+
+oboInOwl:hasOBOFormatVersion a owl:AnnotationProperty ;
+    rdfs:label "has_obo_format_version"^^xsd:string .
+
+oboInOwl:hasScope a owl:AnnotationProperty ;
+    rdfs:label "has_scope"^^xsd:string .
+
+oboInOwl:hasSynonymType a owl:AnnotationProperty ;
+    rdfs:label "has_synonym_type"^^xsd:string .
+
+oboInOwl:id a owl:AnnotationProperty .
+
+oboInOwl:shorthand a owl:AnnotationProperty .
+
+rdfs:label a owl:AnnotationProperty .
+
+obo:BSPO_0000026 rdfs:subClassOf obo:BSPO_0000071,
+        obo:BSPO_0000079 .
+
+obo:BSPO_0000027 rdfs:subClassOf obo:BSPO_0000071,
+        obo:BSPO_0000084 .
+
+obo:BSPO_0000028 rdfs:subClassOf obo:BSPO_0000072,
+        obo:BSPO_0000082 .
+
+obo:BSPO_0000029 rdfs:subClassOf obo:BSPO_0000071,
+        obo:BSPO_0000082 .
+
+obo:BSPO_0000030 rdfs:subClassOf obo:BSPO_0000072,
+        obo:BSPO_0000079 .
+
+obo:BSPO_0000035 rdfs:subClassOf obo:BSPO_0000072,
+        obo:BSPO_0000084 .
+
+obo:BSPO_0000050 rdfs:subClassOf obo:BSPO_0000071,
+        obo:BSPO_0000083 .
+
+obo:BSPO_0000064 rdfs:subClassOf obo:BSPO_0000072,
+        obo:BSPO_0000083 .
+
+obo:BSPO_0000069 rdfs:subClassOf obo:BSPO_0000079,
+        obo:BSPO_0000083 .
+
+obo:BSPO_0000073 rdfs:subClassOf obo:BSPO_0000070 .
+
+obo:BSPO_0000077 rdfs:subClassOf obo:BSPO_0000070 .
+
+obo:BSPO_0000080 rdfs:subClassOf obo:BSPO_0000079,
+        obo:BSPO_0000082 .
+
+obo:BSPO_0000085 rdfs:subClassOf obo:BSPO_0000082,
+        obo:BSPO_0000084 .
+
+obo:BSPO_0000112 rdfs:subClassOf obo:BSPO_0000083,
+        obo:BSPO_0000084 .
+
+obo:BSPO_0015006 a owl:ObjectProperty ;
+    rdfs:label "passes_through"^^xsd:string ;
+    oboInOwl:hasDbXref "BSPO:0015006"^^xsd:string ;
+    oboInOwl:shorthand "passes_through"^^xsd:string .
+
+obo:CARO_0000008 a owl:Class ;
+    rdfs:label "anatomical line"^^xsd:string ;
+    rdfs:subClassOf obo:CARO_0000007 .
+
+obo:CHEBI_24431 a owl:Class ;
+    rdfs:label "chemical entity"^^xsd:string ;
+    rdfs:subClassOf owl:Thing .
+
+obo:CHEBI_33579 a owl:Class ;
+    rdfs:label "main group molecular entity"^^xsd:string ;
+    rdfs:subClassOf obo:CHEBI_23367 .
+
+obo:CHEBI_33582 a owl:Class ;
+    rdfs:label "carbon group molecular entity"^^xsd:string ;
+    rdfs:subClassOf obo:CHEBI_33675 .
+
+obo:CHEBI_33675 a owl:Class ;
+    rdfs:label "p-block molecular entity"^^xsd:string ;
+    rdfs:subClassOf obo:CHEBI_33579 .
+
+obo:CHEBI_33694 a owl:Class ;
+    rdfs:label "biomacromolecule"^^xsd:string ;
+    rdfs:subClassOf obo:CHEBI_33839,
+        obo:CHEBI_50860 .
+
+obo:CHEBI_33695 a owl:Class ;
+    rdfs:label "information biomacromolecule"^^xsd:string ;
+    rdfs:subClassOf obo:CHEBI_33694 .
+
+obo:CHEBI_33839 a owl:Class ;
+    rdfs:label "macromolecule"^^xsd:string ;
+    rdfs:subClassOf obo:CHEBI_36357 .
+
+obo:CHEBI_36080 a owl:Class ;
+    rdfs:label "protein"^^xsd:string ;
+    rdfs:subClassOf obo:CHEBI_33695 .
+
+obo:CHEBI_36357 a owl:Class ;
+    rdfs:label "polyatomic entity"^^xsd:string ;
+    rdfs:subClassOf obo:CHEBI_23367 .
+
+obo:CHEBI_50860 a owl:Class ;
+    rdfs:label "organic molecular entity"^^xsd:string ;
+    rdfs:subClassOf obo:CHEBI_33582 .
+
+obo:CL_0000007 a owl:Class ;
+    rdfs:label "early embryonic cell"^^xsd:string ;
+    rdfs:subClassOf obo:CL_0002321 .
+
+obo:CL_0000031 a owl:Class ;
+    rdfs:label "neuroblast"^^xsd:string ;
+    rdfs:subClassOf obo:CL_0000047,
+        obo:CL_0000055 .
+
+obo:CL_0000034 a owl:Class ;
+    rdfs:label "stem cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002215 ;
+            owl:someValuesFrom obo:GO_0017145 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002215 ;
+            owl:someValuesFrom obo:GO_0030154 ],
+        obo:CL_0011115 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000003 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002215 ;
+                        owl:someValuesFrom obo:GO_0017145 ] ) ] .
+
+obo:CL_0000047 a owl:Class ;
+    rdfs:label "neuronal stem cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001017 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CL_0000133 ],
+        obo:CL_0000048,
+        obo:CL_0002319 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000048 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0001017 ] ) ] .
+
+obo:CL_0000056 a owl:Class ;
+    rdfs:label "myoblast"^^xsd:string ;
+    rdfs:subClassOf obo:CL_0000680 .
+
+obo:CL_0000064 a owl:Class ;
+    rdfs:label "ciliated cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002104 ;
+            owl:someValuesFrom obo:GO_0005929 ],
+        obo:CL_0000003 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000003 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002104 ;
+                        owl:someValuesFrom obo:GO_0005929 ] ) ] .
+
+obo:CL_0000183 a owl:Class ;
+    rdfs:label "contractile cell"^^xsd:string ;
+    rdfs:subClassOf obo:CL_0000003 .
+
+obo:CL_0000210 a owl:Class ;
+    rdfs:label "photoreceptor cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002215 ;
+            owl:someValuesFrom obo:GO_0050962 ],
+        obo:CL_0000006 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000540 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002215 ;
+                        owl:someValuesFrom obo:GO_0050962 ] ) ] .
+
+obo:CL_0000219 a owl:Class ;
+    rdfs:label "motile cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002215 ;
+            owl:someValuesFrom obo:GO_0048870 ],
+        obo:BFO_0000004,
+        obo:BFO_0000040,
+        obo:CL_0000003 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000003 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002215 ;
+                        owl:someValuesFrom obo:GO_0048870 ] ) ] .
+
+obo:CL_0000255 a owl:Class ;
+    rdfs:label "eukaryotic cell"^^xsd:string ;
+    rdfs:subClassOf obo:CL_0000003 .
+
+obo:CL_0000353 a owl:Class ;
+    rdfs:label "blastoderm cell"^^xsd:string ;
+    rdfs:subClassOf obo:CL_0000007 .
+
+obo:CL_0000404 a owl:Class ;
+    rdfs:label "electrically signaling cell"^^xsd:string ;
+    rdfs:subClassOf obo:CL_0000211 .
+
+obo:CL_0000526 a owl:Class ;
+    rdfs:label "afferent neuron"^^xsd:string ;
+    rdfs:subClassOf obo:CL_0000540 .
+
+obo:CL_0000680 a owl:Class ;
+    rdfs:label "muscle precursor cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002203 ;
+            owl:someValuesFrom obo:CL_0000187 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CL_0000222 ],
+        obo:CL_0000055,
+        obo:CL_0002371 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:GO_0005623 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002203 ;
+                        owl:someValuesFrom obo:CL_0000187 ] ) ] .
+
+obo:CTENO_0000006 a owl:Class ;
+    rdfs:label "sensory cell cilium"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom [ a owl:Class ;
+                    owl:intersectionOf ( obo:CL_0000000 [ a owl:Restriction ;
+                                owl:onProperty obo:BFO_0000050 ;
+                                owl:someValuesFrom obo:UBERON_0001032 ] ) ] ],
+        obo:GO_0005929 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:GO_0005929 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                owl:intersectionOf ( obo:CL_0000000 [ a owl:Restriction ;
+                                            owl:onProperty obo:BFO_0000050 ;
+                                            owl:someValuesFrom obo:UBERON_0001032 ] ) ] ] ) ] .
+
+obo:CTENO_0000019 a owl:Class ;
+    rdfs:label "photocyte"@en ;
+    obo:IAO_0000115 "Light-producing cell present in nearly all ctenophores"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CTENO_0000067 ],
+        obo:CL_0000000,
+        obo:GO_0005623 .
+
+obo:CTENO_0000022 a owl:Class ;
+    rdfs:label "adult ctenophore"@en ;
+    obo:UBPROP_0000008 "Pleurobrachia species maintain cydippid forms as adults, but the others become radically different: M. leidyi greatly reduce their tentacles and form large oral lobes; B. ovata lack tentacles and form large oral lips that they use to engulf or nip at other ctenophores; and platyctenes become compressed in the oral-aboral direction and adopt a sessile or creeping lifestyle, crawling around the substratum rather than locomoting by beating their ctene rows."@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty <http://semanticscience.org/resource/SIO_000658> ;
+            owl:someValuesFrom obo:CTENO_0000023 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002491 ;
+            owl:someValuesFrom obo:CTENO_0000025 ],
+        obo:UBERON_0007023 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000468 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002491 ;
+                        owl:someValuesFrom obo:CTENO_0000025 ] ) ] .
+
+obo:CTENO_0000023 a owl:Class ;
+    rdfs:label "cydippid larva"@en ;
+    obo:IAO_0000115 "A ctenophore larva"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002491 ;
+            owl:someValuesFrom obo:CTENO_0000024 ],
+        obo:UBERON_0002548 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000468 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002491 ;
+                        owl:someValuesFrom obo:CTENO_0000024 ] ) ] .
+
+obo:CTENO_0000028 a owl:Class ;
+    rdfs:label "ectoplasm"@en ;
+    rdfs:subClassOf obo:GO_0044444 .
+
+obo:CTENO_0000029 a owl:Class ;
+    rdfs:label "endoplasm"@en ;
+    rdfs:subClassOf obo:GO_0005575 .
+
+obo:CTENO_0000037 a owl:Class ;
+    rdfs:label "giant smooth muscle"@en ;
+    rdfs:subClassOf obo:UBERON_0001135 .
+
+obo:CTENO_0000046 a owl:Class ;
+    rdfs:label "mesogleal nerve fiber"@en ;
+    rdfs:comment "cross the basal lamina and run through the mesoglea"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000051 ;
+            owl:someValuesFrom [ a owl:Restriction ;
+                    owl:onProperty obo:RO_0001025 ;
+                    owl:someValuesFrom obo:CTENO_0000004 ] ],
+        obo:UBERON_0006134 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0006134 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000051 ;
+                        owl:someValuesFrom [ a owl:Restriction ;
+                                owl:onProperty obo:RO_0001025 ;
+                                owl:someValuesFrom obo:CTENO_0000004 ] ] ) ] .
+
+obo:CTENO_0000104 a owl:Class ;
+    rdfs:label "e2 micromere"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000086 ],
+        obo:CTENO_0000097 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000097 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002207 ;
+                        owl:someValuesFrom obo:CTENO_0000086 ] ) ] .
+
+obo:CTENO_0000135 a owl:Class ;
+    rdfs:label "adesophageal plane"@en ;
+    oboInOwl:hasRelatedSynonym "esophageal plane",
+        "sagittal plane" ;
+    rdfs:comment "plane of first cleavage (Freeman 1977)" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BSPO_0015005 ;
+            owl:someValuesFrom obo:CTENO_0000140 ],
+        obo:BSPO_0000400 .
+
+obo:CTENO_0000141 a owl:Class ;
+    rdfs:label "slash quadrant"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002473 ;
+            owl:someValuesFrom [ a owl:Class ;
+                    owl:intersectionOf ( obo:CL_0000000 [ a owl:Restriction ;
+                                owl:onProperty obo:RO_0002202 ;
+                                owl:someValuesFrom obo:CTENO_0000071 ] ) ] ],
+        obo:CTENO_0000062 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000062 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002473 ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                owl:intersectionOf ( obo:CL_0000000 [ a owl:Restriction ;
+                                            owl:onProperty obo:RO_0002202 ;
+                                            owl:someValuesFrom obo:CTENO_0000071 ] ) ] ] ) ] .
+
+obo:CTENO_0000143 a owl:Class ;
+    rdfs:label "tentacle bulb"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002131 ;
+            owl:someValuesFrom obo:CTENO_0000140 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002254 ;
+            owl:someValuesFrom obo:CTENO_0000099 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000152 ],
+        obo:UBERON_0000479 .
+
+obo:CTENO_0000152 a owl:Class ;
+    rdfs:label "tentacle apparatus"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000051 ;
+            owl:someValuesFrom obo:CTENO_0000143 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000051 ;
+            owl:someValuesFrom obo:CTENO_0000018 ],
+        obo:UBERON_0000477 .
+
+obo:CTENO_0000154 a owl:Class ;
+    rdfs:label "mixed E and M lineage structure"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002254 ;
+            owl:someValuesFrom obo:CTENO_0000064 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002254 ;
+            owl:someValuesFrom obo:CTENO_0000081 ],
+        obo:UBERON_0000061 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000061 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002254 ;
+                        owl:someValuesFrom obo:CTENO_0000064 ] [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002254 ;
+                        owl:someValuesFrom obo:CTENO_0000081 ] ) ] .
+
+obo:CTENO_0000156 a owl:Class ;
+    rdfs:label "ctenophore blastopore"@en ;
+    rdfs:comment "Genes: MlLhx1/5" ;
+    rdfs:subClassOf obo:UBERON_0000100 .
+
+obo:GO_0005902 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:GO_0008150 a owl:Class ;
+    rdfs:label "biological_process"^^xsd:string ;
+    rdfs:subClassOf owl:Thing .
+
+obo:GO_0019226 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:GO_0040011 a owl:Class ;
+    rdfs:label "locomotion"^^xsd:string ;
+    rdfs:subClassOf obo:GO_0008150 .
+
+obo:GO_0044422 a owl:Class ;
+    rdfs:label "organelle part"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:GO_0043226 ],
+        obo:GO_0005575 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:GO_0005575 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:GO_0043226 ] ) ] .
+
+obo:GO_0099568 a owl:Class ;
+    rdfs:label "cytoplasmic region"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:GO_0005737 ],
+        obo:GO_0005737,
+        obo:GO_0044444 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:GO_0005737 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:GO_0005737 ] ) ] .
+
+obo:NCBITaxon_127144 a owl:Class ;
+    rdfs:label "Lampocteis"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_genus ;
+    oboInOwl:id "NCBITaxon:127144"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_148608 .
+
+obo:NCBITaxon_12997 a owl:Class ;
+    rdfs:label "Cestum veneris"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:hasRelatedSynonym "Cestus veneris"^^xsd:string ;
+    oboInOwl:id "NCBITaxon:12997"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_12996 .
+
+obo:NCBITaxon_140461 a owl:Class ;
+    rdfs:label "Charistephane"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_genus ;
+    oboInOwl:id "NCBITaxon:140461"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140460 .
+
+obo:NCBITaxon_140463 a owl:Class ;
+    rdfs:label "Callianira"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_genus ;
+    oboInOwl:id "NCBITaxon:140463"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140460 .
+
+obo:NCBITaxon_140466 a owl:Class ;
+    rdfs:label "Aulacoctena"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_genus ;
+    oboInOwl:id "NCBITaxon:140466"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140465 .
+
+obo:NCBITaxon_140474 a owl:Class ;
+    rdfs:label "Coeloplana bannwarthii"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:hasRelatedSynonym "Coeloplana banwarthii"^^xsd:string ;
+    oboInOwl:id "NCBITaxon:140474"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140473 .
+
+obo:NCBITaxon_140475 a owl:Class ;
+    rdfs:label "Leucotheidae"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_family ;
+    oboInOwl:id "NCBITaxon:140475"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_27921 .
+
+obo:NCBITaxon_140476 a owl:Class ;
+    rdfs:label "Leucothea"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_genus ;
+    oboInOwl:id "NCBITaxon:140476"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140475 .
+
+obo:NCBITaxon_140478 a owl:Class ;
+    rdfs:label "Ocyropsidae"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_family ;
+    oboInOwl:id "NCBITaxon:140478"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_27921 .
+
+obo:NCBITaxon_140484 a owl:Class ;
+    rdfs:label "Thalassocalycida"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_order ;
+    oboInOwl:id "NCBITaxon:140484"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140493 .
+
+obo:NCBITaxon_140485 a owl:Class ;
+    rdfs:label "Thalassocalycidae"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_family ;
+    oboInOwl:id "NCBITaxon:140485"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140484 .
+
+obo:NCBITaxon_140488 a owl:Class ;
+    rdfs:label "Vallicula"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_genus ;
+    oboInOwl:id "NCBITaxon:140488"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140472 .
+
+obo:NCBITaxon_140489 a owl:Class ;
+    rdfs:label "Vallicula multiformis"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:hasRelatedSynonym "Vallicula multiformia"^^xsd:string ;
+    oboInOwl:id "NCBITaxon:140489"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140488 .
+
+obo:NCBITaxon_140490 a owl:Class ;
+    rdfs:label "Velamen"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_genus ;
+    oboInOwl:id "NCBITaxon:140490"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_27920 .
+
+obo:NCBITaxon_140495 a owl:Class ;
+    rdfs:label "Mertensia"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_genus ;
+    oboInOwl:id "NCBITaxon:140495"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140460 .
+
+obo:NCBITaxon_140498 a owl:Class ;
+    rdfs:label "Undescribed mertensiid sp. 2"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:hasRelatedSynonym "Undescribed mertensiid B (At)"^^xsd:string ;
+    oboInOwl:id "NCBITaxon:140498"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_488512 .
+
+obo:NCBITaxon_140499 a owl:Class ;
+    rdfs:label "Undescribed mertensiid sp. 3"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:hasRelatedSynonym "Undescribed mertensiid C (RTC)"^^xsd:string ;
+    oboInOwl:id "NCBITaxon:140499"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_488512 .
+
+obo:NCBITaxon_140500 a owl:Class ;
+    rdfs:label "unclassified Lobata"^^xsd:string ;
+    oboInOwl:id "NCBITaxon:140500"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_27921 .
+
+obo:NCBITaxon_140501 a owl:Class ;
+    rdfs:label "Undescribed Lobata sp. 4"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:hasRelatedSynonym "Undescribed sp E (Ll)"^^xsd:string ;
+    oboInOwl:id "NCBITaxon:140501"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140500 .
+
+obo:NCBITaxon_148608 a owl:Class ;
+    rdfs:label "Lampoctenidae"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_family ;
+    oboInOwl:id "NCBITaxon:148608"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_27921 .
+
+obo:NCBITaxon_27919 a owl:Class ;
+    rdfs:label "Cestida"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_order ;
+    oboInOwl:id "NCBITaxon:27919"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140493 .
+
+obo:NCBITaxon_34499 a owl:Class ;
+    rdfs:label "Pleurobrachia bachei"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:hasRelatedSynonym "Pleurobranchia bachei"^^xsd:string ;
+    oboInOwl:id "NCBITaxon:34499"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_34498 .
+
+obo:NCBITaxon_37538 a owl:Class ;
+    rdfs:label "Beroida"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_order ;
+    oboInOwl:id "NCBITaxon:37538"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140493 .
+
+obo:NCBITaxon_500090 a owl:Class ;
+    rdfs:label "unclassified Cydippida"^^xsd:string ;
+    oboInOwl:id "NCBITaxon:500090"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_50341 .
+
+obo:PATO_0002505 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:RO_0002134 a owl:ObjectProperty .
+
+obo:RO_0002150 a owl:ObjectProperty .
+
+obo:RO_0002258 a owl:ObjectProperty ;
+    rdfs:label "developmentally preceded by"@en ;
+    oboInOwl:hasDbXref "RO:0002258"^^xsd:string ;
+    oboInOwl:shorthand "developmentally_preceded_by"^^xsd:string ;
+    rdfs:subPropertyOf obo:RO_0002324 .
+
+obo:RO_0002323 a owl:ObjectProperty ;
+    rdfs:label "mereotopologically related to"@en ;
+    oboInOwl:hasDbXref "RO:0002323"^^xsd:string ;
+    oboInOwl:shorthand "mereotopologically_related_to"^^xsd:string .
+
+obo:RO_0002324 a owl:ObjectProperty ;
+    rdfs:label "developmentally related to"@en ;
+    oboInOwl:hasDbXref "RO:0002324"^^xsd:string ;
+    oboInOwl:shorthand "developmentally_related_to"^^xsd:string .
+
+obo:RO_0002328 a owl:ObjectProperty ;
+    rdfs:label "functionally related to"@en ;
+    oboInOwl:hasDbXref "RO:0002328"^^xsd:string ;
+    oboInOwl:shorthand "functionally_related_to"^^xsd:string .
+
+obo:RO_0002410 a owl:ObjectProperty ;
+    rdfs:label "causally related to"@en ;
+    oboInOwl:hasDbXref "RO:0002410"^^xsd:string ;
+    oboInOwl:shorthand "causally_related_to"^^xsd:string ;
+    rdfs:subPropertyOf obo:RO_0002609 .
+
+obo:RO_0002496 a owl:ObjectProperty .
+
+obo:RO_0002500 a owl:ObjectProperty ;
+    rdfs:label "causal agent in" ;
+    oboInOwl:hasDbXref "RO:0002500"^^xsd:string ;
+    oboInOwl:shorthand "causal_agent_in"^^xsd:string ;
+    rdfs:subPropertyOf obo:RO_0002595 .
+
+obo:RO_0002595 a owl:ObjectProperty ;
+    rdfs:label "causal relation between material entity and a process" ;
+    oboInOwl:hasDbXref "RO:0002595"^^xsd:string ;
+    oboInOwl:shorthand "causal_relation_between_material_entity_and_a_process"^^xsd:string ;
+    rdfs:subPropertyOf obo:RO_0002410 .
+
+obo:RO_0002609 a owl:ObjectProperty ;
+    rdfs:label "related via dependence to" ;
+    oboInOwl:hasDbXref "RO:0002609"^^xsd:string ;
+    oboInOwl:shorthand "related_via_dependence_to"^^xsd:string .
+
+obo:UBERON_0000066 a owl:Class ;
+    rdfs:label "fully formed stage"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000092 ],
+        obo:UBERON_0000105 .
+
+obo:UBERON_0000069 a owl:Class ;
+    rdfs:label "larval stage"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000092 ],
+        obo:UBERON_0000105 .
+
+obo:UBERON_0000076 a owl:Class ;
+    rdfs:label "external ectoderm"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000924 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000922 ],
+        obo:UBERON_0000490,
+        obo:UBERON_0005291 .
+
+obo:UBERON_0000100 a owl:Class ;
+    rdfs:label "blastopore"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0004735 ],
+        obo:UBERON_0002050 .
+
+obo:UBERON_0000307 a owl:Class ;
+    rdfs:label "blastula"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0007010 ],
+        obo:UBERON_0000922 .
+
+obo:UBERON_0000328 a owl:Class ;
+    rdfs:label "gut wall"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001555 ],
+        obo:UBERON_0000060 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000060 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0001555 ] ) ] .
+
+obo:UBERON_0000476 a owl:Class ;
+    rdfs:label "acellular anatomical structure"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000061 .
+
+obo:UBERON_0000485 a owl:Class ;
+    rdfs:label "simple columnar epithelium"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000490,
+        obo:UBERON_0012274 .
+
+obo:UBERON_0001019 a owl:Class ;
+    rdfs:label "nerve fasciculus"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000122 .
+
+obo:UBERON_0001208 a owl:Class ;
+    rdfs:label "submucosa of large intestine"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001169 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000059 ],
+        obo:UBERON_0009566 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000009 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0000059 ] ) ] .
+
+obo:UBERON_0001277 a owl:Class ;
+    rdfs:label "intestinal epithelium"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001242 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000160 ],
+        obo:UBERON_0000485,
+        obo:UBERON_0003350,
+        obo:UBERON_0003929,
+        obo:UBERON_0004808 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000483 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0000160 ] ) ] .
+
+obo:UBERON_0001278 a owl:Class ;
+    rdfs:label "epithelium of large intestine"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000059 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001207 ],
+        obo:UBERON_0001277 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000483 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0000059 ] ) ] .
+
+obo:UBERON_0002036 a owl:Class ;
+    rdfs:label "striated muscle tissue"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0002385 .
+
+obo:UBERON_0002204 a owl:Class ;
+    rdfs:label "musculoskeletal system"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000467 .
+
+obo:UBERON_0002548 a owl:Class ;
+    rdfs:label "larva"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000468 .
+
+obo:UBERON_0003059 a owl:Class ;
+    rdfs:label "presomitic mesoderm"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0003077 ],
+        obo:UBERON_0006598 .
+
+obo:UBERON_0003077 a owl:Class ;
+    rdfs:label "paraxial mesoderm"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000922 ],
+        obo:UBERON_0004120,
+        obo:UBERON_0005291,
+        obo:UBERON_0007524,
+        obo:UBERON_0015212 .
+
+obo:UBERON_0003082 a owl:Class ;
+    rdfs:label "myotome"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0002329 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0004290 ],
+        obo:UBERON_0017650 .
+
+obo:UBERON_0003350 a owl:Class ;
+    rdfs:label "epithelium of mucosa"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000344 ],
+        obo:UBERON_0000483 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000483 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0000344 ] ) ] .
+
+obo:UBERON_0004221 a owl:Class ;
+    rdfs:label "intestine smooth muscle"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000160 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001262 ],
+        obo:UBERON_0004226 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0001135 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0000160 ] ) ] .
+
+obo:UBERON_0004226 a owl:Class ;
+    rdfs:label "gastrointestinal system smooth muscle"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0005409 ],
+        obo:UBERON_0001135 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0001135 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0005409 ] ) ] .
+
+obo:UBERON_0004253 a owl:Class ;
+    rdfs:label "skin muscle"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0002416 ],
+        obo:UBERON_0001630 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0001630 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0002416 ] ) ] .
+
+obo:UBERON_0004290 a owl:Class ;
+    rdfs:label "dermomyotome"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0002329 ],
+        obo:UBERON_0000486,
+        obo:UBERON_0012275,
+        obo:UBERON_0016888 .
+
+obo:UBERON_0004456 a owl:Class ;
+    rdfs:label "entire sense organ system"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000467 .
+
+obo:UBERON_0004734 a owl:Class ;
+    rdfs:label "gastrula"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0000307 ],
+        obo:UBERON_0000922 .
+
+obo:UBERON_0004735 a owl:Class ;
+    rdfs:label "archenteron"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0007026 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0004734 ],
+        obo:UBERON_0002050 .
+
+obo:UBERON_0004786 a owl:Class ;
+    rdfs:label "gastrointestinal system mucosa"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0005409 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001555 ],
+        obo:UBERON_0000344 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000344 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0005409 ] ) ] .
+
+obo:UBERON_0004808 a owl:Class ;
+    rdfs:label "gastrointestinal system epithelium"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0005409 ],
+        obo:UBERON_0000483 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000483 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0005409 ] ) ] .
+
+obo:UBERON_0004907 a owl:Class ;
+    rdfs:label "lower digestive tract"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0005409 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0001046 ],
+        obo:UBERON_0004921 .
+
+obo:UBERON_0005090 a owl:Class ;
+    rdfs:label "muscle structure"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000061 .
+
+obo:UBERON_0006135 a owl:Class ;
+    rdfs:label "myelinated nerve fiber"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0006134 .
+
+obo:UBERON_0006136 a owl:Class ;
+    rdfs:label "unmyelinated nerve fiber"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0006134 .
+
+obo:UBERON_0006562 a owl:Class ;
+    rdfs:label "pharynx"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0004921 .
+
+obo:UBERON_0006846 a owl:Class ;
+    rdfs:label "surface groove"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0003102 .
+
+obo:UBERON_0007010 a owl:Class ;
+    rdfs:label "cleaving embryo"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000922 .
+
+obo:UBERON_0007023 a owl:Class ;
+    rdfs:label "adult organism"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000468 .
+
+obo:UBERON_0007026 a owl:Class ;
+    rdfs:label "presumptive gut"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0006598 .
+
+obo:UBERON_0007503 a owl:Class ;
+    rdfs:label "epithelial vesicle"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000483 .
+
+obo:UBERON_0007524 a owl:Class ;
+    rdfs:label "dense mesenchyme tissue"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0003104 .
+
+obo:UBERON_0009566 a owl:Class ;
+    rdfs:label "intestinal submucosa"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001262 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000160 ],
+        obo:UBERON_0018257 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000009 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0000160 ] ) ] .
+
+obo:UBERON_0010316 a owl:Class ;
+    rdfs:label "germ layer / neural crest"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0002532 ],
+        obo:UBERON_0005291 .
+
+obo:UBERON_0012125 a owl:Class ;
+    rdfs:label "dermatological-muscosal system"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000467 .
+
+obo:UBERON_0012274 a owl:Class ;
+    rdfs:label "columnar epithelium"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000483 .
+
+obo:UBERON_0013522 a owl:Class ;
+    rdfs:label "subdivision of tube"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000025 ],
+        obo:UBERON_0000064 .
+
+obo:UBERON_0013754 a owl:Class ;
+    rdfs:label "integumentary system layer"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0002416 ],
+        obo:UBERON_0004923 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0004923 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0002416 ] ) ] .
+
+obo:UBERON_0014703 a owl:Class ;
+    rdfs:label "anal membrane ectodermal component"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001353 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0000924 ],
+        obo:UBERON_0000490,
+        obo:UBERON_0010371 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000490 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0001353 ] [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002202 ;
+                        owl:someValuesFrom obo:UBERON_0000924 ] ) ] .
+
+obo:UBERON_0015212 a owl:Class ;
+    rdfs:label "lateral structure"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000061 .
+
+obo:UBERON_0016888 a owl:Class ;
+    rdfs:label "transitional anatomical structure"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0005423 .
+
+obo:UBERON_0017650 a owl:Class ;
+    rdfs:label "developing mesenchymal structure"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0005423 .
+
+obo:UBERON_0018254 a owl:Class ;
+    rdfs:label "skeletal musculature"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000383 ],
+        obo:UBERON_0000061 .
+
+obo:UBERON_0018257 a owl:Class ;
+    rdfs:label "submucosa of digestive tract"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001555 ],
+        obo:UBERON_0000009 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000009 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0001555 ] ) ] .
+
+obo:UBPROP_0000008 a owl:AnnotationProperty .
+
+tax:in_part a owl:AnnotationProperty ;
+    rdfs:label "in-part"^^xsd:string ;
+    oboInOwl:hasScope oboInOwl:related ;
+    rdfs:subPropertyOf oboInOwl:SynonymTypeProperty .
+
+<http://semanticscience.org/resource/SIO_000658> a owl:ObjectProperty .
+
+obo:BFO_0000068 a owl:ObjectProperty .
+
+obo:BSPO_0000074 rdfs:subClassOf obo:BSPO_0000070 .
+
+obo:BSPO_0000078 rdfs:subClassOf obo:BSPO_0000070 .
+
+obo:BSPO_0000196 rdfs:subClassOf obo:BSPO_0000010 .
+
+obo:BSPO_0000417 rdfs:subClassOf obo:BSPO_0000010,
+        obo:BSPO_0000400 .
+
+obo:CARO_0000003 rdfs:subClassOf obo:CARO_0000006 .
+
+obo:CARO_0000006 rdfs:subClassOf obo:CARO_0000000 .
+
+obo:CARO_0000007 a owl:Class ;
+    rdfs:label "immaterial anatomical entity"^^xsd:string ;
+    rdfs:subClassOf obo:CARO_0000000 .
+
+obo:CHEBI_23367 a owl:Class ;
+    rdfs:label "molecular entity"^^xsd:string ;
+    rdfs:subClassOf obo:CHEBI_24431 .
+
+obo:CL_0000055 a owl:Class ;
+    rdfs:label "non-terminally differentiated cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002215 ;
+            owl:someValuesFrom obo:GO_0030154 ],
+        obo:CL_0011115 .
+
+obo:CL_0000098 a owl:Class ;
+    rdfs:label "sensory epithelial cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002215 ;
+            owl:someValuesFrom obo:GO_0050906 ],
+        obo:BFO_0000004,
+        obo:BFO_0000040,
+        obo:CL_0000066,
+        obo:CL_0000197,
+        obo:CL_0002371 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000066 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002215 ;
+                        owl:someValuesFrom obo:GO_0050906 ] ) ] .
+
+obo:CL_0000101 a owl:Class ;
+    rdfs:label "sensory neuron"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002215 ;
+            owl:someValuesFrom obo:GO_0050906 ],
+        obo:CL_0000526 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000540 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002215 ;
+                        owl:someValuesFrom obo:GO_0050906 ] ) ] .
+
+obo:CL_0000134 a owl:Class ;
+    rdfs:label "mesenchymal stem cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002215 ;
+            owl:someValuesFrom obo:GO_0030855 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002215 ;
+            owl:someValuesFrom obo:GO_0001649 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002104 ;
+            owl:someValuesFrom obo:PR_000001843 ],
+        [ a owl:Restriction ;
+            owl:onProperty <http://purl.obolibrary.org/obo/cl#lacks_plasma_membrane_part> ;
+            owl:someValuesFrom obo:GO_0042613 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002215 ;
+            owl:someValuesFrom obo:GO_0060591 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002215 ;
+            owl:someValuesFrom obo:GO_0030182 ],
+        [ a owl:Restriction ;
+            owl:onProperty <http://purl.obolibrary.org/obo/cl#lacks_plasma_membrane_part> ;
+            owl:someValuesFrom obo:PR_000001006 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002104 ;
+            owl:someValuesFrom obo:PR_000001345 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002215 ;
+            owl:someValuesFrom obo:GO_0055007 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002215 ;
+            owl:someValuesFrom obo:GO_0016477 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002215 ;
+            owl:someValuesFrom obo:GO_0045444 ],
+        [ a owl:Restriction ;
+            owl:onProperty <http://purl.obolibrary.org/obo/cl#lacks_plasma_membrane_part> ;
+            owl:someValuesFrom obo:PR_000001003 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002104 ;
+            owl:someValuesFrom obo:PR_000001800 ],
+        obo:CL_0000048,
+        obo:CL_0000219,
+        obo:CL_0002320 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0002320 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002104 ;
+                        owl:someValuesFrom obo:PR_000001345 ] [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002104 ;
+                        owl:someValuesFrom obo:PR_000001800 ] [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002104 ;
+                        owl:someValuesFrom obo:PR_000001843 ] [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002215 ;
+                        owl:someValuesFrom obo:GO_0001649 ] [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002215 ;
+                        owl:someValuesFrom obo:GO_0016477 ] [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002215 ;
+                        owl:someValuesFrom obo:GO_0030182 ] [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002215 ;
+                        owl:someValuesFrom obo:GO_0030855 ] [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002215 ;
+                        owl:someValuesFrom obo:GO_0045444 ] [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002215 ;
+                        owl:someValuesFrom obo:GO_0055007 ] [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002215 ;
+                        owl:someValuesFrom obo:GO_0060591 ] [ a owl:Restriction ;
+                        owl:onProperty <http://purl.obolibrary.org/obo/cl#lacks_plasma_membrane_part> ;
+                        owl:someValuesFrom obo:GO_0042613 ] [ a owl:Restriction ;
+                        owl:onProperty <http://purl.obolibrary.org/obo/cl#lacks_plasma_membrane_part> ;
+                        owl:someValuesFrom obo:PR_000001003 ] [ a owl:Restriction ;
+                        owl:onProperty <http://purl.obolibrary.org/obo/cl#lacks_plasma_membrane_part> ;
+                        owl:someValuesFrom obo:PR_000001006 ] ) ] .
+
+obo:CL_0000199 a owl:Class ;
+    rdfs:label "mechanoreceptor cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002215 ;
+            owl:someValuesFrom obo:GO_0050974 ],
+        obo:CL_0000101 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000540 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002215 ;
+                        owl:someValuesFrom obo:GO_0050974 ] ) ] .
+
+obo:CL_0000211 a owl:Class ;
+    rdfs:label "electrically active cell"^^xsd:string ;
+    rdfs:subClassOf obo:CL_0000003 .
+
+obo:CL_0000393 a owl:Class ;
+    rdfs:label "electrically responsive cell"^^xsd:string ;
+    rdfs:subClassOf obo:CL_0000211 .
+
+obo:CL_0000710 a owl:Class ;
+    rdfs:label "neurecto-epithelial cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CL_0000133 ],
+        obo:CL_0000075,
+        obo:CL_0002077 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0002077 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002202 ;
+                        owl:someValuesFrom obo:CL_0000133 ] ) ] .
+
+obo:CL_0002077 a owl:Class ;
+    rdfs:label "ecto-epithelial cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CL_0000221 ],
+        obo:BFO_0000004,
+        obo:CL_0000066,
+        obo:CL_0002371 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000066 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002202 ;
+                        owl:someValuesFrom obo:CL_0000221 ] ) ] .
+
+obo:CL_0002320 a owl:Class ;
+    rdfs:label "connective tissue cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0002384 ],
+        obo:CL_0000548,
+        obo:CL_0002371 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0002371 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0002384 ] ) ] .
+
+obo:CL_0011115 a owl:Class ;
+    rdfs:label "precursor cell" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002215 ;
+            owl:someValuesFrom obo:GO_0030154 ],
+        obo:BFO_0000004,
+        obo:BFO_0000040,
+        obo:CL_0000003 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000003 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002215 ;
+                        owl:someValuesFrom obo:GO_0030154 ] ) ] .
+
+obo:CTENO_0000003 a owl:Class ;
+    rdfs:label "gastrodermis"@en ;
+    rdfs:seeAlso "https://en.wikipedia.org/wiki/Gastrodermis"^^xsd:anyURI ;
+    rdfs:subClassOf obo:UBERON_0000483 .
+
+obo:CTENO_0000024 a owl:Class ;
+    rdfs:label "cydippid stage"@en ;
+    rdfs:subClassOf obo:UBERON_0000069 .
+
+obo:CTENO_0000025 a owl:Class ;
+    rdfs:label "ctenophore adult stage"@en ;
+    rdfs:subClassOf obo:UBERON_0000066 .
+
+obo:CTENO_0000026 a owl:Class ;
+    rdfs:label "meridional canal"@en ;
+    obo:IAO_0000115 "A canal that is associated with a testis and an ovary"@en ;
+    rdfs:subClassOf obo:UBERON_0004111 .
+
+obo:CTENO_0000033 a owl:Class ;
+    rdfs:label "anal pore"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000142 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000151 ],
+        obo:UBERON_0000161 .
+
+obo:CTENO_0000039 a owl:Class ;
+    rdfs:label "longitudinal mesogleal muscle"@en ;
+    rdfs:subClassOf obo:CTENO_0000038 .
+
+obo:CTENO_0000041 a owl:Class ;
+    rdfs:label "radial mesogleal muscle"@en ;
+    rdfs:subClassOf obo:CTENO_0000038 .
+
+obo:CTENO_0000043 a owl:Class ;
+    rdfs:label "trans-tentacular muscle"@en ;
+    obo:IAO_0000115 "A muscle that connects the two tentacle apparatuses" ;
+    rdfs:subClassOf obo:UBERON_0014892 .
+
+obo:CTENO_0000047 a owl:Class ;
+    rdfs:label "subepidermal nerve net"@en ;
+    rdfs:seeAlso "https://en.wikipedia.org/wiki/Nerve_net"^^xsd:anyURI ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000051 ;
+            owl:someValuesFrom obo:CL_0000210 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001016 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000051 ;
+            owl:someValuesFrom obo:CTENO_0000017 ],
+        obo:UBERON_0011216 .
+
+obo:CTENO_0000052 a owl:Class ;
+    rdfs:label "nerve network cell"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CTENO_0000100 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000047 ],
+        obo:CL_0002319 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000000 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:CTENO_0000047 ] ) ] .
+
+obo:CTENO_0000055 a owl:Class ;
+    rdfs:label "apical organ floor"@en ;
+    rdfs:comment "Genes: MlIslet" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000017 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002254 ;
+            owl:someValuesFrom obo:CTENO_0000099 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000051 ;
+            owl:someValuesFrom obo:CTENO_0000012 ],
+        obo:UBERON_0000483 .
+
+obo:CTENO_0000056 a owl:Class ;
+    rdfs:label "lithocyte"@en ;
+    obo:IAO_0000115 "A mineralized cell generated and constantly replaced in the floor of the apical organ. They are supported on top of the balancing cilia that make up the gravity-sensing statocyst of the apical organ."@en ;
+    rdfs:comment "control the posture of the animal"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000017 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000134 ],
+        obo:CL_0002319 .
+
+obo:CTENO_0000057 a owl:Class ;
+    rdfs:label "balancer cell"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000055 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000051 ;
+            owl:someValuesFrom obo:CTENO_0000012 ],
+        obo:CL_0000006,
+        obo:CL_0000098,
+        obo:CL_0000199,
+        obo:CL_0000710 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000000 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000051 ;
+                        owl:someValuesFrom obo:CTENO_0000012 ] ) ] .
+
+obo:CTENO_0000063 a owl:Class ;
+    rdfs:label "ctenophore blastomere"@en ;
+    rdfs:subClassOf obo:CL_0000353 ;
+    owl:disjointUnionOf ( obo:CTENO_0000066 obo:CTENO_0000075 ) .
+
+obo:CTENO_0000078 a owl:Class ;
+    rdfs:label "2E macromere, 32 cell stage"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000086 ],
+        obo:CTENO_0000087 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000087 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002207 ;
+                        owl:someValuesFrom obo:CTENO_0000086 ] ) ] .
+
+obo:CTENO_0000079 a owl:Class ;
+    rdfs:label "3M macromere"@en ;
+    rdfs:subClassOf obo:CTENO_0000088 .
+
+obo:CTENO_0000088 a owl:Class ;
+    rdfs:label "macromere, 60 cell stage"@en ;
+    rdfs:comment "2M cells persist" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002491 ;
+            owl:someValuesFrom obo:CTENO_0000118 ],
+        obo:CTENO_0000075 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000075 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002491 ;
+                        owl:someValuesFrom obo:CTENO_0000118 ] ) ] .
+
+obo:CTENO_0000090 a owl:Class ;
+    rdfs:label "1M-backslash macromere, 16 cell stage"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000083 ],
+        obo:CTENO_0000076 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000076 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002207 ;
+                        owl:someValuesFrom obo:CTENO_0000083 ] ) ] .
+
+obo:CTENO_0000091 a owl:Class ;
+    rdfs:label "1M-slash macromere, 16 cell stage"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000073 ],
+        obo:CTENO_0000076 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000076 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002207 ;
+                        owl:someValuesFrom obo:CTENO_0000073 ] ) ] .
+
+obo:CTENO_0000092 a owl:Class ;
+    rdfs:label "2M-slash macromere"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000091 ],
+        obo:CTENO_0000067 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000067 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002207 ;
+                        owl:someValuesFrom obo:CTENO_0000091 ] ) ] .
+
+obo:CTENO_0000093 a owl:Class ;
+    rdfs:label "2M-backslash macromere"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000090 ],
+        obo:CTENO_0000067 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000067 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002207 ;
+                        owl:someValuesFrom obo:CTENO_0000090 ] ) ] .
+
+obo:CTENO_0000101 a owl:Class ;
+    rdfs:label "m2 micromere"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000076 ],
+        obo:CTENO_0000097 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000097 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002207 ;
+                        owl:someValuesFrom obo:CTENO_0000076 ] ) ] .
+
+obo:CTENO_0000102 a owl:Class ;
+    rdfs:label "m11 micromere"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000100 ],
+        obo:CTENO_0000097 .
+
+obo:CTENO_0000121 a owl:Class ;
+    rdfs:label "tentacle sheath"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000018 ],
+        obo:UBERON_0004923 .
+
+obo:CTENO_0000122 a owl:Class ;
+    rdfs:label "ctenophore pharynx"@en ;
+    obo:IAO_0000115 "An ectodermal structure which connects the mouth to the endodermal component of the gut, deep inside the animal" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CTENO_0000156 ],
+        obo:UBERON_0006562 .
+
+obo:CTENO_0000134 a owl:Class ;
+    rdfs:label "lithocyte progenitor"@en ;
+    oboInOwl:hasExactSynonym "reserve lithocyte" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CTENO_0000068 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000055 ],
+        obo:CL_0000066,
+        obo:CL_0002319 .
+
+obo:CTENO_0000137 a owl:Class ;
+    rdfs:label "ctene row"@en ;
+    obo:IAO_0000115 "A row that is composed of individual ctene plates, which are arranged in longitudinal rows parallel to the oral–aboral axis" ;
+    oboInOwl:hasExactSynonym "comb row" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002473 ;
+            owl:someValuesFrom obo:CTENO_0000001 ],
+        obo:UBERON_0000477 .
+
+obo:CTENO_0000151 a owl:Class ;
+    rdfs:label "aboral part of organism"@en ;
+    rdfs:subClassOf obo:UBERON_0000475 .
+
+obo:GO_0001649 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:GO_0005622 a owl:Class ;
+    rdfs:label "intracellular"^^xsd:string ;
+    rdfs:subClassOf obo:GO_0044464 .
+
+obo:GO_0016477 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:GO_0030182 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:GO_0030855 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:GO_0042613 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:GO_0044424 a owl:Class ;
+    rdfs:label "intracellular part"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:GO_0005622 ],
+        obo:GO_0044464 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:GO_0005575 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:GO_0005622 ] ) ] .
+
+obo:GO_0044444 a owl:Class ;
+    rdfs:label "cytoplasmic part"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:GO_0005737 ],
+        obo:GO_0044424 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:GO_0005575 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:GO_0005737 ] ) ] .
+
+obo:GO_0044463 a owl:Class ;
+    rdfs:label "cell projection part"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:GO_0042995 ],
+        obo:GO_0044464 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:GO_0005575 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:GO_0042995 ] ) ] .
+
+obo:GO_0045444 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:GO_0048870 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:GO_0050962 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:GO_0050974 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:GO_0055007 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:GO_0060591 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:NCBITaxon_12996 a owl:Class ;
+    rdfs:label "Cestum"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_genus ;
+    oboInOwl:id "NCBITaxon:12996"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_27920 .
+
+obo:NCBITaxon_131567 a owl:Class ;
+    rdfs:label "cellular organisms"^^xsd:string ;
+    oboInOwl:hasRelatedSynonym "biota"^^xsd:string ;
+    oboInOwl:id "NCBITaxon:131567"^^xsd:string ;
+    rdfs:subClassOf owl:Thing .
+
+obo:NCBITaxon_140465 a owl:Class ;
+    rdfs:label "Haeckeliidae"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_family ;
+    oboInOwl:id "NCBITaxon:140465"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_50341 .
+
+obo:NCBITaxon_140468 a owl:Class ;
+    rdfs:label "Haeckelia"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_genus ;
+    oboInOwl:id "NCBITaxon:140468"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140465 .
+
+obo:NCBITaxon_140471 a owl:Class ;
+    rdfs:label "Platyctenida"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_order ;
+    oboInOwl:id "NCBITaxon:140471"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140492 .
+
+obo:NCBITaxon_140472 a owl:Class ;
+    rdfs:label "Coeloplanidae"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_family ;
+    oboInOwl:id "NCBITaxon:140472"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140471 .
+
+obo:NCBITaxon_140479 a owl:Class ;
+    rdfs:label "Ocyropsis"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_genus ;
+    oboInOwl:id "NCBITaxon:140479"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140478 .
+
+obo:NCBITaxon_140480 a owl:Class ;
+    rdfs:label "Ocyropsis crystallina"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:id "NCBITaxon:140480"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140479 .
+
+obo:NCBITaxon_140492 a owl:Class ;
+    rdfs:label "Typhlocoela"^^xsd:string ;
+    oboInOwl:id "NCBITaxon:140492"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_10197 .
+
+obo:NCBITaxon_140497 a owl:Class ;
+    rdfs:label "Undescribed mertensiid sp. 1"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_species ;
+    oboInOwl:hasRelatedSynonym "Undescribed mertensiid A"^^xsd:string,
+        "Undescribed pleurobrachiid A"^^xsd:string ;
+    oboInOwl:id "NCBITaxon:140497"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_86008 .
+
+obo:NCBITaxon_27920 a owl:Class ;
+    rdfs:label "Cestidae"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_family ;
+    oboInOwl:id "NCBITaxon:27920"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_27919 .
+
+obo:NCBITaxon_27922 a owl:Class ;
+    rdfs:label "Mnemiopsis"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_genus ;
+    oboInOwl:id "NCBITaxon:27922"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_51105 .
+
+obo:NCBITaxon_34498 a owl:Class ;
+    rdfs:label "Pleurobrachia"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_genus ;
+    oboInOwl:id "NCBITaxon:34498"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_86008 .
+
+obo:NCBITaxon_37539 a owl:Class ;
+    rdfs:label "Beroidae"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_family ;
+    oboInOwl:id "NCBITaxon:37539"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_37538 .
+
+obo:NCBITaxon_488512 a owl:Class ;
+    rdfs:label "unclassified Mertensiidae"^^xsd:string ;
+    oboInOwl:id "NCBITaxon:488512"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140460 .
+
+obo:NCBITaxon_51105 a owl:Class ;
+    rdfs:label "Bolinopsidae"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_family ;
+    oboInOwl:id "NCBITaxon:51105"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_27921 .
+
+obo:NCBITaxon_51106 a owl:Class ;
+    rdfs:label "Bolinopsis"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_genus ;
+    oboInOwl:id "NCBITaxon:51106"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_51105 .
+
+obo:NCBITaxon_86009 a owl:Class ;
+    rdfs:label "Hormiphora"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_genus ;
+    oboInOwl:id "NCBITaxon:86009"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_86008 .
+
+obo:PATO_0001402 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:PR_000001003 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:PR_000001006 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:PR_000001345 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:PR_000001800 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:PR_000001843 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:RO_0002203 a owl:ObjectProperty ;
+    oboInOwl:hasDbXref "RO:0002203"^^xsd:string ;
+    oboInOwl:shorthand "develops_into"^^xsd:string .
+
+obo:RO_0002216 a owl:ObjectProperty ;
+    rdfs:label "capable of part of"@en ;
+    oboInOwl:hasDbXref "RO:0002216"^^xsd:string ;
+    oboInOwl:shorthand "capable_of_part_of"^^xsd:string ;
+    rdfs:subPropertyOf obo:RO_0002328,
+        obo:RO_0002500 .
+
+obo:UBERON_0000000 a owl:Class ;
+    rdfs:label "processual entity"^^xsd:string ;
+    rdfs:subClassOf owl:Thing .
+
+obo:UBERON_0000010 a owl:Class ;
+    rdfs:label "peripheral nervous system"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001016 ],
+        obo:UBERON_0011216 .
+
+obo:UBERON_0000025 a owl:Class ;
+    rdfs:label "tube"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0004111 .
+
+obo:UBERON_0000107 a owl:Class ;
+    rdfs:label "cleavage stage"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000068 ],
+        obo:UBERON_0000067 .
+
+obo:UBERON_0000109 a owl:Class ;
+    rdfs:label "gastrula stage"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000068 ],
+        obo:UBERON_0000067 .
+
+obo:UBERON_0000122 a owl:Class ;
+    rdfs:label "neuron projection bundle"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001016 ],
+        obo:UBERON_0005162 .
+
+obo:UBERON_0000161 a owl:Class ;
+    rdfs:label "orifice"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0004111 .
+
+obo:UBERON_0000383 a owl:Class ;
+    rdfs:label "musculature of body"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0002204 ],
+        obo:UBERON_0011216 .
+
+obo:UBERON_0000465 a owl:Class ;
+    rdfs:label "material anatomical entity"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0001062 .
+
+obo:UBERON_0000486 a owl:Class ;
+    rdfs:label "multilaminar epithelium"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000483 .
+
+obo:UBERON_0000923 a owl:Class ;
+    rdfs:label "germ layer"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000922 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0002532 ],
+        obo:UBERON_0010316 .
+
+obo:UBERON_0001062 a owl:Class ;
+    rdfs:label "anatomical entity"^^xsd:string ;
+    rdfs:subClassOf owl:Thing .
+
+obo:UBERON_0001207 a owl:Class ;
+    rdfs:label "mucosa of large intestine"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000059 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001169 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001242 ],
+        obo:UBERON_0001242 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000344 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0000059 ] ) ] .
+
+obo:UBERON_0002097 a owl:Class ;
+    rdfs:label "skin of body"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0002199 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0011272 ],
+        obo:UBERON_0000062,
+        obo:UBERON_0004121 .
+
+obo:UBERON_0002329 a owl:Class ;
+    rdfs:label "somite"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0003059 ],
+        obo:UBERON_0005423,
+        obo:UBERON_0007503,
+        obo:UBERON_0012275 .
+
+obo:UBERON_0002384 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:UBERON_0002532 a owl:Class ;
+    rdfs:label "epiblast (generic)"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0002050 .
+
+obo:UBERON_0003929 a owl:Class ;
+    rdfs:label "digestive tract epithelium"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001555 ],
+        obo:UBERON_0000483 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000483 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0001555 ] ) ] .
+
+obo:UBERON_0006582 a owl:Class ;
+    rdfs:label "statolith"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0006583 ],
+        obo:UBERON_0000476 .
+
+obo:UBERON_0006598 a owl:Class ;
+    rdfs:label "presumptive structure"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000922 ],
+        obo:UBERON_0005423 .
+
+obo:UBERON_0007233 a owl:Class ;
+    rdfs:label "4 cell stage"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000107 ],
+        obo:UBERON_0000067 .
+
+obo:UBERON_0010371 a owl:Class ;
+    rdfs:label "ecto-epithelium"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0000924 ],
+        obo:UBERON_0000483,
+        obo:UBERON_0004121 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000483 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002202 ;
+                        owl:someValuesFrom obo:UBERON_0000924 ] ) ] .
+
+obo:UBERON_0011272 a owl:Class ;
+    rdfs:label "embryonic skin basal layer"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0002199 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0000076 ],
+        obo:UBERON_0000490,
+        obo:UBERON_0010371 .
+
+obo:UBERON_0012275 a owl:Class ;
+    rdfs:label "meso-epithelium"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0000926 ],
+        obo:UBERON_0000483,
+        obo:UBERON_0004120 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000483 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002202 ;
+                        owl:someValuesFrom obo:UBERON_0000926 ] ) ] .
+
+obo:UBERON_0013765 a owl:Class ;
+    rdfs:label "digestive system element"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001007 ],
+        obo:UBERON_0000062 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000062 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0001007 ] ) ] .
+
+tax:blast_name a owl:AnnotationProperty ;
+    rdfs:label "blast name"^^xsd:string ;
+    oboInOwl:hasScope oboInOwl:related ;
+    rdfs:subPropertyOf oboInOwl:SynonymTypeProperty .
+
+tax:genbank_common_name a owl:AnnotationProperty ;
+    rdfs:label "genbank common name"^^xsd:string ;
+    oboInOwl:hasScope oboInOwl:exact ;
+    rdfs:subPropertyOf oboInOwl:SynonymTypeProperty .
+
+oboInOwl:broad a owl:AnnotationProperty .
+
+owl:Nothing rdfs:subClassOf owl:Nothing .
+
+obo:CARO_0000000 a owl:Class ;
+    rdfs:label "anatomical entity"^^xsd:string ;
+    rdfs:subClassOf owl:Thing .
+
+obo:CARO_0000010 a owl:Class ;
+    rdfs:label "anatomical boundary"^^xsd:string ;
+    rdfs:subClassOf obo:CARO_0000007 .
+
+obo:CL_0000006 a owl:Class ;
+    rdfs:label "neuronal receptor cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002215 ;
+            owl:someValuesFrom obo:GO_0050906 ],
+        obo:CL_0000101,
+        obo:CL_0000197 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000197 obo:CL_0000540 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002215 ;
+                        owl:someValuesFrom obo:GO_0050906 ] ) ] .
+
+obo:CL_0000048 a owl:Class ;
+    rdfs:label "multi fate stem cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002215 ;
+            owl:someValuesFrom obo:GO_0017145 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0000053 ;
+            owl:someValuesFrom obo:PATO_0001402 ],
+        obo:CL_0000034,
+        obo:CL_0002371 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0002371 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0000053 ;
+                        owl:someValuesFrom obo:PATO_0001402 ] [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002215 ;
+                        owl:someValuesFrom obo:GO_0017145 ] ) ] .
+
+obo:CL_0000075 a owl:Class ;
+    rdfs:label "columnar/cuboidal epithelial cell"^^xsd:string ;
+    rdfs:subClassOf obo:CL_0000066,
+        obo:CL_0002371 .
+
+obo:CL_0000133 a owl:Class ;
+    rdfs:label "neurectodermal cell"^^xsd:string ;
+    rdfs:subClassOf obo:CL_0000221 .
+
+obo:CL_0000197 a owl:Class ;
+    rdfs:label "receptor cell"^^xsd:string ;
+    rdfs:subClassOf obo:CL_0000003 .
+
+obo:CL_0000221 a owl:Class ;
+    rdfs:label "ectodermal cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000924 ],
+        obo:BFO_0000004,
+        obo:CL_0002321 .
+
+obo:CL_0000222 a owl:Class ;
+    rdfs:label "mesodermal cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000926 ],
+        obo:BFO_0000004,
+        obo:CL_0002321 .
+
+obo:CL_0002321 a owl:Class ;
+    rdfs:label "embryonic cell"^^xsd:string ;
+    rdfs:subClassOf obo:CL_0000548 .
+
+obo:CTENO_0000001 a owl:Class ;
+    rdfs:label "ctene plate"@en ;
+    obo:IAO_0000115 "A collection of cilia attached to basal cushions and made up of polster cells. A characteristic feature of ctenophores"@en ;
+    obo:UBPROP_0000008 "lost in Platyctenida"@en ;
+    oboInOwl:hasBroadSynonym "ctene" ;
+    oboInOwl:hasRelatedSynonym "comb plate" ;
+    rdfs:comment "The move- ment of the ctene plates are controlled by the apical organ, a sensory structure containing a statocyst located at the aboral pole (Tamm, 1982, for review)" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002254 ;
+            owl:someValuesFrom obo:CTENO_0000099 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002473 ;
+            owl:someValuesFrom obo:GO_0005929 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000137 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002254 ;
+            owl:someValuesFrom obo:CTENO_0000103 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002216 ;
+            owl:someValuesFrom obo:GO_0040011 ],
+        obo:UBERON_0000062 ;
+    owl:disjointWith [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:NCBITaxon_140471 ] .
+
+obo:CTENO_0000012 a owl:Class ;
+    rdfs:label "balancer cilium"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000057 ],
+        obo:CTENO_0000006 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:GO_0005929 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:CTENO_0000057 ] ) ] .
+
+obo:CTENO_0000038 a owl:Class ;
+    rdfs:label "mesogleal muscle"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000004 ],
+        obo:CTENO_0000037 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0002385 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:CTENO_0000004 ] ) ] .
+
+obo:CTENO_0000073 a owl:Class ;
+    rdfs:label "M-slash blastomere"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CTENO_0000071 ],
+        obo:CTENO_0000065 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000065 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002202 ;
+                        owl:someValuesFrom obo:CTENO_0000071 ] ) ] .
+
+obo:CTENO_0000083 a owl:Class ;
+    rdfs:label "M-backslash macromere"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000072 ],
+        obo:CTENO_0000081 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000081 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002207 ;
+                        owl:someValuesFrom obo:CTENO_0000072 ] ) ] .
+
+obo:CTENO_0000100 a owl:Class ;
+    rdfs:label "m1 micromere"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000081 ],
+        obo:CTENO_0000096 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000096 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002207 ;
+                        owl:someValuesFrom obo:CTENO_0000081 ] ) ] .
+
+obo:CTENO_0000103 a owl:Class ;
+    rdfs:label "m12 micromere"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000100 ],
+        obo:CTENO_0000097 .
+
+obo:CTENO_0000140 a owl:Class ;
+    rdfs:label "tentacular plane"@en ;
+    rdfs:subClassOf obo:BSPO_0000400 .
+
+obo:CTENO_0000142 a owl:Class ;
+    rdfs:label "backslash quadrant"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002473 ;
+            owl:someValuesFrom [ a owl:Class ;
+                    owl:intersectionOf ( obo:CL_0000000 [ a owl:Restriction ;
+                                owl:onProperty obo:RO_0002202 ;
+                                owl:someValuesFrom obo:CTENO_0000072 ] ) ] ],
+        obo:CTENO_0000062 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000062 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002473 ;
+                        owl:someValuesFrom [ a owl:Class ;
+                                owl:intersectionOf ( obo:CL_0000000 [ a owl:Restriction ;
+                                            owl:onProperty obo:RO_0002202 ;
+                                            owl:someValuesFrom obo:CTENO_0000072 ] ) ] ] ) ] .
+
+obo:GO_0044421 a owl:Class ;
+    rdfs:label "extracellular region part"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:GO_0005576 ],
+        obo:GO_0005575 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:GO_0005575 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:GO_0005576 ] ) ] .
+
+obo:NCBITaxon_140473 a owl:Class ;
+    rdfs:label "Coeloplana"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_genus ;
+    oboInOwl:id "NCBITaxon:140473"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140472 .
+
+obo:NCBITaxon_140486 a owl:Class ;
+    rdfs:label "Thalassocalyce"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_genus ;
+    oboInOwl:id "NCBITaxon:140486"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140485 .
+
+obo:NCBITaxon_33154 a owl:Class ;
+    rdfs:label "Fungi/Metazoa group"^^xsd:string ;
+    oboInOwl:hasRelatedSynonym "Opisthokonta"^^xsd:string,
+        "opisthokonts"^^xsd:string ;
+    oboInOwl:id "NCBITaxon:33154"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_2759 .
+
+obo:NCBITaxon_86008 a owl:Class ;
+    rdfs:label "Pleurobrachiidae"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_family ;
+    oboInOwl:id "NCBITaxon:86008"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_50341 .
+
+obo:PATO_0001405 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:RO_0002087 a owl:ObjectProperty .
+
+obo:RO_0002131 a owl:ObjectProperty ;
+    rdfs:label "overlaps"@en ;
+    oboInOwl:hasDbXref "RO:0002131"^^xsd:string ;
+    oboInOwl:shorthand "overlaps"^^xsd:string ;
+    rdfs:subPropertyOf obo:RO_0002323 .
+
+obo:UBERON_0000020 a owl:Class ;
+    rdfs:label "sense organ"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001032 ],
+        obo:UBERON_0000062 .
+
+obo:UBERON_0000064 a owl:Class ;
+    rdfs:label "organ part"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000062 ],
+        obo:UBERON_0010000 .
+
+obo:UBERON_0000092 a owl:Class ;
+    rdfs:label "post-embryonic stage"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000104 ],
+        obo:UBERON_0000105 .
+
+obo:UBERON_0000477 a owl:Class ;
+    rdfs:label "anatomical cluster"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0001062 .
+
+obo:UBERON_0001169 a owl:Class ;
+    rdfs:label "wall of large intestine"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000059 ],
+        obo:UBERON_0001262 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000060 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0000059 ] ) ] .
+
+obo:UBERON_0001242 a owl:Class ;
+    rdfs:label "intestinal mucosa"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001262 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000160 ],
+        obo:UBERON_0004786 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000344 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0000160 ] ) ] .
+
+obo:UBERON_0002385 a owl:Class ;
+    rdfs:label "muscle tissue"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0000926 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001015 ],
+        obo:UBERON_0000479,
+        obo:UBERON_0004120 .
+
+obo:UBERON_0005291 a owl:Class ;
+    rdfs:label "embryonic tissue"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000922 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0002050 ],
+        obo:UBERON_0000479,
+        obo:UBERON_0002050 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000479 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0000922 ] ) ] .
+
+obo:UBERON_0006583 a owl:Class ;
+    rdfs:label "statocyst"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000020 .
+
+obo:BFO_0000040 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:BSPO_0000671 rdfs:subClassOf obo:BSPO_0000006,
+        obo:BSPO_0000071 .
+
+obo:BSPO_0000672 rdfs:subClassOf obo:BSPO_0000006,
+        obo:BSPO_0000072 .
+
+obo:BSPO_0000679 rdfs:subClassOf obo:BSPO_0000006,
+        obo:BSPO_0000079 .
+
+obo:BSPO_0000682 rdfs:subClassOf obo:BSPO_0000006,
+        obo:BSPO_0000082 .
+
+obo:BSPO_0000683 rdfs:subClassOf obo:BSPO_0000006,
+        obo:BSPO_0000083 .
+
+obo:BSPO_0000684 rdfs:subClassOf obo:BSPO_0000006,
+        obo:BSPO_0000084 .
+
+obo:CTENO_0000065 a owl:Class ;
+    rdfs:label "M blastomere"@en ;
+    rdfs:subClassOf obo:CTENO_0000082 .
+
+obo:CTENO_0000070 a owl:Class ;
+    rdfs:label "EM macromere, 4 cell stage"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002491 ;
+            owl:someValuesFrom obo:UBERON_0007233 ],
+        obo:CTENO_0000075 ;
+    owl:disjointUnionOf ( obo:CTENO_0000071 obo:CTENO_0000072 ) ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000075 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002491 ;
+                        owl:someValuesFrom obo:UBERON_0007233 ] ) ] .
+
+obo:CTENO_0000085 a owl:Class ;
+    rdfs:label "macromere, 16 cell stage"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000082 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002491 ;
+            owl:someValuesFrom obo:CTENO_0000116 ],
+        obo:CTENO_0000075 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000075 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002491 ;
+                        owl:someValuesFrom obo:CTENO_0000116 ] ) ],
+        [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000075 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002207 ;
+                        owl:someValuesFrom obo:CTENO_0000082 ] ) ] .
+
+obo:CTENO_0000086 a owl:Class ;
+    rdfs:label "1E macromere, 16 cell stage"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000064 ],
+        obo:CTENO_0000085 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000085 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002207 ;
+                        owl:someValuesFrom obo:CTENO_0000064 ] ) ] .
+
+obo:CTENO_0000087 a owl:Class ;
+    rdfs:label "macromere, 32 cell stage and above"@en ;
+    rdfs:comment "32 cell stage refers to time of birth. 2M cells persist" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002491 ;
+            owl:someValuesFrom obo:CTENO_0000117 ],
+        obo:CTENO_0000075 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000075 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002491 ;
+                        owl:someValuesFrom obo:CTENO_0000117 ] ) ] .
+
+obo:CTENO_0000096 a owl:Class ;
+    rdfs:label "micromere, 16 cell stage"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002491 ;
+            owl:someValuesFrom obo:CTENO_0000116 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000082 ],
+        obo:CTENO_0000066 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000066 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002491 ;
+                        owl:someValuesFrom obo:CTENO_0000116 ] ) ],
+        [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000066 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002207 ;
+                        owl:someValuesFrom obo:CTENO_0000082 ] ) ] .
+
+obo:CTENO_0000118 a owl:Class ;
+    rdfs:label "ctenophore 60 cell stage"@en ;
+    rdfs:subClassOf obo:UBERON_0000067 .
+
+obo:CTENO_0000145 a owl:Class ;
+    rdfs:label "polar field"@en ;
+    obo:IAO_0000115 "an ectodermal structure emanating from the apical organ along the esophageal axis." ;
+    rdfs:subClassOf obo:UBERON_0000475 .
+
+obo:GO_0005634 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:GO_0017145 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:GO_0030154 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:GO_0031012 a owl:Class ;
+    rdfs:label "extracellular matrix"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:GO_0005576 ],
+        obo:GO_0044421 .
+
+obo:GO_0044464 a owl:Class ;
+    rdfs:label "cell part"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:GO_0005623 ],
+        obo:GO_0005575 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:GO_0005575 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:GO_0005623 ] ) ] .
+
+obo:NCBITaxon_140460 a owl:Class ;
+    rdfs:label "Mertensiidae"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_family ;
+    oboInOwl:id "NCBITaxon:140460"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_50341 .
+
+obo:NCBITaxon_140493 a owl:Class ;
+    rdfs:label "Cyclocoela"^^xsd:string ;
+    oboInOwl:id "NCBITaxon:140493"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_10197 .
+
+obo:UBERON_0000026 a owl:Class ;
+    rdfs:label "appendage"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000475 .
+
+obo:UBERON_0000104 a owl:Class ;
+    rdfs:label "life cycle"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000000 .
+
+obo:UBERON_0001007 a owl:Class ;
+    rdfs:label "digestive system"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000467 .
+
+obo:UBERON_0001015 a owl:Class ;
+    rdfs:label "musculature"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000383 ],
+        obo:UBERON_0011216 .
+
+obo:UBERON_0001021 a owl:Class ;
+    rdfs:label "nerve"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000010 ],
+        obo:UBERON_0000122 .
+
+obo:UBERON_0001032 a owl:Class ;
+    rdfs:label "sensory system"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0004456 ],
+        obo:UBERON_0000467 .
+
+obo:UBERON_0001262 a owl:Class ;
+    rdfs:label "wall of intestine"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000160 ],
+        obo:UBERON_0000328 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000060 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0000160 ] ) ] .
+
+obo:UBERON_0003102 a owl:Class ;
+    rdfs:label "surface structure"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0002416 ],
+        obo:UBERON_0000061 .
+
+obo:UBERON_0003104 a owl:Class ;
+    rdfs:label "mesenchyme"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000479 .
+
+obo:UBERON_0005162 a owl:Class ;
+    rdfs:label "multi cell part structure"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000477 .
+
+obo:UBERON_0007236 a owl:Class ;
+    rdfs:label "8 cell stage"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000107 ],
+        obo:UBERON_0000067 .
+
+obo:UBERON_0014892 a owl:Class ;
+    rdfs:label "skeletal muscle organ"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0018254 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0003082 ],
+        obo:UBERON_0001630,
+        obo:UBERON_0004120 .
+
+tax:misspelling a owl:AnnotationProperty ;
+    rdfs:label "misspelling"^^xsd:string ;
+    oboInOwl:hasScope oboInOwl:related ;
+    rdfs:subPropertyOf oboInOwl:SynonymTypeProperty .
+
+oboInOwl:exact a owl:AnnotationProperty .
+
+obo:BSPO_0000082 rdfs:subClassOf obo:BSPO_0000070 .
+
+obo:BSPO_0000083 rdfs:subClassOf obo:BSPO_0000070 .
+
+obo:BSPO_0000086 rdfs:subClassOf obo:CARO_0000003 .
+
+obo:CL_0002319 a owl:Class ;
+    rdfs:label "neural cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001016 ],
+        obo:CL_0000548,
+        obo:CL_0002371 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000000 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0001016 ] ) ] .
+
+obo:CTENO_0000062 a owl:Class ;
+    rdfs:label "quadrant"@en ;
+    obo:IAO_0000115 "One of of four nearly identical quadrants organized along the oral-aboral axis. Each of the four quadrants is derived largely from one cell of the four-cell-stage embryo. At the eight-cell stage each quadrant contains a single E (\"end\") and M (\"middle\") blastomere. Subsequently, micromeres are formed first at the aboral pole and later at the oral pole."@en ;
+    rdfs:comment "Two orthogonal planes run along the oral–aboral axis which define four quadrants (Fig." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002220 ;
+            owl:someValuesFrom obo:CTENO_0000140 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002220 ;
+            owl:someValuesFrom obo:CTENO_0000135 ],
+        obo:UBERON_0000475 ;
+    owl:disjointUnionOf ( obo:CTENO_0000141 obo:CTENO_0000142 ) .
+
+obo:CTENO_0000116 a owl:Class ;
+    rdfs:label "ctenophore 16 cell stage"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002087 ;
+            owl:someValuesFrom obo:UBERON_0007236 ],
+        obo:UBERON_0000067 .
+
+obo:CTENO_0000117 a owl:Class ;
+    rdfs:label "ctenophore 32 cell stage"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002087 ;
+            owl:someValuesFrom obo:CTENO_0000116 ],
+        obo:UBERON_0000067 .
+
+obo:GO_0005576 a owl:Class ;
+    rdfs:label "extracellular region"^^xsd:string ;
+    rdfs:subClassOf obo:GO_0005575 .
+
+obo:GO_0042995 a owl:Class ;
+    rdfs:label "cell projection"^^xsd:string ;
+    rdfs:subClassOf obo:GO_0044464 .
+
+obo:GO_0043226 a owl:Class ;
+    rdfs:label "organelle"^^xsd:string ;
+    rdfs:subClassOf obo:GO_0005575 .
+
+obo:NCBITaxon_33208 a owl:Class ;
+    rdfs:label "Metazoa"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_kingdom ;
+    oboInOwl:hasExactSynonym "metazoans"^^xsd:string,
+        "multicellular animals"^^xsd:string ;
+    oboInOwl:hasRelatedSynonym "Animalia"^^xsd:string,
+        "animals"^^xsd:string ;
+    oboInOwl:id "NCBITaxon:33208"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_33154 .
+
+obo:NCBITaxon_50341 a owl:Class ;
+    rdfs:label "Cydippida"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_order ;
+    oboInOwl:id "NCBITaxon:50341"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140492 .
+
+obo:UBERON_0000060 a owl:Class ;
+    rdfs:label "anatomical wall"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000064 .
+
+obo:UBERON_0000068 a owl:Class ;
+    rdfs:label "embryo stage"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000104 ],
+        obo:UBERON_0000105 .
+
+obo:UBERON_0001046 a owl:Class ;
+    rdfs:label "hindgut"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0003104 ],
+        obo:UBERON_0004921 .
+
+obo:UBERON_0001353 a owl:Class ;
+    rdfs:label "anal region"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000475 .
+
+obo:UBERON_0002050 a owl:Class ;
+    rdfs:label "embryonic structure"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000922 ],
+        obo:UBERON_0000061,
+        obo:UBERON_0005423 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000061 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0000922 ] ) ] .
+
+obo:UBERON_0004120 a owl:Class ;
+    rdfs:label "mesoderm-derived structure"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0000926 ],
+        obo:UBERON_0000061 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000061 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002202 ;
+                        owl:someValuesFrom obo:UBERON_0000926 ] ) ] .
+
+obo:UBERON_0004923 a owl:Class ;
+    rdfs:label "organ component layer"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000060 ],
+        obo:UBERON_0000064 .
+
+obo:UBERON_0005423 a owl:Class ;
+    rdfs:label "developing anatomical structure"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000465 .
+
+obo:UBERON_0006134 a owl:Class ;
+    rdfs:label "nerve fiber"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001019 ],
+        obo:UBERON_0005162 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( obo:UBERON_0006135 obo:UBERON_0006136 ) ] .
+
+tax:common_name a owl:AnnotationProperty ;
+    rdfs:label "common name"^^xsd:string ;
+    oboInOwl:hasScope oboInOwl:exact ;
+    rdfs:subPropertyOf oboInOwl:SynonymTypeProperty .
+
+obo:BSPO_0000051 rdfs:subClassOf obo:CARO_0000006 .
+
+obo:BSPO_0000071 rdfs:subClassOf obo:BSPO_0000070 .
+
+obo:BSPO_0000079 rdfs:subClassOf obo:BSPO_0000070 .
+
+obo:BSPO_0000092 rdfs:subClassOf obo:CARO_0000010 .
+
+obo:CL_0000548 a owl:Class ;
+    rdfs:label "animal cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000051 ;
+            owl:someValuesFrom obo:GO_0005902 ],
+        obo:CL_0000255 .
+
+obo:CTENO_0000068 a owl:Class ;
+    rdfs:label "3E macromere"@en ;
+    rdfs:subClassOf obo:CTENO_0000088 .
+
+obo:GO_0050906 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:NCBITaxon_27921 a owl:Class ;
+    rdfs:label "Lobata"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_order ;
+    oboInOwl:hasRelatedSynonym "Labata"^^xsd:string ;
+    oboInOwl:id "NCBITaxon:27921"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_140493 .
+
+obo:RO_0000053 a owl:ObjectProperty ;
+    oboInOwl:hasDbXref "RO:0000053"^^xsd:string ;
+    oboInOwl:shorthand "bearer_of"^^xsd:string .
+
+obo:RO_0002176 a owl:ObjectProperty .
+
+obo:RO_0002473 a owl:ObjectProperty .
+
+obo:UBERON_0000009 a owl:Class ;
+    rdfs:label "submucosa"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0004923 .
+
+obo:UBERON_0000105 a owl:Class ;
+    rdfs:label "life cycle stage"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000104 ],
+        obo:UBERON_0000000 .
+
+obo:UBERON_0000490 a owl:Class ;
+    rdfs:label "unilaminar epithelium"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000483 .
+
+obo:UBERON_0001630 a owl:Class ;
+    rdfs:label "muscle organ"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000122 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001015 ],
+        obo:CTENO_0000154,
+        obo:UBERON_0000062,
+        obo:UBERON_0005090,
+        obo:UBERON_0013765 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0001630 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:CTENO_0000122 ] ) ] .
+
+obo:UBERON_0002072 a owl:Class ;
+    rdfs:label "hypodermis"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0000926 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0002199 ],
+        obo:UBERON_0004120,
+        obo:UBERON_0013754 .
+
+obo:UBERON_0002199 a owl:Class ;
+    rdfs:label "integument"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0002416 ],
+        obo:UBERON_0003102,
+        obo:UBERON_0011216 .
+
+obo:UBERON_0011216 a owl:Class ;
+    rdfs:label "organ system subdivision"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000467 ],
+        obo:UBERON_0010000 .
+
+<http://purl.obolibrary.org/obo/cl#lacks_plasma_membrane_part> a owl:ObjectProperty ;
+    rdfs:label "lacks_plasma_membrane_part"^^xsd:string ;
+    oboInOwl:hasDbXref "lacks_plasma_membrane_part"^^xsd:string ;
+    oboInOwl:shorthand "lacks_plasma_membrane_part"^^xsd:string .
+
+oboInOwl:hasExactSynonym a owl:AnnotationProperty ;
+    rdfs:label "has_exact_synonym"^^xsd:string .
+
+obo:BSPO_0000072 rdfs:subClassOf obo:BSPO_0000070 .
+
+obo:BSPO_0000084 rdfs:subClassOf obo:BSPO_0000070 .
+
+obo:BSPO_0000400 a owl:Class ;
+    rdfs:label "anatomical plane"^^xsd:string ;
+    rdfs:subClassOf obo:CARO_0000010 .
+
+obo:CL_0000540 a owl:Class ;
+    rdfs:label "neuron"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002215 ;
+            owl:someValuesFrom obo:GO_0019226 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CL_0000031 ],
+        obo:BFO_0000004,
+        obo:BFO_0000040,
+        obo:CL_0000393,
+        obo:CL_0000404,
+        obo:CL_0002319 .
+
+obo:CTENO_0000071 a owl:Class ;
+    rdfs:label "EM-slash blastomere"@en ;
+    rdfs:subClassOf obo:CTENO_0000070 .
+
+obo:CTENO_0000072 a owl:Class ;
+    rdfs:label "EM-backslash blastomere"@en ;
+    rdfs:subClassOf obo:CTENO_0000070 .
+
+obo:CTENO_0000082 a owl:Class ;
+    rdfs:label "macromere, 8 cell stage"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000070 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002491 ;
+            owl:someValuesFrom obo:UBERON_0007236 ],
+        obo:CTENO_0000075 ;
+    owl:disjointUnionOf ( obo:CTENO_0000064 obo:CTENO_0000081 ) ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000075 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002207 ;
+                        owl:someValuesFrom obo:CTENO_0000070 ] ) ],
+        [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000075 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002491 ;
+                        owl:someValuesFrom obo:UBERON_0007236 ] ) ] .
+
+obo:GO_0005737 a owl:Class ;
+    rdfs:label "cytoplasm"^^xsd:string ;
+    rdfs:subClassOf obo:GO_0044424 .
+
+obo:NCBITaxon_10197 a owl:Class ;
+    rdfs:label "Ctenophora"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_phylum ;
+    oboInOwl:hasExactSynonym "comb jellies"^^xsd:string,
+        "sea walnuts"^^xsd:string ;
+    oboInOwl:hasRelatedSynonym "Coelenterata"^^xsd:string,
+        "coelenterates"^^xsd:string,
+        "ctenophores"^^xsd:string ;
+    oboInOwl:id "NCBITaxon:10197"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_33208 .
+
+obo:NCBITaxon_2759 a owl:Class ;
+    rdfs:label "Eukaryota"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_superkingdom ;
+    oboInOwl:hasExactSynonym "eucaryotes"^^xsd:string,
+        "eukaryotes"^^xsd:string ;
+    oboInOwl:hasRelatedSynonym "Eucarya"^^xsd:string,
+        "Eucaryotae"^^xsd:string,
+        "Eukarya"^^xsd:string,
+        "Eukaryotae"^^xsd:string ;
+    oboInOwl:id "NCBITaxon:2759"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_131567 .
+
+obo:RO_0001025 a owl:ObjectProperty .
+
+obo:UBERON_0000067 a owl:Class ;
+    rdfs:label "embryo stage part"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000068 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002087 ;
+            owl:someValuesFrom obo:CTENO_0000117 ],
+        obo:UBERON_0000105 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000105 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0000068 ] ) ] .
+
+obo:UBERON_0000475 a owl:Class ;
+    rdfs:label "organism subdivision"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000468 ],
+        obo:UBERON_0010000 .
+
+obo:UBERON_0000479 a owl:Class ;
+    rdfs:label "tissue"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000468 ],
+        obo:UBERON_0010000 .
+
+obo:UBERON_0000926 a owl:Class ;
+    rdfs:label "mesoderm"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000923 .
+
+obo:UBERON_0001017 a owl:Class ;
+    rdfs:label "central nervous system"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001016 ],
+        obo:UBERON_0004121,
+        obo:UBERON_0011216 .
+
+obo:UBERON_0002416 a owl:Class ;
+    rdfs:label "integumental system"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000467 .
+
+obo:UBERON_0004111 a owl:Class ;
+    rdfs:label "anatomical conduit"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0010000 .
+
+obo:UBERON_0004121 a owl:Class ;
+    rdfs:label "ectoderm-derived structure"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0000924 ],
+        obo:UBERON_0000061 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:UBERON_0000061 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002202 ;
+                        owl:someValuesFrom obo:UBERON_0000924 ] ) ] .
+
+obo:UBERON_0004921 a owl:Class ;
+    rdfs:label "subdivision of digestive tract"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001555 ],
+        obo:UBERON_0013522 .
+
+obo:UBERON_0010000 a owl:Class ;
+    rdfs:label "multicellular anatomical structure"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000061 .
+
+obo:CTENO_0000067 a owl:Class ;
+    rdfs:label "2M macromere"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000076 ],
+        obo:CTENO_0000087 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000087 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002207 ;
+                        owl:someValuesFrom obo:CTENO_0000076 ] ) ] .
+
+obo:CTENO_0000076 a owl:Class ;
+    rdfs:label "1M macromere, 16 cell stage"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000081 ],
+        obo:CTENO_0000085 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000085 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002207 ;
+                        owl:someValuesFrom obo:CTENO_0000081 ] ) ] .
+
+obo:CTENO_0000097 a owl:Class ;
+    rdfs:label "micromere, 32 cell stage"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002491 ;
+            owl:someValuesFrom obo:CTENO_0000117 ],
+        obo:CTENO_0000066 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000066 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002491 ;
+                        owl:someValuesFrom obo:CTENO_0000117 ] ) ] .
+
+obo:CTENO_0000099 a owl:Class ;
+    rdfs:label "e1 micromere"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000064 ],
+        obo:CTENO_0000096 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000096 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002207 ;
+                        owl:someValuesFrom obo:CTENO_0000064 ] ) ] .
+
+obo:UBERON_0000159 a owl:Class ;
+    rdfs:label "anal canal"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001353 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000059 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:UBERON_0011272 ],
+        obo:UBERON_0004111,
+        obo:UBERON_0004121 .
+
+obo:UBERON_0000344 a owl:Class ;
+    rdfs:label "mucosa"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0004923 .
+
+obo:UBERON_0000468 a owl:Class ;
+    rdfs:label "multicellular organism"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0010000 .
+
+obo:UBERON_0001016 a owl:Class ;
+    rdfs:label "nervous system"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000467 .
+
+obo:UBERON_0005409 a owl:Class ;
+    rdfs:label "alimentary part of gastrointestinal system"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001007 ],
+        obo:UBERON_0000467 .
+
+obo:BFO_0000004 a owl:Class ;
+    rdfs:subClassOf owl:Thing .
+
+obo:CL_0000066 a owl:Class ;
+    rdfs:label "epithelial cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000483 ],
+        obo:CL_0000548 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CL_0000548 [ a owl:Restriction ;
+                        owl:onProperty obo:BFO_0000050 ;
+                        owl:someValuesFrom obo:UBERON_0000483 ] ) ] .
+
+obo:CTENO_0000064 a owl:Class ;
+    rdfs:label "E macromere, 8 cell stage"@en ;
+    rdfs:subClassOf obo:CTENO_0000082 .
+
+obo:NCBITaxon_10199 a owl:Class ;
+    rdfs:label "Beroe"^^xsd:string ;
+    tax:has_rank obo:NCBITaxon_genus ;
+    oboInOwl:id "NCBITaxon:10199"^^xsd:string ;
+    rdfs:subClassOf obo:NCBITaxon_37539 .
+
+obo:UBERON_0000062 a owl:Class ;
+    rdfs:label "organ"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000467 ],
+        obo:UBERON_0010000 .
+
+oboInOwl:related a owl:AnnotationProperty .
+
+obo:BSPO_0000006 rdfs:subClassOf obo:BSPO_0000070 .
+
+obo:CTENO_0000004 a owl:Class ;
+    rdfs:label "mesoglea"@en ;
+    obo:IAO_0000115 "A thick jelly-like layer between the epidermis and gastrodermis. The mesoglea is mostly acellular and composed of extracellular matrix, but it also has some muscle and mesenchymal cells."@en ;
+    rdfs:seeAlso "https://en.wikipedia.org/wiki/Mesoglea"^^xsd:anyURI ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000051 ;
+            owl:someValuesFrom obo:CL_0000187 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000051 ;
+            owl:someValuesFrom obo:CL_0000134 ],
+        obo:UBERON_0000479 .
+
+obo:CTENO_0000098 a owl:Class ;
+    rdfs:label "micromere, 60 cell stage"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002491 ;
+            owl:someValuesFrom obo:CTENO_0000118 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002207 ;
+            owl:someValuesFrom obo:CTENO_0000102 ],
+        obo:CTENO_0000066 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:intersectionOf ( obo:CTENO_0000066 [ a owl:Restriction ;
+                        owl:onProperty obo:RO_0002491 ;
+                        owl:someValuesFrom obo:CTENO_0000118 ] ) ] .
+
+obo:RO_0002104 a owl:ObjectProperty ;
+    oboInOwl:hasDbXref "RO:0002104"^^xsd:string ;
+    oboInOwl:shorthand "has_plasma_membrane_part"^^xsd:string .
+
+obo:RO_0002254 a owl:ObjectProperty .
+
+obo:UBERON_0000467 a owl:Class ;
+    rdfs:label "anatomical system"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000468 ],
+        obo:UBERON_0000061 .
+
+obo:UBERON_0000924 a owl:Class ;
+    rdfs:label "ectoderm"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000923 .
+
+obo:UBERON_0001135 a owl:Class ;
+    rdfs:label "smooth muscle tissue"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0002385 .
+
+obo:UBERON_0001555 a owl:Class ;
+    rdfs:label "digestive tract"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001007 ],
+        obo:UBERON_0000025 .
+
+obo:CL_0002371 a owl:Class ;
+    rdfs:label "somatic cell"^^xsd:string ;
+    rdfs:subClassOf obo:CL_0000003 .
+
+obo:CTENO_0000017 a owl:Class ;
+    rdfs:label "apical sense organ"@en ;
+    oboInOwl:hasRelatedSynonym "aboral organ",
+        "apical organ" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001016 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:CTENO_0000151 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001032 ],
+        [ a owl:Restriction ;
+            owl:onClass [ a owl:Class ;
+                    owl:intersectionOf ( obo:CL_0000000 [ a owl:Class ;
+                                owl:complementOf obo:CTENO_0000056 ] [ a owl:Class ;
+                                owl:complementOf obo:CTENO_0000134 ] [ a owl:Restriction ;
+                                owl:onProperty obo:RO_0002202 ;
+                                owl:someValuesFrom obo:CTENO_0000066 ] ) ] ;
+            owl:onProperty obo:BFO_0000051 ;
+            owl:qualifiedCardinality "0"^^xsd:nonNegativeInteger ],
+        obo:UBERON_0000062 .
+
+obo:CTENO_0000066 a owl:Class ;
+    rdfs:label "micromere"@en ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002496 ;
+            owl:someValuesFrom obo:UBERON_0007236 ],
+        obo:CTENO_0000063 .
+
+obo:UBERON_0000059 a owl:Class ;
+    rdfs:label "large intestine"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000160 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0004907 ],
+        obo:UBERON_0004921,
+        obo:UBERON_0013765 .
+
+obo:UBERON_0000160 a owl:Class ;
+    rdfs:label "intestine"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0005409 ],
+        obo:UBERON_0004921 .
+
+obo:UBERON_0000922 a owl:Class ;
+    rdfs:label "embryo"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000468 .
+
+obo:BSPO_0000005 rdfs:subClassOf obo:CARO_0000010 .
+
+obo:CL_0000187 a owl:Class ;
+    rdfs:label "muscle cell"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:CL_0000056 ],
+        obo:BFO_0000004,
+        obo:CL_0000183,
+        obo:CL_0000393,
+        obo:CL_0000548,
+        obo:CL_0002371 .
+
+obo:CTENO_0000075 a owl:Class ;
+    rdfs:label "macromere"@en ;
+    rdfs:subClassOf obo:CTENO_0000063 .
+
+obo:CTENO_0000081 a owl:Class ;
+    rdfs:label "M macromere, 8 cell stage"@en ;
+    rdfs:subClassOf obo:CTENO_0000082 ;
+    owl:disjointUnionOf ( obo:CTENO_0000073 obo:CTENO_0000083 ) .
+
+obo:BSPO_0000010 a owl:Class ;
+    rdfs:label "anatomical axis"^^xsd:string ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BSPO_0015006 ;
+            owl:someValuesFrom obo:CARO_0000000 ],
+        obo:CARO_0000008 .
+
+obo:GO_0005623 a owl:Class ;
+    rdfs:label "cell"^^xsd:string ;
+    rdfs:subClassOf obo:GO_0005575 .
+
+tax:synonym a owl:AnnotationProperty ;
+    rdfs:label "synonym"^^xsd:string ;
+    oboInOwl:hasScope oboInOwl:related ;
+    rdfs:subPropertyOf oboInOwl:SynonymTypeProperty .
+
+obo:UBERON_0000061 a owl:Class ;
+    rdfs:label "anatomical structure"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000465 .
+
+oboInOwl:SynonymTypeProperty a owl:AnnotationProperty ;
+    rdfs:label "synonym_type_property"^^xsd:string .
+
+obo:CL_0000003 a owl:Class ;
+    rdfs:label "native cell"^^xsd:string ;
+    rdfs:subClassOf obo:CL_0000000,
+        obo:GO_0005623 .
+
+obo:CTENO_0000018 a owl:Class ;
+    rdfs:label "tentacle"@en ;
+    obo:UBPROP_0000008 "absent in beroids"@en ;
+    rdfs:comment "Most ctenophores also bear two muscular tentacles which are used for prey capture, and ultrastruc- tural studies have shown that these structures are distinct from cnidarian tentacles (Hernandez-Nicaise, 1991)" ;
+    rdfs:subClassOf obo:UBERON_0000026 .
+
+obo:GO_0005575 a owl:Class ;
+    rdfs:label "cellular_component"^^xsd:string ;
+    rdfs:subClassOf owl:Thing .
+
+obo:BFO_0000051 a owl:ObjectProperty ;
+    oboInOwl:hasDbXref "BFO:0000051"^^xsd:string ;
+    oboInOwl:shorthand "has_part"^^xsd:string ;
+    rdfs:subPropertyOf obo:RO_0002131 .
+
+obo:GO_0005929 a owl:Class ;
+    rdfs:label "cilium"^^xsd:string ;
+    rdfs:subClassOf obo:GO_0042995,
+        obo:GO_0043226 .
+
+obo:RO_0002491 a owl:ObjectProperty .
+
+obo:BSPO_0000070 rdfs:subClassOf obo:CARO_0000003 .
+
+oboInOwl:hasRelatedSynonym a owl:AnnotationProperty ;
+    rdfs:label "has_related_synonym"^^xsd:string .
+
+obo:BSPO_0000054 rdfs:subClassOf obo:BSPO_0000070 .
+
+obo:UBERON_0000483 a owl:Class ;
+    rdfs:label "epithelium"^^xsd:string ;
+    rdfs:subClassOf obo:UBERON_0000479 ;
+    owl:equivalentClass [ a owl:Class ;
+            owl:unionOf ( obo:UBERON_0000486 obo:UBERON_0000490 ) ] .
+
+obo:CL_0000000 a owl:Class ;
+    rdfs:label "cell"^^xsd:string ;
+    rdfs:subClassOf obo:GO_0005575 ;
+    owl:equivalentClass obo:GO_0005623 .
+
+obo:RO_0002215 a owl:ObjectProperty ;
+    rdfs:label "capable of"@en ;
+    oboInOwl:hasDbXref "RO:0002215"^^xsd:string ;
+    oboInOwl:shorthand "capable_of"^^xsd:string ;
+    rdfs:subPropertyOf obo:RO_0002216 .
+
+obo:RO_0002207 a owl:ObjectProperty .
+
+obo:RO_0002202 a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "develops_from"^^xsd:string,
+        "develops from"@en ;
+    oboInOwl:hasDbXref "RO:0002202"^^xsd:string ;
+    oboInOwl:shorthand "develops_from"^^xsd:string ;
+    rdfs:subPropertyOf obo:RO_0002258 .
+
+obo:BFO_0000050 a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "part of"^^xsd:string ;
+    oboInOwl:hasDbXref "BFO:0000050"^^xsd:string ;
+    oboInOwl:shorthand "part_of"^^xsd:string ;
+    rdfs:subPropertyOf obo:RO_0002131 .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_33208 ;
+    owl:annotatedTarget "Animalia"^^xsd:string .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_33154 ;
+    owl:annotatedTarget "Opisthokonta"^^xsd:string .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:misspelling ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_12997 ;
+    owl:annotatedTarget "Cestus veneris"^^xsd:string .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_140499 ;
+    owl:annotatedTarget "Undescribed mertensiid C (RTC)"^^xsd:string .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_140497 ;
+    owl:annotatedTarget "Undescribed pleurobrachiid A"^^xsd:string .
+
+[] a owl:Restriction ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:onProperty obo:RO_0000053 ;
+            owl:someValuesFrom obo:PATO_0002505 ] ;
+    owl:onProperty obo:BFO_0000051 ;
+    owl:someValuesFrom obo:GO_0005634 .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_27921 ;
+    owl:annotatedTarget "Labata"^^xsd:string .
+
+[] a owl:Class ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0000104 ] ;
+    owl:unionOf ( [ a owl:Restriction ;
+                owl:onProperty obo:BFO_0000050 ;
+                owl:someValuesFrom obo:UBERON_0000068 ] [ a owl:Restriction ;
+                owl:onProperty obo:BFO_0000050 ;
+                owl:someValuesFrom obo:UBERON_0000092 ] ) .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_2759 ;
+    owl:annotatedTarget "Eukarya"^^xsd:string .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:genbank_common_name ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:NCBITaxon_2759 ;
+    owl:annotatedTarget "eucaryotes"^^xsd:string .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_140501 ;
+    owl:annotatedTarget "Undescribed sp E (Ll)"^^xsd:string .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:common_name ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:NCBITaxon_10197 ;
+    owl:annotatedTarget "sea walnuts"^^xsd:string .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_140497 ;
+    owl:annotatedTarget "Undescribed mertensiid A"^^xsd:string .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:common_name ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:NCBITaxon_2759 ;
+    owl:annotatedTarget "eukaryotes"^^xsd:string .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:misspelling ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_140474 ;
+    owl:annotatedTarget "Coeloplana banwarthii"^^xsd:string .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:common_name ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:NCBITaxon_33208 ;
+    owl:annotatedTarget "multicellular animals"^^xsd:string .
+
+[] a owl:Class ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0001016 ] ;
+    owl:unionOf ( [ a owl:Restriction ;
+                owl:onProperty obo:BFO_0000050 ;
+                owl:someValuesFrom obo:UBERON_0000010 ] [ a owl:Restriction ;
+                owl:onProperty obo:BFO_0000050 ;
+                owl:someValuesFrom obo:UBERON_0001017 ] ) .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_2759 ;
+    owl:annotatedTarget "Eukaryotae"^^xsd:string .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_2759 ;
+    owl:annotatedTarget "Eucaryotae"^^xsd:string .
+
+[] a owl:Class ;
+    owl:complementOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000051 ;
+            owl:someValuesFrom obo:GO_0005634 ] ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:onProperty obo:RO_0000053 ;
+            owl:someValuesFrom obo:PATO_0001405 ] .
+
+[] a owl:Class ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0002199 ] ;
+    owl:unionOf ( [ a owl:Restriction ;
+                owl:onProperty obo:BFO_0000050 ;
+                owl:someValuesFrom obo:UBERON_0002072 ] [ a owl:Restriction ;
+                owl:onProperty obo:BFO_0000050 ;
+                owl:someValuesFrom obo:UBERON_0002097 ] ) .
+
+[] a owl:Axiom ;
+    core:source "doi:10.1101/pdb.emo106" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CTENO_0000026 ;
+    owl:annotatedTarget "A canal that is associated with a testis and an ovary"@en .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_131567 ;
+    owl:annotatedTarget "biota"^^xsd:string .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:common_name ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:NCBITaxon_10197 ;
+    owl:annotatedTarget "comb jellies"^^xsd:string .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:common_name ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_10197 ;
+    owl:annotatedTarget "coelenterates"^^xsd:string .
+
+[] a owl:Axiom ;
+    core:source "PMID:10525332" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:CTENO_0000062 ;
+    owl:annotatedTarget "One of of four nearly identical quadrants organized along the oral-aboral axis. Each of the four quadrants is derived largely from one cell of the four-cell-stage embryo. At the eight-cell stage each quadrant contains a single E (\"end\") and M (\"middle\") blastomere. Subsequently, micromeres are formed first at the aboral pole and later at the oral pole."@en .
+
+[] a owl:Axiom ;
+    core:source "doi:10.1101/pdb.emo106" ;
+    owl:annotatedProperty obo:UBPROP_0000008 ;
+    owl:annotatedSource obo:CTENO_0000022 ;
+    owl:annotatedTarget "Pleurobrachia species maintain cydippid forms as adults, but the others become radically different: M. leidyi greatly reduce their tentacles and form large oral lobes; B. ovata lack tentacles and form large oral lips that they use to engulf or nip at other ctenophores; and platyctenes become compressed in the oral-aboral direction and adopt a sessile or creeping lifestyle, crawling around the substratum rather than locomoting by beating their ctene rows."@en .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:misspelling ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_140489 ;
+    owl:annotatedTarget "Vallicula multiformia"^^xsd:string .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_33154 ;
+    owl:annotatedTarget "opisthokonts"^^xsd:string .
+
+[] a owl:Class ;
+    owl:equivalentClass [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:UBERON_0012125 ] ;
+    owl:unionOf ( [ a owl:Restriction ;
+                owl:onProperty obo:BFO_0000050 ;
+                owl:someValuesFrom obo:UBERON_0000009 ] [ a owl:Restriction ;
+                owl:onProperty obo:BFO_0000050 ;
+                owl:someValuesFrom obo:UBERON_0000344 ] [ a owl:Restriction ;
+                owl:onProperty obo:BFO_0000050 ;
+                owl:someValuesFrom obo:UBERON_0002072 ] [ a owl:Restriction ;
+                owl:onProperty obo:BFO_0000050 ;
+                owl:someValuesFrom obo:UBERON_0002097 ] ) .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:blast_name ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_33208 ;
+    owl:annotatedTarget "animals"^^xsd:string .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_140498 ;
+    owl:annotatedTarget "Undescribed mertensiid B (At)"^^xsd:string .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:genbank_common_name ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:NCBITaxon_33208 ;
+    owl:annotatedTarget "metazoans"^^xsd:string .
+
+[] a owl:Class ;
+    rdfs:subClassOf owl:Nothing ;
+    owl:intersectionOf ( obo:CTENO_0000018 [ a owl:Restriction ;
+                owl:onProperty obo:BFO_0000050 ;
+                owl:someValuesFrom obo:NCBITaxon_37539 ] ) .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:in_part ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_10197 ;
+    owl:annotatedTarget "Coelenterata"^^xsd:string .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:misspelling ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_34499 ;
+    owl:annotatedTarget "Pleurobranchia bachei"^^xsd:string .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:blast_name ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_10197 ;
+    owl:annotatedTarget "ctenophores"^^xsd:string .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType tax:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_2759 ;
+    owl:annotatedTarget "Eucarya"^^xsd:string .
+

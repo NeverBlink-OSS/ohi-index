@@ -1,0 +1,29 @@
+namespace: obo
+name: ecto
+version: "2026-12-18"
+previous: "2026-07-28"
+language: owl
+syntax: rdfxml
+roots: [ecto.owl]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
+dependencies: []
+title: "Environment Exposure Ontology (ECTO)"
+authors:
+  - name: "Anne Thessen"
+    link: "https://orcid.org/0000-0002-2908-3327"
+publishers:
+  - name: "The Environment Ontology"
+    link: "http://www.environmentontology.org"
+description: "ECTO describes exposures to experimental treatments of plants and model organisms (e.g. exposures to modification of diet, lighting levels, temperature); exposures of humans or any other organisms to stressors through a variety of routes, for purposes of public health, environmental monitoring etc, stimuli, natural and experimental, any kind of environmental condition or change in condition that can be experienced by an organism or population of organisms on earth."
+keywords: ["ECTO", "Environment Exposure Ontology", "environmental exposures", "exposure science", "stressors", "experimental treatments", "environment", "OBO"]
+domains: [earth-and-environment]
+originalSources: ["https://github.com/EnvironmentOntology/environmental-exposure-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/EnvironmentOntology/environmental-exposure-ontology/a6b39db617f6490a65ec7ff7e50226de08a6cd3e/ecto.owl
+    sha256: "f75adeb486d943a69870071334f06e681b72e7e91d13a8c59bdcf3780c8ba8b9"
+    size: 28393844
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

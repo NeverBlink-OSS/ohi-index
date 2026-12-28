@@ -1,0 +1,29 @@
+namespace: ovillanuevam
+name: tvserie
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [tvserie.owl]
+licensing:
+  - name: CC0-1.0
+    file: LICENSE
+dependencies: []
+title: "TV Series Ontology (The Big Bang Theory)"
+authors:
+  - name: "ovillanuevam"
+    link: "https://github.com/ovillanuevam"
+publishers:
+  - name: "ovillanuevam"
+    link: "https://github.com/ovillanuevam"
+description: "The ontology of a TV series (Big Bang Theory)."
+keywords: ["TV series", "television", "The Big Bang Theory", "episodes", "characters"]
+domains: [media-and-entertainment]
+originalSources: ["https://github.com/ovillanuevam/TVSeries"]
+sources:
+  - url: https://raw.githubusercontent.com/ovillanuevam/TVSeries/cecb6bcf683decef8e2f379648c8eb8d42222244/TvSerie.owl
+    name: tvserie.owl
+    sha256: "beb9925cd632cda21c808d18f4ec97941186a5ca12d50a7a6bce623fd6e4cd06"
+    size: 98118
+  - url: https://github.com/ovillanuevam/TVSeries/blob/cecb6bcf683decef8e2f379648c8eb8d42222244/LICENSE
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

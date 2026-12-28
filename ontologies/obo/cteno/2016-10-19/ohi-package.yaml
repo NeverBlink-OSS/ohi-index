@@ -1,0 +1,25 @@
+namespace: obo
+name: cteno
+version: "2016-10-19"
+language: owl
+syntax: turtle
+roots: [cteno.ttl]
+licensing:
+  - name: CC-BY-3.0
+    file: LICENSE.txt
+dependencies: ["obo/bspo@2023-05-27"]
+title: "Ctenophore Ontology (CTENO)"
+authors:
+  - name: "obophenotype"
+    link: "https://github.com/obophenotype"
+publishers:
+  - name: "obophenotype"
+    link: "https://github.com/obophenotype"
+description: "An anatomical and developmental ontology for ctenophores (Comb Jellies)."
+keywords: ["CTENO", "Ctenophore Ontology", "ctenophores", "comb jellies", "anatomy", "development", "anatomy and development", "OBO"]
+domains: [organisms-and-anatomy]
+originalSources: ["https://github.com/obophenotype/ctenophore-ontology"]
+sources:
+  - url: https://github.com/obophenotype/ctenophore-ontology/blob/820dcd62287281b9e7ea5fdde887beaf014ce477/LICENSE.txt
+    sha256: "89e32354de8a07cf2833f7ac02c69003c756824a13fa11d4ecfc65daf3405d83"
+    size: 19469

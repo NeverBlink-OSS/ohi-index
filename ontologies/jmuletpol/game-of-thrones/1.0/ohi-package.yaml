@@ -1,0 +1,29 @@
+namespace: jmuletpol
+name: game-of-thrones
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [game-of-thrones.owl]
+licensing:
+  - name: CC0-1.0
+    file: LICENSE
+dependencies: []
+title: "Game of Thrones Ontology"
+authors:
+  - name: "Josep Mulet Pol (jmuletpol@uoc.edu)"
+  - name: "Mónica Mongay (mmongay4@uoc.edu)"
+publishers:
+  - name: "Josep Mulet Pol (jmuletpol@uoc.edu)"
+  - name: "Mónica Mongay (mmongay4@uoc.edu)"
+description: "This work is intented to model information about TV series, in particular, we will work on an ontology based on the TV series Game of Thrones."
+keywords: ["Game of Thrones", "A Song of Ice and Fire", "television series", "fiction", "characters", "houses"]
+domains: [media-and-entertainment]
+originalSources: ["https://github.com/jmuletpol/game-of-thrones-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/jmuletpol/game-of-thrones-ontology/9c4cd5d96f590494a676657b94e93a9629ad9938/release/1.6/mongay_mulet-game_of_thrones-1.6.owl
+    name: game-of-thrones.owl
+    sha256: "d0a25f817b76c45958cfcc8a317d9b7272741501c666a35244d00903a56dc2c4"
+    size: 203700
+  - url: https://github.com/jmuletpol/game-of-thrones-ontology/blob/9c4cd5d96f590494a676657b94e93a9629ad9938/LICENSE
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

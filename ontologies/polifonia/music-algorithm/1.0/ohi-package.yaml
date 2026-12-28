@@ -1,0 +1,30 @@
+namespace: polifonia
+name: music-algorithm
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [music-algorithm.owl]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
+dependencies: ["polifonia/algorithm-pattern@1.0", "polifonia/music-representation@1.0"]
+title: "Polifonia Music Algorithm Ontology"
+authors:
+  - name: "Jacopo de Berardinis"
+  - name: "Nicolas Lazzari"
+  - name: "Andrea Poltronieri"
+publishers:
+  - name: "Jacopo de Berardinis"
+  - name: "Nicolas Lazzari"
+  - name: "Andrea Poltronieri"
+description: "The Music Algorithm ontology describes information related to computational methods for music analysis and their output."
+keywords: ["Polifonia", "music algorithms", "music information retrieval", "computational musicology"]
+domains: [arts-and-music, software-and-computing]
+originalSources: ["https://github.com/polifonia-project/music-algorithm-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/polifonia-project/music-algorithm-ontology/4156c25437df20d07b31ae55ea38536a3b973d60/ontology/music-algorithm.owl
+    sha256: "9202929def32b57a54882b7497b168167ae303926dcc62916431f9eebe5819d2"
+    size: 5277
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

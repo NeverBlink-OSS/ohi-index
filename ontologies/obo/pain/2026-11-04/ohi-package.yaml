@@ -1,0 +1,37 @@
+namespace: obo
+name: pain
+version: "2026-11-04"
+previous: "2026-10-15"
+language: owl
+syntax: rdfxml
+roots: [pain.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Pain Ontology"
+authors:
+  - name: "University of Florida College of Dentistry"
+    link: "https://github.com/uflcod"
+publishers:
+  - name: "University of Florida College of Dentistry"
+    link: "https://github.com/uflcod"
+contributors:
+  - name: "Mattew Diller"
+  - name: "Bill Duncan"
+  - name: "Alexander D. Diehl"
+  - name: "Daniel W. McNeil"
+  - name: "Finn Wilson"
+  - name: "Ava E. Cunningham"
+  - name: "Gopikrishnan M Chandrasekharan"
+description: "An ontology that formalizes IASP's definition of pain as both an unpleasant physical and emotional experience, and it provides terms and axioms to represent the multidimensional aspects of pain, such as temporality, quality, extent, biological mechanism, and anatomical location."
+keywords: ["Pain Ontology", "pain", "IASP", "chronic pain", "pain assessment", "health", "OBO"]
+domains: [health-and-medicine]
+originalSources: ["https://github.com/uflcod/pain-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/uflcod/pain-ontology/v2026-11-04/pain.owl
+    sha256: "33c296dda312f81cd3925b1c91dff37ed2b5184e676d3003cc001e44dac49f65"
+    size: 1446306
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

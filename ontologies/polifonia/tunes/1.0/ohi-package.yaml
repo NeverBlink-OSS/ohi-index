@@ -1,0 +1,33 @@
+namespace: polifonia
+name: tunes
+version: "1.0"
+language: owl
+syntax: turtle
+roots: [tunes.ttl]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
+dependencies: ["polifonia/music-meta@1.0"]
+title: "Polifonia Tunes Ontology"
+authors:
+  - name: "Andrea Poltronieri (UniBo)"
+  - name: "Jacopo de Berardinis (KCL)"
+  - name: "Nicolas Lazzari (UniBo)"
+  - name: "Valenitna Carriero (UniBo)"
+publishers:
+  - name: "Andrea Poltronieri (UniBo)"
+  - name: "Jacopo de Berardinis (KCL)"
+  - name: "Nicolas Lazzari (UniBo)"
+  - name: "Valenitna Carriero (UniBo)"
+description: "The Tunes module extends and specialises Music Meta for folk music."
+keywords: ["Polifonia", "tunes", "folk music", "melodies", "tune families"]
+domains: [arts-and-music]
+originalSources: ["https://github.com/polifonia-project/tunes-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/polifonia-project/tunes-ontology/8d7f20ade842d6c25d5b4e660adc535d74104879/ontology/tunes.owl
+    name: tunes.ttl
+    sha256: "dd6e44331871801a3eb53e47b834631de03b6913c0f12f49f835b8d5e872d9ea"
+    size: 3966
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

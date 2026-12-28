@@ -1,0 +1,2247 @@
+@prefix obo: <http://purl.obolibrary.org/obo/> .
+@prefix oboInOwl: <http://www.geneontology.org/formats/oboInOwl#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix taxslim: <http://purl.obolibrary.org/obo/ncbitaxon/subsets/taxslim.obo#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+obo:FAO_0001024 a owl:Class ;
+    obo:IAO_0000231 obo:IAO_0000227 ;
+    obo:IAO_0100001 obo:FAO_0000012 ;
+    owl:deprecated true .
+
+obo:IAO_0000231 a owl:AnnotationProperty .
+
+obo:IAO_0100001 a owl:AnnotationProperty .
+
+obo:fao.owl a owl:Ontology ;
+    oboInOwl:NamespaceIdRule "* FAO:$sequence(7,0000001,9999999)$" ;
+    oboInOwl:auto-generated-by "OBO-Edit 2.3.1" ;
+    oboInOwl:date "23:01:2020 16:30" ;
+    oboInOwl:default-namespace "fungal_anatomy_ontology" ;
+    oboInOwl:hasOBOFormatVersion "1.2" ;
+    oboInOwl:saved-by "midori" ;
+    rdfs:comment "version: $Revision: 1.7 $" ;
+    owl:versionIRI <http://purl.obolibrary.org/obo/fao/releases/2025-07-15/fao.owl> .
+
+taxslim:has_rank a owl:AnnotationProperty .
+
+oboInOwl:NamespaceIdRule a owl:AnnotationProperty ;
+    rdfs:label "namespace-id-rule" .
+
+oboInOwl:auto-generated-by a owl:AnnotationProperty .
+
+oboInOwl:created_by a owl:AnnotationProperty ;
+    rdfs:label "created by" .
+
+oboInOwl:creation_date a owl:AnnotationProperty ;
+    rdfs:label "creation date" .
+
+oboInOwl:date a owl:AnnotationProperty .
+
+oboInOwl:default-namespace a owl:AnnotationProperty .
+
+oboInOwl:hasAlternativeId a owl:AnnotationProperty ;
+    rdfs:label "has_alternative_id" .
+
+oboInOwl:hasDbXref a owl:AnnotationProperty ;
+    rdfs:label "database_cross_reference" .
+
+oboInOwl:hasOBOFormatVersion a owl:AnnotationProperty ;
+    rdfs:label "has_obo_format_version" .
+
+oboInOwl:hasOBONamespace a owl:AnnotationProperty ;
+    rdfs:label "has_obo_namespace" .
+
+oboInOwl:hasSynonymType a owl:AnnotationProperty .
+
+oboInOwl:id a owl:AnnotationProperty ;
+    rdfs:label "id" .
+
+oboInOwl:saved-by a owl:AnnotationProperty .
+
+oboInOwl:shorthand a owl:AnnotationProperty ;
+    rdfs:label "shorthand" .
+
+oboInOwl:source a owl:AnnotationProperty .
+
+rdfs:comment a owl:AnnotationProperty .
+
+rdfs:label a owl:AnnotationProperty .
+
+owl:deprecated a owl:AnnotationProperty .
+
+obo:FAO_0000005 a owl:Class ;
+    rdfs:label "obsolete" ;
+    obo:IAO_0000115 "The placeholder class 'obsolete' has been made obsolete, as this is not tracked with an explicit obsoletion flag in obo format." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000005" ;
+    owl:deprecated true .
+
+obo:FAO_0000006 a owl:Class ;
+    rdfs:label "stipe" ;
+    obo:IAO_0000115 "The stalk or stem that supports the cap of a mushroom. A stipe is usually composed of hyphae arrayed parallel to the long axis of the structure; in some species a stipe may be a single supporting hypha." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:hasRelatedSynonym "stem" ;
+    oboInOwl:id "FAO:0000006" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0000012 ],
+        obo:FAO_0002004 .
+
+obo:FAO_0000009 a owl:Class ;
+    rdfs:label "pileus" ;
+    obo:IAO_0000115 "The structure on which spore-bearing tissue is carried in sexually-derived fruiting bodies." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:hasRelatedSynonym "cap" ;
+    oboInOwl:id "FAO:0000009" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0000012 ],
+        obo:FAO_0002004 .
+
+obo:FAO_0000013 a owl:Class ;
+    rdfs:label "ascospore in ascocarp-bound ascus" ;
+    obo:IAO_0000115 "An ascospore that is contained in an ascus associated with an ascocarp." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000013" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0000004 ],
+        obo:FAO_0000020 .
+
+obo:FAO_0000016 a owl:Class ;
+    rdfs:label "ascospore in free ascus" ;
+    obo:IAO_0000115 "An ascospore that is contained in a free ascus (i.e. not associated with an ascocarp)." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000016" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0000015 ],
+        obo:FAO_0000020 .
+
+obo:FAO_0000022 a owl:Class ;
+    rdfs:label "teliospore" ;
+    obo:IAO_0000115 "A diploid spore with a thick, pigmented, sculpted cell wall, and extracellular peptidoglycan spikes that is formed during growth in a plant host by some Basidiomycete species, including pathogenic smut (Ustilaginales) and rust (Pucciniales) fungi." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000022" ;
+    rdfs:subClassOf obo:FAO_0000021 .
+
+obo:FAO_0000027 a owl:Class ;
+    rdfs:label "conidium of conidiophore head" ;
+    obo:IAO_0000115 "A mononucleate spore formed on specialized cells or projections (sterigma) of a conidiophore head." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000027" ;
+    rdfs:subClassOf obo:FAO_0000025 .
+
+obo:FAO_0000028 a owl:Class ;
+    rdfs:label "microconidium" ;
+    obo:IAO_0000115 "The smaller of two types of asexual spores formed by some fungi. An ovoid to pear-shaped asexual spore that contains very little cytoplasm and organelles, is mononucleate, and forms in vegetative hypae within a mycelium. Micronidia are extruded from the hyphal cell wall." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000028" ;
+    rdfs:subClassOf obo:FAO_0000025 .
+
+obo:FAO_0000034 a owl:Class ;
+    rdfs:label "lichen thallus" ;
+    obo:IAO_0000115 "A composite structure that forms the vegetative portion of a lichen; minimally composed of at least one fungal species (the mycobiont) and an alga or cyanobacterium (the photobiont)." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000034" ;
+    rdfs:subClassOf obo:FAO_0000002 .
+
+obo:FAO_0000036 a owl:Class ;
+    rdfs:label "multinucleate blastoconidium" ;
+    obo:IAO_0000115 "A blastoconidium that has more than one nucleus." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000036" ;
+    rdfs:subClassOf obo:FAO_0000035,
+        obo:FAO_0000042 .
+
+obo:FAO_0000037 a owl:Class ;
+    rdfs:label "multinucleate arthroconidium" ;
+    obo:IAO_0000115 "An arthroconidium that has more than one nucleus." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000037" ;
+    rdfs:subClassOf obo:FAO_0000035,
+        obo:FAO_0000041 .
+
+obo:FAO_0000039 a owl:Class ;
+    rdfs:label "oospore" ;
+    obo:IAO_0000115 "An asexual spore formed by Oomycetes; formed upon fertilization of an oosphere." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000039" ;
+    rdfs:subClassOf obo:FAO_0000023 .
+
+obo:FAO_0000040 a owl:Class ;
+    rdfs:label "zygospore" ;
+    obo:IAO_0000115 "A thick-walled, sexual, resting spore that forms in a zygosporangium; typical of Zygomycetes." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000040" ;
+    rdfs:comment "Note that \"zygospore\" is sometimes used to refer to both the spore and the multi-layered cell wall that encloses the spore, the zygosporangium." ;
+    rdfs:subClassOf obo:FAO_0000017 .
+
+obo:FAO_0000045 a owl:Class ;
+    rdfs:label "phialide" ;
+    obo:IAO_0000115 "A specialized cell that buds from a metula on a developing conidiophore. Multiple phialides may bud from each metula. The phialides in turn divide asymmetrically to give rise to chains of conidia." ;
+    oboInOwl:hasExactSynonym "secondary sterigma" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000045" ;
+    rdfs:subClassOf obo:FAO_0000044 .
+
+obo:FAO_0000046 a owl:Class ;
+    rdfs:label "metula" ;
+    obo:IAO_0000115 "A specialized cell borne on a conidiophore that gives rise to phialides during the process of conidiation." ;
+    oboInOwl:hasExactSynonym "metulae (plural)",
+        "primary sterigma" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000046" ;
+    rdfs:subClassOf obo:FAO_0000044 .
+
+obo:FAO_0000047 a owl:Class ;
+    rdfs:label "cleistothecium" ;
+    obo:IAO_0000115 "A completely closed fruiting body formed by some fungi of the Ascomycota, containing asci." ;
+    oboInOwl:hasDbXref "BTO:0002159" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000047" ;
+    rdfs:subClassOf obo:FAO_0000008 .
+
+obo:FAO_0000048 a owl:Class ;
+    rdfs:label "Hulle cell" ;
+    obo:IAO_0000115 "A specialized multinucleate cell that originates from a nest-like aggregation of hyphae during sexual development. Hulle cells serve as nurse cells to the developing cleistothecium." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000048" ;
+    rdfs:comment "Note that \"Hulle\" is properly written with an umlaut on the \"u\"." ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:FAO_0001001 ],
+        obo:FAO_0000018 .
+
+obo:FAO_0000049 a owl:Class ;
+    rdfs:label "conidiophore vesicle" ;
+    obo:IAO_0000115 "The swollen region at the apex of a conidiophore, bearing multiple metulae." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000049" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0000043 ],
+        obo:FAO_0000001 .
+
+obo:FAO_0000050 a owl:Class ;
+    rdfs:label "conidiophore stalk" ;
+    obo:IAO_0000115 "The elongated part of the conidiophore that extends, often aerially, from the growth substrate and supports the structures that bear conidia." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000050" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0000043 ],
+        obo:FAO_0000001 .
+
+obo:FAO_0000051 a owl:Class ;
+    rdfs:label "oidium" ;
+    obo:IAO_0000115 "An asexual spore that is produced on very simple hyphae that protrude a short distance into the substrate. Oidia are borne a few at a time, and are usually presumed not to constitute the main reproductive strategy of the fungus." ;
+    oboInOwl:created_by "Maria" ;
+    oboInOwl:creation_date "2011-06-10T12:03:49Z" ;
+    oboInOwl:hasDbXref "GO:0034297" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000051" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0001001 ],
+        obo:FAO_0000023 .
+
+obo:FAO_0000053 a owl:Class ;
+    rdfs:label "zygosporangium" ;
+    obo:IAO_0000115 "A thick-walled structure that arises from a zygote formed by the fusion or conjugation of two hyphal branches, produces spores, and is characteristic of the Zygomycetes." ;
+    oboInOwl:created_by "Maria" ;
+    oboInOwl:creation_date "2011-06-10T12:14:19Z" ;
+    oboInOwl:hasDbXref "GO:0075271" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000053" ;
+    rdfs:subClassOf obo:FAO_0000052 .
+
+obo:FAO_0000054 a owl:Class ;
+    rdfs:label "aeciospore" ;
+    obo:IAO_0000115 "A dikaryotic spore, typically of a rust fungus, that is produced in an aecium; in heteroecious rusts, the aeciospore is a spore stage that infects the alternate host." ;
+    oboInOwl:created_by "Maria" ;
+    oboInOwl:creation_date "2011-06-10T12:18:12Z" ;
+    oboInOwl:hasDbXref "GO:0075247" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000054" ;
+    rdfs:subClassOf obo:FAO_0000023 .
+
+obo:FAO_0000055 a owl:Class ;
+    rdfs:label "aplanospore" ;
+    obo:IAO_0000115 "A nonmotile, asexual spore, usually a sporangiospore, common in the Phycomycetes." ;
+    oboInOwl:created_by "Maria" ;
+    oboInOwl:creation_date "2011-06-10T12:21:58Z" ;
+    oboInOwl:hasDbXref "GO:0075289" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000055" ;
+    rdfs:subClassOf obo:FAO_0000023 .
+
+obo:FAO_0000056 a owl:Class ;
+    rdfs:label "aecium" ;
+    obo:IAO_0000115 "A cuplike structure of some rust fungi that contains chains of aeciospores." ;
+    oboInOwl:created_by "Maria" ;
+    oboInOwl:creation_date "2011-06-10T02:45:15Z" ;
+    oboInOwl:hasDbXref "GO:0075267" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000056" ;
+    rdfs:subClassOf obo:FAO_0000010 .
+
+obo:FAO_0000057 a owl:Class ;
+    rdfs:label "telium" ;
+    obo:IAO_0000115 "A teliospore-bearing sorus of the rust fungi. A sorus is a cluster of sporangia; the telium is a pustule-like sorus that forms on the tissue of a plant infected by a rust fungus and produces teliospores." ;
+    oboInOwl:created_by "Maria" ;
+    oboInOwl:creation_date "2011-06-10T02:47:39Z" ;
+    oboInOwl:hasDbXref "GO:0075275" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000057" ;
+    rdfs:subClassOf obo:FAO_0000010 .
+
+obo:FAO_0000059 a owl:Class ;
+    rdfs:label "conjugation tube" ;
+    obo:IAO_0000115 "A tubular structure that connects two individuals during conjugation, through which the transfer of genetic material can occur. The conjugation tube usually forms in response to pheromone." ;
+    oboInOwl:created_by "mariacostanzo" ;
+    oboInOwl:creation_date "2013-04-02T03:23:27Z" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000059" ;
+    rdfs:subClassOf obo:FAO_0001022 .
+
+obo:FAO_0000060 a owl:Class ;
+    rdfs:label "clamp cell" ;
+    obo:IAO_0000115 "A hyphal cell that forms a clamp connection, a structure that separates differing nuclei, which have been obtained through mating of hyphae of differing sexual types, into distinct hyphal segments that are separated by septa (cross walls)." ;
+    oboInOwl:created_by "mariacostanzo" ;
+    oboInOwl:creation_date "2013-04-02T03:28:00Z" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000060" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0001009 ],
+        obo:FAO_0000018 .
+
+obo:FAO_0000061 a owl:Class ;
+    rdfs:label "fused clamp" ;
+    obo:IAO_0000115 "A structure produced in a dikaryotic hypha upon migration of the nuclei after mating of hyphae of differing sexual types.  The clamp fuses to compartmentalize a nucleus within the subapical cell.  Note: A hyphal cell that forms a clamp connection is called a \"clamp cell\"." ;
+    oboInOwl:created_by "mariacostanzo" ;
+    oboInOwl:creation_date "2013-04-02T03:29:16Z" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000061" ;
+    rdfs:subClassOf obo:FAO_0001009 .
+
+obo:FAO_0000062 a owl:Class ;
+    rdfs:label "unfused clamp" ;
+    obo:IAO_0000115 "A structure that separates the nuclei within monokaryotic hyphae into distinct hyphal segments. Monokaryotic hyphae are produced during unisexual reproduction or hyphal development of a diploid, in contrast to dikaryotic hyphae which are produced by mating of hyphae of differing sexual types." ;
+    oboInOwl:created_by "mariacostanzo" ;
+    oboInOwl:creation_date "2013-04-02T03:31:28Z" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000062" ;
+    rdfs:subClassOf obo:FAO_0001009 .
+
+obo:FAO_0000063 a owl:Class ;
+    rdfs:label "titan cell" ;
+    obo:IAO_0000115 "A large, highly polyploid cell that has altered capsule structure, a thickened cell wall, and increased resistance to nitrosative and oxidative stresses relative to yeast-form cells of the same species. Identified in Cryptococcus neoformans, in which the morphological transition to Tina cell form enables the fungus to evade the immune system of a mammalian host." ;
+    oboInOwl:created_by "mariacostanzo" ;
+    oboInOwl:creation_date "2013-04-03T11:15:35Z" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000063" ;
+    rdfs:subClassOf obo:FAO_0000032 .
+
+obo:FAO_0000064 a owl:Class ;
+    rdfs:label "ballistospore" ;
+    obo:IAO_0000115 "A forcibly discharged asexual spore. With fungi, most types of basidiospores formed on basidia are discharged into the air from the tips of sterigmata." ;
+    oboInOwl:created_by "mariacostanzo" ;
+    oboInOwl:creation_date "2013-04-03T11:18:18Z" ;
+    oboInOwl:hasExactSynonym "ballistoconidium" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000064" ;
+    rdfs:subClassOf obo:FAO_0000023 .
+
+obo:FAO_0000065 a owl:Class ;
+    rdfs:label "dikaryon" ;
+    obo:IAO_0000115 "A binucleate cell observed in some fungi that forms when two compatible nuclei, each originating from one of the cells, pair off after plasmogamy and cohabit without karyogamy within a hyphal compartment. The nuclei divide synchronously and are passed in pairs to newer cells or hyphal tips, which are also binucleate." ;
+    oboInOwl:created_by "mariacostanzo" ;
+    oboInOwl:creation_date "2013-04-03T11:20:00Z" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000065" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0001001 ],
+        obo:FAO_0002004 .
+
+obo:FAO_0000066 a owl:Class ;
+    rdfs:label "haustorium" ;
+    obo:IAO_0000115 "The appendage or portion of a commensal or parasitic fungus (the hyphal tip) that penetrates the host's tissue and draws nutrients from it. Haustoria may arise from intercellular hyphae, appressoria, or external hyphae." ;
+    oboInOwl:created_by "mariacostanzo" ;
+    oboInOwl:creation_date "2013-04-03T11:21:38Z" ;
+    oboInOwl:hasDbXref "BTO:0000515" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000066" ;
+    rdfs:subClassOf obo:FAO_0001011 .
+
+obo:FAO_0000067 a owl:Class ;
+    rdfs:label "chlamydospore" ;
+    obo:IAO_0000115 "A large, thick-walled resting spore with condensed cytoplasm, formed within hyphae or at hyphal tips in several kinds of fungi." ;
+    oboInOwl:created_by "mariacostanzo" ;
+    oboInOwl:creation_date "2013-04-03T11:41:14Z" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000067" ;
+    rdfs:subClassOf obo:FAO_0000023 .
+
+obo:FAO_0001002 a owl:Class ;
+    rdfs:label "pseudohypha" ;
+    obo:IAO_0000115 "A chain of cells, formed under specific growth conditions, in which yeast-form fungal cells become elongated, bud only at the cellular pole distal to the mother cell, and fail to separate after division. Pseudohyphae exhibit constrictions at the cell-cell junctions, in contrast to true hyphae which are of more uniform diameter." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001002" ;
+    rdfs:subClassOf obo:FAO_0002002 .
+
+obo:FAO_0001005 a owl:Class ;
+    rdfs:label "rhizomorph" ;
+    obo:IAO_0000115 "A thick strand of hyphae oriented in parallel to each other, with a central channel through which nutrients are conducted." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001005" ;
+    rdfs:subClassOf obo:FAO_0000011 .
+
+obo:FAO_0001006 a owl:Class ;
+    rdfs:label "mycelial cord" ;
+    obo:IAO_0000115 "A thick strand of hyphae oriented in parallel to each other, with specialized channels through which nutrients are conducted." ;
+    oboInOwl:hasDbXref "BTO:0000660" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001006" ;
+    rdfs:subClassOf obo:FAO_0000011 .
+
+obo:FAO_0001007 a owl:Class ;
+    rdfs:label "stroma" ;
+    obo:IAO_0000115 "A compact hyphal mass, on or in which fruiting bodies are formed." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001007" ;
+    rdfs:subClassOf obo:FAO_0000011 .
+
+obo:FAO_0001017 a owl:Class ;
+    rdfs:label "hyphal tip, hypha with dolipore septa in mycelium" ;
+    obo:IAO_0000115 "The growing end of a hypha that is divided internally by dolipore septa and is part of a mycelium." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001017" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0001013 ],
+        obo:FAO_0001015,
+        obo:FAO_0001019 .
+
+obo:FAO_0001020 a owl:Class ;
+    rdfs:label "hyphal tip, aseptate hypha in mycelium" ;
+    obo:IAO_0000115 "The growing end of a hypha that is part of a mycelium, and whose growing portion contains multiple nuclei but is not divided internally by septa." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001020" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0001014 ],
+        obo:FAO_0001012,
+        obo:FAO_0001021 .
+
+obo:FAO_0001023 a owl:Class ;
+    rdfs:label "shmoo" ;
+    obo:IAO_0000115 "An elongated, asymmetric cell formed before mating, in response to mating pheromone, by Saccharomyces species and other fungi with similar life cycles. Named after the Al Capp cartoon character, whose shape it resembles." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001023" ;
+    rdfs:subClassOf obo:FAO_0001022 .
+
+obo:FAO_0001026 a owl:Class ;
+    rdfs:label "obsolete mycobiont" ;
+    obo:IAO_0000115 "OBSOLETE. The fungal component of the lichen partnership, absorbing nutrients and providing structural support for the plant." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001026" ;
+    rdfs:comment "This term was made obsolete because it represents a class of organism, not a fungal structure." ;
+    owl:deprecated true .
+
+obo:FAO_0001027 a owl:Class ;
+    rdfs:label "mycorrhiza" ;
+    obo:IAO_0000115 "A composite structure formed by the symbiotic association of the mycelium of a fungus with the roots of a seed plant." ;
+    oboInOwl:hasDbXref "BTO:0000893" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001027" ;
+    rdfs:subClassOf obo:FAO_0000002 .
+
+obo:FAO_0001030 a owl:Class ;
+    rdfs:label "substrate mycelium" ;
+    obo:IAO_0000115 "An invasive mycelium that forms within a solid or semi-solid substrate such as wood, soil or agar." ;
+    oboInOwl:hasDbXref "BTO:0001562" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001030" ;
+    rdfs:subClassOf obo:FAO_0002004 .
+
+obo:FAO_0002005 a owl:Class ;
+    rdfs:label "appressorium" ;
+    obo:IAO_0000115 "A modified hypha that forms a specialized structure used by a fungus to penetrate a target. The appressorium first presses against the substrate, usually with a flattened morphology, and then forms a penetration peg that enters the substrate via turgor pressure. Parasitic and mutualistic fungi use appressoria to enter host cells, and some saprotrophs can form appressoria to penetrate non-living substrates." ;
+    oboInOwl:created_by "midori" ;
+    oboInOwl:creation_date "2020-01-10T14:43:59Z" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0002005" ;
+    rdfs:subClassOf obo:FAO_0001001 .
+
+obo:FAO_0002007 a owl:Class ;
+    rdfs:label "conidiophore foot cell" ;
+    obo:IAO_0000115 "A specialized cell with an enlarged cell wall that develops from a hyphal cell in a septate mycelium and swells at the aerial terminus to form a conidiophore vesicle. The aerial portion of the foot cell forms the conidiophore stalk." ;
+    oboInOwl:created_by "midori" ;
+    oboInOwl:creation_date "2020-01-23T15:25:29Z" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0002007" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:FAO_0000032 ],
+        [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0001004 ],
+        obo:FAO_0000018 .
+
+obo:FAO_0002008 a owl:Class ;
+    rdfs:label "conidial anastomosis tube" ;
+    obo:IAO_0000115 "A short, thin, unbranched tubular structure that emerges from a conidium and grows towards, and then fuses with, a similar tube growing from another conidium or conidial germling." ;
+    oboInOwl:created_by "midori" ;
+    oboInOwl:creation_date "2020-01-23T15:57:41Z" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0002008" ;
+    rdfs:subClassOf obo:FAO_0000001 .
+
+obo:FAO_0002009 a owl:Class ;
+    rdfs:label "spherule" ;
+    obo:IAO_0000115 "A  large, round, thick-walled structure that contains endospores such as those produced by Coccidioides species within a host." ;
+    oboInOwl:created_by "midori" ;
+    oboInOwl:creation_date "2020-01-23T16:18:39Z" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0002009" ;
+    rdfs:subClassOf obo:FAO_0000052 .
+
+obo:FAO_0002010 a owl:Class ;
+    rdfs:label "sexual structure" ;
+    obo:IAO_0000115 "A fungal structure that develops during mating and contributes to sexual reproduction." ;
+    oboInOwl:created_by "midori" ;
+    oboInOwl:creation_date "2020-01-23T16:26:39Z" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0002010" ;
+    rdfs:subClassOf obo:FAO_0000001 .
+
+obo:FAO_0002011 a owl:Class ;
+    rdfs:label "mating filament" ;
+    obo:IAO_0000115 "A hypha that emerges from a yeast-form cell upon stimulation by the pheromone of a compatible mating partner. An example is observed in Cryptococcus species." ;
+    oboInOwl:created_by "midori" ;
+    oboInOwl:creation_date "2020-01-23T16:29:54Z" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0002011" ;
+    rdfs:subClassOf obo:FAO_0001001 .
+
+obo:RO_0002160 a owl:ObjectProperty ;
+    rdfs:label "only in taxon" ;
+    oboInOwl:hasDbXref "RO:0002160" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "only_in_taxon" ;
+    oboInOwl:shorthand "only_in_taxon" .
+
+obo:UBERON_0000061 a owl:Class .
+
+obo:FAO_0000003 a owl:Class ;
+    rdfs:label "basidium" ;
+    obo:IAO_0000115 "A spore-producing structure found in a Basidiomycete; formed when the terminal cell of a dikaryotic hyphal branch inflates and undergoes karyogamy and meiosis." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000003" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0000012 ],
+        obo:FAO_0000052 .
+
+obo:FAO_0000004 a owl:Class ;
+    rdfs:label "ascocarp-bound ascus" ;
+    obo:IAO_0000115 "An ascus that is associated with an ascocarp." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000004" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0000008 ],
+        obo:FAO_0000014 .
+
+obo:FAO_0000015 a owl:Class ;
+    rdfs:label "free ascus" ;
+    obo:IAO_0000115 "An ascus that is not associated with an ascocarp, and is usually derived from a single cell." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000015" ;
+    rdfs:subClassOf obo:FAO_0000014 .
+
+obo:FAO_0000030 a owl:Class ;
+    rdfs:label "mononucleate blastoconidium" ;
+    obo:IAO_0000115 "A blastoconidium that has only one nucleus." ;
+    oboInOwl:hasExactSynonym "uninucleate blastoconidium" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000030" ;
+    rdfs:subClassOf obo:FAO_0000029,
+        obo:FAO_0000042 .
+
+obo:FAO_0000031 a owl:Class ;
+    rdfs:label "mononucleate arthroconidium" ;
+    obo:IAO_0000115 "An arthroconidium that has only one nucleus." ;
+    oboInOwl:hasExactSynonym "uninucleate arthroconidium" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000031" ;
+    rdfs:subClassOf obo:FAO_0000029,
+        obo:FAO_0000041 .
+
+obo:FAO_0000033 a owl:Class ;
+    rdfs:label "multinucleate conidium" ;
+    obo:IAO_0000115 "A conidium that has more than one nucleus." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000033" ;
+    rdfs:subClassOf obo:FAO_0000024 .
+
+obo:FAO_0000058 a owl:Class ;
+    rdfs:label "uredinium" ;
+    obo:IAO_0000115 "A reddish, pustule-like structure formed by a rust fungus, in which urediniospores are produced." ;
+    oboInOwl:created_by "Maria" ;
+    oboInOwl:creation_date "2011-06-10T02:49:08Z" ;
+    oboInOwl:hasDbXref "GO:0075279" ;
+    oboInOwl:hasExactSynonym "uredium" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000058" ;
+    rdfs:subClassOf obo:FAO_0000010 .
+
+obo:FAO_0001013 a owl:Class ;
+    rdfs:label "hypha with dolipore septa, in mycelium" ;
+    obo:IAO_0000115 "A hypha that is divided by dolipore septa and is part of a mycelium. A dolipore septum is a cross-wall that contains a central pore around which the septum is swollen to form a barrel-shaped structure." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001013" ;
+    rdfs:subClassOf obo:FAO_0001004,
+        obo:FAO_0001018 .
+
+obo:FAO_0001014 a owl:Class ;
+    rdfs:label "aseptate hypha in mycelium" ;
+    obo:IAO_0000115 "A hypha that is part of a mycelium, and whose growing portion contains multiple nuclei but is not divided internally by septa." ;
+    oboInOwl:hasDbXref "FAO:mcc" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:hasRelatedSynonym "coenocytic hypha in mycelium" ;
+    oboInOwl:id "FAO:0001014" ;
+    rdfs:subClassOf obo:FAO_0001003,
+        obo:FAO_0001010 .
+
+obo:FAO_0001015 a owl:Class ;
+    rdfs:label "hyphal tip, septate hypha in mycelium" ;
+    obo:IAO_0000115 "The growing end of an aseptate hypha that is part of a mycelium." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001015" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0001004 ],
+        obo:FAO_0001012,
+        obo:FAO_0001016 .
+
+obo:FAO_0001019 a owl:Class ;
+    rdfs:label "hyphal tip, hypha with dolipore septa" ;
+    obo:IAO_0000115 "The growing end of a hypha that is divided by dolipore septa. A dolipore septum is a cross-wall that contains a central pore around which the septum is swollen to form a barrel-shaped structure." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001019" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0001018 ],
+        obo:FAO_0001016 .
+
+obo:FAO_0001021 a owl:Class ;
+    rdfs:label "hyphal tip, aseptate hypha" ;
+    obo:IAO_0000115 "The growing end of a hypha that is not divided internally by septa, or cross-walls." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001021" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0001010 ],
+        obo:FAO_0001011 .
+
+obo:FAO_0001025 a owl:Class ;
+    rdfs:label "mycelial felt" ;
+    obo:IAO_0000115 "A mass of hyphae, usually in wood or bark; visible with the naked eye." ;
+    oboInOwl:hasDbXref "BTO:0000890" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001025" ;
+    rdfs:subClassOf obo:FAO_0000011 .
+
+obo:FAO_0001028 a owl:Class ;
+    rdfs:label "sorocarp" ;
+    obo:IAO_0000115 "A fruiting body formed by some cellular slime moulds; has a stalk and a spore mass." ;
+    oboInOwl:hasDbXref "BTO:0001098" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001028" ;
+    rdfs:subClassOf obo:FAO_0000007 .
+
+obo:FAO_0001029 a owl:Class ;
+    rdfs:label "pseudoplasmodium" ;
+    obo:IAO_0000115 "A multinucleate plasmodium-like body formed by aggregation of myxamoebae without fusion of their protoplasm." ;
+    oboInOwl:hasDbXref "BTO:0001139" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001029" ;
+    rdfs:subClassOf obo:FAO_0000001 .
+
+obo:FAO_0001031 a owl:Class ;
+    rdfs:label "aerial mycelium" ;
+    obo:IAO_0000115 "A mycelium that forms prior to sporulation and extends aerially, or perpendicular, to its substrate." ;
+    oboInOwl:hasDbXref "BTO:0001562" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001031" ;
+    rdfs:subClassOf obo:FAO_0000011 .
+
+obo:FAO_0001034 a owl:Class ;
+    rdfs:label "apothecium" ;
+    obo:IAO_0000115 "An open or expanded fruiting body that has asci contained on its exposed surface; found in lichens and actinomycetous fungi." ;
+    oboInOwl:hasDbXref "BTO:0002160" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001034" ;
+    rdfs:subClassOf obo:FAO_0000008 .
+
+obo:FAO_0001035 a owl:Class ;
+    rdfs:label "gymnothecium" ;
+    obo:IAO_0000115 "An ascocarp that is composed of a loose network of mycelia through which ascospores filter and are released at maturity; its reproductive organs are in the form of naked asci. Found in fungi of the family Gymnoascaceae." ;
+    oboInOwl:hasDbXref "BTO:0002163" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001035" ;
+    rdfs:subClassOf obo:FAO_0000008 .
+
+obo:FAO_0001036 a owl:Class ;
+    rdfs:label "perithecium" ;
+    obo:IAO_0000115 "A flask-shaped fruiting body that forms a pore for the escape of spores; found in some molds and ascomycetous fungi." ;
+    oboInOwl:hasDbXref "BTO:0002164" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001036" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:FAO_0002001 ],
+        obo:FAO_0000008 .
+
+obo:FAO_0001051 a owl:Class ;
+    rdfs:label "germ tube" ;
+    obo:IAO_0000115 "An outgrowth produced by germinating spores in certain species of spore-releasing fungi. The germ tube differentiates, grows, and undergoes mitosis to create somatic hyphae." ;
+    oboInOwl:hasDbXref "BTO:0004822" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001051" ;
+    rdfs:subClassOf obo:FAO_0000011 .
+
+obo:FAO_0001053 a owl:Class ;
+    rdfs:label "microsclerotium" ;
+    obo:IAO_0000115 "A very small sclerotium." ;
+    oboInOwl:hasDbXref "BTO:0006116" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001053" ;
+    rdfs:subClassOf obo:FAO_0001008 .
+
+obo:FAO_0002001 a owl:Class ;
+    rdfs:label "protoperithecium" ;
+    obo:IAO_0000115 "A spherical fungal structure that is formed in the sexual phase of ascomycetous fungi such as Neurospora crassa and Sordaria macrospora. A protoperithecium is formed by the enveloping of ascogonia cells by sterile hyphae, and develops into a perithecium." ;
+    oboInOwl:created_by "midori" ;
+    oboInOwl:creation_date "2018-09-21T10:54:17Z" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0002001" ;
+    rdfs:subClassOf obo:FAO_0000008 .
+
+obo:FAO_0002003 a owl:Class ;
+    rdfs:label "multicellular fungal structure, unicellular organism" ;
+    obo:IAO_0000115 "A multicellular fungal structure composed of two or more cells of a single unicellular organism." ;
+    oboInOwl:created_by "midori" ;
+    oboInOwl:creation_date "2019-05-03T14:07:29Z" ;
+    oboInOwl:hasExactSynonym "multicellular structure, unicellular organism" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0002003" ;
+    rdfs:subClassOf obo:FAO_0002002 .
+
+obo:NCBITaxon_1 a owl:Class ;
+    rdfs:label "root" ;
+    oboInOwl:hasDbXref "GC_ID:1",
+        "PMID:30365038",
+        "PMID:32761142" ;
+    oboInOwl:hasOBONamespace "ncbi_taxonomy" ;
+    oboInOwl:hasRelatedSynonym "all" ;
+    oboInOwl:id "NCBITaxon:1" .
+
+obo:NCBITaxon_131567 a owl:Class ;
+    rdfs:label "cellular organisms" ;
+    oboInOwl:hasDbXref "GC_ID:1" ;
+    oboInOwl:hasOBONamespace "ncbi_taxonomy" ;
+    oboInOwl:hasRelatedSynonym "biota" ;
+    oboInOwl:id "NCBITaxon:131567" ;
+    rdfs:subClassOf obo:NCBITaxon_1 .
+
+obo:FAO_0000002 a owl:Class ;
+    rdfs:label "composite structure" ;
+    obo:IAO_0000115 "A multicellular fungal structure composed of cells from more than one species." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:hasRelatedSynonym "multispecific structure" ;
+    oboInOwl:id "FAO:0000002" ;
+    rdfs:subClassOf obo:FAO_0000001 .
+
+obo:FAO_0000014 a owl:Class ;
+    rdfs:label "ascus" ;
+    obo:IAO_0000115 "A sac-like structure containing sexual spores formed by Ascomycotina; mature asci may have little or no cytoplasm or cytoplasmic contents, and no nucleus outside of the spores." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000014" ;
+    rdfs:subClassOf obo:FAO_0000052 .
+
+obo:FAO_0000019 a owl:Class ;
+    rdfs:label "spore" ;
+    obo:IAO_0000115 "A spore produced by a fungus. A spore is a differentiated form of an organism produced during or as a result of an asexual or sexual reproductive process; usually a cell with a thick cell wall that stores and protects one or more nuclei. Spores may be produced in response to, and are characteristically resistant to, adverse environmental conditions." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000019" ;
+    rdfs:subClassOf obo:FAO_0000018 .
+
+obo:FAO_0000020 a owl:Class ;
+    rdfs:label "ascospore" ;
+    obo:IAO_0000115 "A thick-walled spore that forms in an ascus. Clusters of four or eight spores are formed in a single ascus following sexual reproduction; found in Ascomycetes." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000020" ;
+    rdfs:subClassOf obo:FAO_0000017 .
+
+obo:FAO_0000021 a owl:Class ;
+    rdfs:label "basidiospore" ;
+    obo:IAO_0000115 "A thick-walled spore formed externally on extrusions of a basidium following sexual reproduction; found in Basidiomycetes." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000021" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0000003 ],
+        obo:FAO_0000017 .
+
+obo:FAO_0000026 a owl:Class ;
+    rdfs:label "urediniospore" ;
+    obo:IAO_0000115 "A thin-walled spore that is formed in a uredinium and is the primary dispersal mode for rust-causing Basidiomycete fungi." ;
+    oboInOwl:hasExactSynonym "urediospore",
+        "uredospore" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000026" ;
+    rdfs:subClassOf obo:FAO_0000021 .
+
+obo:FAO_0000032 a owl:Class ;
+    rdfs:label "vegetative cell" ;
+    obo:IAO_0000115 "A single cell that is in the vegetative growth stage of an organism's life cycle, in which metabolism and growth predominate, and is not undergoing sexual processes." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:hasRelatedSynonym "yeast-form" ;
+    oboInOwl:id "FAO:0000032" ;
+    rdfs:subClassOf obo:FAO_0000018 .
+
+obo:FAO_0000035 a owl:Class ;
+    rdfs:label "multinucleate macroconidium" ;
+    obo:IAO_0000115 "A macroconidium that has more than one nucleus." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000035" ;
+    rdfs:subClassOf obo:FAO_0000033,
+        obo:FAO_0000038 .
+
+obo:FAO_0000041 a owl:Class ;
+    rdfs:label "arthroconidium" ;
+    obo:IAO_0000115 "A cylindrical spore formed by development and compartmentation of hyphae; the hyphae are often supporting blastoconidiophores." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:hasRelatedSynonym "arthrospore" ;
+    oboInOwl:id "FAO:0000041" ;
+    rdfs:subClassOf obo:FAO_0000038 .
+
+obo:FAO_0000042 a owl:Class ;
+    rdfs:label "blastoconidium" ;
+    obo:IAO_0000115 "An oblong or round asexual reproductive spore formed specifically by budding." ;
+    oboInOwl:hasDbXref "GO:0034299" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:hasRelatedSynonym "blastospore",
+        "reproductive blastospore" ;
+    oboInOwl:id "FAO:0000042" ;
+    rdfs:subClassOf obo:FAO_0000038 .
+
+obo:FAO_0000044 a owl:Class ;
+    rdfs:label "sterigma" ;
+    obo:IAO_0000115 "A small hyphal branch or structure which supports a sporangium, a conidium, or a basidiospore. In species with biseriate (two-layered) sterigmata such as A. nidulans, the first layer comprises primary sterigmata (metulae) and the second layer secondary sterigmata (phialides). Some species, e.g. A. fumigatus, A. oryzae, and others, have only phialides." ;
+    oboInOwl:hasExactSynonym "sterigmata (plural)" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000044" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0000043 ],
+        obo:FAO_0000001 .
+
+obo:FAO_0001008 a owl:Class ;
+    rdfs:label "sclerotium" ;
+    obo:IAO_0000115 "A mycelial resting body, resistant to adverse environmental conditions." ;
+    oboInOwl:hasDbXref "BTO:0001810" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001008" ;
+    rdfs:subClassOf obo:FAO_0000011 .
+
+obo:FAO_0001010 a owl:Class ;
+    rdfs:label "aseptate hypha" ;
+    obo:IAO_0000115 "A hypha whose growing portion contains multiple nuclei but is not divided internally by septa, or lateral cell walls. Septa may be present in older portions of the hypha, or at the base of reproductive structures." ;
+    oboInOwl:hasDbXref "FAO:mcc" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:hasRelatedSynonym "coenocytic hypha" ;
+    oboInOwl:id "FAO:0001010" ;
+    rdfs:subClassOf obo:FAO_0001001 .
+
+obo:FAO_0001012 a owl:Class ;
+    rdfs:label "hyphal tip, hypha in mycelium" ;
+    obo:IAO_0000115 "The growing end of a hypha that is part of a mycelium." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001012" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0001003 ],
+        obo:FAO_0001011 .
+
+obo:FAO_0001016 a owl:Class ;
+    rdfs:label "hyphal tip, septate hypha" ;
+    obo:IAO_0000115 "The growing end of an aseptate hypha that is part of a mycelium." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001016" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0001009 ],
+        obo:FAO_0001011 .
+
+obo:FAO_0001018 a owl:Class ;
+    rdfs:label "hypha with dolipore septa" ;
+    obo:IAO_0000115 "A hypha that is divided by dolipore septa. A dolipore septum is a cross-wall that contains a central pore around which the septum is swollen to form a barrel-shaped structure." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001018" ;
+    rdfs:subClassOf obo:FAO_0001009 .
+
+obo:FAO_0001022 a owl:Class ;
+    rdfs:label "mating cell" ;
+    obo:IAO_0000115 "A cell engaged in or about to engage in the process of mating; exhibits different morphology from a vegetative cell due to the action of mating pheromones." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001022" ;
+    rdfs:subClassOf obo:FAO_0000018 .
+
+obo:FAO_0001052 a owl:Class ;
+    rdfs:label "fungal primordium" ;
+    obo:IAO_0000115 "The nodule from which a mushroom develops. The primordium, less than two millimeters in diameter, resembles a pinhead, and is typically found on or near the surface of the substrate. It is formed within the mycelium, the mass of threadlike hyphae that make up the fungus. The primordium enlarges into a roundish structure of interwoven hyphae roughly resembling an egg, called a button." ;
+    oboInOwl:hasDbXref "BTO:0005533" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:hasRelatedSynonym "primordium" ;
+    oboInOwl:id "FAO:0001052" ;
+    rdfs:subClassOf obo:FAO_0000001 .
+
+obo:NCBITaxon_33154 a owl:Class ;
+    rdfs:label "Opisthokonta" ;
+    taxslim:has_rank obo:NCBITaxon_clade ;
+    oboInOwl:hasDbXref "GC_ID:1" ;
+    oboInOwl:hasOBONamespace "ncbi_taxonomy" ;
+    oboInOwl:hasRelatedSynonym "Fungi/Metazoa group",
+        "opisthokonts" ;
+    oboInOwl:id "NCBITaxon:33154" ;
+    rdfs:subClassOf obo:NCBITaxon_2759 .
+
+obo:NCBITaxon_4751 a owl:Class ;
+    rdfs:label "Fungi" ;
+    taxslim:has_rank obo:NCBITaxon_kingdom ;
+    oboInOwl:hasDbXref "GC_ID:1",
+        "PMID:11062127",
+        "PMID:12684019" ;
+    oboInOwl:hasOBONamespace "ncbi_taxonomy" ;
+    oboInOwl:hasRelatedSynonym "Mycota",
+        "fungi" ;
+    oboInOwl:id "NCBITaxon:4751" ;
+    rdfs:subClassOf obo:NCBITaxon_33154 .
+
+obo:FAO_0000017 a owl:Class ;
+    rdfs:label "sexual spore" ;
+    obo:IAO_0000115 "A spore formed following meiosis. In some species, prospores formed by meiosis may undergo one or more rounds of mitosis before they are fully mature." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:hasRelatedSynonym "meiotically-derived spore" ;
+    oboInOwl:id "FAO:0000017" ;
+    rdfs:subClassOf obo:FAO_0000019 .
+
+obo:FAO_0000024 a owl:Class ;
+    rdfs:label "conidium" ;
+    obo:IAO_0000115 "An asexual, nonmotile spore formed by higher fungi. Conidia are usually made from the side or tip of specialized sporogenous cells and do not form by progressive cleavage of the cytoplasm." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000024" ;
+    rdfs:subClassOf obo:FAO_0000023 .
+
+obo:FAO_0000029 a owl:Class ;
+    rdfs:label "mononucleate macroconidium" ;
+    obo:IAO_0000115 "A macroconidium that has only one nucleus." ;
+    oboInOwl:hasExactSynonym "uninucleate macroconidium" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000029" ;
+    rdfs:subClassOf obo:FAO_0000025,
+        obo:FAO_0000038 .
+
+obo:FAO_0000043 a owl:Class ;
+    rdfs:label "conidiophore" ;
+    obo:IAO_0000115 "A specialized hypha, often aerial, that gives rise to asexual spores known as conidia." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000043" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002202 ;
+            owl:someValuesFrom obo:FAO_0001001 ],
+        obo:FAO_0002004 .
+
+obo:FAO_0001003 a owl:Class ;
+    rdfs:label "hypha in mycelium" ;
+    obo:IAO_0000115 "A hypha that forms part of a mycelium." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001003" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0000011 ],
+        obo:FAO_0001001 .
+
+obo:FAO_0001004 a owl:Class ;
+    rdfs:label "septate hypha in mycelium" ;
+    obo:IAO_0000115 "A hypha that is divided internally by septa, or lateral cell walls, and that exists as part of a mycelium." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001004" ;
+    rdfs:subClassOf obo:FAO_0001003,
+        obo:FAO_0001009 .
+
+obo:FAO_0002002 a owl:Class ;
+    rdfs:label "multicellular fungal structure" ;
+    obo:IAO_0000115 "A fungal structure that comprises more than one cell." ;
+    oboInOwl:created_by "midori" ;
+    oboInOwl:creation_date "2019-05-03T13:33:22Z" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0002002" ;
+    rdfs:subClassOf obo:FAO_0000001 .
+
+obo:RO_0002202 a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "develops from" ;
+    oboInOwl:hasDbXref "RO:0002202" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "develops_from" ;
+    oboInOwl:shorthand "develops_from" .
+
+obo:FAO_0000007 a owl:Class ;
+    rdfs:label "fruitbody" ;
+    obo:IAO_0000115 "Any specialized structure which bears or contains sexually or asexually derived spores." ;
+    oboInOwl:hasDbXref "BTO:0000487" ;
+    oboInOwl:hasExactSynonym "fruiting body" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000007" ;
+    rdfs:subClassOf obo:FAO_0002004 .
+
+obo:FAO_0000012 a owl:Class ;
+    rdfs:label "basidiocarp" ;
+    obo:IAO_0000115 "A large fruiting body that is composed of masses of intertwined hyphal elements and produces basidia and basidiospores. The basidiocarp is characteristic of the majority of fungi of the subphylum Basidiomycotina, in which it is the site of karyogamy and meiosis. Mushrooms and toadstools are common examples." ;
+    oboInOwl:hasAlternativeId "FAO:0001024" ;
+    oboInOwl:hasDbXref "BTO:0000114" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:hasRelatedSynonym "mushroom" ;
+    oboInOwl:id "FAO:0000012" ;
+    rdfs:subClassOf obo:FAO_0000007 .
+
+obo:FAO_0000025 a owl:Class ;
+    rdfs:label "mononucleate conidium" ;
+    obo:IAO_0000115 "A conidium that has only one nucleus." ;
+    oboInOwl:hasExactSynonym "uninucleate conidium" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000025" ;
+    rdfs:subClassOf obo:FAO_0000024 .
+
+obo:FAO_0000038 a owl:Class ;
+    rdfs:label "macroconidium" ;
+    obo:IAO_0000115 "The larger of two types of asexual spores formed by some fungi; usually round or oblong." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000038" ;
+    rdfs:subClassOf obo:FAO_0000024 .
+
+obo:FAO_0000052 a owl:Class ;
+    rdfs:label "sporangium" ;
+    obo:IAO_0000115 "A structure within which spores develop." ;
+    oboInOwl:created_by "Maria" ;
+    oboInOwl:creation_date "2011-06-10T12:06:16Z" ;
+    oboInOwl:hasDbXref "GO:0043582" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000052" ;
+    rdfs:subClassOf obo:FAO_0000010 .
+
+obo:FAO_0001011 a owl:Class ;
+    rdfs:label "hyphal tip" ;
+    obo:IAO_0000115 "The growing end of a hypha." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001011" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:BFO_0000050 ;
+            owl:someValuesFrom obo:FAO_0001001 ],
+        obo:FAO_0000001 .
+
+obo:FAO_0002006 a owl:Class ;
+    rdfs:label "monokaryotic fruitbody" ;
+    obo:IAO_0000115 "A spore-producing structure that is formed following same-sex (self) mating. These structures are produced by Cryptococcus species in a manner similar to sexual mating except that the resulting spores are isogenic with the parental strain." ;
+    oboInOwl:created_by "midori" ;
+    oboInOwl:creation_date "2020-01-23T14:04:34Z" ;
+    oboInOwl:hasExactSynonym "haploid fruit body",
+        "haploid fruitbody",
+        "haploid fruiting body",
+        "monokaryotic fruit body",
+        "monokaryotic fruiting body" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0002006" ;
+    rdfs:subClassOf obo:FAO_0000010 .
+
+obo:FAO_0000018 a owl:Class ;
+    rdfs:label "unicellular structure" ;
+    obo:IAO_0000115 "A fungal structure that comprises a single cell. An individual cell is composed of a plasma membrane, contents internal to the plasma membrane, and any external protective or encapsulating structure." ;
+    oboInOwl:hasExactSynonym "cell" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000018" ;
+    rdfs:subClassOf obo:FAO_0000001 .
+
+obo:FAO_0001009 a owl:Class ;
+    rdfs:label "septate hypha" ;
+    obo:IAO_0000115 "A hypha that is divided internally by septa, or lateral cell walls." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001009" ;
+    rdfs:subClassOf obo:FAO_0001001 .
+
+obo:FAO_0000023 a owl:Class ;
+    rdfs:label "asexual spore" ;
+    obo:IAO_0000115 "A spore formed following one or more rounds of mitosis, without meiosis." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:hasRelatedSynonym "mitotically-derived spore" ;
+    oboInOwl:id "FAO:0000023" ;
+    rdfs:subClassOf obo:FAO_0000019 .
+
+obo:NCBITaxon_2759 a owl:Class ;
+    rdfs:label "Eukaryota" ;
+    taxslim:has_rank obo:NCBITaxon_superkingdom ;
+    oboInOwl:hasDbXref "GC_ID:1",
+        "PMID:23020233",
+        "PMID:30257078" ;
+    oboInOwl:hasExactSynonym "eucaryotes",
+        "eukaryotes" ;
+    oboInOwl:hasOBONamespace "ncbi_taxonomy" ;
+    oboInOwl:hasRelatedSynonym "Eucarya",
+        "Eucaryotae",
+        "Eukarya",
+        "Eukaryotae",
+        "eukaryotes" ;
+    oboInOwl:id "NCBITaxon:2759" ;
+    rdfs:subClassOf obo:NCBITaxon_131567 .
+
+obo:FAO_0000008 a owl:Class ;
+    rdfs:label "ascocarp" ;
+    obo:IAO_0000115 "A structure within, or at the surface of, which an ascus develops in Ascomycetes." ;
+    oboInOwl:hasDbXref "BTO:0002161" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000008" ;
+    rdfs:subClassOf obo:FAO_0000007 .
+
+obo:FAO_0001001 a owl:Class ;
+    rdfs:label "hypha" ;
+    obo:IAO_0000115 "A long, branching filamentous structure formed by a vegetatively growing fungus." ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0001001" ;
+    rdfs:subClassOf obo:FAO_0002004 .
+
+obo:FAO_0002004 a owl:Class ;
+    rdfs:label "multicellular fungal structure, multicellular organism" ;
+    obo:IAO_0000115 "A multicellular fungal structure composed of two or more cells of a single multicellular organism." ;
+    oboInOwl:created_by "midori" ;
+    oboInOwl:creation_date "2019-05-03T14:10:13Z" ;
+    oboInOwl:hasExactSynonym "multicellular structure, multicellular organism" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0002004" ;
+    rdfs:subClassOf obo:FAO_0002002 .
+
+obo:FAO_0000010 a owl:Class ;
+    rdfs:label "sporophore" ;
+    obo:IAO_0000115 "A multicellular anatomical structure that functions in the production of spores, which are directly borne upon or within sporogenous cells that form part of the sporophore." ;
+    oboInOwl:hasDbXref "GO:0075259" ;
+    oboInOwl:hasExactSynonym "fruit body",
+        "fruitbody",
+        "fruiting body",
+        "spore-bearing structure",
+        "spore-producing structure",
+        "sporocarp" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000010" ;
+    rdfs:subClassOf obo:FAO_0002004 .
+
+obo:FAO_0000011 a owl:Class ;
+    rdfs:label "mycelium" ;
+    obo:IAO_0000115 "A group or mass of discrete hyphae; the vegetative structure of many fungi." ;
+    oboInOwl:hasDbXref "BTO:0001436" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "FAO:0000011" ;
+    rdfs:subClassOf obo:FAO_0002004 .
+
+oboInOwl:hasRelatedSynonym a owl:AnnotationProperty ;
+    rdfs:label "has_related_synonym" .
+
+obo:FAO_0000001 a owl:Class ;
+    rdfs:label "fungal structure" ;
+    obo:IAO_0000115 "An anatomical structure that forms all or part of a fungus." ;
+    oboInOwl:hasDbXref "BTO:0001494" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:hasRelatedSynonym "fungal structure ontology" ;
+    oboInOwl:id "FAO:0000001" ;
+    rdfs:subClassOf [ a owl:Restriction ;
+            owl:onProperty obo:RO_0002160 ;
+            owl:someValuesFrom obo:NCBITaxon_4751 ],
+        obo:UBERON_0000061 .
+
+oboInOwl:hasExactSynonym a owl:AnnotationProperty ;
+    rdfs:label "has_exact_synonym" .
+
+obo:BFO_0000050 a owl:ObjectProperty,
+        owl:TransitiveProperty ;
+    rdfs:label "part of" ;
+    oboInOwl:hasDbXref "BFO:0000050" ;
+    oboInOwl:hasOBONamespace "fungal_anatomy_ontology" ;
+    oboInOwl:id "part_of" ;
+    oboInOwl:shorthand "part_of" .
+
+obo:IAO_0000115 a owl:AnnotationProperty ;
+    rdfs:label "definition" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:curators" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000005 ;
+    owl:annotatedTarget "The placeholder class 'obsolete' has been made obsolete, as this is not tracked with an explicit obsoletion flag in obo format." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah" ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:FAO_0000058 ;
+    owl:annotatedTarget "uredium" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "BTO:0005533" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001052 ;
+    owl:annotatedTarget "The nodule from which a mushroom develops. The primordium, less than two millimeters in diameter, resembles a pinhead, and is typically found on or near the surface of the substrate. It is formed within the mycelium, the mass of threadlike hyphae that make up the fungus. The primordium enlarges into a roundish structure of interwoven hyphae roughly resembling an egg, called a button." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "CGD:doi",
+        "FAO:mah",
+        "PMID:16215181" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000067 ;
+    owl:annotatedTarget "A large, thick-walled resting spore with condensed cytoplasm, formed within hyphae or at hyphal tips in several kinds of fungi." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:curators" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000010 ;
+    owl:annotatedTarget "A multicellular anatomical structure that functions in the production of spores, which are directly borne upon or within sporogenous cells that form part of the sporophore." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "http://www.mushroomthejournal.com/greatlakesdata/Terms/oidiu163.html" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000051 ;
+    owl:annotatedTarget "An asexual spore that is produced on very simple hyphae that protrude a short distance into the substrate. Oidia are borne a few at a time, and are usually presumed not to constitute the main reproductive strategy of the fungus." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000017 ;
+    owl:annotatedTarget "A spore formed following meiosis. In some species, prospores formed by meiosis may undergo one or more rounds of mitosis before they are fully mature." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "ISBN:0471940526",
+        "ISBN:9781107079915",
+        "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000040 ;
+    owl:annotatedTarget "A thick-walled, sexual, resting spore that forms in a zygosporangium; typical of Zygomycetes." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:curators",
+        "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000007 ;
+    owl:annotatedTarget "Any specialized structure which bears or contains sexually or asexually derived spores." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:curators" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000054 ;
+    owl:annotatedTarget "A dikaryotic spore, typically of a rust fungus, that is produced in an aecium; in heteroecious rusts, the aeciospore is a spore stage that infects the alternate host." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi",
+        "FAO:mah",
+        "PMID:16040203" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0002008 ;
+    owl:annotatedTarget "A short, thin, unbranched tubular structure that emerges from a conidium and grows towards, and then fuses with, a similar tube growing from another conidium or conidial germling." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "ISBN:0471940526",
+        "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000038 ;
+    owl:annotatedTarget "The larger of two types of asexual spores formed by some fungi; usually round or oblong." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi" ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:FAO_0002006 ;
+    owl:annotatedTarget "monokaryotic fruit body" .
+
+[] a owl:Axiom ;
+    oboInOwl:source "BTO:0002160" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource obo:FAO_0001034 ;
+    owl:annotatedTarget obo:FAO_0000008 .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah",
+        "FAO:mcc",
+        "ISBN:0471522295" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001017 ;
+    owl:annotatedTarget "The growing end of a hypha that is divided internally by dolipore septa and is part of a mycelium." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:clt",
+        "ISBN:0632030771" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001006 ;
+    owl:annotatedTarget "A thick strand of hyphae oriented in parallel to each other, with specialized channels through which nutrients are conducted." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0002006 ;
+    owl:annotatedTarget "A spore-producing structure that is formed following same-sex (self) mating. These structures are produced by Cryptococcus species in a manner similar to sexual mating except that the resulting spores are isogenic with the parental strain." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "CGD:doi" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000060 ;
+    owl:annotatedTarget "A hyphal cell that forms a clamp connection, a structure that separates differing nuclei, which have been obtained through mating of hyphae of differing sexual types, into distinct hyphal segments that are separated by septa (cross walls)." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType taxslim:blast_name ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_2759 ;
+    owl:annotatedTarget "eukaryotes" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "BTO:0002164" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001036 ;
+    owl:annotatedTarget "A flask-shaped fruiting body that forms a pore for the escape of spores; found in some molds and ascomycetous fungi." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "CGD:doi",
+        "http://science.yourdictionary.com/conjugation-tube" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000059 ;
+    owl:annotatedTarget "A tubular structure that connects two individuals during conjugation, through which the transfer of genetic material can occur. The conjugation tube usually forms in response to pheromone." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "BTO:0000890" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001025 ;
+    owl:annotatedTarget "A mass of hyphae, usually in wood or bark; visible with the naked eye." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi" ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:FAO_0002006 ;
+    owl:annotatedTarget "monokaryotic fruiting body" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah",
+        "SGD:clt" ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:FAO_0000025 ;
+    owl:annotatedTarget "uninucleate conidium" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0002002 ;
+    owl:annotatedTarget "A fungal structure that comprises more than one cell." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:curators",
+        "ISBN:9781107079915" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000053 ;
+    owl:annotatedTarget "A thick-walled structure that arises from a zygote formed by the fusion or conjugation of two hyphal branches, produces spores, and is characteristic of the Zygomycetes." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "AspGD:mcc",
+        "ISBN:0471522295" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000044 ;
+    owl:annotatedTarget "A small hyphal branch or structure which supports a sporangium, a conidium, or a basidiospore. In species with biseriate (two-layered) sterigmata such as A. nidulans, the first layer comprises primary sterigmata (metulae) and the second layer secondary sterigmata (phialides). Some species, e.g. A. fumigatus, A. oryzae, and others, have only phialides." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "PMID:2524423",
+        "PMID:9529886",
+        "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000023 ;
+    owl:annotatedTarget "A spore formed following one or more rounds of mitosis, without meiosis." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah",
+        "FAO:mcc",
+        "ISBN:0471522295" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001018 ;
+    owl:annotatedTarget "A hypha that is divided by dolipore septa. A dolipore septum is a cross-wall that contains a central pore around which the septum is swollen to form a barrel-shaped structure." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah" ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:FAO_0000026 ;
+    owl:annotatedTarget "urediospore" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "DOI:10.1007/978-3-642-00286-1_2",
+        "PMID:125266",
+        "PMID:20739093",
+        "PMID:25311923",
+        "PMID:4410944",
+        "PMID:6235211",
+        "PMID:6235212" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0002001 ;
+    owl:annotatedTarget "A spherical fungal structure that is formed in the sexual phase of ascomycetous fungi such as Neurospora crassa and Sordaria macrospora. A protoperithecium is formed by the enveloping of ascogonia cells by sterile hyphae, and develops into a perithecium." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi" ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:FAO_0000010 ;
+    owl:annotatedTarget "fruiting body" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "AspGD:mcc",
+        "PMID:9529886" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000050 ;
+    owl:annotatedTarget "The elongated part of the conidiophore that extends, often aerially, from the growth substrate and supports the structures that bear conidia." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah",
+        "SGD:clt" ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:FAO_0000029 ;
+    owl:annotatedTarget "uninucleate macroconidium" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah" ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:FAO_0000026 ;
+    owl:annotatedTarget "uredospore" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "BTO:0001098" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001028 ;
+    owl:annotatedTarget "A fruiting body formed by some cellular slime moulds; has a stalk and a spore mass." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "CGD:doi" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000061 ;
+    owl:annotatedTarget "A structure produced in a dikaryotic hypha upon migration of the nuclei after mating of hyphae of differing sexual types.  The clamp fuses to compartmentalize a nucleus within the subapical cell.  Note: A hyphal cell that forms a clamp connection is called a \"clamp cell\"." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "CGD:doi" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000062 ;
+    owl:annotatedTarget "A structure that separates the nuclei within monokaryotic hyphae into distinct hyphal segments. Monokaryotic hyphae are produced during unisexual reproduction or hyphal development of a diploid, in contrast to dikaryotic hyphae which are produced by mating of hyphae of differing sexual types." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "BTO:0001139" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001029 ;
+    owl:annotatedTarget "A multinucleate plasmodium-like body formed by aggregation of myxamoebae without fusion of their protoplasm." .
+
+[] a owl:Axiom ;
+    oboInOwl:source "BTO:0002163" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource obo:FAO_0001035 ;
+    owl:annotatedTarget obo:FAO_0000008 .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType taxslim:genbank_common_name ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:NCBITaxon_2759 ;
+    owl:annotatedTarget "eucaryotes" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah",
+        "FAO:mcc",
+        "ISBN:0471522295" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001012 ;
+    owl:annotatedTarget "The growing end of a hypha that is part of a mycelium." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0002003 ;
+    owl:annotatedTarget "A multicellular fungal structure composed of two or more cells of a single unicellular organism." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType taxslim:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_2759 ;
+    owl:annotatedTarget "Eucaryotae" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "ISBN:0471940526" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000008 ;
+    owl:annotatedTarget "A structure within, or at the surface of, which an ascus develops in Ascomycetes." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:curators",
+        "FAO:mah" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000013 ;
+    owl:annotatedTarget "An ascospore that is contained in an ascus associated with an ascocarp." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:curators" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000052 ;
+    owl:annotatedTarget "A structure within which spores develop." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType taxslim:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_131567 ;
+    owl:annotatedTarget "biota" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000036 ;
+    owl:annotatedTarget "A blastoconidium that has more than one nucleus." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "AspGD:mcc",
+        "PMID:9529886" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000045 ;
+    owl:annotatedTarget "A specialized cell that buds from a metula on a developing conidiophore. Multiple phialides may bud from each metula. The phialides in turn divide asymmetrically to give rise to chains of conidia." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi" ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:FAO_0002004 ;
+    owl:annotatedTarget "multicellular structure, multicellular organism" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "BTO:0000893" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001027 ;
+    owl:annotatedTarget "A composite structure formed by the symbiotic association of the mycelium of a fungus with the roots of a seed plant." .
+
+[] a owl:Axiom ;
+    oboInOwl:source "BTO:0001139" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource obo:FAO_0001029 ;
+    owl:annotatedTarget obo:FAO_0000001 .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000031 ;
+    owl:annotatedTarget "An arthroconidium that has only one nucleus." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "ISBN:0471940526" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000011 ;
+    owl:annotatedTarget "A group or mass of discrete hyphae; the vegetative structure of many fungi." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "ISBN:0471940526",
+        "SGD:clt",
+        "https://www.britishlichensociety.org.uk/about-lichens/what-is-a-lichen",
+        "https://www.livescience.com/55008-lichens.html" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000034 ;
+    owl:annotatedTarget "A composite structure that forms the vegetative portion of a lichen; minimally composed of at least one fungal species (the mycobiont) and an alga or cyanobacterium (the photobiont)." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah",
+        "FAO:mcc",
+        "ISBN:0471522295" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001003 ;
+    owl:annotatedTarget "A hypha that forms part of a mycelium." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mcc",
+        "ISBN:0471522295" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001009 ;
+    owl:annotatedTarget "A hypha that is divided internally by septa, or lateral cell walls." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah",
+        "FAO:mcc",
+        "ISBN:0471522295" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001001 ;
+    owl:annotatedTarget "A long, branching filamentous structure formed by a vegetatively growing fungus." .
+
+[] a owl:Axiom ;
+    oboInOwl:source "BTO:0005533" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource obo:FAO_0001052 ;
+    owl:annotatedTarget obo:FAO_0000001 .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType taxslim:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_1 ;
+    owl:annotatedTarget "all" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "AspGD:mcc",
+        "ISBN:0471522295" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000047 ;
+    owl:annotatedTarget "A completely closed fruiting body formed by some fungi of the Ascomycota, containing asci." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000033 ;
+    owl:annotatedTarget "A conidium that has more than one nucleus." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah",
+        "FAO:mcc",
+        "ISBN:0471522295" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001013 ;
+    owl:annotatedTarget "A hypha that is divided by dolipore septa and is part of a mycelium. A dolipore septum is a cross-wall that contains a central pore around which the septum is swollen to form a barrel-shaped structure." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi" ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:FAO_0002006 ;
+    owl:annotatedTarget "haploid fruiting body" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mcc",
+        "ISBN:0471522295" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001021 ;
+    owl:annotatedTarget "The growing end of a hypha that is not divided internally by septa, or cross-walls." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:curators",
+        "FAO:mah" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000016 ;
+    owl:annotatedTarget "An ascospore that is contained in a free ascus (i.e. not associated with an ascocarp)." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah",
+        "FAO:mcc",
+        "ISBN:0471522295" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001015 ;
+    owl:annotatedTarget "The growing end of an aseptate hypha that is part of a mycelium." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi",
+        "FAO:mah" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0002010 ;
+    owl:annotatedTarget "A fungal structure that develops during mating and contributes to sexual reproduction." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "AspGD:mcc",
+        "ISBN:0471522295",
+        "PMID:9529886" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000043 ;
+    owl:annotatedTarget "A specialized hypha, often aerial, that gives rise to asexual spores known as conidia." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "BTO:0000892" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001026 ;
+    owl:annotatedTarget "OBSOLETE. The fungal component of the lichen partnership, absorbing nutrients and providing structural support for the plant." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mcc",
+        "ISBN:0471522295" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001011 ;
+    owl:annotatedTarget "The growing end of a hypha." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah",
+        "SGD:clt" ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:FAO_0000030 ;
+    owl:annotatedTarget "uninucleate blastoconidium" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "PMID:9529886",
+        "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000027 ;
+    owl:annotatedTarget "A mononucleate spore formed on specialized cells or projections (sterigma) of a conidiophore head." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "AspGD:mcc",
+        "PMID:9529886" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000046 ;
+    owl:annotatedTarget "A specialized cell borne on a conidiophore that gives rise to phialides during the process of conidiation." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi" ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:FAO_0000010 ;
+    owl:annotatedTarget "spore-producing structure" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi" ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:FAO_0002006 ;
+    owl:annotatedTarget "haploid fruitbody" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:curators" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000057 ;
+    owl:annotatedTarget "A teliospore-bearing sorus of the rust fungi. A sorus is a cluster of sporangia; the telium is a pustule-like sorus that forms on the tissue of a plant infected by a rust fungus and produces teliospores." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "BTO:0000114",
+        "ISBN:0471940526" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000012 ;
+    owl:annotatedTarget "A large fruiting body that is composed of masses of intertwined hyphal elements and produces basidia and basidiospores. The basidiocarp is characteristic of the majority of fungi of the subphylum Basidiomycotina, in which it is the site of karyogamy and meiosis. Mushrooms and toadstools are common examples." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001031 ;
+    owl:annotatedTarget "A mycelium that forms prior to sporulation and extends aerially, or perpendicular, to its substrate." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "BTO:0002160" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001034 ;
+    owl:annotatedTarget "An open or expanded fruiting body that has asci contained on its exposed surface; found in lichens and actinomycetous fungi." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "PMID:2524423",
+        "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000041 ;
+    owl:annotatedTarget "A cylindrical spore formed by development and compartmentation of hyphae; the hyphae are often supporting blastoconidiophores." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "ISBN:0471940526" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000009 ;
+    owl:annotatedTarget "The structure on which spore-bearing tissue is carried in sexually-derived fruiting bodies." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi" ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:FAO_0000010 ;
+    owl:annotatedTarget "fruit body" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0002009 ;
+    owl:annotatedTarget "A  large, round, thick-walled structure that contains endospores such as those produced by Coccidioides species within a host." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000014 ;
+    owl:annotatedTarget "A sac-like structure containing sexual spores formed by Ascomycotina; mature asci may have little or no cytoplasm or cytoplasmic contents, and no nucleus outside of the spores." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0002007 ;
+    owl:annotatedTarget "A specialized cell with an enlarged cell wall that develops from a hyphal cell in a septate mycelium and swells at the aerial terminus to form a conidiophore vesicle. The aerial portion of the foot cell forms the conidiophore stalk." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi" ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:FAO_0002003 ;
+    owl:annotatedTarget "multicellular structure, unicellular organism" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi" ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:FAO_0002006 ;
+    owl:annotatedTarget "haploid fruit body" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "ISBN:0471940526",
+        "ISBN:9781107079915",
+        "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000021 ;
+    owl:annotatedTarget "A thick-walled spore formed externally on extrusions of a basidium following sexual reproduction; found in Basidiomycetes." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:curators" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000004 ;
+    owl:annotatedTarget "An ascus that is associated with an ascocarp." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mcc",
+        "ISBN:0471522295" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001010 ;
+    owl:annotatedTarget "A hypha whose growing portion contains multiple nuclei but is not divided internally by septa, or lateral cell walls. Septa may be present in older portions of the hypha, or at the base of reproductive structures." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "CGD:doi" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000064 ;
+    owl:annotatedTarget "A forcibly discharged asexual spore. With fungi, most types of basidiospores formed on basidia are discharged into the air from the tips of sterigmata." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:curators" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000058 ;
+    owl:annotatedTarget "A reddish, pustule-like structure formed by a rust fungus, in which urediniospores are produced." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "CGD:doi" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000066 ;
+    owl:annotatedTarget "The appendage or portion of a commensal or parasitic fungus (the hyphal tip) that penetrates the host's tissue and draws nutrients from it. Haustoria may arise from intercellular hyphae, appressoria, or external hyphae." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi" ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:FAO_0000010 ;
+    owl:annotatedTarget "sporocarp" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:curators",
+        "FAO:mah",
+        "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000018 ;
+    owl:annotatedTarget "A fungal structure that comprises a single cell. An individual cell is composed of a plasma membrane, contents internal to the plasma membrane, and any external protective or encapsulating structure." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mcc" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001002 ;
+    owl:annotatedTarget "A chain of cells, formed under specific growth conditions, in which yeast-form fungal cells become elongated, bud only at the cellular pole distal to the mother cell, and fail to separate after division. Pseudohyphae exhibit constrictions at the cell-cell junctions, in contrast to true hyphae which are of more uniform diameter." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "PMID:16339736",
+        "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000020 ;
+    owl:annotatedTarget "A thick-walled spore that forms in an ascus. Clusters of four or eight spores are formed in a single ascus following sexual reproduction; found in Ascomycetes." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType taxslim:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_4751 ;
+    owl:annotatedTarget "Mycota" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:curators" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000056 ;
+    owl:annotatedTarget "A cuplike structure of some rust fungi that contains chains of aeciospores." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah",
+        "FAO:mcc",
+        "ISBN:0471522295" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001020 ;
+    owl:annotatedTarget "The growing end of a hypha that is part of a mycelium, and whose growing portion contains multiple nuclei but is not divided internally by septa." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000001 ;
+    owl:annotatedTarget "An anatomical structure that forms all or part of a fungus." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType taxslim:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_33154 ;
+    owl:annotatedTarget "Fungi/Metazoa group" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mcc" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001022 ;
+    owl:annotatedTarget "A cell engaged in or about to engage in the process of mating; exhibits different morphology from a vegetative cell due to the action of mating pheromones." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "ISBN:0471940526",
+        "PMID:8357339",
+        "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000028 ;
+    owl:annotatedTarget "The smaller of two types of asexual spores formed by some fungi. An ovoid to pear-shaped asexual spore that contains very little cytoplasm and organelles, is mononucleate, and forms in vegetative hypae within a mycelium. Micronidia are extruded from the hyphal cell wall." .
+
+[] a owl:Axiom ;
+    oboInOwl:source "BTO:0001562" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource obo:FAO_0001031 ;
+    owl:annotatedTarget obo:FAO_0000011 .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType taxslim:blast_name ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_4751 ;
+    owl:annotatedTarget "fungi" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah",
+        "SGD:clt" ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:FAO_0000031 ;
+    owl:annotatedTarget "uninucleate arthroconidium" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType taxslim:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_2759 ;
+    owl:annotatedTarget "Eukaryotae" .
+
+[] a owl:Axiom ;
+    oboInOwl:source "BTO:0002164" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource obo:FAO_0001036 ;
+    owl:annotatedTarget obo:FAO_0000008 .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:curators",
+        "answers.com:aplanospore" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000055 ;
+    owl:annotatedTarget "A nonmotile, asexual spore, usually a sporangiospore, common in the Phycomycetes." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000025 ;
+    owl:annotatedTarget "A conidium that has only one nucleus." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "CGD:doi",
+        "PMID:2524423",
+        "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000042 ;
+    owl:annotatedTarget "An oblong or round asexual reproductive spore formed specifically by budding." .
+
+[] a owl:Axiom ;
+    oboInOwl:source "BTO:0006116" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource obo:FAO_0001053 ;
+    owl:annotatedTarget obo:FAO_0001008 .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah",
+        "FAO:mcc",
+        "ISBN:0471522295" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001019 ;
+    owl:annotatedTarget "The growing end of a hypha that is divided by dolipore septa. A dolipore septum is a cross-wall that contains a central pore around which the septum is swollen to form a barrel-shaped structure." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "BTO:0005533" ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:FAO_0001052 ;
+    owl:annotatedTarget "primordium" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "BTO:0006116" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001053 ;
+    owl:annotatedTarget "A very small sclerotium." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "BTO:0004822" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001051 ;
+    owl:annotatedTarget "An outgrowth produced by germinating spores in certain species of spore-releasing fungi. The germ tube differentiates, grows, and undergoes mitosis to create somatic hyphae." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mcc",
+        "ISBN:0879693568" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001023 ;
+    owl:annotatedTarget "An elongated, asymmetric cell formed before mating, in response to mating pheromone, by Saccharomyces species and other fungi with similar life cycles. Named after the Al Capp cartoon character, whose shape it resembles." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah",
+        "FAO:mcc",
+        "ISBN:0471522295" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001014 ;
+    owl:annotatedTarget "A hypha that is part of a mycelium, and whose growing portion contains multiple nuclei but is not divided internally by septa." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "BTO:0002163" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001035 ;
+    owl:annotatedTarget "An ascocarp that is composed of a loose network of mycelia through which ascospores filter and are released at maturity; its reproductive organs are in the form of naked asci. Found in fungi of the family Gymnoascaceae." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "AspGD:mcc",
+        "PMID:9529886" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000049 ;
+    owl:annotatedTarget "The swollen region at the apex of a conidiophore, bearing multiple metulae." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000030 ;
+    owl:annotatedTarget "A blastoconidium that has only one nucleus." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "ISBN:0471940526" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000019 ;
+    owl:annotatedTarget "A spore produced by a fungus. A spore is a differentiated form of an organism produced during or as a result of an asexual or sexual reproductive process; usually a cell with a thick cell wall that stores and protects one or more nuclei. Spores may be produced in response to, and are characteristically resistant to, adverse environmental conditions." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mcc",
+        "ISBN:0471522295" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001004 ;
+    owl:annotatedTarget "A hypha that is divided internally by septa, or lateral cell walls, and that exists as part of a mycelium." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:curators",
+        "ISBN:0471940526" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000003 ;
+    owl:annotatedTarget "A spore-producing structure found in a Basidiomycete; formed when the terminal cell of a dikaryotic hyphal branch inflates and undergoes karyogamy and meiosis." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0002004 ;
+    owl:annotatedTarget "A multicellular fungal structure composed of two or more cells of a single multicellular organism." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah",
+        "ISBN:0471940526",
+        "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000032 ;
+    owl:annotatedTarget "A single cell that is in the vegetative growth stage of an organism's life cycle, in which metabolism and growth predominate, and is not undergoing sexual processes." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType taxslim:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_2759 ;
+    owl:annotatedTarget "Eukarya" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType taxslim:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_33154 ;
+    owl:annotatedTarget "opisthokonts" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001030 ;
+    owl:annotatedTarget "An invasive mycelium that forms within a solid or semi-solid substrate such as wood, soil or agar." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "ISBN:0851988857",
+        "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000039 ;
+    owl:annotatedTarget "An asexual spore formed by Oomycetes; formed upon fertilization of an oosphere." .
+
+[] a owl:Axiom ;
+    oboInOwl:source "BTO:0000890" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource obo:FAO_0001025 ;
+    owl:annotatedTarget obo:FAO_0000011 .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:curators",
+        "FAO:mah",
+        "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000002 ;
+    owl:annotatedTarget "A multicellular fungal structure composed of cells from more than one species." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:clt",
+        "ISBN:0632030771" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001005 ;
+    owl:annotatedTarget "A thick strand of hyphae oriented in parallel to each other, with a central channel through which nutrients are conducted." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000035 ;
+    owl:annotatedTarget "A macroconidium that has more than one nucleus." .
+
+[] a owl:Axiom ;
+    oboInOwl:source "BTO:0001098" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource obo:FAO_0001028 ;
+    owl:annotatedTarget obo:FAO_0000007 .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah",
+        "FAO:mcc",
+        "ISBN:0471522295" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001016 ;
+    owl:annotatedTarget "The growing end of an aseptate hypha that is part of a mycelium." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah",
+        "ISBN:0471940526",
+        "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000006 ;
+    owl:annotatedTarget "The stalk or stem that supports the cap of a mushroom. A stipe is usually composed of hyphae arrayed parallel to the long axis of the structure; in some species a stipe may be a single supporting hypha." .
+
+[] a owl:Axiom ;
+    oboInOwl:source "BTO:0004822" ;
+    owl:annotatedProperty rdfs:subClassOf ;
+    owl:annotatedSource obo:FAO_0001051 ;
+    owl:annotatedTarget obo:FAO_0000011 .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mcc",
+        "ISBN:0471522295" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001007 ;
+    owl:annotatedTarget "A compact hyphal mass, on or in which fruiting bodies are formed." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah",
+        "PMID:27888605",
+        "PMID:8898211",
+        "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000022 ;
+    owl:annotatedTarget "A diploid spore with a thick, pigmented, sculpted cell wall, and extracellular peptidoglycan spikes that is formed during growth in a plant host by some Basidiomycete species, including pathogenic smut (Ustilaginales) and rust (Pucciniales) fungi." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "AspGD:mcc",
+        "PMID:19210625" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000048 ;
+    owl:annotatedTarget "A specialized multinucleate cell that originates from a nest-like aggregation of hyphae during sexual development. Hulle cells serve as nurse cells to the developing cleistothecium." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi" ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:FAO_0000010 ;
+    owl:annotatedTarget "fruitbody" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType obo:OMO_0003003 ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:NCBITaxon_2759 ;
+    owl:annotatedTarget "eukaryotes" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah",
+        "PMID:21642346",
+        "PMID:26731728",
+        "PMID:30206343",
+        "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000026 ;
+    owl:annotatedTarget "A thin-walled spore that is formed in a uredinium and is the primary dispersal mode for rust-causing Basidiomycete fungi." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi" ;
+    owl:annotatedProperty oboInOwl:hasExactSynonym ;
+    owl:annotatedSource obo:FAO_0000010 ;
+    owl:annotatedTarget "spore-bearing structure" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:doi" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0002011 ;
+    owl:annotatedTarget "A hypha that emerges from a yeast-form cell upon stimulation by the pheromone of a compatible mating partner. An example is observed in Cryptococcus species." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "CGD:doi",
+        "FAO:mah",
+        "http://en.wikipedia.org/wiki/Dikaryon" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000065 ;
+    owl:annotatedTarget "A binucleate cell observed in some fungi that forms when two compatible nuclei, each originating from one of the cells, pair off after plasmogamy and cohabit without karyogamy within a hyphal compartment. The nuclei divide synchronously and are passed in pairs to newer cells or hyphal tips, which are also binucleate." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:curators" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000015 ;
+    owl:annotatedTarget "An ascus that is not associated with an ascocarp, and is usually derived from a single cell." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "PMID:2524423",
+        "PMID:9529886",
+        "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000024 ;
+    owl:annotatedTarget "An asexual, nonmotile spore formed by higher fungi. Conidia are usually made from the side or tip of specialized sporogenous cells and do not form by progressive cleavage of the cytoplasm." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mah",
+        "PMID:15012214",
+        "PMID:15012548",
+        "PMID:22496661",
+        "PMID:26043436",
+        "PMID:31382649" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0002005 ;
+    owl:annotatedTarget "A modified hypha that forms a specialized structure used by a fungus to penetrate a target. The appressorium first presses against the substrate, usually with a flattened morphology, and then forms a penetration peg that enters the substrate via turgor pressure. Parasitic and mutualistic fungi use appressoria to enter host cells, and some saprotrophs can form appressoria to penetrate non-living substrates." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasSynonymType taxslim:synonym ;
+    owl:annotatedProperty oboInOwl:hasRelatedSynonym ;
+    owl:annotatedSource obo:NCBITaxon_2759 ;
+    owl:annotatedTarget "Eucarya" .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "CGD:doi",
+        "PMID:21821718",
+        "PMID:29775474" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000063 ;
+    owl:annotatedTarget "A large, highly polyploid cell that has altered capsule structure, a thickened cell wall, and increased resistance to nitrosative and oxidative stresses relative to yeast-form cells of the same species. Identified in Cryptococcus neoformans, in which the morphological transition to Tina cell form enables the fungus to evade the immune system of a mammalian host." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "FAO:mcc",
+        "ISBN:0471522295" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0001008 ;
+    owl:annotatedTarget "A mycelial resting body, resistant to adverse environmental conditions." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000037 ;
+    owl:annotatedTarget "An arthroconidium that has more than one nucleus." .
+
+[] a owl:Axiom ;
+    oboInOwl:hasDbXref "SGD:clt" ;
+    owl:annotatedProperty obo:IAO_0000115 ;
+    owl:annotatedSource obo:FAO_0000029 ;
+    owl:annotatedTarget "A macroconidium that has only one nucleus." .
+

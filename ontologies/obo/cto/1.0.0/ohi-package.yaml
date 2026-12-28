@@ -1,0 +1,64 @@
+namespace: obo
+name: cto
+version: "1.0.0"
+language: owl
+syntax: turtle
+roots: [cto.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Core Ontology of Clinical Trials (CTO)"
+authors:
+  - name: "Alpha Tom Kodamullil (Fraunhofer SCAI)"
+  - name: "Johannes Darms (Fraunhofer SCAI)"
+  - name: "Stephan Gebel (Fraunhofer SCAI)"
+  - name: "Sumit Madan (Fraunhofer SCAI)"
+publishers:
+  - name: "Alpha Tom Kodamullil (Fraunhofer SCAI)"
+  - name: "Johannes Darms (Fraunhofer SCAI)"
+  - name: "Stephan Gebel (Fraunhofer SCAI)"
+  - name: "Sumit Madan (Fraunhofer SCAI)"
+contributors:
+  - name: "Alan Ruttenberg"
+  - name: "Albert Goldfain"
+  - name: "Asiyah Yu Lin (CDRH, Food and Drug Administration)"
+  - name: "Astghik Sargsyan (Fraunhofer SCAI)"
+  - name: "Barry Smith"
+  - name: "Bill Duncan"
+  - name: "Bjoern Peters"
+  - name: "Chris Mungall"
+  - name: "David Osumi-Sutherland"
+  - name: "Fabian Neuhaus"
+  - name: "Geena Mariya Jose (Causality Biomodels)"
+  - name: "Holger Stenzhorn"
+  - name: "James A. Overton"
+  - name: "Janna Hastings"
+  - name: "Jie Zheng"
+  - name: "Jonathan Bona"
+  - name: "Larry Hunter"
+  - name: "Leon Li (NIH)"
+  - name: "Leonard Jacuzzo"
+  - name: "Ludger Jansen"
+  - name: "Mark Ressler"
+  - name: "Mathias Brochhausen"
+  - name: "Mauricio Almeida"
+  - name: "Melanie Courtot"
+  - name: "Oliver He (University of Michigan)"
+  - name: "Pierre Grenon"
+  - name: "Randall Dipert"
+  - name: "Ron Rudnicki"
+  - name: "Selja Seppälä"
+  - name: "Shounak Baksi (Causality Biomodels)"
+  - name: "Stefan Schulz"
+  - name: "Thomas Bittner"
+  - name: "Werner Ceusters"
+  - name: "Yongqun \"Oliver\" He"
+description: "The core Ontology of Clinical Trials (CTO) will serve as a structured resource integrating basic terms and concepts in the context of clinical trials."
+keywords: ["CTO", "Core Ontology of Clinical Trials", "clinical trials", "ClinicalTrials.gov", "study design", "health", "OBO"]
+domains: [health-and-medicine, science-and-research]
+originalSources: ["https://github.com/ClinicalTrialOntology/CTO"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

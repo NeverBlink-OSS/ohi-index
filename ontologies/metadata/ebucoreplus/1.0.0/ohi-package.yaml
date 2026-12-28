@@ -1,0 +1,66 @@
+namespace: metadata
+name: ebucoreplus
+version: "1.0.0"
+language: owl
+syntax: turtle
+roots: [ebucoreplus.ttl]
+licensing:
+  - name: CC-BY-SA-3.0
+    file: legalcode.txt
+dependencies: ["w3c/skos@2009"]
+title: "EBUCorePlus (EBUCore+)"
+authors:
+  - name: "Jean Pierre Evain, EBU"
+publishers:
+  - name: "European Broadcasting Union (EBU)"
+contributors:
+  - name: "Adam Wead, Penn State University"
+  - name: "Alexander Schulze, Innotrade"
+  - name: "Alexandre Rouxel, EBU"
+  - name: "Are Tverberg, TV2"
+  - name: "Casey Davis, WGBH"
+  - name: "Cedric Klein, Perfect Memory"
+  - name: "Christophe Debruyne, RIA"
+  - name: "Chuck McCallum, WGBH"
+  - name: "Cliff Ingham, City of Bloomington"
+  - name: "Dalia R. Levine, HBO"
+  - name: "Drew Myers, WGBH"
+  - name: "Glenn Clatworthy, PBS"
+  - name: "Guillaume Rachez, Perfect Memory"
+  - name: "Hugo Cordier, SetKeeper"
+  - name: "Hugo Manguinhas, Europeana"
+  - name: "Ismail Harrendo, Eurecom"
+  - name: "Jack Brighton, WILL Public Media"
+  - name: "Julie Hardesty, Indian University Library"
+  - name: "Jürgen Grupp, SWR"
+  - name: "Kara van Malssen, AV Preserve"
+  - name: "Karen Cariani, WGBH"
+  - name: "Kim Viljanen, YLE"
+  - name: "Knut-Olav Hoven, NRK"
+  - name: "Laurence Cook, metaCirque"
+  - name: "Marc-Antoine Arnaud, Media-IO"
+  - name: "Mark Guelbahar, IRT"
+  - name: "Matthieu Parmentier, francetelevisions"
+  - name: "Michael J. Giarlo, Penn State University"
+  - name: "Peggy Griesinger, George Mason University Libraries"
+  - name: "Raphael Troncy, Eurecom"
+  - name: "Rebecca Fraimow, WGBH"
+  - name: "Rebecca Guenther, Rebecca Guenther Consulting"
+  - name: "Robert Engels, NRK"
+  - name: "Sadie Roosa, WGBH"
+  - name: "Tormod Vævågen, GluonMedia"
+  - name: "Valentine Charles, Europeana"
+  - name: "Valerie J. Miller, PBS"
+  - name: "Vincent Dabouineau"
+description: "EBUCorePlus is an ontology for media enterprises, developed as an open source project."
+keywords: ["EBUCore+", "EBUCore", "EBU", "broadcasting", "media production", "metadata"]
+domains: [media-and-entertainment]
+originalSources: ["https://github.com/ebu/ebucoreplus"]
+sources:
+  - url: https://raw.githubusercontent.com/ebu/ebucoreplus/v1.0.0/ontology/EBUCorePlus/ebucoreplus.owl
+    name: ebucoreplus.ttl
+    sha256: "3cdffb819a90e78609fad56065c064f27d69cab249141c03a86b402bc0229b66"
+    size: 947147
+  - url: https://creativecommons.org/licenses/by-sa/3.0/legalcode.txt
+    sha256: "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f"
+    size: 22240

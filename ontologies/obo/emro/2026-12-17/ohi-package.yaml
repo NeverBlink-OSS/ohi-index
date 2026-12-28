@@ -1,0 +1,33 @@
+namespace: obo
+name: emro
+version: "2026-12-17"
+previous: "2026-10-15"
+language: owl
+syntax: rdfxml
+roots: [emro.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Emotion Response Ontology (EMRO)"
+authors:
+  - name: "Bill Duncan"
+  - name: "Alexander D. Diehl"
+  - name: "Daniel W. McNeil"
+publishers:
+  - name: "University of Florida College of Dentistry"
+    link: "https://github.com/uflcod"
+contributors:
+  - name: "Damayanthi Jesudas"
+  - name: "Finn Wilson"
+description: "The Emotion Response Ontology represents emotions as behavioral responses."
+keywords: ["EMRO", "Emotion Response Ontology", "emotions", "emotional responses", "feelings", "affect", "health", "OBO"]
+domains: [psychology-and-cognitive-science]
+originalSources: ["https://github.com/uflcod/emotion-response-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/uflcod/emotion-response-ontology/v2026-12-17/emro.owl
+    sha256: "9736ab63ae8b2d46d1c535f418fedcc7e1a51462fe91ac3c83ec45cb2a28ac97"
+    size: 278376
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

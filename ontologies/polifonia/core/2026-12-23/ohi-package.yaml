@@ -1,0 +1,34 @@
+namespace: polifonia
+name: core
+version: "2026-12-23"
+language: owl
+syntax: rdfxml
+roots: [core.owl]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Polifonia Core Ontology"
+authors:
+  - name: "Andrea Poltronieri"
+  - name: "Jacopo de Berardinis"
+  - name: "Nicolas Lazzari"
+  - name: "Valentina Carriero"
+  - name: "Valentina Presutti"
+publishers:
+  - name: "Andrea Poltronieri"
+  - name: "Jacopo de Berardinis"
+  - name: "Nicolas Lazzari"
+  - name: "Valentina Carriero"
+  - name: "Valentina Presutti"
+description: "The Core ontology models general-purpose concepts, relationships and ontology design patterns (e.g. place, time, classification, situation), which are orthogonal to the whole Polifonia ontology network."
+keywords: ["Polifonia", "music", "core ontology", "musical heritage"]
+domains: [arts-and-music]
+originalSources: ["https://github.com/polifonia-project/core-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/polifonia-project/core-ontology/541b1a5708faa4639d311a607669d78e04a24b84/ontology/core.owl
+    sha256: "edd4db8173fa875a36bb3d6555cd41f20906abd983c9e51001054e522cbef6ca"
+    size: 95326
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

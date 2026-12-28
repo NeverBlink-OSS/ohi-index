@@ -1,0 +1,29 @@
+namespace: betweenourworlds
+name: bow
+version: "1.3"
+language: owl
+syntax: turtle
+roots: [bow.ttl]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
+dependencies: []
+title: "Between Our Worlds Ontology"
+authors:
+  - name: "Between Our Worlds"
+    link: "https://betweenourworlds.org/"
+publishers:
+  - name: "Between Our Worlds"
+    link: "https://betweenourworlds.org/"
+description: "The ontology focusses on the concepts of Anime."
+keywords: ["Between Our Worlds", "anime", "series", "episodes", "characters"]
+domains: [media-and-entertainment]
+originalSources: ["https://github.com/BetweenOurWorlds/ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/BetweenOurWorlds/ontology/v1.3/ontology.ttl
+    name: bow.ttl
+    sha256: "948a64860b5073b3147917f6765941c50dae40e4d16895765753b996041ef63f"
+    size: 3726
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

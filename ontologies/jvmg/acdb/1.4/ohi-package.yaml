@@ -1,0 +1,27 @@
+namespace: jvmg
+name: acdb
+version: "1.4"
+language: owl
+syntax: turtle
+roots: [acdb.ttl]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
+dependencies: []
+title: "Anime Characters Database Ontology (ACDB)"
+authors:
+  - name: "Japanese Visual Media Graph"
+publishers:
+  - name: "Japanese Visual Media Graph"
+description: "A metadata vocabulary based on the Anime Characters Database with property names based primarily on the original ACDB exported data tables."
+keywords: ["JVMG", "Japanese Visual Media Graph", "anime", "characters", "Anime Characters Database"]
+domains: [media-and-entertainment]
+originalSources: ["https://zenodo.org/records/5710959"]
+sources:
+  - url: https://zenodo.org/api/records/5710959/files/acdb.ttl/content
+    name: acdb.ttl
+    sha256: "e774f4b001fefdcf5dac29031d79046465cd0cf2748769c9ea00474b7eccf7fe"
+    size: 67466
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

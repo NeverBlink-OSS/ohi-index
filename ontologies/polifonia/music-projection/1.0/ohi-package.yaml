@@ -1,0 +1,30 @@
+namespace: polifonia
+name: music-projection
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [music-projection.owl]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
+dependencies: ["polifonia/core@2026-12-23", "polifonia/music-representation@1.0"]
+title: "Polifonia Music Projection Ontology"
+authors:
+  - name: "Andrea Poltronieri"
+  - name: "Jacopo De Bernardinis"
+  - name: "Nicolas Lazzari"
+publishers:
+  - name: "Andrea Poltronieri"
+  - name: "Jacopo De Bernardinis"
+  - name: "Nicolas Lazzari"
+description: "The Music Projection Ontology allows the formalisation of the musical entities that can be subject of an annotations."
+keywords: ["Polifonia", "music projection", "chords", "notes", "music theory"]
+domains: [arts-and-music]
+originalSources: ["https://github.com/polifonia-project/music-projection-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/polifonia-project/music-projection-ontology/10eecf29c8d61624c4bb4ae9f2edc58b35c07184/ontology/music-projection.owl
+    sha256: "5e2a9fc36f024e266ff032ad4fedfb481e1c18173519a43c7ddeae7b3204c915"
+    size: 84788
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

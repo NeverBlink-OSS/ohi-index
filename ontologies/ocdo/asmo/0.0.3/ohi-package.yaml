@@ -1,0 +1,28 @@
+namespace: ocdo
+name: asmo
+version: "0.0.3"
+language: owl
+syntax: rdfxml
+roots: [asmo.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Atomistic Simulation Methods Ontology (ASMO)"
+authors:
+  - name: "Abril Azocar Guzman"
+    link: "https://orcid.org/0000-0001-7564-7990"
+publishers:
+  - name: "Abril Azocar Guzman"
+    link: "https://orcid.org/0000-0001-7564-7990"
+description: "ASMO is an ontology that aims to define the concepts needed to describe commonly used atomic scale simulation methods, i.e. density functional theory, molecular dynamics, Monte Carlo methods, etc."
+keywords: ["ASMO", "Atomistic Simulation Methods Ontology", "atomistic simulation", "density functional theory", "molecular dynamics", "Monte Carlo methods", "PROV-O", "chemistry", "material science", "nfdi-matwerk", "ontology"]
+domains: [materials, science-and-research]
+originalSources: ["https://github.com/OCDO/asmo"]
+sources:
+  - url: https://raw.githubusercontent.com/OCDO/asmo/v0.3.0/asmo.owl
+    sha256: "5c12a80a1eaeb2d4c990dff0f0fc386449e9c21db3aa885002c4c589615216f7"
+    size: 158161
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

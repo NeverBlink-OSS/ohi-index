@@ -1,0 +1,32 @@
+namespace: obo
+name: apo
+version: "2026-11-30"
+previous: "2026-10-30"
+language: owl
+syntax: rdfxml
+roots: [apo.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Ascomycete Phenotype Ontology (APO)"
+authors:
+  - name: "Saccharomyces Genome Database"
+    link: "https://www.yeastgenome.org/"
+publishers:
+  - name: "Saccharomyces Genome Database"
+    link: "https://www.yeastgenome.org/"
+contributors:
+  - name: "Maria Costanzo"
+  - name: "Suzi Aleksander"
+description: "A structured controlled vocabulary for the phenotypes of Ascomycete fungi."
+keywords: ["APO", "Ascomycete Phenotype Ontology", "fungi", "yeast", "phenotypes", "Saccharomyces Genome Database", "phenotype", "OBO"]
+domains: [organisms-and-anatomy]
+originalSources: ["https://github.com/obophenotype/ascomycete-phenotype-ontology", "http://www.yeastgenome.org"]
+sources:
+  - url: https://raw.githubusercontent.com/obophenotype/ascomycete-phenotype-ontology/v2026-11-30/apo.owl
+    sha256: "e53230107d833030f79a6e158223a70abd0f30fb96119310cdaa3b6c5e8de7d0"
+    size: 716033
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

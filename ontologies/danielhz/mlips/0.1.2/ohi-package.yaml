@@ -1,0 +1,70 @@
+namespace: danielhz
+name: mlips
+version: "0.1.2"
+language: owl
+syntax: rdfxml
+roots: [mlips.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: ["w3c/mls@2016-03", "w3c/prov-o@2013"]
+title: "Ontology for Machine Learning Interatomic Potentials (MLIPs)"
+authors:
+  - name: "Daniel Hernández"
+    link: "https://orcid.org/0000-0002-7896-0875"
+  - name: "Jong Hyun Jung"
+    link: "https://orcid.org/0000-0002-2409-975X"
+  - name: "Yuji Ikeda"
+    link: "https://orcid.org/0000-0001-9176-3270"
+  - name: "Yongliang Ou"
+    link: "https://orcid.org/0000-0003-1486-1197"
+  - name: "Pranav Kumar"
+    link: "https://orcid.org/0000-0002-3661-5870"
+  - name: "Tom Schächtel"
+  - name: "Wenchuan Liu"
+  - name: "Xin Li"
+    link: "https://orcid.org/0009-0003-3860-8388"
+  - name: "Xi Zhang"
+  - name: "Xiang Xu"
+  - name: "Lifang Zhu"
+  - name: "Fritz Körmann"
+    link: "https://orcid.org/0000-0003-3050-6291"
+  - name: "Steffen Staab"
+    link: "https://orcid.org/0000-0002-0780-4154"
+  - name: "Blazej Grabowski"
+    link: "https://orcid.org/0000-0003-4281-5665"
+publishers:
+  - name: "Daniel Hernández"
+    link: "https://orcid.org/0000-0002-7896-0875"
+  - name: "Jong Hyun Jung"
+    link: "https://orcid.org/0000-0002-2409-975X"
+  - name: "Yuji Ikeda"
+    link: "https://orcid.org/0000-0001-9176-3270"
+  - name: "Yongliang Ou"
+    link: "https://orcid.org/0000-0003-1486-1197"
+  - name: "Pranav Kumar"
+    link: "https://orcid.org/0000-0002-3661-5870"
+  - name: "Tom Schächtel"
+  - name: "Wenchuan Liu"
+  - name: "Xin Li"
+    link: "https://orcid.org/0009-0003-3860-8388"
+  - name: "Xi Zhang"
+  - name: "Xiang Xu"
+  - name: "Lifang Zhu"
+  - name: "Fritz Körmann"
+    link: "https://orcid.org/0000-0003-3050-6291"
+  - name: "Steffen Staab"
+    link: "https://orcid.org/0000-0002-0780-4154"
+  - name: "Blazej Grabowski"
+    link: "https://orcid.org/0000-0003-4281-5665"
+description: "An OWL ontology capturing the concepts needed to describe machine learning interatomic potentials: algorithm families, hyperparameters, training datasets with DFT provenance, and published benchmarks."
+keywords: ["MLIPs", "machine learning interatomic potentials", "interatomic potentials", "DFT", "molecular simulation", "benchmarks", "ontology"]
+domains: [materials, artificial-intelligence]
+originalSources: ["https://github.com/danielhz/mlips-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/danielhz/mlips-ontology/v0.1.2/artifacts/ontology/mlips.owl
+    sha256: "e4368149f2c7d3fd153287eb0a4f9fb5c66d933c4eb365f41a0fcfe729c968ec"
+    size: 113291
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

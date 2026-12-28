@@ -1,0 +1,31 @@
+namespace: obo
+name: rs
+version: "2026-12-05"
+previous: "2026-10-31"
+language: owl
+syntax: rdfxml
+roots: [rs.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Rat Strain Ontology (RS)"
+authors:
+  - name: "Rajni Nigam"
+  - name: "Shur-Jen Wang"
+  - name: "Victoria Petri"
+publishers:
+  - name: "Rat Genome Database"
+    link: "https://rgd.mcw.edu/"
+description: "Ontology of rat strains."
+keywords: ["RS", "Rat Strain Ontology", "rat strains", "laboratory rats", "Rat Genome Database", "organisms", "OBO"]
+domains: [organisms-and-anatomy]
+originalSources: ["http://rgd.mcw.edu/rgdweb/search/strains.html", "https://github.com/rat-genome-database/RS-Rat-Strain-Ontology"]
+sources:
+  - url: https://download.rgd.mcw.edu/ontology/rat_strain/rat_strain.owl
+    name: rs.owl
+    sha256: "dd1772bcae88ba0290ef5da7373de79015e57ad8a1440d79834dff7d6eb6a7ac"
+    size: 5717145
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

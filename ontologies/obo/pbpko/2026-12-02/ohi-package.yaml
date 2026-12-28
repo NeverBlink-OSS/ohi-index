@@ -1,0 +1,33 @@
+namespace: obo
+name: pbpko
+version: "2026-12-02"
+previous: "2026-07-15"
+language: owl
+syntax: rdfxml
+roots: [pbpko.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Physiologically Based Pharmacokinetic Ontology (PBPKO)"
+authors:
+  - name: "Shubh Sharma"
+  - name: "Saurav Kumar"
+  - name: "Vikas Kumar"
+  - name: "Deepika Deepika"
+  - name: "Panče Panov"
+  - name: "Johannes Kruisselbrink"
+publishers:
+  - name: "InSilicoVida Research Lab"
+    link: "https://github.com/InSilicoVida-Research-Lab"
+description: "An ontology for modeling and understanding of pharmacokinetics in biological systems."
+keywords: ["PBPKO", "PBPK", "physiologically based pharmacokinetic models", "pharmacokinetics", "toxicokinetics", "chemistry and biochemistry", "OBO"]
+domains: [health-and-medicine, chemistry]
+originalSources: ["https://github.com/InSilicoVida-Research-Lab/pbpko"]
+sources:
+  - url: https://raw.githubusercontent.com/InSilicoVida-Research-Lab/pbpko/v2026-12-02/pbpko.owl
+    sha256: "4af216b2020604e364d33c92ef92580fae60141e33c5e629873f2255ba188a44"
+    size: 2227082
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657
