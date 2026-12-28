@@ -1,0 +1,30 @@
+namespace: polifonia
+name: music-instrument
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [music-instrument.owl]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
+dependencies: ["beniculturali/arco-location@1.2", "polifonia/core@2026-12-23", "polifonia/music-meta@1.0"]
+title: "Polifonia Music Instrument Ontology"
+authors:
+  - name: "Jacopo de Berardinis"
+  - name: "Valentina Carriero"
+  - name: "Valentina Presutti"
+publishers:
+  - name: "Jacopo de Berardinis"
+  - name: "Valentina Carriero"
+  - name: "Valentina Presutti"
+description: "This ontology describes musical instruments as mediums of performance and their technical properties."
+keywords: ["Polifonia", "musical instruments", "instrument classification", "music"]
+domains: [arts-and-music]
+originalSources: ["https://github.com/polifonia-project/music-instrument-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/polifonia-project/music-instrument-ontology/e6042318f86fa2a869f14d6eb3aad9576959d8f6/ontology/music-instrument.owl
+    sha256: "5c78ae15489d76107174518ca89c315430fbfb83b7b693c0164a505042e29460"
+    size: 10962
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

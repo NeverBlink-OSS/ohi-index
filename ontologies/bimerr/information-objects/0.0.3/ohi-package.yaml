@@ -1,0 +1,29 @@
+namespace: bimerr
+name: information-objects
+version: "0.0.3"
+language: owl
+syntax: turtle
+roots: [information-objects.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "BIMERR Information Objects Ontology"
+authors:
+  - name: "María Poveda-Villalón"
+  - name: "Serge Chávez-Feria"
+publishers:
+  - name: "Ontology Engineering Group, Universidad Politécnica de Madrid"
+    link: "https://oeg.fi.upm.es/"
+description: "An ontology for the description of information objects."
+keywords: ["BIMERR", "Information Objects", "information objects", "documents", "building information", "renovation", "computer science", "digital planning and construction", "fid baudigital", "nfdi4ing"]
+domains: [built-environment, data-and-metadata]
+originalSources: ["https://bimerr.iot.linkeddata.es/def/information-objects/", "https://github.com/oeg-upm/bimerr-information-objects"]
+sources:
+  - url: https://raw.githubusercontent.com/oeg-upm/bimerr-information-objects/70809d5eb9634488c42bea87e1b0014f45dfc539/ontology/io.ttl
+    name: information-objects.ttl
+    sha256: "cc1d5b7b59fd969584ec0b996d8f0c2ade7897535154e950971858190eaf567a"
+    size: 9261
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,27 @@
+namespace: lotro
+name: lotro
+version: "2026-12-23"
+language: owl
+syntax: rdfxml
+roots: [lotro.owl]
+licensing:
+  - name: CC-BY-2.0
+    file: legalcode.txt
+dependencies: []
+title: "The Lord of the Rings Ontology (LOTRO)"
+authors:
+  - name: "Davide Apolloni"
+  - name: "Alessandra Auddino"
+  - name: "Hizkiel Mitiku"
+publishers:
+  - name: "LOTRO"
+    link: "https://github.com/Lotro"
+description: "We chose to create a knowledge graph that connects some of the characters of the The Lord of the Rings - The Fellowship of the Ring, analyzing their relationships and the etymology of their names."
+keywords: ["LOTRO", "The Lord of the Rings", "The Fellowship of the Ring", "Tolkien", "fiction", "characters", "name etymology"]
+domains: [media-and-entertainment]
+originalSources: ["https://lotro.github.io/LOTRO%20webiste/index.html", "https://github.com/Lotro/lotro.github.io"]
+sources:
+  - url: https://raw.githubusercontent.com/Lotro/lotro.github.io/06b7ba58c7f58628024d4f44e62f2854aa5a6e86/LOTRORDFXML.owl
+    name: lotro.owl
+    sha256: "0da5ed94a09f31cf66df2e1f3060ff8a6c7b0ea5fbadeba73da231d814fe1e00"
+    size: 85926

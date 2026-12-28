@@ -1,0 +1,25 @@
+namespace: obo
+name: peco
+version: "2025-12-02"
+language: owl
+syntax: turtle
+roots: [peco.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE
+dependencies: []
+title: "Plant Experimental Conditions Ontology (PECO)"
+authors:
+  - name: "The Planteome Project"
+    link: "http://www.planteome.org/"
+publishers:
+  - name: "The Planteome Project"
+    link: "http://www.planteome.org/"
+description: "A structured, controlled vocabulary which describes the treatments, growing conditions, and/or study types used in plant biology experiments."
+keywords: ["PECO", "Plant Experimental Conditions Ontology", "plant biology", "growing conditions", "treatments", "Planteome", "investigations", "experimental conditions", "OBO"]
+domains: [agriculture-and-food, science-and-research]
+originalSources: ["https://github.com/Planteome/plant-experimental-conditions-ontology", "http://planteome.org/"]
+sources:
+  - url: https://github.com/Planteome/plant-experimental-conditions-ontology/blob/a2d50163cad0b6a55f956de30d91b0f11815029d/LICENSE
+    sha256: "f5b745ef98087f531e719ee8ca6a96809444573ecc7173c6fa68eaad39b3cc3f"
+    size: 18658

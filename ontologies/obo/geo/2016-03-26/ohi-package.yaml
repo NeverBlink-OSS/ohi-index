@@ -1,0 +1,30 @@
+namespace: obo
+name: geo
+version: "2016-03-26"
+language: owl
+syntax: rdfxml
+roots: [geo.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: ["bfo/bfo-classes-only@2026-11-30", "obo/ro-core@2026-09-04"]
+title: "Geographical Entity Ontology (GEO)"
+authors:
+  - name: "William R. Hogan"
+publishers:
+  - name: "William R. Hogan"
+contributors:
+  - name: "Amanda Hicks"
+  - name: "Katrina M. Donovan"
+  - name: "Mathias Brochhausen"
+description: "An ontology of geographical entities."
+keywords: ["GEO", "Geographical Entity Ontology", "geographical entities", "countries", "administrative regions", "places", "environment", "OBO"]
+domains: [geography-and-places]
+originalSources: ["https://github.com/ufbmi/geographical-entity-ontology", "https://github.com/ufbmi/geographical-entity-ontology/wiki"]
+sources:
+  - url: https://raw.githubusercontent.com/ufbmi/geographical-entity-ontology/2b3a51d968390fcf97b680d114f922066c208f98/geo.owl
+    sha256: "2727d7d1f470353e44f81f90aa7a6ba4bbdff1e06431bdaa9ef317ce4c4ae822"
+    size: 114557
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

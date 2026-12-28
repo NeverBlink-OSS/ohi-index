@@ -1,0 +1,28 @@
+namespace: digitalconstruction
+name: agents
+version: "0.5"
+language: owl
+syntax: turtle
+roots: [agents.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: ["digitalconstruction/processes@0.5"]
+title: "Digital Construction Agents"
+authors:
+  - name: "Seppo Törmä"
+  - name: "Yuan Zheng"
+publishers:
+  - name: "Seppo Törmä"
+  - name: "Yuan Zheng"
+description: "Agents ontology formalize the the representation of the actors and stakeholders over the construction lifecycle, to support data sharing of the social, organizational and contractural relations."
+keywords: ["Digital Construction", "DiCon", "actors", "stakeholders", "organizations", "contracts", "construction"]
+domains: [built-environment, people-and-organizations]
+originalSources: ["https://github.com/digitalconstruction/Agents"]
+sources:
+  - url: https://raw.githubusercontent.com/digitalconstruction/Agents/7740f8142998ec6fb7cc63514fd80300ad7395e4/v/0.5/agents.ttl
+    sha256: "70c12bef50a2ab6c19fc5dbc9a42b9a674a7e3157b24aec27f9605890bd08394"
+    size: 27202
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

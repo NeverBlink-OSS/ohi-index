@@ -1,0 +1,30 @@
+namespace: movielabs
+name: cw
+version: "2.0"
+previous: "1.2"
+language: owl
+syntax: turtle
+roots: [cw.ttl]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
+dependencies: ["w3c/skos@2009", "movielabs/omc@2.0"]
+title: "OMC Creative Works (CW)"
+authors:
+  - name: "Motion Picture Laboratories, Inc. (MovieLabs)"
+    link: "https://movielabs.com/"
+publishers:
+  - name: "Motion Picture Laboratories, Inc. (MovieLabs)"
+    link: "https://movielabs.com/"
+description: "The Creative Works (CW) module of MovieLabs' Ontology for Media Creation (OMC), in RDF."
+keywords: ["OMC", "Creative Works", "MovieLabs", "film", "television", "titles"]
+domains: [media-and-entertainment]
+originalSources: ["https://github.com/MovieLabs/OMC"]
+sources:
+  - url: https://raw.githubusercontent.com/MovieLabs/OMC/v2.0-release-1/OMC-RDF/CreativeWorks-CW/cw_v2.0.ttl
+    name: cw.ttl
+    sha256: "db794f3609656bd2533436243ec07ba645f6c36a4c100b1c9af5a46038133692"
+    size: 20825
+  - url: https://github.com/MovieLabs/OMC/blob/412b578a8008506f6edf3f4f4ee89c86061ae2fd/LICENSE
+    sha256: "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    size: 11357

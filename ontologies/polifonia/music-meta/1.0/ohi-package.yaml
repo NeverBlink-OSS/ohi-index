@@ -1,0 +1,35 @@
+namespace: polifonia
+name: music-meta
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [music-meta.owl]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
+dependencies: ["polifonia/core@2026-12-23"]
+title: "Polifonia Music Meta Ontology"
+authors:
+  - name: "Andrea Poltronieri"
+  - name: "Jacopo de Berardinis"
+  - name: "Nicolas Lazzari"
+  - name: "Valentina Carriero"
+  - name: "Valentina Presutti"
+publishers:
+  - name: "Andrea Poltronieri"
+  - name: "Jacopo de Berardinis"
+  - name: "Nicolas Lazzari"
+  - name: "Valentina Carriero"
+  - name: "Valentina Presutti"
+description: "The Music Meta ontology is a rich and flexible semantic model to describe music metadata related to artists, compositions, performances, recordings, and links."
+keywords: ["Polifonia", "music metadata", "musical works", "performances", "recordings"]
+domains: [arts-and-music]
+originalSources: ["https://github.com/polifonia-project/music-meta-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/polifonia-project/music-meta-ontology/cba2971a22d356e441d9fa6a08bac98f6a4d70e8/ontology/musicmeta.owl
+    name: music-meta.owl
+    sha256: "a9181df40f48142be058774d21872e5618ac2410738fd627604a659237b7970f"
+    size: 148285
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

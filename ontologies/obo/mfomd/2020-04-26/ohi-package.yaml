@@ -1,0 +1,29 @@
+namespace: obo
+name: mfomd
+version: "2020-04-26"
+language: owl
+syntax: turtle
+roots: [mfomd.ttl]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
+dependencies: ["obo/mf@2025-07-08", "obo/ogms@2021-08-19"]
+title: "Mental Disease Ontology (MFOMD)"
+authors:
+  - name: "Janna Hastings"
+    link: "https://github.com/jannahastings"
+publishers:
+  - name: "Janna Hastings"
+    link: "https://github.com/jannahastings"
+contributors:
+  - name: "Barry Smith"
+  - name: "Jeanette Alicia Chacón Candia"
+  - name: "Mark Jensen"
+description: "An ontology to describe and classify mental diseases such as schizophrenia, annotated with DSM-IV and ICD codes where applicable."
+keywords: ["MFOMD", "Mental Disease Ontology", "mental disorders", "mental diseases", "psychiatry", "DSM", "ICD", "health", "OBO"]
+domains: [health-and-medicine, psychology-and-cognitive-science]
+originalSources: ["https://github.com/jannahastings/mental-functioning-ontology"]
+sources:
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

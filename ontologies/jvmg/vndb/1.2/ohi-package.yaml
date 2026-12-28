@@ -1,0 +1,27 @@
+namespace: jvmg
+name: vndb
+version: "1.2"
+language: owl
+syntax: turtle
+roots: [vndb.ttl]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
+dependencies: []
+title: "Visual Novel Database Ontology (VNDB)"
+authors:
+  - name: "Japanese Visual Media Graph"
+publishers:
+  - name: "Japanese Visual Media Graph"
+description: "A metadata vocabulary based on the Visual Novel Database with property names based primarily on the original VNDB exported data."
+keywords: ["JVMG", "Japanese Visual Media Graph", "visual novels", "video games", "VNDB"]
+domains: [media-and-entertainment]
+originalSources: ["https://zenodo.org/records/5506936"]
+sources:
+  - url: https://zenodo.org/api/records/5506936/files/vndb.ttl/content
+    name: vndb.ttl
+    sha256: "ee36f51119122f9bb6ee336682ee1628e1abcf4973e5dd1aaeec4f082721cf2f"
+    size: 55514
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

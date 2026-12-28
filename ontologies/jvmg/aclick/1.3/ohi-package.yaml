@@ -1,0 +1,27 @@
+namespace: jvmg
+name: aclick
+version: "1.3"
+language: owl
+syntax: turtle
+roots: [aclick.ttl]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
+dependencies: []
+title: "AnimeClick.it Ontology"
+authors:
+  - name: "Japanese Visual Media Graph"
+publishers:
+  - name: "Japanese Visual Media Graph"
+description: "A metadata vocabulary based on AnimeClick.it, with property names based primarily on the original data."
+keywords: ["JVMG", "Japanese Visual Media Graph", "anime", "manga", "AnimeClick"]
+domains: [media-and-entertainment]
+originalSources: ["https://zenodo.org/records/5508683"]
+sources:
+  - url: https://zenodo.org/api/records/5508683/files/aclick.ttl/content
+    name: aclick.ttl
+    sha256: "93b59367a776719808a59851fc6d38a9b4c6ea4cd810dca75252201c2bedad25"
+    size: 56180
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

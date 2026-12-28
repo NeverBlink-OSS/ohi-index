@@ -1,0 +1,31 @@
+namespace: polifonia
+name: algorithm-pattern
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [algorithm-pattern.owl]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Polifonia Algorithm Ontology Design Pattern (Algorithm ODP)"
+authors:
+  - name: "Nicolas Lazzari"
+  - name: "Jacopo de Berardinis"
+  - name: "Andrea Poltronieri"
+publishers:
+  - name: "Nicolas Lazzari"
+  - name: "Jacopo de Berardinis"
+  - name: "Andrea Poltronieri"
+description: "The Algorithm Ontology Design Pattern (ODP) describe computational procedures and their relationships, their parametrisation, metadata, and relationships with input and output data."
+keywords: ["Polifonia", "algorithms", "ontology design patterns", "computational procedures", "parameters", "input and output data"]
+domains: [arts-and-music, software-and-computing]
+originalSources: ["https://github.com/polifonia-project/music-algorithm-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/polifonia-project/music-algorithm-ontology/f9cd7b61c68f9efba375d8c537dfbbffd8d517b0/ontology/algorithm-odp.owl
+    name: algorithm-pattern.owl
+    sha256: "8e60b23a249687c7747ce7bfa1146e9e046ea2d00c3e603a63af0031f60ca329"
+    size: 23677
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

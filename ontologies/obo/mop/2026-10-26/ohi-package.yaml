@@ -1,0 +1,31 @@
+namespace: obo
+name: mop
+version: "2026-10-26"
+previous: "2022-05-11"
+language: owl
+syntax: rdfxml
+roots: [mop.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Molecular Process Ontology (MOP)"
+authors:
+  - name: "Colin Batchelor"
+publishers:
+  - name: "Royal Society of Chemistry"
+    link: "https://www.rsc.org/"
+contributors:
+  - name: "Philip Strömert"
+  - name: "Noura Rayya"
+description: "Processes at the molecular level."
+keywords: ["MOP", "Molecular Process Ontology", "molecular processes", "chemical reactions", "methylation", "cyclization", "chemistry and biochemistry", "OBO"]
+domains: [chemistry]
+originalSources: ["https://github.com/rsc-ontology/rxno", "https://github.com/rsc-ontology/mop"]
+sources:
+  - url: https://raw.githubusercontent.com/rsc-ontology/mop/v2026-10-26/mop.owl
+    sha256: "246d2099a259f9968e2f8f64517b8085ed503eafa8c6dbe1ffe073ca5a6da6c4"
+    size: 4173459
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

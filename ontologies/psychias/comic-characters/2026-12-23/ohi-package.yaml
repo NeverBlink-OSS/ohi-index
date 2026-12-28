@@ -1,0 +1,29 @@
+namespace: psychias
+name: comic-characters
+version: "2026-12-23"
+language: owl
+syntax: turtle
+roots: [comic-characters.ttl]
+licensing:
+  - name: MIT
+    file: LICENSE
+dependencies: []
+title: "Comic Characters Ontology"
+authors:
+  - name: "stelios.psychias"
+    link: "https://psychias.github.io/"
+publishers:
+  - name: "stelios.psychias"
+    link: "https://psychias.github.io/"
+description: "Developing a comprehensive ontology for comic book characters, their appearances in comics, the species they belong to, and the publishers involved."
+keywords: ["comics", "comic characters", "superheroes", "publishers", "fiction"]
+domains: [media-and-entertainment]
+originalSources: ["https://github.com/psychias/comics_ontologies"]
+sources:
+  - url: https://raw.githubusercontent.com/psychias/comics_ontologies/df7a7716ca5788aa451ca73c1704ee373077e86a/comicChar.owl
+    name: comic-characters.ttl
+    sha256: "9b56c2c590941ed6a071122ed3d0790cf093abf2337a19a51a7cb6c8caccbada"
+    size: 7672
+  - url: https://github.com/psychias/comics_ontologies/blob/df7a7716ca5788aa451ca73c1704ee373077e86a/LICENSE
+    sha256: "7985a8df31406ee9519119114674cdd1161ccb06ff099b55c171b196b23f8c68"
+    size: 1073

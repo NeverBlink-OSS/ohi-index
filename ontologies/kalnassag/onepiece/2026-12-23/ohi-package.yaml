@@ -1,0 +1,29 @@
+namespace: kalnassag
+name: onepiece
+version: "2026-12-23"
+language: owl
+syntax: turtle
+roots: [onepiece.ttl]
+licensing:
+  - name: MIT
+    file: LICENSE
+dependencies: []
+title: "One Piece World Ontology"
+authors:
+  - name: "Kareem"
+    link: "https://github.com/kalnassag"
+publishers:
+  - name: "Kareem"
+    link: "https://github.com/kalnassag"
+description: "This is a ontology representing the world of One Piece, including characters, locations, devil fruits, and other relevant entities."
+keywords: ["One Piece", "manga", "anime", "fiction", "characters", "pirates"]
+domains: [media-and-entertainment]
+originalSources: ["https://github.com/kalnassag/one-piece-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/kalnassag/one-piece-ontology/ee973b66e34bea9e86aa23d13ccdd59707361e34/ontology/onepiece-ontology.ttl
+    name: onepiece.ttl
+    sha256: "023fde4fd5490d8c167641986ab99211b8dbf3de9e606c602ff3109d018b6def"
+    size: 15583
+  - url: https://github.com/kalnassag/one-piece-ontology/blob/ee973b66e34bea9e86aa23d13ccdd59707361e34/LICENSE
+    sha256: "4e717215231bce9a978e0a8209275a60c270c17f0270367bef6b9e11c4a02018"
+    size: 1072

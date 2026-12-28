@@ -1,0 +1,30 @@
+namespace: digitalconstruction
+name: occupancy
+version: "0.5"
+language: owl
+syntax: turtle
+roots: [occupancy.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: ["digitalconstruction/information@0.5"]
+title: "Digital Construction Occupancy"
+authors:
+  - name: "Kostas Tsatsakis"
+  - name: "Spiros Kousouris"
+publishers:
+  - name: "Kostas Tsatsakis"
+  - name: "Spiros Kousouris"
+contributors:
+  - name: "Seppo Törmä"
+description: "Digital Construction Occupancy ontology represents those aspects of construction and renovation projects that concern the comfort, safety and health of occupants, including visual and thermal comfort, indoor air quality and building acoustics, as well as related sensor observations."
+keywords: ["Digital Construction", "DiCon", "occupant comfort", "indoor air quality", "thermal comfort", "building acoustics", "renovation", "civil engineering", "digital planning and construction", "digitalconstruction", "fid baudigital", "nfdi4ing", "ontology"]
+domains: [built-environment, health-and-medicine]
+originalSources: ["https://github.com/digitalconstruction/Occupancy"]
+sources:
+  - url: https://raw.githubusercontent.com/digitalconstruction/Occupancy/f9b1aa43b886797c3d457e1b1f4055cc15bb7ac1/v/0.5/occupancy.ttl
+    sha256: "fa7e971b71a89054168ba03007537936d5d872ab05c8c104bed4832ed0585bb4"
+    size: 30882
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

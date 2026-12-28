@@ -1,0 +1,30 @@
+namespace: polifonia
+name: cometa
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [cometa.owl]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
+dependencies: ["polifonia/music-meta@1.0"]
+title: "Polifonia CoMeta Ontology"
+authors:
+  - name: "Andrea Poltronieri"
+  - name: "Jacopo de Berardinis"
+  - name: "Nicolas Lazzari"
+publishers:
+  - name: "Andrea Poltronieri"
+  - name: "Jacopo de Berardinis"
+  - name: "Nicolas Lazzari"
+description: "An extension of Music Meta to describe the metadata of music collections, corpora, containers, or simply music datasets."
+keywords: ["Polifonia", "CoMeta", "music corpora", "metadata", "music collections"]
+domains: [arts-and-music]
+originalSources: ["https://github.com/polifonia-project/cometa-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/polifonia-project/cometa-ontology/3aa3543a52e96526ee348d6d19f61b366b935cd6/ontology/cometa.owl
+    sha256: "61e7386d75e02f6e8bea11d00d37abc9d99aad2a2f26e03db3dd7041d75232c4"
+    size: 39154
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

@@ -1,0 +1,37 @@
+namespace: obo
+name: dideo
+version: "2023-10-16"
+previous: "2017-11-17"
+language: owl
+syntax: rdfxml
+roots: [dideo.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: ["bfo/bfo-classes-only@2026-11-30", "obo/iao-merged@2017-03-24", "obo/ro-core@2026-09-04"]
+title: "Drug-drug Interaction and Drug-drug Interaction Evidence Ontology (DIDEO)"
+authors:
+  - name: "Mathias Brochhausen"
+publishers:
+  - name: "DIDEO"
+    link: "https://github.com/DIDEO"
+contributors:
+  - name: "Anuj Shah"
+  - name: "Dan Malone"
+  - name: "Jessica Tay-Sontheimer"
+  - name: "Jingjing Yu"
+  - name: "Jodi Schneider"
+  - name: "Philip E. Empey"
+  - name: "Richard D. Boyce"
+  - name: "William R. Hogan"
+description: "DIDEO represents potential drug-drug interactions and their evidence in a realism-based approach."
+keywords: ["DIDEO", "drug-drug interactions", "drug interaction evidence", "pharmacology", "pharmacokinetics", "chemistry and biochemistry", "OBO"]
+domains: [health-and-medicine, chemistry]
+originalSources: ["http://ifomis.org/bfo", "https://github.com/DIDEO/DIDEO", "https://bioportal.bioontology.org/ontologies/DIDEO"]
+sources:
+  - url: https://raw.githubusercontent.com/DIDEO/DIDEO/2023-10-16/dideo.owl
+    sha256: "1f4da6b6183d897f972890fac672ef637234da6749ba4db233887439ce59ee1b"
+    size: 991464
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

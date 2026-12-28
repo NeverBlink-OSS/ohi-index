@@ -1,0 +1,30 @@
+namespace: obo
+name: pw
+version: "2026-11-14"
+previous: "2026-05-16"
+language: owl
+syntax: rdfxml
+roots: [pw.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Pathway Ontology (PW)"
+authors:
+  - name: "G. Thomas Hayman"
+  - name: "Victoria Petri"
+publishers:
+  - name: "Rat Genome Database"
+    link: "https://rgd.mcw.edu/"
+description: "A controlled vocabulary for annotating gene products to pathways."
+keywords: ["PW", "Pathway Ontology", "biological pathways", "metabolic pathways", "signaling pathways", "Rat Genome Database", "biological systems", "biological process", "OBO"]
+domains: [molecular-and-cell-biology]
+originalSources: ["http://rgd.mcw.edu/rgdweb/ontology/search.html", "https://github.com/rat-genome-database/PW-Pathway-Ontology"]
+sources:
+  - url: https://download.rgd.mcw.edu/ontology/pathway/pathway.owl
+    name: pw.owl
+    sha256: "cc29cab1fbe52e09a177c8916e751bf8602f7ad06aec4e85ed8859b16aa11102"
+    size: 5404458
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

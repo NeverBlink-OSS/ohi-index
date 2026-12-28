@@ -1,0 +1,29 @@
+namespace: doremus
+name: mus
+version: "2026-12-23"
+language: owl
+syntax: turtle
+roots: [mus.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: ["erlangen-crm/efrbroo@2026-12-23", "w3c/skos@2009"]
+title: "DOREMUS Ontology"
+authors:
+  - name: "DOREMUS ANR Project"
+    link: "http://www.doremus.org/"
+publishers:
+  - name: "DOREMUS ANR Project"
+    link: "http://www.doremus.org/"
+description: "DOREMUS is an extension of the FRBRoo model for describing the music."
+keywords: ["DOREMUS", "music", "musical works", "music catalogs", "classical music", "performances", "FRBRoo"]
+domains: [arts-and-music]
+originalSources: ["https://github.com/DOREMUS-ANR/doremus-ontology", "http://www.doremus.org/"]
+sources:
+  - url: https://raw.githubusercontent.com/DOREMUS-ANR/doremus-ontology/8b1cc24926d583c65faf28808a96e6b99dfd54ae/doremus.ttl
+    name: mus.ttl
+    sha256: "a70b12ca3a3bd93c3e2e9a2da39f2e2e73135173be25081e51e1a5512eb8fc1b"
+    size: 172108
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

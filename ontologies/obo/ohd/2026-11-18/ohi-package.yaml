@@ -1,0 +1,57 @@
+namespace: obo
+name: ohd
+version: "2026-11-18"
+previous: "2026-10-01"
+language: owl
+syntax: rdfxml
+roots: [ohd.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Oral Health and Disease Ontology (OHD)"
+authors:
+  - name: "Matthew Diller"
+    link: "https://github.com/dillerm"
+  - name: "Nivedita Dutta"
+    link: "https://orcid.org/0000-0001-6424-4096"
+  - name: "Alexander D. Diehl"
+    link: "https://orcid.org/0000-0001-9990-8331"
+  - name: "Titus Schleyer"
+    link: "https://orcid.org/0000-0003-1829-971X"
+  - name: "Finn Wilson"
+    link: "https://orcid.org/0009-0002-7282-0836"
+  - name: "Ava Cunningham"
+    link: "https://orcid.org/0009-0003-5583-4731"
+  - name: "Ram A. N. R. Challa"
+    link: "https://orcid.org/0009-0003-7246-1252"
+  - name: "Gopikrishnan M Chandrasekharan"
+    link: "https://orcid.org/0009-0006-7251-3026"
+  - name: "Elena Milivinti"
+    link: "https://orcid.org/0009-0008-1739-5105"
+  - name: "Amit Acharya"
+  - name: "Carlo Torniai"
+  - name: "Dan Caplan"
+  - name: "Mei Song"
+  - name: "Melissa Haendel"
+  - name: "Pedro Hernandez Cott"
+  - name: "Alan Ruttenberg"
+    link: "https://orcid.org/0000-0002-1604-3078"
+publishers:
+  - name: "Oral Health and Disease Ontologies"
+    link: "https://github.com/oral-health-and-disease-ontologies"
+contributors:
+  - name: "Nivedita Dutta (Chowdhury)"
+  - name: "Ava E. Cunningham"
+  - name: "Ram A.N.R. Challa"
+description: "The Oral Health and Disease Ontology is used for representing the diagnosis and treatment of dental maladies."
+keywords: ["OHD", "Oral Health and Disease Ontology", "dentistry", "oral health", "dental diseases", "dental records", "health", "OBO"]
+domains: [health-and-medicine]
+originalSources: ["https://github.com/oral-health-and-disease-ontologies/ohd-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/oral-health-and-disease-ontologies/ohd-ontology/v2026-11-18/ohd.owl
+    sha256: "f1daaa3ade396f017765ed8bedfb4a49f9f32e9ba42a5ae06917aaa03a09e97b"
+    size: 4085276
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

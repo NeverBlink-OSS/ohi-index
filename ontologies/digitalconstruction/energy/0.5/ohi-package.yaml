@@ -1,0 +1,27 @@
+namespace: digitalconstruction
+name: energy
+version: "0.5"
+language: owl
+syntax: turtle
+roots: [energy.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: ["digitalconstruction/information@0.5"]
+title: "Digital Construction Energy"
+authors:
+  - name: "Kostas Tsatsakis"
+  - name: "Spiros Kousouris"
+publishers:
+  - name: "SUITE5"
+description: "An ontology for energy systems and energy efficiency in the construction and renovation domain."
+keywords: ["Digital Construction", "DiCon", "energy systems", "energy efficiency", "construction", "renovation", "civil engineering", "digital planning and construction", "digitalconstruction", "fid baudigital", "nfdi4energy", "nfdi4ing", "ontology"]
+domains: [built-environment, energy]
+originalSources: ["https://github.com/digitalconstruction/Energy"]
+sources:
+  - url: https://raw.githubusercontent.com/digitalconstruction/Energy/0e73ca50f5e877042e588d627361f702aa181968/v/0.5/energy.ttl
+    sha256: "75e29fa2d63a59fa3d66945d3f237a48166b5491fedd455e1383220346916398"
+    size: 61434
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

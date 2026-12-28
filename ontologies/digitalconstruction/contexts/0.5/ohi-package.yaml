@@ -1,0 +1,28 @@
+namespace: digitalconstruction
+name: contexts
+version: "0.5"
+language: owl
+syntax: turtle
+roots: [contexts.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Digital Construction Contexts"
+authors:
+  - name: "Seppo Törmä"
+  - name: "Yuan Zheng"
+publishers:
+  - name: "Seppo Törmä"
+  - name: "Yuan Zheng"
+description: "Context ontology provides the basic representation mechanisms for multi-context information in contruction and renovation projects."
+keywords: ["Digital Construction", "DiCon", "contexts", "multi-context information", "construction"]
+domains: [built-environment, knowledge-representation]
+originalSources: ["https://github.com/digitalconstruction/Contexts"]
+sources:
+  - url: https://raw.githubusercontent.com/digitalconstruction/Contexts/f83743e7f5894bf8c65494a9afc9ddd3e482cbde/v/0.5/contexts.ttl
+    sha256: "8ac23ebd0dd69bf5299fe519a16f8962f4fb60907a3c30ac4cc1073caf29e300"
+    size: 13005
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

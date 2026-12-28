@@ -1,0 +1,25 @@
+namespace: obo
+name: to
+version: "2026-01-14"
+language: owl
+syntax: turtle
+roots: [to.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: ["obo/po@2026-01-09"]
+title: "Plant Trait Ontology (TO)"
+authors:
+  - name: "The Planteome Project"
+    link: "http://www.planteome.org/"
+publishers:
+  - name: "The Planteome Project"
+    link: "http://www.planteome.org/"
+description: "A controlled vocabulary to describe phenotypic traits in plants."
+keywords: ["TO", "Plant Trait Ontology", "plant traits", "phenotypes", "crop traits", "Planteome", "phenotype", "OBO"]
+domains: [organisms-and-anatomy, agriculture-and-food]
+originalSources: ["https://github.com/Planteome/plant-trait-ontology", "http://browser.planteome.org/amigo"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

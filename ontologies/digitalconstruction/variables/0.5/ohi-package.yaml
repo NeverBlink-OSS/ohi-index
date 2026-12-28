@@ -1,0 +1,26 @@
+namespace: digitalconstruction
+name: variables
+version: "0.5"
+language: owl
+syntax: turtle
+roots: [variables.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Digital Construction Variables"
+authors:
+  - name: "Seppo Törmä"
+publishers:
+  - name: "Seppo Törmä"
+description: "The objectified property representation is orthogonal to the other definitions in the ontologies: any property can be objectified and consequently be subject of constraints."
+keywords: ["Digital Construction", "DiCon", "objectified properties", "variables", "constraints", "construction"]
+domains: [built-environment, knowledge-representation]
+originalSources: ["https://github.com/digitalconstruction/Variables"]
+sources:
+  - url: https://raw.githubusercontent.com/digitalconstruction/Variables/ca96073c18302235b3fa22efa052ae32cec93921/v/0.5/variables.ttl
+    sha256: "5183653542146e6c1c498f5d0ed093001b2678292b141ace28cef3d5bf6b7621"
+    size: 24589
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

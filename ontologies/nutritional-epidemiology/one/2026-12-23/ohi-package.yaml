@@ -1,0 +1,30 @@
+namespace: nutritional-epidemiology
+name: one
+version: "2026-12-23"
+previous: "2020-12-09"
+language: owl
+syntax: rdfxml
+roots: [one.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: ["obo/iao@2020-12-09", "obo/obi@2020-12-16"]
+title: "Ontology for Nutritional Epidemiology (ONE)"
+authors:
+  - name: "Chen Yang"
+  - name: "Carl Lachat"
+publishers:
+  - name: "Chen Yang"
+  - name: "Carl Lachat"
+description: "An ontology to standardize research output of nutritional epidemiologic studies."
+keywords: ["ONE", "Ontology for Nutritional Epidemiology", "nutrition", "diet", "food intake", "diet, metabolomics, and nutrition", "nutritional epidemiology", "observational studies", "dietary surveys", "OBO"]
+domains: [health-and-medicine, agriculture-and-food]
+originalSources: ["https://github.com/cyang0128/Nutritional-epidemiological-ontologies", "https://bioportal.bioontology.org/ontologies/ONE"]
+sources:
+  - url: https://raw.githubusercontent.com/cyang0128/Nutritional-epidemiologic-ontologies/8fc5892e103e569b70f81c0abd28ce7281f61863/ONE.owl
+    name: one.owl
+    sha256: "fbdb10dd806152c204384517a14aa8c3bd0154d3aeec1c313c2842c0a85b73ef"
+    size: 81100
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

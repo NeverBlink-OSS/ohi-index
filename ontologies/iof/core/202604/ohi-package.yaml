@@ -1,0 +1,40 @@
+namespace: iof
+name: core
+version: "202604"
+language: owl
+syntax: rdfxml
+roots: [core.rdf]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: ["bfo/bfo-temporalized-relations@2024-01-29", "iof/annotation-vocabulary@202603"]
+title: "Industrial Ontology Foundry (IOF) Core Ontology"
+authors:
+  - name: "IOF Core Working Group"
+publishers:
+  - name: "Industrial Ontology Foundry"
+contributors:
+  - name: "Ana Teresa Correia, Institut fuer angewandte Systemtechnik Bremen GmbH (ATB-Bremen)"
+  - name: "Arkopaul Sarkar, Université de Technologie Tarbes Occitanie Pyrénées"
+  - name: "Barry Smith, University at Buffalo"
+  - name: "Boonserm Kulvatunyou, National Institute of Standards and Technology (NIST)"
+  - name: "Chris Will, National Center for Ontological Research (NCOR)"
+  - name: "Dusan Sormaz, Ohio University"
+  - name: "Elisa Kendall, Thematix Partners LLC"
+  - name: "Farhad Ameri, Texas State University"
+  - name: "Jim Logan, Ontogenesis Solutions, LLC"
+  - name: "Melinda Hodkiewicz, University of Western Australia"
+  - name: "Milos Drobnjakovic, National Institute of Standards and Technology (NIST)"
+  - name: "Will Sobel, W. V. Sobel LLC"
+description: "The IOF Core Ontology contains notions found to be common across multiple manufacturing domains."
+keywords: ["IOF", "IOF Core", "Industrial Ontologies Foundry", "manufacturing", "industrial ontologies", "BFO", "engineering", "nfdi-matwerk", "nfdi4ing", "ontology"]
+domains: [manufacturing-and-engineering, foundational-ontologies]
+originalSources: ["https://github.com/iofoundry/ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/iofoundry/ontology/c2a11894f118ea4f64602eed520260f914d8f8f9/core/Core.rdf
+    name: core.rdf
+    sha256: "45e3da7b918c59cfd1db9d571f154ff8844ee6b943b10db1fa127075c20558aa"
+    size: 466921
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

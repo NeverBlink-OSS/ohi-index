@@ -1,0 +1,28 @@
+namespace: bimerr
+name: building
+version: "0.1.0"
+language: owl
+syntax: turtle
+roots: [building.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "BIMERR Building Ontology"
+authors:
+  - name: "María Poveda-Villalón"
+  - name: "Serge Chávez-Feria"
+publishers:
+  - name: "Ontology Engineering Group, Universidad Politécnica de Madrid"
+    link: "https://oeg.fi.upm.es/"
+description: "The Building ontology has been developed to perform as the core module of the BIMERR Ontology Network, containing information related to building topology, and components."
+keywords: ["BIMERR", "Building Ontology", "buildings", "building topology", "building components", "BIM", "renovation", "architecture", "civil engineering", "digital planning and construction", "fid baudigital", "nfdi4ing"]
+domains: [built-environment]
+originalSources: ["https://bimerr.iot.linkeddata.es/def/building/", "https://github.com/oeg-upm/bimerr-building"]
+sources:
+  - url: https://raw.githubusercontent.com/oeg-upm/bimerr-building/v0.1.0/ontology/building.ttl
+    sha256: "83c52fc869a6bdfbe8b97fc69820b0328354ced5c83d5869996ff479471957c7"
+    size: 29829
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

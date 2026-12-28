@@ -1,0 +1,21 @@
+namespace: obo
+name: cro
+version: "2019-12-11"
+language: owl
+syntax: turtle
+roots: [cro.ttl]
+licensing:
+  - name: CC-BY-2.0
+    file: legalcode.txt
+dependencies: ["bfo/bfo@2019-08-26"]
+title: "Contributor Role Ontology (CRO)"
+authors:
+  - name: "CD2H (Data2Health)"
+    link: "https://ctsa.ncats.nih.gov/cd2h"
+publishers:
+  - name: "CD2H (Data2Health)"
+    link: "https://ctsa.ncats.nih.gov/cd2h"
+description: "A classification of the diverse roles performed in the work leading to a published research output in the sciences."
+keywords: ["CRO", "Contributor Role Ontology", "contributor roles", "CRediT", "research contributions", "authorship", "information", "scholarly contribution roles", "OBO"]
+domains: [publishing-and-scholarly-communication, science-and-research]
+originalSources: ["https://github.com/data2health/contributor-role-ontology"]

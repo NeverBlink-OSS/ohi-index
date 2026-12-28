@@ -1,0 +1,30 @@
+namespace: movielabs
+name: omd
+version: "2.5"
+previous: "2.0"
+language: owl
+syntax: turtle
+roots: [omd.ttl]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE.txt
+dependencies: ["w3c/skos@2009", "movielabs/cw@2.5"]
+title: "Ontology for Media Distribution (OMD)"
+authors:
+  - name: "Motion Picture Laboratories, Inc. (MovieLabs)"
+    link: "https://movielabs.com/"
+publishers:
+  - name: "Motion Picture Laboratories, Inc. (MovieLabs)"
+    link: "https://movielabs.com/"
+description: "The Media Distribution (OMD) module of MovieLabs' Ontology for Media Creation (OMC), in RDF."
+keywords: ["OMC", "Ontology for Media Distribution", "MovieLabs", "media distribution", "delivery"]
+domains: [media-and-entertainment]
+originalSources: ["https://github.com/MovieLabs/OMC"]
+sources:
+  - url: https://raw.githubusercontent.com/MovieLabs/OMC/tag-v2.6/OMC-RDF/OntologyMediaDistribution-OMD/omd_v2.5.ttl
+    name: omd.ttl
+    sha256: "63858f533181ef03b99f77d4abe8b1154bce669b7f1acfb46f4f02360ac32b0a"
+    size: 30671
+  - url: https://github.com/MovieLabs/OMC/blob/1e1776b5984569b5337716b0db9dbfc10f4f6976/LICENSE.txt
+    sha256: "7339fa418c9ad3e8e12e74ad0fd26a9cc4be8703f9c110728a992b193be85cb2"
+    size: 11355

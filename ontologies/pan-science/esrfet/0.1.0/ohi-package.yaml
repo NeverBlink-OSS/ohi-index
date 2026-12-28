@@ -1,0 +1,33 @@
+namespace: pan-science
+name: esrfet
+version: "0.1.0"
+language: owl
+syntax: rdfxml
+roots: [esrfet.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "ESRF Experimental Techniques Ontology (ESRFET)"
+authors:
+  - name: "Giannis Koumoutsos"
+  - name: "Wout De Nolf"
+publishers:
+  - name: "Giannis Koumoutsos"
+  - name: "Wout De Nolf"
+contributors:
+  - name: "Ludovic Broche"
+  - name: "Marjolaine Bodin Ligeon"
+  - name: "Pierre-Olivier Autran"
+description: "The ESRFET ontology describes beamline experimental techniques at ESRF to enhance the FAIRness of experimental metadata."
+keywords: ["ESRFET", "ESRF", "European Synchrotron Radiation Facility", "experimental techniques", "synchrotron", "beamlines", "PaNET", "ontology"]
+domains: [physics-and-astronomy, science-and-research]
+originalSources: ["https://github.com/pan-ontologies/esrf-ontologies"]
+sources:
+  - url: https://raw.githubusercontent.com/pan-ontologies/esrf-ontologies/7131de7d44f4d56abbd3a8e52b5e360b4cdf8336/esrfet/latest/ontology.owl
+    name: esrfet.owl
+    sha256: "98be6260c5fa55e8a5eccf0c8a12d2e2306c644f72374ad743af9e52895bc776"
+    size: 333956
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

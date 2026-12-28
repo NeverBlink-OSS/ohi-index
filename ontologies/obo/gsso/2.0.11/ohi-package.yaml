@@ -1,0 +1,32 @@
+namespace: obo
+name: gsso
+version: "2.0.11"
+language: owl
+syntax: rdfxml
+roots: [gsso.owl]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Gender, Sex, and Sexual Orientation Ontology (GSSO)"
+authors:
+  - name: "Clair A. Kronk"
+publishers:
+  - name: "Clair A. Kronk"
+description: "The Gender, Sex, and Sexual Orientation (GSSO) ontology has terms for annotating interdisciplinary information concerning gender, sex, and sexual orientation for primary usage in the biomedical and adjacent sciences."
+keywords: ["GSSO", "gender", "sex", "sexual orientation", "gender identity", "LGBTQ+", "reproductive behavior", "organisms", "OBO"]
+domains: [social-sciences, health-and-medicine]
+originalSources: ["https://github.com/Superraptor/GSSO", "https://gsso.research.cchmc.org/"]
+sources:
+  - url: https://raw.githubusercontent.com/Superraptor/GSSO/6be763ec0e7e14b09b9eba082e7b4ba8e7067a2d/gsso.owl
+    sha256: "125a51e244fdc5a24332ccb26797f61ee14182e279f192f82265428bd87621ba"
+    size: 21160138
+  - url: https://www.apache.org/licenses/LICENSE-2.0.txt
+    name: LICENSE
+    sha256: "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    size: 11358
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

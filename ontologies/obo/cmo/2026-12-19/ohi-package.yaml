@@ -1,0 +1,35 @@
+namespace: obo
+name: cmo
+version: "2026-12-19"
+previous: "2026-10-31"
+language: owl
+syntax: rdfxml
+roots: [cmo.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Clinical Measurement Ontology (CMO)"
+authors:
+  - name: "Carissa A. Park"
+  - name: "Harika S. Nalabolu"
+  - name: "Jennifer R. Smith"
+  - name: "Mary Shimoyama"
+  - name: "Rajni Nigam"
+  - name: "Shur-Jen Wang"
+  - name: "Stanley J. F. Laulederkind"
+publishers:
+  - name: "Rat Genome Database"
+    link: "https://rgd.mcw.edu/"
+description: "Morphological and physiological measurement records generated from clinical and model organism research and health programs."
+keywords: ["CMO", "Clinical Measurement Ontology", "clinical measurements", "physiological measurements", "Rat Genome Database", "health", "clinical", "OBO"]
+domains: [health-and-medicine]
+originalSources: ["http://rgd.mcw.edu/rgdweb/ontology/search.html", "https://github.com/rat-genome-database/CMO-Clinical-Measurement-Ontology"]
+sources:
+  - url: https://download.rgd.mcw.edu/ontology/clinical_measurement/clinical_measurement.owl
+    name: cmo.owl
+    sha256: "cdd2937e1e03dbe7e4d14914d4870974d8d7befded4af5f0e3c5c1c8038165e5"
+    size: 9571540
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

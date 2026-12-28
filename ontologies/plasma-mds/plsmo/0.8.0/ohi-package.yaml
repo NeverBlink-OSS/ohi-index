@@ -1,0 +1,27 @@
+namespace: plasma-mds
+name: plsmo
+version: "0.8.0"
+language: owl
+syntax: turtle
+roots: [plsmo.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Plasma Ontology (Plasma-O)"
+authors:
+  - name: "Ihda Chaerony Siffa, Robert Wagner, Laura Vilardell Scholten, Fabian Hoppe, Markus M. Becker"
+publishers:
+  - name: "Ihda Chaerony Siffa, Robert Wagner, Laura Vilardell Scholten, Fabian Hoppe, Markus M. Becker"
+description: "The plasma ontology (Plasma-O) supports the standardized documentation of research data in the field of plasma physics."
+keywords: ["Plasma-O", "PLSMO", "plasma physics", "plasma sources", "plasma medium", "plasma target", "research data", "ontology", "physics"]
+domains: [physics-and-astronomy]
+originalSources: ["https://github.com/plasma-mds/plasma-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/plasma-mds/plasma-ontology/v0.8.0/plasma-ontology.ttl
+    name: plsmo.ttl
+    sha256: "6adbbcbdc1b1439ca604a6cb43c765d3c18a7801bb74d3a455496f2632178c9d"
+    size: 98853
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

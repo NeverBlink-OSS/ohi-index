@@ -1,0 +1,27 @@
+namespace: polifonia
+name: organs
+version: "0.1"
+language: owl
+syntax: rdfxml
+roots: [organs.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Polifonia Organs Ontology"
+authors:
+  - name: "Fiorela Ciroku"
+publishers:
+  - name: "Fiorela Ciroku"
+description: "The Organs ontology module of the Polifonia Ontology Network represents concepts and relationships that describe pipe organs."
+keywords: ["Polifonia", "pipe organs", "organs", "organ building", "music heritage"]
+domains: [arts-and-music, cultural-heritage]
+originalSources: ["https://github.com/polifonia-project/organs-ontology", "https://zenodo.org/records/7534464"]
+sources:
+  - url: https://raw.githubusercontent.com/polifonia-project/organs-ontology/v0.1.0/organs-ontology.owl
+    name: organs.owl
+    sha256: "900f8db1e9537498cdc3bf4622e8136e62ba95ddda972ae6283d0a1716a5d31e"
+    size: 21685
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

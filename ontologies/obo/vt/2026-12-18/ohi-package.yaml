@@ -1,0 +1,29 @@
+namespace: obo
+name: vt
+version: "2026-12-18"
+previous: "2026-10-02"
+language: owl
+syntax: rdfxml
+roots: [vt.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Vertebrate Trait Ontology (VT)"
+authors:
+  - name: "AnimalGenome.org"
+    link: "https://www.animalgenome.org/"
+publishers:
+  - name: "AnimalGenome.org"
+    link: "https://www.animalgenome.org/"
+description: "An ontology of traits covering vertebrates."
+keywords: ["VT", "Vertebrate Trait Ontology", "traits", "vertebrates", "morphology", "physiology", "phenotype", "OBO"]
+domains: [organisms-and-anatomy]
+originalSources: ["https://github.com/AnimalGenome/vertebrate-trait-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/AnimalGenome/vertebrate-trait-ontology/2218dbc0049ceccd3968094713184bd0696a0842/releases/2026-12-18/vt.owl
+    sha256: "8d59cfebc68e67a4d9b32e9677d22101d620788c937dfa93b95619c76978bcfc"
+    size: 5989755
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

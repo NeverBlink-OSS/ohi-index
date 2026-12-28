@@ -1,0 +1,29 @@
+namespace: obo
+name: hancestro
+version: "2026-11-23"
+previous: "2025-10-14"
+language: owl
+syntax: rdfxml
+roots: [hancestro.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Human Ancestry Ontology (HANCESTRO)"
+authors:
+  - name: "EMBL-EBI Samples, Phenotypes and Ontologies Team"
+    link: "https://www.ebi.ac.uk/spot/"
+publishers:
+  - name: "EMBL-EBI Samples, Phenotypes and Ontologies Team"
+    link: "https://www.ebi.ac.uk/spot/"
+description: "The Human Ancestry Ontology (HANCESTRO) provides a systematic description of the ancestry concepts used in the NHGRI-EBI Catalog of published genome-wide association studies."
+keywords: ["HANCESTRO", "Human Ancestry Ontology", "human ancestry", "populations", "ethnicity", "GWAS Catalog", "organisms", "ancestry", "OBO"]
+domains: [organisms-and-anatomy]
+originalSources: ["https://github.com/EBISPOT/hancestro", "https://ebispot.github.io/hancestro"]
+sources:
+  - url: https://raw.githubusercontent.com/EBISPOT/hancestro/v2026-11-23/hancestro.owl
+    sha256: "fc30399285456bc4676ac790d1ea2258e97c09b3a76e160ca25a0dfb6118736d"
+    size: 2093652
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

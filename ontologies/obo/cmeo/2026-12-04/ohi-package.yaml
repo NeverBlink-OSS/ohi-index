@@ -1,0 +1,25 @@
+namespace: obo
+name: cmeo
+version: "2026-12-04"
+language: owl
+syntax: turtle
+roots: [cmeo.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Clinical Metadata Exploration Ontology (CMEO)"
+authors:
+  - name: "Komal Gilani"
+publishers:
+  - name: "Komal Gilani"
+contributors:
+  - name: "Michel Dumontier"
+description: "CMEO (Clinical Metadata Exploration Ontology) is a semantic model for representing and querying clinical cohort study metadata to support cross-study discovery and metadata-driven harmonization."
+keywords: ["CMEO", "Clinical Metadata Exploration Ontology", "clinical cohort studies", "study metadata", "data harmonization", "health", "OBO"]
+domains: [health-and-medicine, data-and-metadata]
+originalSources: ["https://github.com/komi786/cmeo", "https://komi786.github.io/cmeo/"]
+sources:
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

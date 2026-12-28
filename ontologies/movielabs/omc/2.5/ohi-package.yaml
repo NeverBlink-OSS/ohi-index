@@ -1,0 +1,30 @@
+namespace: movielabs
+name: omc
+version: "2.5"
+previous: "2.0"
+language: owl
+syntax: turtle
+roots: [omc.ttl]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE.txt
+dependencies: ["w3c/skos@2009"]
+title: "Ontology for Media Creation (OMC)"
+authors:
+  - name: "Motion Picture Laboratories, Inc. (MovieLabs)"
+    link: "https://movielabs.com/"
+publishers:
+  - name: "Motion Picture Laboratories, Inc. (MovieLabs)"
+    link: "https://movielabs.com/"
+description: "The Ontology for Media Creation (OMC) provides formal definitions for a set of classes and the relationships that bind them together. OMC is designed to simplify communication between different components in media creation workflows by using a common terminology and data model created in RDF (OMC-RDF)."
+keywords: ["OMC", "Ontology for Media Creation", "MovieLabs", "film production", "media creation", "assets"]
+domains: [media-and-entertainment]
+originalSources: ["https://github.com/MovieLabs/OMC"]
+sources:
+  - url: https://raw.githubusercontent.com/MovieLabs/OMC/tag-v2.6/OMC-RDF/OntologyMediaCreation-OMC/omc_v2.5.ttl
+    name: omc.ttl
+    sha256: "70937e9f7c2dced6a7bd46b6f9deee98b0342c3bf9d278af29efdbaa0df3dbbf"
+    size: 262972
+  - url: https://github.com/MovieLabs/OMC/blob/1e1776b5984569b5337716b0db9dbfc10f4f6976/LICENSE.txt
+    sha256: "7339fa418c9ad3e8e12e74ad0fd26a9cc4be8703f9c110728a992b193be85cb2"
+    size: 11355

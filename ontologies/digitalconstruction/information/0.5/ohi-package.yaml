@@ -1,0 +1,28 @@
+namespace: digitalconstruction
+name: information
+version: "0.5"
+language: owl
+syntax: turtle
+roots: [information.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: ["digitalconstruction/agents@0.5"]
+title: "Digital Construction Information"
+authors:
+  - name: "Seppo Törmä"
+  - name: "Yuan Zheng"
+publishers:
+  - name: "Seppo Törmä"
+  - name: "Yuan Zheng"
+description: "Digital Construction Information ontology defines the representation of information content entities in construction and renovation, including models, plans, scenarios, messages, issues, videos and point clouds."
+keywords: ["Digital Construction", "DiCon", "information content", "models", "plans", "point clouds", "construction"]
+domains: [built-environment, data-and-metadata]
+originalSources: ["https://github.com/digitalconstruction/Information"]
+sources:
+  - url: https://raw.githubusercontent.com/digitalconstruction/Information/c1e3fea3ccc7d3c592700a825c7e9175e7c204f7/v/0.5/information.ttl
+    sha256: "748393013b29bb835bd0a37ef094bf62f35057134c5291e8733c045453e639c6"
+    size: 54003
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

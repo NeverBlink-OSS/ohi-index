@@ -1,0 +1,28 @@
+namespace: polifonia
+name: source
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [source.owl]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
+dependencies: ["polifonia/core@2026-12-23"]
+title: "Polifonia Source Ontology"
+authors:
+  - name: "Jacopo de Berardinis"
+  - name: "Fiorela Ciroku"
+publishers:
+  - name: "Jacopo de Berardinis"
+  - name: "Fiorela Ciroku"
+description: "The Source ontology module addresses concepts and relationships for representing sources of (music-related) information."
+keywords: ["Polifonia", "sources", "documents", "music history", "provenance"]
+domains: [arts-and-music, cultural-heritage]
+originalSources: ["https://github.com/polifonia-project/source-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/polifonia-project/source-ontology/dbf5cb6d04fe07146747852f93b23370c19cd801/ontology/source.owl
+    sha256: "6d1b780b5d95d8969e4a50fa8b41fe90ccc525625743734593eb2705360277bb"
+    size: 15522
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

@@ -1,0 +1,26 @@
+namespace: digitalconstruction
+name: lifecycle
+version: "0.5"
+language: owl
+syntax: turtle
+roots: [lifecycle.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: ["digitalconstruction/agents@0.5"]
+title: "Digital Construction Lifecycle"
+authors:
+  - name: "Janakiram Karlapudi (janakiram.karlapudi@tu-dresden.de)"
+publishers:
+  - name: "Janakiram Karlapudi (janakiram.karlapudi@tu-dresden.de)"
+description: "An ontology to represent the enhancement of building data throughout the construction lifecycle stages."
+keywords: ["Digital Construction", "DiCon", "construction lifecycle", "building data", "project stages", "construction", "civil engineering", "digital planning and construction", "digitalconstruction", "fid baudigital", "nfdi4ing", "ontology"]
+domains: [built-environment]
+originalSources: ["https://github.com/digitalconstruction/Lifecycle"]
+sources:
+  - url: https://raw.githubusercontent.com/digitalconstruction/Lifecycle/a7aefac3f95bb97a9ec0bd4f014f111a327d973b/v/0.5/lifecycle.ttl
+    sha256: "4049e5491501ebda2bdd2d56219ac7398fa8525d102299faddffcdcc8f2d2379"
+    size: 19134
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

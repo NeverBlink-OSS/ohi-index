@@ -1,0 +1,27 @@
+namespace: erlangen-crm
+name: efrbroo
+version: "2026-12-23"
+language: owl
+syntax: rdfxml
+roots: [efrbroo.rdf]
+licensing:
+  - name: CC-BY-SA-3.0
+    file: legalcode.txt
+dependencies: ["erlangen-crm/ecrm@2026-12-08"]
+title: "Erlangen FRBRoo (EFRBRoo)"
+authors:
+  - name: "Judith Merges"
+publishers:
+  - name: "Friedrich-Alexander-University of Erlangen-Nuremberg"
+description: "Erlangen FRBRoo - An OWL DL 0.1 implementation of the FRBRoo originally created by Judith Merges at the Friedrich-Alexander-University of Erlangen-Nuremberg, Department of Computer Science, Chair of Computer Science 8 (Artificial Intelligence)."
+keywords: ["EFRBRoo", "FRBRoo", "FRBR", "CIDOC CRM", "Erlangen CRM", "bibliographic records", "libraries", "cultural heritage"]
+domains: [cultural-heritage, publishing-and-scholarly-communication]
+originalSources: ["https://erlangen-crm.org/"]
+sources:
+  - url: https://erlangen-crm.org/efrbroo/
+    name: efrbroo.rdf
+    sha256: "0126a87711cbd606ca785affc031e915d8e3d95f0ed6dfd028edcd80b02d4888"
+    size: 186517
+  - url: https://creativecommons.org/licenses/by-sa/3.0/legalcode.txt
+    sha256: "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f"
+    size: 22240
