@@ -1,0 +1,41 @@
+namespace: spar
+name: cito
+version: "2.9.2"
+previous: "2.9.0"
+language: owl
+syntax: turtle
+roots: [cito.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.md
+dependencies: ["odp/situation@1.1"]
+title: "SPAR Citation Typing Ontology"
+authors:
+  - name: "David Shotton"
+    link: "http://opencitations.net"
+  - name: "Silvio Peroni"
+    link: "https://www.unibo.it/sitoweb/silvio.peroni/en"
+publishers:
+  - name: "OpenCitations"
+    link: "https://opencitations.net/"
+contributors:
+  - name: "Paolo Ciccarese"
+    link: "https://orcid.org/0000-0002-5156-2703"
+  - name: "Sebastian Barzaghi"
+    link: "https://orcid.org/0000-0002-0799-1527"
+  - name: "Tim Clark"
+    link: "https://orcid.org/0000-0003-4060-7360"
+description: "Ontology of citations and the reasons for them, such as agreeing with, extending or disputing a work."
+keywords: ["CiTO", "Citation Typing Ontology", "SPAR", "citations", "scholarly publications"]
+domains: [publishing-and-scholarly-communication]
+originalSources: ["https://github.com/SPAROntologies/cito"]
+publications:
+  - title: "Peroni, S., Shotton, D. (2012). FaBiO and CiTO: ontologies for describing bibliographic resources and citations. In Journal of Web Semantics, 17: 33-43. https://doi.org/10.1016/j.websem.2012.08.001. Open Access at: https://doi.org/10.2139/ssrn.3198992"
+    link: "https://doi.org/10.1016/j.websem.2012.08.001"
+sources:
+  - url: https://raw.githubusercontent.com/SPAROntologies/cito/v2.9.2/docs/current/cito.ttl
+    sha256: "98ffb1b1f688ea76be799e49758762f8c8a8e40c62d92561c08ea4a8040d3b2a"
+    size: 86626
+  - url: https://github.com/SPAROntologies/cito/blob/v2.9.2/LICENSE.md
+    sha256: "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+    size: 18656

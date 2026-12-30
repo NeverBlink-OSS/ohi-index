@@ -1,0 +1,25 @@
+namespace: loc
+name: identifiers
+version: "2026-12-28"
+language: rdfs
+syntax: rdfxml
+roots: [identifiers.rdf]
+licensing:
+  - name: public domain
+    file: LICENSE
+dependencies: []
+title: "Library of Congress Standard Identifiers Scheme"
+authors:
+  - name: "Library of Congress"
+    link: "https://www.loc.gov/"
+publishers:
+  - name: "Library of Congress"
+    link: "https://www.loc.gov/"
+description: "Properties for identifiers from standard schemes and other sources, such as AGROVOC and AllMovie, each with its code, from the Library of Congress's id.loc.gov."
+keywords: ["identifiers", "standard identifiers", "Library of Congress", "ISBN", "ISSN"]
+domains: [data-and-metadata, publishing-and-scholarly-communication]
+originalSources: ["http://id.loc.gov/vocabulary/identifiers"]
+sources:
+  - url: https://id.loc.gov/vocabulary/identifiers.rdf
+    sha256: "6ffd3b89e1cb4ee4ceba175d349ce432c342212b6c5c09243b79a40c324006f2"
+    size: 113106

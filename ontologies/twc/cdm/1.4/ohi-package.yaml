@@ -1,0 +1,28 @@
+namespace: twc
+name: cdm
+version: "1.4"
+language: owl
+syntax: rdfxml
+roots: [cdm.owl]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
+dependencies: []
+title: "Conceptual Depth and Momentum"
+authors:
+  - name: "Tim Lebo"
+    link: "http://tw.rpi.edu/instances/TimLebo"
+publishers:
+  - name: "Tim Lebo"
+    link: "http://tw.rpi.edu/instances/TimLebo"
+description: "Conceptual Depth and Momentum."
+keywords: ["conceptual depth", "momentum", "ontology metrics", "URI length"]
+domains: [knowledge-representation]
+originalSources: ["https://github.com/timrdf/csv2rdf4lod-automation"]
+sources:
+  - url: https://raw.githubusercontent.com/timrdf/csv2rdf4lod-automation/v1.4/doc/ontology/cdm.owl
+    sha256: "fcd0b0f3a3fd9f44e55c88e05feeea01cff5caa854025262418bb348c7d1c372"
+    size: 2374
+  - url: https://github.com/timrdf/csv2rdf4lod-automation/blob/be857c730c44dccf414ce2b9805966514b524534/LICENSE
+    sha256: "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    size: 11358

@@ -1,0 +1,32 @@
+namespace: obo
+name: bcgo
+version: "2015-07-08"
+language: owl
+syntax: rdfxml
+roots: [bcgo.owl]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
+dependencies: []
+title: "Beta Cell Genomics Ontology (BCGO)"
+authors:
+  - name: "Chris Stoeckert"
+  - name: "Jie Zheng"
+publishers:
+  - name: "Chris Stoeckert"
+  - name: "Jie Zheng"
+contributors:
+  - name: "Emily Greenfest-Allen"
+  - name: "Elisabetta Manduchi"
+description: "An application ontology built for beta cell genomics studies."
+keywords: ["BCGO", "beta cells", "pancreatic islets", "diabetes", "genomics", "OBO"]
+domains: [molecular-and-cell-biology, health-and-medicine]
+originalSources: ["https://github.com/obi-bcgo/bcgo"]
+sources:
+  - url: https://raw.githubusercontent.com/obi-bcgo/bcgo/70c910e3138cc751932a41f9b866828d2d8c9cfd/release/20150708/bcgo_merged_inferred.owl
+    name: bcgo.owl
+    sha256: "fd726af09b8c36dba520c8e10d6faa290f575478f7454f1d800d8d78aaf8d147"
+    size: 3251596
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

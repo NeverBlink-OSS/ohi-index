@@ -1,0 +1,30 @@
+namespace: pnv
+name: pnv
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [pnv.ttl]
+licensing:
+  - name: CC-BY-NC-SA-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Person Name Vocabulary"
+authors:
+  - name: "Gijsbert Kruithof, National Archives, The Netherlands"
+  - name: "Lodewijk Petram, Huygens Institute for the History of the Netherlands"
+  - name: "Elvin Dechesne, Ordina, The Netherlands"
+publishers:
+  - name: "Gijsbert Kruithof, National Archives, The Netherlands"
+  - name: "Lodewijk Petram, Huygens Institute for the History of the Netherlands"
+  - name: "Elvin Dechesne, Ordina, The Netherlands"
+description: "The Person Name Vocabulary (PNV) is an rdf vocabulary and data model for persons' names."
+keywords: ["PNV", "Person Name Vocabulary", "person names", "names", "historical data", "prosopography"]
+domains: [people-and-organizations, cultural-heritage]
+originalSources: ["https://github.com/huygensing/pnv"]
+sources:
+  - url: https://raw.githubusercontent.com/huygensing/pnv/12448e18cb105a142113d790c841accbb199f80c/pnv.ttl
+    sha256: "4984ebb9606dc2c8808415738b5472195f908a6634a02d431979e9f4a589db73"
+    size: 20818
+  - url: https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode.txt
+    sha256: "e66c269d4819aaab34b49ef5220c4ddab6756f21bb5180761a4eb8561f2b7bbd"
+    size: 20850

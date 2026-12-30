@@ -1,0 +1,39 @@
+namespace: ciudadesabiertas
+name: empleo
+version: "1.1.0"
+language: owl
+syntax: turtle
+roots: [empleo.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Vocabulario para la representación de datos sobre la oferta pública de empleo"
+authors:
+  - name: "Adolfo Antón Bravo (Ontology Engineering Group - Universidad Politécnica de Madrid)"
+  - name: "Edna Ruckhaus (Ontology Engineering Group - Universidad Politécnica de Madrid)"
+  - name: "Oscar Corcho (Ontology Engineering Group - Universidad Politécnica de Madrid, Localidata)"
+publishers:
+  - name: "Ontology Engineering Group, Universidad Politécnica de Madrid"
+contributors:
+  - name: "Honorio Enrique Crespo Díaz-Alejo - Ayuntamiento de Madrid"
+  - name: "María Carmen Ruiz Moreno - Ayuntamiento de Madrid"
+  - name: "María Jesús Fernández Ruiz - Ayuntamiento de Zaragoza"
+  - name: "María Jesús Gallego San Miguel - Ayuntamiento de Madrid"
+  - name: "María del Mar Arribas de Andrés - Ayuntamiento de Madrid"
+  - name: "Red.es"
+  - name: "Servicio de Informática - Ayuntamiento de Santiago de Compostela"
+  - name: "Servicio de Innovación y Desarrollo Tecnológico - Ayuntamiento de A Coruña"
+  - name: "Víctor Morlán Pío - Ayuntamiento de Zaragoza"
+description: "Este vocabulario ha sido desarrollado en el contexto de la actuación sobre datos abiertos del proyecto \"Plataforma de Gobierno Abierto, Colaborativa e Interoperable\" de la \"II Convocatoria de Ciudades Inteligentes\" del Ministerio de Economía y Empresa lanzada a través de la Entidad Pública Empresarial Red.es adscrita a la Secretaría de estado de Avance Digital de dicho ministerio."
+keywords: ["public employment", "job offers", "civil service", "Spain", "Ciudades Abiertas"]
+domains: [work-and-employment, government-and-public-sector]
+originalSources: ["http://vocab.ciudadesabiertas.es/def/sector-publico/empleo"]
+sources:
+  - url: https://vocab.ciudadesabiertas.es/def/sector-publico/empleo/ontology.ttl
+    name: empleo.ttl
+    sha256: "08abd65b81b618929b48846331ca4a723d6beff8387f73eec595b1edfda9e1a0"
+    size: 59396
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

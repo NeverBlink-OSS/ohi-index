@@ -1,0 +1,27 @@
+namespace: muninn-project
+name: naval
+version: "0.3"
+language: owl
+syntax: rdfxml
+roots: [naval.owl]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
+dependencies: []
+title: "The Muninn Naval Ontology"
+authors:
+  - name: "Robert Warren"
+publishers:
+  - name: "The Muninn Project"
+    link: "https://www.muninn-project.org/"
+description: "The Muninn Naval Ontology marks up information about maritime establishments."
+keywords: ["naval", "navy", "ships", "maritime establishments", "Muninn Project", "First World War"]
+domains: [defence-and-military, mobility-and-transport]
+originalSources: ["https://rdf.muninn-project.org/ontologies/naval-en.html"]
+sources:
+  - url: https://rdf.muninn-project.org/ontologies/naval.owl
+    sha256: "2cb19448d3b6d853308a9f776a12e1171921c3412b9a84a48df87c9f9878c4c1"
+    size: 115235
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

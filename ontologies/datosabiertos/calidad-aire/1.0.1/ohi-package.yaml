@@ -1,0 +1,29 @@
+namespace: datosabiertos
+name: calidad-aire
+version: "1.0.1"
+language: owl
+syntax: turtle
+roots: [calidad-aire.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: ["w3c/sosa@2017"]
+title: "Vocabulario para la representación de datos de calidad del aire"
+authors:
+  - name: "Hugo Lafuente (Localidata)"
+  - name: "Oscar Corcho (Ontology Engineering Group - Universidad Politécnica de Madrid, Localidata)"
+publishers:
+  - name: "Hugo Lafuente (Localidata)"
+  - name: "Oscar Corcho (Ontology Engineering Group - Universidad Politécnica de Madrid, Localidata)"
+description: "Este vocabulario extiende la W3C Semantic Sensor Network Ontology (SOSA) con propiedades específicas para la representación de datos relacionados con la calidad del aire."
+keywords: ["air quality", "pollution", "observations", "SOSA", "Spain", "public sector"]
+domains: [earth-and-environment, sensors-and-devices]
+originalSources: ["http://vocab.linkeddata.es/datosabiertos/def/medio-ambiente/calidad-aire"]
+sources:
+  - url: https://vocab.linkeddata.es/datosabiertos/def/medio-ambiente/calidad-aire/ontology.ttl
+    name: calidad-aire.ttl
+    sha256: "b5b659814910a81149863336240e8ccb98da0037b0c4ac8aac5328615b48ca2f"
+    size: 25220
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

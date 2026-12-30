@@ -1,0 +1,27 @@
+namespace: nomenclature
+name: nomo
+version: "1.0"
+language: owl
+syntax: turtle
+roots: [nomo.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Nomenclature for Museum Cataloging Ontology (NOMO)"
+authors:
+  - name: "Réseau canadien d’information sur le patrimoine (RCIP)"
+publishers:
+  - name: "Réseau canadien d’information sur le patrimoine (RCIP)"
+description: "NOM Ontology defines the values used in Nomenclature for Museum Cataloging."
+keywords: ["Nomenclature for Museum Cataloging", "NOM", "museum cataloguing", "object names", "museums"]
+domains: [cultural-heritage]
+originalSources: ["https://nomenclature.info/"]
+sources:
+  - url: https://nomenclature.info/nom/ontology/.ttl
+    name: nomo.ttl
+    sha256: "19c4733dabb3a89c7dcb096afd4d5cccd1fad305aab56ee3cd2acd7928b22828"
+    size: 46876
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

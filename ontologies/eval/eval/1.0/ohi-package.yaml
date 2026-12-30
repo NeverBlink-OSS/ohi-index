@@ -1,0 +1,26 @@
+namespace: eval
+name: eval
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [eval.owl]
+licensing:
+  - name: CC-BY-NC-SA-2.0
+    file: legalcode.txt
+dependencies: []
+title: "Evaluation Result Ontology"
+authors:
+  - name: "Raúl García-Castro"
+    link: "http://www.garcia-castro.com/foaf#me"
+publishers:
+  - name: "Raúl García-Castro"
+    link: "http://www.garcia-castro.com/foaf#me"
+description: "The Evaluation Result ontology is an ontology for describing evaluation results and related resources in a quality evaluation process."
+keywords: ["evaluation results", "quality evaluation", "measurements"]
+domains: [data-and-metadata, science-and-research]
+originalSources: ["http://purl.org/net/EvaluationResult"]
+sources:
+  - url: https://vocab.linkeddata.es/eval/EvaluationResultOntology.owl
+    name: eval.owl
+    sha256: "529172e2e3979ee0d6f356d3c05de237f90dfe3237009bca66e945862561b9c5"
+    size: 12168

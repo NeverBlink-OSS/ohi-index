@@ -1,0 +1,27 @@
+namespace: muninn-project
+name: jp1
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [jp1.owl]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
+dependencies: []
+title: "Dictionary of Military and Associated Terms (JP 1-02)"
+authors:
+  - name: "Robert Warren"
+publishers:
+  - name: "The Muninn Project"
+    link: "https://www.muninn-project.org/"
+description: "This is a shallow taxonomy of military terms as defined in the US Joint Chiefs of Staff JP1-02 publication."
+keywords: ["JP 1-02", "military terms", "US Department of Defense", "dictionary", "Muninn Project"]
+domains: [defence-and-military]
+originalSources: ["https://rdf.muninn-project.org/ontologies/jp1-en.html"]
+sources:
+  - url: https://rdf.muninn-project.org/ontologies/jp1.owl
+    sha256: "13fe4e1e10f254ab17410d27fef62000711ac8096f612371e97efe3215a17d16"
+    size: 3267433
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

@@ -1,0 +1,29 @@
+namespace: deductions
+name: vehicule-management
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [vehicule-management.ttl]
+licensing:
+  - name: AGPL-3.0-only
+    file: LICENSE
+dependencies: []
+title: "Management of Geolocated Mobiles: Vehicles, People"
+authors:
+  - name: "Jean-Marc Vanel"
+    link: "http://jmvanel.free.fr/"
+publishers:
+  - name: "Jean-Marc Vanel"
+    link: "http://jmvanel.free.fr/"
+description: "The management of geolocated mobiles, such as vehicles and people."
+keywords: ["fleet management", "vehicles", "geolocation"]
+domains: [mobility-and-transport]
+originalSources: ["https://github.com/deductions/deductions.github.io"]
+sources:
+  - url: https://raw.githubusercontent.com/deductions/deductions.github.io/92394905e62ae96d7fb56098e60f8a41dd113d61/vehicule-management.owl.ttl
+    name: vehicule-management.ttl
+    sha256: "1d85e4a7d2b52b1ed002aad3c6926dff93411f479b098537f47168ad1d0045ce"
+    size: 3563
+  - url: https://github.com/deductions/deductions.github.io/blob/92394905e62ae96d7fb56098e60f8a41dd113d61/LICENSE
+    sha256: "76a97c878c9c7a8321bb395c2b44d3fe2f8d81314d219b20138ed0e2dddd5182"
+    size: 34520

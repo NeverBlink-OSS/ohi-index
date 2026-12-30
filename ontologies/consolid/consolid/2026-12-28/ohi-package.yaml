@@ -1,0 +1,28 @@
+namespace: consolid
+name: consolid
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [consolid.ttl]
+licensing:
+  - name: CC-BY-1.0
+    file: legalcode.txt
+dependencies: []
+title: "ConSolid Vocabulary"
+authors:
+  - name: "Jeroen Werbrouck"
+publishers:
+  - name: "Jeroen Werbrouck"
+contributors:
+  - name: "Erik Mannens"
+  - name: "Jakob Beetz"
+  - name: "Pieter Pauwels"
+description: "ConSolid Vocabulary."
+keywords: ["ConSolid", "Solid", "construction data", "multi-model projects", "decentralized data", "Linked Building Data"]
+domains: [built-environment, data-and-metadata]
+originalSources: ["https://github.com/consolidproject/vocabulary"]
+sources:
+  - url: https://raw.githubusercontent.com/consolidproject/vocabulary/0c4ed14bd13f58357379d9e974e39a2fb426a127/ontology.ttl
+    name: consolid.ttl
+    sha256: "77d9454f9728ff03b847c9d3d6f87cd1dc69c10a301da6cdf7adcfe8f6a15f75"
+    size: 8048

@@ -1,0 +1,35 @@
+namespace: olia
+name: olia
+version: "2008-05-23"
+language: owl
+syntax: rdfxml
+roots: [olia.owl]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
+dependencies: []
+title: "Ontology of Linguistic Annotation (OLiA)"
+authors:
+  - name: "Christian Chiarcos"
+    link: "https://orcid.org/0000-0002-4428-029X"
+publishers:
+  - name: "ACoLi"
+    link: "https://github.com/acoli-repo/olia"
+contributors:
+  - name: "Angelika Adam"
+  - name: "Maria Sukhareva"
+  - name: "Sebastian Hellmann"
+    link: "https://github.com/kurzum"
+  - name: "Max Ionov"
+    link: "https://github.com/max-ionov"
+description: "OLiA Reference Model for Morphology, Morphosyntax and Syntax (originally based on the EAGLES recommendations, with modifications in accordance to DCR (ISOcat, June 2013), TDS ontology, GOLD v.03, the SFB 632 annotation guidelines, the MULTEXT-East ontology and various annotation schemes)."
+keywords: ["OLiA", "Ontologies of Linguistic Annotation", "linguistic annotation", "part-of-speech tags", "morphosyntax", "corpora"]
+domains: [linguistics-and-language]
+originalSources: ["https://github.com/acoli-repo/olia"]
+sources:
+  - url: https://raw.githubusercontent.com/acoli-repo/olia/d3bd4f1aef9047b33186bfb2a1795401f3f1a4a6/docs/owl/olia.owl
+    sha256: "e310679f23af25357538d1fae43c693d4f782e221ba170845fa91ee02516a7b7"
+    size: 1222603
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

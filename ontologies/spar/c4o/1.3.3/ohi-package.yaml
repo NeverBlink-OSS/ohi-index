@@ -1,0 +1,34 @@
+namespace: spar
+name: c4o
+version: "1.3.3"
+previous: "1.3.1"
+language: owl
+syntax: turtle
+roots: [c4o.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.md
+dependencies: ["spar/biro@1.2.4"]
+title: "SPAR Citation Counting and Context Characterization Ontology"
+authors:
+  - name: "David Shotton"
+    link: "http://opencitations.net"
+  - name: "Silvio Peroni"
+    link: "https://www.unibo.it/sitoweb/silvio.peroni/en"
+publishers:
+  - name: "OpenCitations"
+    link: "https://opencitations.net/"
+description: "Ontology of citation counts and the contexts in which citations appear."
+keywords: ["C4O", "Citation Counting and Context Characterization Ontology", "SPAR", "citations", "bibliometrics"]
+domains: [publishing-and-scholarly-communication]
+originalSources: ["https://github.com/SPAROntologies/c4o"]
+publications:
+  - title: "Di Iorio, A., Nuzzolese, A. G., Peroni, S., Shotton, D., Vitali, F. (2014). Describing bibliographic references in RDF. In Garcia Castro, A., Lange, C., Lord, P., Stevens, R. (Eds.), Proceedings of 4th Workshop on Semantic Publishing (SePublica 2014), CEUR Workshop Proceedings 1155. Aachen, Germany: CEUR-WS.org. http://ceur-ws.org/Vol-1155/paper-05.pdf (Open Access)"
+    link: "http://ceur-ws.org/Vol-1155/paper-05.pdf"
+sources:
+  - url: https://raw.githubusercontent.com/sparontologies/c4o/v1.3.3/docs/current/c4o.ttl
+    sha256: "a3888a47413210bb4770bc78b582df3280fd853ee46046b092740bbd5083e9c9"
+    size: 36387
+  - url: https://github.com/SPAROntologies/c4o/blob/v1.3.3/LICENSE.md
+    sha256: "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+    size: 18656

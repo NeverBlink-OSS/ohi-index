@@ -1,0 +1,29 @@
+namespace: hdgi
+name: hdgi
+version: "0.1"
+language: owl
+syntax: turtle
+roots: [hdgi.ttl]
+licensing:
+  - name: MIT
+    file: LICENSE
+dependencies: []
+title: "Human Device Gesture Interaction Ontology (HDGI)"
+authors:
+  - name: "Madhawa Perera"
+    link: "https://madhawap.github.io/"
+publishers:
+  - name: "Madhawa Perera"
+    link: "https://madhawap.github.io/"
+description: "The HDGI ontology aims to model the pose and/or movement of human upper limbs that are used to interact with devices (particularly with device affordances)."
+keywords: ["HDGI", "gestures", "human-device interaction", "affordances", "upper limbs", "pose"]
+domains: [sensors-and-devices, software-and-computing]
+originalSources: ["https://github.com/madhawap/human-device-gesture-interaction-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/madhawap/human-device-gesture-interaction-ontology/4edc9e0a809afad36a0b7504e37c47ad16ca3e6a/v0.1/ontology.ttl
+    name: hdgi.ttl
+    sha256: "ecc3f08e6abc99070f98e45949442279569c20c2754f06b1d53578f90368d5f5"
+    size: 77085
+  - url: https://github.com/madhawap/human-device-gesture-interaction-ontology/blob/925540038664d47f84abc0f69539e0886cf2135b/LICENSE
+    sha256: "d93f2fe2a3a88a61779fdcc663ad19f65f13762dfa0eecbb9e380d27c2d16ecd"
+    size: 1071

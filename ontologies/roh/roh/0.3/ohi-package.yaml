@@ -1,0 +1,43 @@
+namespace: roh
+name: roh
+version: "0.3"
+language: owl
+syntax: turtle
+roots: [roh.ttl]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode-cc-by-sa-4.0.txt
+  - name: CC0-1.0
+    file: legalcode-cc0-1.0.txt
+dependencies: []
+title: "Hércules ASIO Ontology (ROH)"
+authors:
+  - name: "Emilio Rubiera Azcona"
+  - name: "Mikel Emaldi"
+publishers:
+  - name: "Emilio Rubiera Azcona"
+  - name: "Mikel Emaldi"
+contributors:
+  - name: "Alejandro González Hevia"
+  - name: "Diego López de Ipiña"
+  - name: "Esteban Sota"
+  - name: "Iñigo Apellániz"
+  - name: "José Emilio Labra Gayo"
+  - name: "Álvaro Palacios"
+description: "An ontology to address the Research Management of the CRUE's Spanish University System (Sistema Universitario Español) by applying an encompassing model not only capable of addressing the universities of the CRUE but also more belonging to the European Union."
+keywords: ["ASIO", "Hércules", "research management", "universities", "CRUE", "Spain"]
+domains: [science-and-research, education]
+originalSources: ["https://github.com/herculescrue/ROH"]
+sources:
+  - url: https://raw.githubusercontent.com/herculescrue/ROH/86e8f65d33a060fd2874f3871824d7cd28c680f5/roh/modules/core/roh-core.ttl
+    name: roh.ttl
+    sha256: "0a39fe628a0eb3724352aaf10a5ff90fb7c4689626975f9453058575c0e021a8"
+    size: 449776
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    name: legalcode-cc-by-sa-4.0.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    name: legalcode-cc0-1.0.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

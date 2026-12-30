@@ -1,0 +1,85 @@
+namespace: obo
+name: obi-core
+version: "2026-11-03"
+language: owl
+syntax: rdfxml
+roots: [obi-core.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Ontology for Biomedical Investigations core (OBI Core)"
+authors:
+  - name: "Alan Ruttenberg"
+  - name: "Allyson Lister"
+  - name: "Barry Smith"
+  - name: "Bill Bug"
+  - name: "Bjoern Peters"
+  - name: "Carlo Torniai"
+  - name: "Chris Mungall"
+  - name: "Chris Stoeckert"
+  - name: "Chris Taylor"
+  - name: "Christian Bolling"
+  - name: "Cristian Cocos"
+  - name: "Daniel Rubin"
+  - name: "Daniel Schober"
+  - name: "Dawn Field"
+  - name: "Dirk Derom"
+  - name: "Elisabetta Manduchi"
+  - name: "Eric Deutsch"
+  - name: "Frank Gibson"
+  - name: "Gilberto Fragoso"
+  - name: "Helen C. Causton"
+  - name: "Helen Parkinson"
+  - name: "Holger Stenzhorn"
+  - name: "James A. Overton"
+  - name: "James Malone"
+  - name: "Jay Greenbaum"
+  - name: "Jeffrey Grethe"
+  - name: "Jennifer Fostel"
+  - name: "Jessica Turner"
+  - name: "Jie Zheng"
+  - name: "Joe White"
+  - name: "John Westbrook"
+  - name: "Kevin Clancy"
+  - name: "Larisa Soldatova"
+  - name: "Lawrence Hunter"
+  - name: "Liju Fan"
+  - name: "Luisa Montecchi"
+  - name: "Matthew Brush"
+  - name: "Matthew Pocock"
+  - name: "Melanie Courtot"
+  - name: "Melissa Haendel"
+  - name: "Mervi Heiskanen"
+  - name: "Monnie McGee"
+  - name: "Norman Morrison"
+  - name: "Philippe Rocca-Serra"
+  - name: "Phillip Lord"
+  - name: "Pierre Grenon"
+  - name: "Richard Bruskiewich"
+  - name: "Richard Scheuermann"
+  - name: "Robert Stevens"
+  - name: "Ryan R. Brinkman"
+  - name: "Stefan Wiemann"
+  - name: "Susanna-Assunta Sansone"
+  - name: "Tanya Gray"
+  - name: "Tina Hernandez-Boussard"
+  - name: "Trish Whetzel"
+  - name: "Yongqun He"
+publishers:
+  - name: "OBI Consortium"
+    link: "http://obi-ontology.org"
+contributors:
+  - name: "Advisors for this project come from the IFOMIS group, Saarbruecken and from the Co-ODE group in Manchester"
+description: "An ontology for representing biomedical investigations, including study designs, the collection and preparation of the targets of investigation, assays, instrumentation and reagents used, as well as the data generated and the types of analysis performed on the data to reach conclusions, and their documentation."
+keywords: ["OBI Core", "OBI", "Ontology for Biomedical Investigations", "assays", "investigations", "OBO"]
+domains: [science-and-research, health-and-medicine]
+originalSources: ["https://github.com/obi-ontology/obi", "http://obi-ontology.org"]
+sources:
+  - url: https://raw.githubusercontent.com/obi-ontology/obi/v2026-11-03/views/obi_core.owl
+    name: obi-core.owl
+    sha256: "d8407bacb0ef7412258f3fddcfbe42d34d59b4693a2e4f77eb864731271b958d"
+    size: 277350
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,58 @@
+namespace: vlaanderen
+name: logies
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [logies.ttl]
+licensing:
+  - name: Modellicentie gratis hergebruik 1.0
+    file: LICENSE
+dependencies: []
+title: "Logies"
+authors:
+  - name: "Mario Stevens"
+    contact: "mario.stevens@toerismevlaanderen.be"
+publishers:
+  - name: "Digitaal Vlaanderen"
+    link: "https://www.vlaanderen.be/digitaal-vlaanderen"
+contributors:
+  - name: "Geert Martin"
+    contact: "geert.martin@toerismevlaanderen.be"
+  - name: "Joris Vansweevelt"
+    contact: "joris.vansweevelt@logereninvlaanderen.be"
+  - name: "Aad Versteden"
+    contact: "aad.versteden@redpencil.io"
+  - name: "Erika Pauwels"
+    contact: "erika.pauwels@redpencil.io"
+  - name: "Jens Scheerlinck"
+    contact: "jens.scheerlinck@pwc.com"
+  - name: "Filip De Maesschalck"
+    contact: "filip.demaesschalck@vlaanderen.be"
+  - name: "Sebastiaan Jammaers"
+    contact: "sebastiaan.jammaers@limburg.be"
+  - name: "Kevin Haleydt"
+    contact: "kevin.haleydt@kb.vlaanderen.be"
+  - name: "Peter Roothans"
+    contact: "peter.roothans@provincieantwerpen.be"
+  - name: "Marc Portier"
+    contact: "marc.portier@westtoer.be"
+  - name: "Frederik Vercammen"
+    contact: "frederik.vercammen@cjt.be"
+  - name: "Bert Van Nuffelen"
+    contact: "bert.van.nuffelen@tenforce.com"
+  - name: "Susy Van Baelen"
+    contact: "susy.vanbaelen@provincieantwerpen.be"
+  - name: "Tina Huybrecht"
+    contact: "tina.huybrechts@vlaamsbrabant.be"
+  - name: "Stéphanie Vandercleyen"
+    contact: "stephanie.vandercleyen@logereninvlaanderen.be"
+  - name: "Raf Buyle"
+    contact: "raf.buyle@kb.vlaanderen.be"
+description: "Logies."
+keywords: ["OSLO", "accommodation", "lodging", "tourism", "Flanders"]
+domains: [sport-leisure-and-tourism, government-and-public-sector]
+originalSources: ["https://data.vlaanderen.be/ns/logies"]
+sources:
+  - url: https://data.vlaanderen.be/ns/logies.ttl
+    sha256: "0f27952c27213f8a6d0e17f71c3033a81b52f8875e7f8a8bda71fef41170d7b1"
+    size: 18796

@@ -1,0 +1,26 @@
+namespace: nemo
+name: doce
+version: "2022-02-23"
+language: owl
+syntax: turtle
+roots: [doce.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "The doce water quality ontology"
+authors:
+  - name: "João Paulo A. Almeida"
+publishers:
+  - name: "João Paulo A. Almeida"
+description: "This ontology enables the sharing of water quality data."
+keywords: ["water quality", "water monitoring", "Doce river", "NEMO"]
+domains: [earth-and-environment]
+originalSources: ["https://github.com/nemo-ufes/doce"]
+sources:
+  - url: https://raw.githubusercontent.com/nemo-ufes/doce/b8c548935896e66083f599d82890cd999d5af68d/doce.ttl
+    sha256: "2560953314ad62d0f79645d2a721859a1c4d39a35989ae8361d4bf7f9634c9c0"
+    size: 71303
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,43 @@
+namespace: ciudadesabiertas
+name: trafico
+version: "1.0.0"
+language: owl
+syntax: turtle
+roots: [trafico.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Vocabulario para la representación de datos sobre el tráfico de vehículos a motor de las ciudades."
+authors:
+  - name: "Adolfo Antón Bravo (Ontology Engineering Group - Universidad Politécnica de Madrid)"
+  - name: "Edna Ruckhaus (Ontology Engineering Group - Universidad Politécnica de Madrid)"
+  - name: "Oscar Corcho (Ontology Engineering Group - Universidad Politécnica de Madrid, Localidata)"
+  - name: "Paola Espinoza Arias (Ontology Engineering Group - Universidad Politécnica de Madrid)"
+publishers:
+  - name: "Ontology Engineering Group, Universidad Politécnica de Madrid"
+contributors:
+  - name: "Ana Bajo Prieto - Ayuntamiento de Madrid"
+  - name: "Honorio Enrique Crespo Díaz-Alejo - Ayuntamiento de Madrid"
+  - name: "José Antonio Chanca Cáceres - Ayuntamiento de Zaragoza"
+  - name: "Juan Antonio López López - Ayuntamiento de A Coruña"
+  - name: "María Carmen Ruiz Moreno - Ayuntamiento de Madrid"
+  - name: "María Jesús Fernández Ruiz - Ayuntamiento de Zaragoza"
+  - name: "María Jesús Gallego San Miguel - Ayuntamiento de Madrid"
+  - name: "María del Mar Arribas de Andrés - Ayuntamiento de Madrid"
+  - name: "Red.es"
+  - name: "Servicio de Informática - Ayuntamiento de Santiago de Compostela"
+  - name: "Servicio de Innovación y Desarrollo Tecnológico - Ayuntamiento de A Coruña"
+  - name: "Víctor Morlán Plo - Ayuntamiento de Zaragoza"
+description: "Este vocabulario de tráfico urbano de los vehículos a motor ha sido generado dentro del contexto del proyecto Plataforma de gobierno abierto, colaborativa e interoperable en el que participan los ayuntamientos de Madrid, Zaragoza, Santiago de Compostela y A Coruña."
+keywords: ["road traffic", "traffic", "vehicles", "Spain", "smart cities", "Ciudades Abiertas"]
+domains: [mobility-and-transport, government-and-public-sector]
+originalSources: ["http://vocab.ciudadesabiertas.es/def/transporte/trafico"]
+sources:
+  - url: https://vocab.ciudadesabiertas.es/def/transporte/trafico/ontology.ttl
+    name: trafico.ttl
+    sha256: "9bd77cfc83008d229a10b7dfce88c96b2a5262ef98f5005a4cf4f4fbdfbaf4ef"
+    size: 65618
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

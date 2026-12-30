@@ -1,0 +1,30 @@
+namespace: eb
+name: eb
+version: "0.0.2"
+language: owl
+syntax: turtle
+roots: [eb.ttl]
+licensing:
+  - name: MIT
+    file: LICENSE
+dependencies: []
+title: "Encyclopaedia Britannica Ontology (EB)"
+authors:
+  - name: "Rosa Filgueira"
+publishers:
+  - name: "Rosa Filgueira"
+contributors:
+  - name: "Daniel Garijo"
+description: "An ontology designed to represent volumes, terms and editions of the Encyclopaedia Britannica."
+keywords: ["EB", "Encyclopaedia Britannica", "encyclopaedias", "editions", "volumes", "digital humanities"]
+domains: [publishing-and-scholarly-communication, cultural-heritage]
+originalSources: ["https://github.com/francesnlp/EB-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/francesnlp/EB-ontology/127d6619cfa0c09f118911ff7b856522eadacbd9/doc/ontology.ttl
+    name: eb.ttl
+    sha256: "031b69d0a5ee3c0a222fea3c986ddcad30e8f3811388d961df3291ee5c614d3b"
+    size: 19539
+  - url: https://raw.githubusercontent.com/spdx/license-list-data/v3.29.0/text/MIT.txt
+    name: LICENSE
+    sha256: "b05785f9f18e6716bab63424b11454513b9943a222595b70411009202fc592b5"
+    size: 1078

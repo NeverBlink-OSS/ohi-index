@@ -1,0 +1,32 @@
+namespace: allotrope
+name: afo-system
+version: "2021-09"
+previous: "2021-06"
+language: owl
+syntax: turtle
+roots: [afo-system.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: ["allotrope/afo-curation@2021-09", "allotrope/bfo@2018-04"]
+title: "AFT System - Perspective (REC/2021/09)"
+authors:
+  - name: "Allotrope Foundation"
+    link: "https://allotropefoundation.org/"
+publishers:
+  - name: "Allotrope Foundation"
+    link: "https://allotropefoundation.org/"
+contributors:
+  - name: "Allotrope Foundation"
+description: "Allotrope Foundation Taxonomy of materials, roles and functions under a system perspective."
+keywords: ["AFO", "AFT", "Allotrope Foundation Ontologies", "Allotrope", "systems", "materials", "roles", "functions", "laboratory equipment"]
+domains: [chemistry, science-and-research]
+originalSources: ["https://allotropefoundation.org/"]
+sources:
+  - url: https://purl.allotrope.org/voc/afo/perspective/REC/2021/09/system
+    name: afo-system.ttl
+    sha256: "63576e07c7d979d605298a3b12196246df5cf2dbdd90d94be55bf7bf65c66367"
+    size: 27340
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

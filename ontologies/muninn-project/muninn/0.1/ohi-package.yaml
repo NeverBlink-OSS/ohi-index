@@ -1,0 +1,28 @@
+namespace: muninn-project
+name: muninn
+version: "0.1"
+language: owl
+syntax: ntriples
+roots: [muninn.nt]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
+dependencies: []
+title: "The Muninn Top Level Ontology"
+authors:
+  - name: "Robert Warren"
+publishers:
+  - name: "The Muninn Project"
+    link: "https://www.muninn-project.org/"
+description: "This Ontology contains high-level constructs used by the Muninn Project to describe some of its data."
+keywords: ["Muninn Project", "First World War", "history", "upper ontology"]
+domains: [knowledge-representation, cultural-heritage]
+originalSources: ["https://www.muninn-project.org/"]
+sources:
+  - url: https://rdf.muninn-project.org/ontologies/muninn.ttl
+    name: muninn.nt
+    sha256: "9d2f18000806215f472e30c299fa9446b996f4894ae74b2ab0376618e504e36c"
+    size: 13535
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

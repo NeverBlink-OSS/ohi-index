@@ -1,0 +1,26 @@
+namespace: brot
+name: brot
+version: "0.21"
+language: owl
+syntax: turtle
+roots: [brot.ttl]
+licensing:
+  - name: CC-BY-1.0
+    file: legalcode.txt
+dependencies: []
+title: "Bridge Topology Ontology"
+authors:
+  - name: "Al-Hakam Hamdan"
+  - name: "Taras Kozak"
+publishers:
+  - name: "Al-Hakam Hamdan"
+  - name: "Taras Kozak"
+description: "Ontology that defines the topology of zones and components of bridge constructions."
+keywords: ["BROT", "Bridge Topology Ontology", "bridges", "bridge components", "Linked Building Data"]
+domains: [built-environment, mobility-and-transport]
+originalSources: ["https://github.com/alhakam/brot"]
+sources:
+  - url: https://raw.githubusercontent.com/alhakam/brot/824b4bc592913b909111ec63eda454f37c907fc0/ontology.ttl
+    name: brot.ttl
+    sha256: "c75470efe732ab30dafe993a220d21151f6300c2b35927ad425be81e00d06f1f"
+    size: 10656

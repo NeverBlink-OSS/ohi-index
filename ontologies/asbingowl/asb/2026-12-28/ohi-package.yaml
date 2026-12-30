@@ -1,0 +1,27 @@
+namespace: asbingowl
+name: asb
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [asb.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "ASB-ING Ontology"
+authors:
+  - name: "Anne Göbels"
+publishers:
+  - name: "Anne Göbels"
+description: "\"The ASB-ING Ontology provides a framework for documenting and processing infrastructure inspection data in Linked Data formats."
+keywords: ["ASB-ING", "infrastructure inspection", "bridges", "road infrastructure", "structural inspection", "Germany"]
+domains: [built-environment, mobility-and-transport]
+originalSources: ["https://w3id.org/asbingowl/core"]
+sources:
+  - url: https://raw.githubusercontent.com/annegoebels/annegoebels.github.io/9bed6fa9f9f1903f2e5ff1511db70163427acbed/ontology.ttl
+    name: asb.ttl
+    sha256: "8112067cbc24d6da17d73f6f19842147d99543cd6426bbc44d60fa52ca857803"
+    size: 755484
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

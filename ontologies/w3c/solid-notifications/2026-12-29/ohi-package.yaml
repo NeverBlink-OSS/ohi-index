@@ -1,0 +1,29 @@
+namespace: w3c
+name: solid-notifications
+version: "2026-12-29"
+language: rdfs
+syntax: turtle
+roots: [solid-notifications.ttl]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
+dependencies: []
+title: "Solid Notifications"
+authors:
+  - name: "W3C Solid Community Group"
+    link: "https://www.w3.org/community/solid/"
+publishers:
+  - name: "W3C Solid Community Group"
+    link: "https://www.w3.org/community/solid/"
+description: "The vocabulary used by the Solid Notifications Protocol specification."
+keywords: ["Solid", "Solid Notifications Protocol", "notifications", "linked data", "decentralization"]
+domains: [software-and-computing]
+originalSources: ["https://solidproject.org/TR/notifications-protocol"]
+sources:
+  - url: https://www.w3.org/ns/solid/notifications#
+    name: solid-notifications.ttl
+    sha256: "4ef6270d6284fb57b8f9c483ea526946eb0c5715be7392457bf3cd2d97651367"
+    size: 6232
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

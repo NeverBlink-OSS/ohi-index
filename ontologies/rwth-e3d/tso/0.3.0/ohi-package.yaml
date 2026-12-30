@@ -1,0 +1,30 @@
+namespace: rwth-e3d
+name: tso
+version: "0.3.0"
+language: owl
+syntax: turtle
+roots: [tso.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "TUBES system ontology"
+authors:
+  - name: "Nicolas Pauen"
+publishers:
+  - name: "RWTH Aachen University - E3D Institute of Energy Efficiency and Sustainable Building"
+    link: "https://www.e3d.rwth-aachen.de"
+contributors:
+  - name: "Dominik Schlütter"
+description: "The scope of the TUBES ontology is to explicitly define the topology of interconnected building service system and their relationship to the spatial structure."
+keywords: ["TSO", "TUBES", "building services", "HVAC", "distribution systems", "topology", "engineering", "nfdi4ing", "ontology"]
+domains: [built-environment]
+originalSources: ["https://github.com/RWTH-E3D/tso", "https://rwth-e3d.github.io/tso/index.html"]
+sources:
+  - url: https://raw.githubusercontent.com/rwth-e3d/tso/e3b98cf94ac20794869e53f7e46387f78e6367a9/tubes.ttl
+    name: tso.ttl
+    sha256: "e974cbcb73ebd5e6eff89b8e52d1f074ffb4c6b7b4f0db67e0bbbb8267b55163"
+    size: 104014
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

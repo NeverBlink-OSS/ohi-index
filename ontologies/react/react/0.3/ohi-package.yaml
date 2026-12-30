@@ -1,0 +1,40 @@
+namespace: react
+name: react
+version: "0.3"
+language: owl
+syntax: rdfxml
+roots: [react.owl]
+licensing:
+  - name: CC-BY-NC-4.0
+    file: legalcode.txt
+dependencies: ["affectedby/affectedby@1.2", "bot/bot@0.3.2", "eep/eep@1.1", "hpont/hpont@0.2"]
+title: "The REACT Ontology"
+authors:
+  - name: "Iker Esnaola-Gonzalez"
+    contact: "iker.esnaola@tekniker.es"
+publishers:
+  - name: "Iker Esnaola-Gonzalez"
+    contact: "iker.esnaola@tekniker.es"
+contributors:
+  - name: "Ignacio Lazaro"
+    contact: "ignacio.lazar@tekniker.es"
+  - name: "Nikola Tomasevic"
+    contact: "nikola.tomasevic@pupin.rs"
+  - name: "Marko Jelic"
+    contact: "marko.jelic@pupin.rs"
+  - name: "Dea Pujic"
+    contact: "dea.pujic@pupin.rs"
+  - name: "Lluis Millet"
+    contact: "lluis.millet.biosca@ise.fraunhofer.de"
+description: "The REACT ontology aims to represent all the necessary knowledge to support the achievement of island energy independence through renewable energy generation and storage, a demand response platform, and promoting user engagement in a local energy community."
+keywords: ["REACT", "energy", "batteries", "energy carriers", "equipment", "buildings", "EEP"]
+domains: [energy, built-environment]
+originalSources: ["https://github.com/react2020/REACT-ONTOLOGY"]
+sources:
+  - url: https://raw.githubusercontent.com/react2020/REACT-ONTOLOGY/24f8aee8cecedd5adf1d3a6b60480a99c8ffdc1d/react/ontology/ontology.owl
+    name: react.owl
+    sha256: "472675e26972f60a7b2a900bec919f0ca1868d012e727a0e95a4ea5504ca071a"
+    size: 22689
+  - url: https://creativecommons.org/licenses/by-nc/4.0/legalcode.txt
+    sha256: "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0"
+    size: 19347

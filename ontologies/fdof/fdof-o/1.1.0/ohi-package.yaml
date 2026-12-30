@@ -1,0 +1,34 @@
+namespace: fdof
+name: fdof-o
+version: "1.1.0"
+language: owl
+syntax: turtle
+roots: [fdof-o.ttl]
+licensing:
+  - name: CC-BY-SA-3.0
+    file: legalcode.txt
+dependencies: ["nemo/gufo@1.0.0"]
+title: "FDOF-O: FAIR Digital Object Framework Ontology"
+authors:
+  - name: "Luiz Olavo Bonino da Silva Santos"
+    link: "https://orcid.org/0000-0002-1164-1351"
+  - name: "Tiago Prince Sales"
+    link: "https://orcid.org/0000-0002-5385-5761"
+  - name: "Claudenir Morais Fonseca"
+    link: "https://orcid.org/0000-0003-2528-3118"
+  - name: "Giancarlo Guizzardi"
+    link: "https://orcid.org/0000-0002-3452-553X"
+publishers:
+  - name: "Semantics, Cybersecurity & Services, University of Twente"
+    link: "https://www.utwente.nl/eemcs/scs/"
+description: "The FAIR Digital Object Framework Ontology (FDOF-O) is an OWL ontology designed to support the semantic annotation of FAIR Information Objects and FAIR Media Objects enabling application-specific requirements."
+keywords: ["FDOF-O", "FAIR Digital Object Framework", "FAIR Digital Objects", "FAIR", "metadata"]
+domains: [data-and-metadata, science-and-research]
+originalSources: ["https://github.com/utwente-scs/fdof-o"]
+sources:
+  - url: https://raw.githubusercontent.com/utwente-scs/fdof-o/333fdaa994de21e3330061af75b8aef3670aa74f/owl/fdof-o.ttl
+    sha256: "b0ba60db963f4dedf28ed199f1d0c6b89e037b0ee433eb79426875c9ae42c11b"
+    size: 20635
+  - url: https://creativecommons.org/licenses/by-sa/3.0/legalcode.txt
+    sha256: "3f941b3b89cf7b8370ceb83cc76d2120d471b58735d8ca60238a751a48d7f72f"
+    size: 22240

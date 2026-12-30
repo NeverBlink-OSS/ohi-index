@@ -1,0 +1,28 @@
+namespace: w3c
+name: spec
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [spec.ttl]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
+dependencies: []
+title: "Spec Terms"
+authors:
+  - name: "Sarven Capadisli"
+    link: "https://csarven.ca/"
+publishers:
+  - name: "Sarven Capadisli"
+    link: "https://csarven.ca/"
+description: "Spec Terms provides classes and properties that can be used to describe any significant unit of information in technical reports."
+keywords: ["Spec Terms", "technical reports", "specifications", "W3C"]
+domains: [publishing-and-scholarly-communication, data-and-metadata]
+originalSources: ["https://github.com/solid/vocab"]
+sources:
+  - url: https://raw.githubusercontent.com/solid/vocab/c331436379e88adf12f8d5417d1cd6d41f47d2c7/spec.ttl
+    sha256: "4562c34f26b8aa4d62f72fc3f04ebdf7abe5f9d8337049f1c4006523e689d5d8"
+    size: 20049
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

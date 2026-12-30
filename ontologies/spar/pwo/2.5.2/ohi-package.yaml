@@ -1,0 +1,39 @@
+namespace: spar
+name: pwo
+version: "2.5.2"
+previous: "2.5.0"
+language: owl
+syntax: turtle
+roots: [pwo.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.md
+dependencies: ["spar/error@1.0.1", "odp/basicplan@1.1", "odp/controlflow@1.1", "odp/participation@1.1", "odp/sequence@1.1", "odp/timeindexedsituation@1.0", "odp/timeinterval@1.1", "w3c/time@2016"]
+title: "SPAR Publishing Workflow Ontology"
+authors:
+  - name: "Aldo Gangemi"
+    link: "https://orcid.org/0000-0001-5568-2684"
+  - name: "David Shotton"
+    link: "http://opencitations.net"
+  - name: "Silvio Peroni"
+    link: "https://www.unibo.it/sitoweb/silvio.peroni/en"
+publishers:
+  - name: "OpenCitations"
+    link: "https://opencitations.net/"
+contributors:
+  - name: "Sebastian Barzaghi"
+    link: "https://orcid.org/0000-0002-0799-1527"
+description: "Ontology of the steps of publishing workflows."
+keywords: ["PWO", "Publishing Workflow Ontology", "SPAR", "publishing", "workflows"]
+domains: [publishing-and-scholarly-communication]
+originalSources: ["https://github.com/SPAROntologies/pwo"]
+publications:
+  - title: "Gangemi, A., Peroni, S., Shotton, D., Vitali, F. (2014). The Publishing Workflow Ontology (PWO). In Semantic Web, 8 (5): 703-718. DOI: https://doi.org/10.3233/SW-160230. Open Access at: http://www.semantic-web-journal.net/system/files/swj1301.pdf"
+    link: "https://doi.org/10.3233/SW-160230"
+sources:
+  - url: https://raw.githubusercontent.com/sparontologies/pwo/7bc1e559c79d75359a84af7ef340602b0587c308/docs/current/pwo.ttl
+    sha256: "33f7726f8c7d7f8a056fa19fc4601a90beac62d28b025831e298445a583c2963"
+    size: 41293
+  - url: https://github.com/SPAROntologies/pwo/blob/7bc1e559c79d75359a84af7ef340602b0587c308/LICENSE.md
+    sha256: "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+    size: 18656

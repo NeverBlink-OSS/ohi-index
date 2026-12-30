@@ -1,0 +1,37 @@
+namespace: spar
+name: deo
+version: "1.2.2"
+previous: "1.2.0"
+language: owl
+syntax: turtle
+roots: [deo.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.md
+dependencies: []
+title: "SPAR Discourse Elements Ontology"
+authors:
+  - name: "David Shotton"
+    link: "http://opencitations.net"
+  - name: "Silvio Peroni"
+    link: "https://www.unibo.it/sitoweb/silvio.peroni/en"
+publishers:
+  - name: "OpenCitations"
+    link: "https://opencitations.net/"
+contributors:
+  - name: "Sebastian Barzaghi"
+    link: "https://orcid.org/0000-0002-0799-1527"
+description: "Ontology of the rhetorical parts of a document, such as introduction, methods and conclusion."
+keywords: ["DEO", "Discourse Elements Ontology", "SPAR", "documents", "rhetoric", "scholarly publications"]
+domains: [publishing-and-scholarly-communication]
+originalSources: ["https://github.com/SPAROntologies/deo"]
+publications:
+  - title: "Constantin, A., Peroni, S., Pettifer, S., Shotton, D., Vitali, F. (2016). The Document Components Ontology (DoCO). In Semantic Web – Interoperability, Usability, Applicability, 7 (2): 167-181. Amsterdam, The Netherlands: IOS Press. https://doi.org/10.3233/SW-150177"
+    link: "https://doi.org/10.3233/SW-150177"
+sources:
+  - url: https://raw.githubusercontent.com/SPAROntologies/deo/v1.2.2/docs/current/deo.ttl
+    sha256: "2bc016e9dee3ce6290aa25e7bf4603a0b23f3b2c5a64f1a30f1551ac352698ed"
+    size: 31623
+  - url: https://github.com/SPAROntologies/deo/blob/v1.2.2/LICENSE.md
+    sha256: "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+    size: 18656

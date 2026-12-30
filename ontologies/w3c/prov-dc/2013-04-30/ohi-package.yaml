@@ -1,0 +1,26 @@
+namespace: w3c
+name: prov-dc
+version: "2013-04-30"
+language: owl
+syntax: turtle
+roots: [prov-dc.ttl]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
+dependencies: ["w3c/prov-o@2013"]
+title: "Dublin Core Extensions of PROV-O (PROV-DC)"
+authors:
+  - name: "W3C Provenance Working Group"
+    link: "https://www.w3.org/2011/prov/"
+publishers:
+  - name: "World Wide Web Consortium"
+    link: "https://www.w3.org/"
+description: "Extensions of PROV-O, the W3C provenance ontology, for mapping Dublin Core Terms to it, from the W3C Working Group Note PROV-DC."
+keywords: ["PROV-DC", "PROV", "provenance", "Dublin Core"]
+domains: [data-and-metadata]
+originalSources: ["https://www.w3.org/TR/prov-dc/"]
+sources:
+  - url: https://www.w3.org/ns/prov-dc#
+    name: prov-dc.ttl
+    sha256: "1d647eb09726e7fc2a3925d18ca6ccc2ca1e90dd40374710e91a42514f4329fc"
+    size: 4686

@@ -1,0 +1,29 @@
+namespace: wf4ever
+name: roterms
+version: "0.3.1"
+language: owl
+syntax: rdfxml
+roots: [roterms.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "RO terms"
+authors:
+  - name: "Stian Soiland-Reyes"
+publishers:
+  - name: "Stian Soiland-Reyes"
+contributors:
+  - name: "Graham Klyne"
+  - name: "Khalid Belhajjame"
+description: "The Research Object vocabularies are built on existing popular vocabularies and standards, such as ORE, DC terms, PROV, to cite a few."
+keywords: ["roterms", "Research Objects", "workflows", "Wf4Ever", "scientific data"]
+domains: [science-and-research, data-and-metadata]
+originalSources: ["https://github.com/wf4ever/ro"]
+sources:
+  - url: https://raw.githubusercontent.com/wf4ever/ro/roterms-0.3.1/roterms.owl
+    sha256: "cc1959347a8c28b991394a69d5e6a9380514dbe404e9c62fa332cf4144cd4ca8"
+    size: 22479
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

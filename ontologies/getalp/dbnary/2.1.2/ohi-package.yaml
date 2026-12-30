@@ -1,0 +1,29 @@
+namespace: getalp
+name: dbnary
+version: "2.1.2"
+language: owl
+syntax: turtle
+roots: [dbnary.ttl]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
+dependencies: ["w3c/rdf@2026-10-20", "w3c/ontolex@1.1"]
+title: "The DBnary Ontolex Extension Data Model"
+authors:
+  - name: "Gilles Sérasset"
+    link: "http://serasset.bitbucket.io/"
+publishers:
+  - name: "Gilles Sérasset"
+    link: "http://serasset.bitbucket.io/"
+description: "DBnary: A lexicon model designed to allow the representation of lexical data extracted from wiktionary language editions (http://www.wiktionary.org/)."
+keywords: ["DBnary", "Wiktionary", "lexical data", "OntoLex-Lemon", "dictionaries"]
+domains: [linguistics-and-language]
+originalSources: ["http://kaiko.getalp.org/about-dbnary/"]
+sources:
+  - url: https://kaiko.getalp.org/static/datamodel/2.1.2/ontology.ttl
+    name: dbnary.ttl
+    sha256: "9c42e9ae3dd62e61332bf8216fc91ec7e9f04edb963888fe9244825f604a0f70"
+    size: 40292
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

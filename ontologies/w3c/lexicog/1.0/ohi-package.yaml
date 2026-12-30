@@ -1,0 +1,48 @@
+namespace: w3c
+name: lexicog
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [lexicog.rdf]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
+dependencies: ["w3c/ontolex@1.1"]
+title: "Lexicography module of OntoLex-Lemon (lexicog)"
+authors:
+  - name: "Julia Bosque-Gil"
+    link: "http://mayor2.dia.fi.upm.es/oeg-upm/index.php/en/phdstudents/360-jbosque/index.html"
+  - name: "Jorge Gracia"
+    link: "http://purl.org/net/jorge-gracia"
+publishers:
+  - name: "W3C Ontology-Lexica Community Group"
+    link: "https://www.w3.org/community/ontolex/"
+contributors:
+  - name: "John P. McCrae"
+    link: "http://john.mccr.ae/"
+  - name: "Philipp Cimiano"
+    link: "http://ekvv.uni-bielefeld.de/pers_publ/publ/PersonDetail.jsp?personId=15020699"
+  - name: "Sander Stolk"
+    link: "https://www.universiteitleiden.nl/en/staffmembers/sander-stolk"
+  - name: "Anas Fahad Khan"
+    link: "http://www.ilc.cnr.it/en/content/anas-fahad-khan"
+  - name: "Katrien Depuydt"
+    link: "https://ivdnt.org/over-ons/contact/medewerkers"
+  - name: "Jesse de Does"
+    link: "https://ivdnt.org/over-ons/contact/medewerkers"
+  - name: "Francesca Frontini"
+    link: "https://sites.google.com/site/francescafrontini/"
+  - name: "Ilan Kernerman"
+    link: "https://www.lexicala.com/k-dictionaries#team"
+description: "A model for the representation of lexicographic data that extends the Lexicon Model for Ontologies (lemon)."
+keywords: ["lexicog", "lexicography", "dictionaries", "OntoLex-Lemon", "lexicons"]
+domains: [linguistics-and-language]
+originalSources: ["https://www.w3.org/2019/09/lexicog/"]
+sources:
+  - url: https://www.w3.org/ns/lemon/lexicog
+    name: lexicog.rdf
+    sha256: "da84a6cc7155ab67721728d9225af7282eefee72625018d21fcfee7b367debd0"
+    size: 19471
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

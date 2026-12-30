@@ -1,0 +1,29 @@
+namespace: allotrope
+name: afo-portion-of-material
+version: "2018-11"
+language: owl
+syntax: turtle
+roots: [afo-portion-of-material.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: ["allotrope/afo-curation@2018-07", "allotrope/bfo@2018-04"]
+title: "AFT Portion of Material - Perspective (REC/2018/11)"
+authors:
+  - name: "Allotrope Foundation"
+    link: "https://allotropefoundation.org/"
+publishers:
+  - name: "Allotrope Foundation"
+    link: "https://allotropefoundation.org/"
+description: "Taxonomy of materials (stuff, matter) under its physical composition perspective and their roles."
+keywords: ["AFO", "AFT", "Allotrope Foundation Ontologies", "Allotrope", "portions of material", "materials", "samples", "chemical composition"]
+domains: [chemistry, materials]
+originalSources: ["https://allotropefoundation.org/"]
+sources:
+  - url: https://purl.allotrope.org/voc/afo/perspective/REC/2018/11/portion-of-material
+    name: afo-portion-of-material.ttl
+    sha256: "3030eb4ecb44b0d924f0eb7ea99022d0621cbd80c5a2f5b5f0ab7936b0a0ad5e"
+    size: 32162
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

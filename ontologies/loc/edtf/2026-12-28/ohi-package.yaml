@@ -1,0 +1,26 @@
+namespace: loc
+name: edtf
+version: "2026-12-28"
+language: owl
+syntax: rdfxml
+roots: [edtf.rdf]
+licensing:
+  - name: public domain
+    file: LICENSE
+dependencies: []
+title: "Extended Date/Time Format (EDTF)"
+authors:
+  - name: "Library of Congress"
+    link: "https://www.loc.gov/"
+publishers:
+  - name: "Library of Congress"
+    link: "https://www.loc.gov/"
+description: "A datatype for dates and times that follow the Extended Date/Time Format (EDTF), Levels 0, 1 and 2."
+keywords: ["EDTF", "dates", "datatypes", "Library of Congress"]
+domains: [time-and-events, data-and-metadata]
+originalSources: ["http://id.loc.gov/datatypes/edtf"]
+sources:
+  - url: https://id.loc.gov/datatypes/edtf/EDTF.rdf
+    name: edtf.rdf
+    sha256: "e1347d7fddd1448e19cb3f075e1af645a16052b607835f43e7b30a7c53cfded1"
+    size: 4614

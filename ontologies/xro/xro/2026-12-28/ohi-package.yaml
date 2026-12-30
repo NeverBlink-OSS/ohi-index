@@ -1,0 +1,30 @@
+namespace: xro
+name: xro
+version: "2026-12-28"
+language: owl
+syntax: rdfxml
+roots: [xro.rdf]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
+dependencies: []
+title: "Exchange Rate Ontology (XRO)"
+authors:
+  - name: "Alex Stolz"
+publishers:
+  - name: "Alex Stolz"
+contributors:
+  - name: "Martin Hepp"
+  - name: "Bene Rodriguez-Castro"
+description: "Exchange rate ontology for Linked Data currency conversion."
+keywords: ["XRO", "exchange rates", "currencies", "currency conversion", "finance"]
+domains: [economy-and-finance]
+originalSources: ["http://purl.org/xro/ns"]
+sources:
+  - url: https://www.stalsoft.com/ontologies/xro/ns
+    name: xro.rdf
+    sha256: "9c231ccd105849ab5649b6870ee9b5700b888d5ab5cf6811d52bbe0357b44f9e"
+    size: 6362
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

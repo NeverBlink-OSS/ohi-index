@@ -1,0 +1,31 @@
+namespace: wf4ever
+name: roevo
+version: "0.6.1"
+language: owl
+syntax: rdfxml
+roots: [roevo.owl]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
+dependencies: []
+title: "Research Object Evolution Ontology"
+authors:
+  - name: "Raul Palma"
+publishers:
+  - name: "Raul Palma"
+contributors:
+  - name: "Jun Zhao"
+  - name: "Khalid Belhajjame"
+  - name: "Stian Soiland-Reyes"
+  - name: "Oscar Corcho"
+description: "The Research Object Evolution Ontology (roevo) extends the ro ontology to capture the lifecycle and versioning of research objects (ROs)."
+keywords: ["roevo", "Research Objects", "versioning", "provenance", "Wf4Ever", "workflows"]
+domains: [science-and-research, data-and-metadata]
+originalSources: ["https://github.com/wf4ever/ro"]
+sources:
+  - url: https://raw.githubusercontent.com/wf4ever/ro/1.0.0/roevo.owl
+    sha256: "ec48c45bb96c3a88bcbdaacd1eada274e1ec338c106aa7509db85af85941564b"
+    size: 21662
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

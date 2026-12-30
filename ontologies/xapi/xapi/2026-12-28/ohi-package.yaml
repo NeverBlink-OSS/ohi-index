@@ -1,0 +1,29 @@
+namespace: xapi
+name: xapi
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [xapi.ttl]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
+dependencies: []
+title: "xAPI Ontology"
+authors:
+  - name: "Advanced Digital Learning (ADL) Initiative"
+    link: "https://www.adlnet.gov"
+publishers:
+  - name: "Advanced Digital Learning (ADL) Initiative"
+    link: "https://www.adlnet.gov"
+description: "This ontology contains the classes and properties that are used when for semantically expressing the structure and relationships of xAPI data."
+keywords: ["xAPI", "Experience API", "learning records", "e-learning", "ADL"]
+domains: [education, software-and-computing]
+originalSources: ["https://github.com/adlnet/xapi-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/adlnet/xapi-ontology/e0d48b7975f437aab327fdd8145470c12ab7e239/ontology.ttl
+    name: xapi.ttl
+    sha256: "5e234b9f7972672065e1d0b7dc9b2369b3af16c79f11d97739613dd8d46c76a3"
+    size: 21337
+  - url: https://github.com/adlnet/xapi-ontology/blob/3846398933f763980131893c524c8e3b1032cc6e/LICENSE
+    sha256: "a1587287ff0445e156b0ee0545d4420fccc3e0803a79719e48f23a6334e3b5a2"
+    size: 11525

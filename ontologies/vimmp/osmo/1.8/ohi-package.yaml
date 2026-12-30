@@ -1,0 +1,56 @@
+namespace: vimmp
+name: osmo
+version: "1.8"
+language: owl
+syntax: turtle
+roots: [osmo.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Ontology for Simulation, Modelling, and Optimization (OSMO)"
+authors:
+  - name: "Martin Thomas Horsch"
+    link: "https://orcid.org/0000-0002-9464-6739"
+  - name: "Silvia Chiacchiera"
+    link: "https://orcid.org/0000-0003-0422-7870"
+  - name: "Michael A. Seaton"
+    link: "https://orcid.org/0000-0002-4708-573X"
+  - name: "Ilian T. Todorov"
+    link: "https://orcid.org/0000-0001-7275-1784"
+publishers:
+  - name: "Virtual Materials Marketplace (VIMMP) project consortium"
+contributors:
+  - name: "Gianluca Boccardo"
+    link: "https://orcid.org/0000-0003-1264-8237"
+  - name: "Paola Carbone"
+    link: "https://orcid.org/0000-0001-9927-8376"
+  - name: "Welchy Leite Cavalcanti"
+  - name: "Mara Chiricotto"
+    link: "https://orcid.org/0000-0003-1609-5254"
+  - name: "Joshua D. Elliott"
+    link: "https://orcid.org/0000-0002-0729-246X"
+  - name: "Andreas Fiseni"
+  - name: "Gerhard Goldbeck"
+    link: "https://orcid.org/0000-0002-4181-2852"
+  - name: "Helge Krieg"
+  - name: "Vladimir Lobaskin"
+    link: "https://orcid.org/0000-0002-5231-0639"
+  - name: "Philipp Neumann"
+  - name: "Christoph Niethammer"
+  - name: "Peter Schiffels"
+  - name: "Daniele Toti"
+    link: "https://orcid.org/0000-0002-9668-6961"
+  - name: "Jadran Vrabec"
+    link: "https://orcid.org/0000-0002-7947-4051"
+description: "OSMO: Ontology for Simulation, Modelling, and Optimization."
+keywords: ["OSMO", "simulation", "modelling", "optimization", "materials modelling", "VIMMP"]
+domains: [materials, software-and-computing]
+originalSources: ["https://gitlab.com/vimmp-semantics/vimmp-ontologies"]
+sources:
+  - url: https://gitlab.com/vimmp-semantics/vimmp-ontologies/-/raw/231795804a31faa11d749f99903dfd18b04dfbf4/osmo/osmo.ttl
+    sha256: "06d95e646e2f94df423d854fd6dec922c9aa1961ad12d6a9f71db514c455e70b"
+    size: 128700
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

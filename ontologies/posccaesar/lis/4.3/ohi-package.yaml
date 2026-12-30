@@ -1,0 +1,55 @@
+namespace: posccaesar
+name: lis
+version: "4.3"
+previous: "4.0"
+language: owl
+syntax: turtle
+roots: [lis.ttl]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Industrial Data Ontology (LIS-14)"
+authors:
+  - name: "Johan Wilhelm Klüwer"
+    link: "https://orcid.org/0000-0002-7167-7321"
+publishers:
+  - name: "POSC Caesar Association"
+    link: "https://www.posccaesar.org"
+contributors:
+  - name: "Per-Olav Opdahl"
+    link: "https://orcid.org/0009-0008-9403-4872"
+  - name: "Pål Rylandsholm"
+    link: "https://orcid.org/0000-0002-4174-4634"
+  - name: "Mihály Fekete"
+    link: "https://orcid.org/0009-0009-4214-0355"
+  - name: "Dirk Walther"
+    link: "https://orcid.org/0000-0002-5509-8899"
+  - name: "Arild Waaler"
+    link: "https://orcid.org/0000-0002-6228-1317"
+  - name: "Maja Miličić Brandt"
+    link: "https://orcid.org/0009-0005-8440-2238"
+  - name: "Arild Braathen Torjusen"
+    link: "https://orcid.org/0000-0001-8076-7460"
+  - name: "Martin G. Skjæveland"
+    link: "https://orcid.org/0000-0002-9736-8316"
+  - name: "Jann Slettebakk"
+    link: "https://orcid.org/0009-0006-6957-0847"
+  - name: "Mikkel Haggren Brynildsen"
+    link: "https://orcid.org/0009-0000-2521-1021"
+  - name: "Andreas Neumann"
+    link: "https://orcid.org/0009-0003-7263-9946"
+  - name: "Melinda Hodkiewicz"
+    link: "https://orcid.org/0000-0002-7336-3932"
+description: "The Industrial Data Ontology (IDO) is a Web Ontology Language (OWL) ontology."
+keywords: ["LIS-14", "Industrial Data Ontology", "IDO", "ISO 15926", "industrial data", "upper ontology", "POSC Caesar", "engineering", "nfdi4ing"]
+domains: [manufacturing-and-engineering, foundational-ontologies]
+originalSources: ["https://rds.posccaesar.org/ontology/lis14/ont/core/"]
+sources:
+  - url: https://posccaesar.org/ontology/lis14/ont/core
+    name: lis.ttl
+    sha256: "0ad628de76e32191df0f4685afafcb076a1224e9e7ee1b1243e45d0cbbd0eae7"
+    size: 189722
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

@@ -1,0 +1,36 @@
+namespace: spar
+name: frbr
+version: "1.1.2"
+previous: "1.1.0"
+language: owl
+syntax: turtle
+roots: [frbr.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.md
+dependencies: []
+title: "SPAR FRBR-aligned Bibliographic Ontology"
+authors:
+  - name: "Paolo Ciccarese"
+    link: "https://orcid.org/0000-0002-5156-2703"
+  - name: "Silvio Peroni"
+    link: "https://www.unibo.it/sitoweb/silvio.peroni/en"
+publishers:
+  - name: "OpenCitations"
+    link: "https://opencitations.net/"
+contributors:
+  - name: "David Shotton"
+    link: "http://opencitations.net"
+  - name: "Sebastian Barzaghi"
+    link: "https://orcid.org/0000-0002-0799-1527"
+description: "The FRBR model of works, expressions, manifestations and items as an OWL 2 DL ontology."
+keywords: ["FRBR", "Functional Requirements for Bibliographic Records", "SPAR", "bibliographic data", "publishing"]
+domains: [publishing-and-scholarly-communication]
+originalSources: ["https://github.com/SPAROntologies/frbr"]
+sources:
+  - url: https://raw.githubusercontent.com/SPAROntologies/frbr/v1.1.2/docs/current/frbr.ttl
+    sha256: "fb5e94c65fe109d4d41540bba46059a6dbbf56c62b69917d15cd372b8350266e"
+    size: 71385
+  - url: https://github.com/SPAROntologies/frbr/blob/v1.1.2/LICENSE.md
+    sha256: "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+    size: 18656

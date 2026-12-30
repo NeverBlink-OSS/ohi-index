@@ -1,0 +1,32 @@
+namespace: allotrope
+name: afo-organization
+version: "2025-03"
+previous: "2024-12"
+language: owl
+syntax: turtle
+roots: [afo-organization.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: ["allotrope/afo-curation@2025-03", "allotrope/bfo@2018-04"]
+title: "AFT Organization Perspective (REC/2025/03)"
+authors:
+  - name: "Allotrope Foundation"
+    link: "https://allotropefoundation.org/"
+publishers:
+  - name: "Allotrope Foundation"
+    link: "https://allotropefoundation.org/"
+contributors:
+  - name: "Allotrope Foundation"
+description: "Allotrope Foundation Taxonomy of universals under an organizational perspective."
+keywords: ["AFO", "AFT", "Allotrope Foundation Ontologies", "Allotrope", "organizations", "roles", "laboratory data"]
+domains: [chemistry, science-and-research]
+originalSources: ["https://allotropefoundation.org/"]
+sources:
+  - url: https://purl.allotrope.org/voc/afo/perspective/REC/2025/03/organization
+    name: afo-organization.ttl
+    sha256: "4e62b4698d5bb1549526e902002699423e922a29567fe52f32f53bf3a3af0a1f"
+    size: 32754
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

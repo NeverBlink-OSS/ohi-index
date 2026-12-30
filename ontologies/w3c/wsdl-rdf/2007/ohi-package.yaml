@@ -1,0 +1,26 @@
+namespace: w3c
+name: wsdl-rdf
+version: "2007"
+language: owl
+syntax: rdfxml
+roots: [wsdl-rdf.rdf]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
+dependencies: []
+title: "WSDL 2.0 RDF Mapping (WSDL-RDF)"
+authors:
+  - name: "W3C Web Services Description Working Group"
+    link: "https://www.w3.org/2002/ws/desc/"
+publishers:
+  - name: "World Wide Web Consortium"
+    link: "https://www.w3.org/"
+description: "The WSDL 2.0 component model in RDF and OWL, for describing web services, from the W3C Working Group Note on the WSDL 2.0 RDF mapping."
+keywords: ["WSDL", "WSDL 2.0", "web services"]
+domains: [software-and-computing]
+originalSources: ["https://www.w3.org/TR/wsdl20-rdf/"]
+sources:
+  - url: https://www.w3.org/TR/2007/NOTE-wsdl20-rdf-20070626/wsdl20.rdf
+    name: wsdl-rdf.rdf
+    sha256: "c0631a064609e37412c66b6573568def466c012d69c990b384ca035939a59cc8"
+    size: 24068

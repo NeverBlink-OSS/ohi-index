@@ -1,0 +1,27 @@
+namespace: fso
+name: fso
+version: "0.1.0"
+language: owl
+syntax: turtle
+roots: [fso.ttl]
+licensing:
+  - name: CC-BY-1.0
+    file: legalcode.txt
+dependencies: []
+title: "The Flow Systems Ontology (FSO)"
+authors:
+  - name: "Ali Kücükavci"
+  - name: "Mads Holten Rasmussen"
+  - name: "Ville Kukkonen"
+publishers:
+  - name: "Ali Kücükavci"
+  - name: "Mads Holten Rasmussen"
+  - name: "Ville Kukkonen"
+description: "The Flow Systems Ontology (FSO) is an ontology for describing interconnected systems with material or energy flow connections, and their components."
+keywords: ["FSO", "Flow Systems Ontology", "HVAC", "building services", "flow systems", "Linked Building Data"]
+domains: [built-environment, energy]
+originalSources: ["https://w3id.org/fso", "https://github.com/alikucukavci/FSO"]
+sources:
+  - url: https://raw.githubusercontent.com/alikucukavci/FSO/4db1124164db4bc7f3e843f232b7c146df643f77/fso.ttl
+    sha256: "edcaa32d272a53dcccc629f3399ffb780936636d95aeb025c5bcd0734f5eb54d"
+    size: 20926

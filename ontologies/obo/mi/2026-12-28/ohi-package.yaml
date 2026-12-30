@@ -1,0 +1,30 @@
+namespace: obo
+name: mi
+version: "2026-12-28"
+previous: "2026-11-01"
+language: owl
+syntax: rdfxml
+roots: [mi.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE
+dependencies: []
+title: "Molecular Interactions Controlled Vocabulary"
+authors:
+  - name: "HUPO Proteomics Standards Initiative"
+    link: "http://www.psidev.info/"
+publishers:
+  - name: "HUPO Proteomics Standards Initiative"
+    link: "http://www.psidev.info/"
+description: "A structured controlled vocabulary for the annotation of experiments concerned with protein-protein interactions."
+keywords: ["PSI-MI", "MI", "molecular interactions", "protein interactions", "HUPO Proteomics Standards Initiative", "OBO"]
+domains: [molecular-and-cell-biology]
+originalSources: ["https://github.com/HUPO-PSI/psi-mi-CV"]
+sources:
+  - url: https://raw.githubusercontent.com/HUPO-PSI/psi-mi-CV/f4634dd32c63bb83533416df133e5c6ce85209fd/psi-mi.owl
+    name: mi.owl
+    sha256: "98e69760968d41eabf1638d66d7dd19f05bd04fe0ad00a98da7b3d8543a64225"
+    size: 3182447
+  - url: https://github.com/HUPO-PSI/psi-mi-CV/blob/78375a0f4528983ef2a332255a337dc4ac16a34b/LICENSE
+    sha256: "f5b745ef98087f531e719ee8ca6a96809444573ecc7173c6fa68eaad39b3cc3f"
+    size: 18658

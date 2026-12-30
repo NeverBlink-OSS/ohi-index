@@ -1,0 +1,72 @@
+namespace: vlaanderen
+name: generiek
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [generiek.ttl]
+licensing:
+  - name: Modellicentie gratis hergebruik 1.0
+    file: LICENSE
+dependencies: []
+title: "Generiek"
+authors:
+  - name: "Dorien Bauwens"
+    contact: "dorien.bauwens@bz.vlaanderen.be"
+  - name: "Dries Beheydt"
+    contact: "dries.beheydt@kb.vlaanderen.be"
+  - name: "Raf Buyle"
+    contact: "raf.buyle@kb.vlaanderen.be"
+  - name: "Thomas D'haenens"
+    contact: "thomas.dhaenens@bz.vlaanderen.be"
+  - name: "Dieter De Paepe"
+    contact: "dieter.depaepe@ugent.be"
+  - name: "Katrien De Smet"
+    contact: "katrien.desmet@kb.vlaanderen.be"
+  - name: "Björn De Vidts"
+    contact: "bjorn.devidts@kb.vlaanderen.be"
+  - name: "Quincy Oeyen"
+    contact: "quincy.oeyen@bz.vlaanderen.be"
+  - name: "An Taelemans"
+    contact: "an.taelemans@kb.vlaanderen.be"
+  - name: "Geert Thijs"
+    contact: "geert.thijs@kb.vlaanderen.be"
+  - name: "Thimo Thoeye"
+    contact: "Thimo.Thoeye@stad.gent"
+  - name: "Geert Van Haute"
+    contact: "geert.vanhaute@lne.vlaanderen.be"
+  - name: "Willem Van Hoecke"
+    contact: "willem.vanhoecke@cipalschaubroeck.be"
+  - name: "Henk Vanderstraeten"
+    contact: "henk.vanderstraeten@bz.vlaanderen.be"
+  - name: "Ziggy Vanlishout"
+    contact: "siegfried.vanlishout@kb.vlaanderen.be"
+publishers:
+  - name: "Digitaal Vlaanderen"
+    link: "https://www.vlaanderen.be/digitaal-vlaanderen"
+contributors:
+  - name: "Karen Bosmans"
+    contact: "karen.bosmans@lne.vlaanderen.be"
+  - name: "Wim Devroey"
+    contact: "wim.devroey@kb.vlaanderen.be"
+  - name: "Katrien Leire"
+    contact: "katrien.leire@digipolis.gent"
+  - name: "Hannes Lombaert"
+    contact: "hannes.lombaert@bz.vlaanderen.be"
+  - name: "Bart Misseeuw"
+    contact: "bart.misseeuw@kb.vlaanderen.be"
+  - name: "Geraldine Nolf"
+    contact: "geraldine.nolf@kb.vlaanderen.be"
+  - name: "Sarah Spiessens"
+    contact: "sarah.spiessens@bz.vlaanderen.be"
+  - name: "Annita Stevens"
+    contact: "Annita.Stevens@vlm.be"
+  - name: "Geert Vermeiren"
+    contact: "geert.vermeiren@lne.vlaanderen.be"
+description: "Generiek."
+keywords: ["OSLO", "generic terms", "public sector", "Flanders"]
+domains: [data-and-metadata, government-and-public-sector]
+originalSources: ["https://data.vlaanderen.be/ns/generiek"]
+sources:
+  - url: https://data.vlaanderen.be/ns/generiek.ttl
+    sha256: "29ad96f01e929ae5a53efe0ca06028ae0713f1cf5a80496d48c9b6184b83ad26"
+    size: 26502

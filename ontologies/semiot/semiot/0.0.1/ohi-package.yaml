@@ -1,0 +1,28 @@
+namespace: semiot
+name: semiot
+version: "0.0.1"
+language: owl
+syntax: turtle
+roots: [semiot.ttl]
+licensing:
+  - name: MIT
+    file: LICENSE
+dependencies: []
+title: "SemIoT Core Ontology"
+authors:
+  - name: "SemIoT Project"
+    link: "http://semiot.ru"
+publishers:
+  - name: "SemIoT Project"
+    link: "http://semiot.ru"
+description: "SemIoT Core Ontology."
+keywords: ["SemIoT", "Internet of Things", "IoT", "devices", "sensors"]
+domains: [sensors-and-devices]
+originalSources: ["https://github.com/semiotproject/ontologies"]
+sources:
+  - url: https://raw.githubusercontent.com/semiotproject/ontologies/0e389be7f75e194ae84d46a6d0594c39d55dd17d/semiot/semiot.ttl
+    sha256: "3cc606f4e5e02d6be55a2dd0b077f89dd1ffe482b05d94b21c04f41693f76199"
+    size: 4652
+  - url: https://github.com/semiotproject/ontologies/blob/751225b2798cb46750793ba4d53a42d57bd55cf4/LICENSE
+    sha256: "44467791d1031b0fa7a6fbdf3ec828e2b9d67d5ae3766d3efebd6ce5171fecea"
+    size: 1082

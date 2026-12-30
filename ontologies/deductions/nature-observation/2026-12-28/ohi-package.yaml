@@ -1,0 +1,29 @@
+namespace: deductions
+name: nature-observation
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [nature-observation.ttl]
+licensing:
+  - name: AGPL-3.0-only
+    file: LICENSE
+dependencies: []
+title: "Nature Observations, Botanical or Zoological"
+authors:
+  - name: "Jean-Marc Vanel"
+    link: "http://jmvanel.free.fr/"
+publishers:
+  - name: "Jean-Marc Vanel"
+    link: "http://jmvanel.free.fr/"
+description: "Naturalist observations of plants or animals, with the observed taxon."
+keywords: ["nature observation", "botany", "zoology"]
+domains: [ecology-and-biodiversity]
+originalSources: ["https://github.com/deductions/deductions.github.io"]
+sources:
+  - url: https://raw.githubusercontent.com/deductions/deductions.github.io/0dd5db8dfc2ecd1d9b5775a6f911fdf039a8933c/nature_observation.owl.ttl
+    name: nature-observation.ttl
+    sha256: "9ad1989c09fe3bc0e3760e9ef9c71c1c4a171d4cd5e70a0fd967f077e6dedecc"
+    size: 2125
+  - url: https://github.com/deductions/deductions.github.io/blob/0dd5db8dfc2ecd1d9b5775a6f911fdf039a8933c/LICENSE
+    sha256: "76a97c878c9c7a8321bb395c2b44d3fe2f8d81314d219b20138ed0e2dddd5182"
+    size: 34520

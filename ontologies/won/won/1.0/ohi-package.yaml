@@ -1,0 +1,29 @@
+namespace: won
+name: won
+version: "1.0"
+language: owl
+syntax: turtle
+roots: [won.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Web of Needs Core Ontology"
+authors:
+  - name: "Fabian Salcher"
+  - name: "Florian Kleedorfer"
+publishers:
+  - name: "Fabian Salcher"
+  - name: "Florian Kleedorfer"
+description: "Ontology for the Web of Needs data model."
+keywords: ["Web of Needs", "WoN", "needs", "offers", "matching", "decentralized marketplaces"]
+domains: [commerce-and-trade, software-and-computing]
+originalSources: ["https://w3id.org/won/core", "https://github.com/researchstudio-sat/webofneeds"]
+sources:
+  - url: https://raw.githubusercontent.com/researchstudio-sat/webofneeds/7837ffafa6e6bd5007cef1ab4332d75408aaf25b/ontologies/core/ontology.ttl
+    name: won.ttl
+    sha256: "9dd7d96083bfe05a36631e41c9e1347501ddb16e281b186b7b3ea59ce3841e41"
+    size: 28325
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

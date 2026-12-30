@@ -1,0 +1,26 @@
+namespace: loc
+name: recordinfo
+version: "1.0.0"
+language: owl
+syntax: rdfxml
+roots: [recordinfo.rdf]
+licensing:
+  - name: public domain
+    file: LICENSE
+dependencies: []
+title: "Record Info Ontology"
+authors:
+  - name: "Library of Congress"
+    link: "https://www.loc.gov/"
+publishers:
+  - name: "Library of Congress"
+    link: "https://www.loc.gov/"
+description: "Properties for administrative metadata about a record, such as its status, change date, content source and language of cataloging, as id.loc.gov uses them."
+keywords: ["record information", "metadata records", "Library of Congress"]
+domains: [data-and-metadata, publishing-and-scholarly-communication]
+originalSources: ["http://id.loc.gov/ontologies/RecordInfo"]
+sources:
+  - url: https://id.loc.gov/ontologies/RecordInfo.rdf
+    name: recordinfo.rdf
+    sha256: "159b0f4d5853194460ba400099dc20f7835062d4fff115176932f34887ec0c3b"
+    size: 4382

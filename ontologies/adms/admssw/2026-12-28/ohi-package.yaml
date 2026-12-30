@@ -1,0 +1,26 @@
+namespace: adms
+name: admssw
+version: "2026-12-28"
+language: rdfs
+syntax: rdfxml
+roots: [admssw.rdf]
+licensing:
+  - name: ISA Open Metadata Licence 1.1
+    file: LICENSE
+dependencies: []
+title: "Asset Description Metadata Schema for Software (ADMS.SW)"
+authors:
+  - name: "Stijn Goedertier"
+  - name: "Phil Archer"
+publishers:
+  - name: "Stijn Goedertier"
+  - name: "Phil Archer"
+description: "This is the RDF encoding of the Asset Description Metadata Schema for Software, developed under the European Union's ISA Programme, specifically under SEMIC Phase II, directed by Szabolcs Szekacs of DG DIGIT."
+keywords: ["ADMS.SW", "ADMS", "software", "open source software", "software catalogues", "ISA Programme", "SEMIC"]
+domains: [software-and-computing, data-and-metadata]
+originalSources: ["https://github.com/SEMICeu/ADMS-AP"]
+sources:
+  - url: https://raw.githubusercontent.com/SEMICeu/ADMS-AP/3e53fb6afc993a9cf7f28a9740a1e59b994eac3d/purl.org/adms_sw_v1.00.rdf
+    name: admssw.rdf
+    sha256: "50a6f86abb3df13395a2865da356a1e6450415890a3cdf4d7697a4c38b8ebf5b"
+    size: 88106

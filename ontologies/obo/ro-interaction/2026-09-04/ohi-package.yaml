@@ -1,0 +1,28 @@
+namespace: obo
+name: ro-interaction
+version: "2026-09-04"
+language: owl
+syntax: rdfxml
+roots: [ro-interaction.owl]
+licensing:
+  - name: CC0-1.0
+    file: LICENSE.txt
+dependencies: []
+title: "Relation Ontology interaction relations (RO interaction subset)"
+authors:
+  - name: "Christopher J. Mungall"
+    link: "https://mungall.dev"
+publishers:
+  - name: "OBO Relations Ontology"
+    link: "https://oborel.github.io/"
+description: "Relation Ontology interaction relations (RO interaction subset)."
+keywords: ["RO", "Relation Ontology", "interactions", "relations", "OBO"]
+domains: [foundational-ontologies]
+originalSources: ["https://github.com/oborel/obo-relations"]
+sources:
+  - url: https://raw.githubusercontent.com/oborel/obo-relations/v2026-09-04/src/ontology/subsets/ro-interaction.owl
+    sha256: "dd9dfee4859464e2b6f7624acd895ca351869d6f3f07b0811543d6d07f875cc0"
+    size: 615697
+  - url: https://github.com/oborel/obo-relations/blob/00baebc0ed7088d0b1e86f997f5d509fee048193/LICENSE.txt
+    sha256: "6639f4baa03941cae39322c7ef681e7fc2717c3fdd5507c8db93a9237691b732"
+    size: 6528

@@ -1,0 +1,25 @@
+namespace: w3c
+name: rsa
+version: "2026-12-29"
+language: owl
+syntax: rdfxml
+roots: [rsa.rdf]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
+dependencies: []
+title: "RSA Key Ontology"
+authors:
+  - name: "Henry Story"
+    link: "http://bblfish.net/"
+publishers:
+  - name: "World Wide Web Consortium"
+    link: "https://www.w3.org/"
+description: "Ontology for the RSA public private keys."
+keywords: ["RSA", "public keys", "cryptography", "WebID"]
+domains: [cybersecurity]
+originalSources: ["https://www.w3.org/ns/auth/rsa"]
+sources:
+  - url: https://www.w3.org/ns/auth/rsa.rdf
+    sha256: "32c62778717613dab69f1d429a41f97540b52f14a266c722faa803b1ab26d613"
+    size: 4387
