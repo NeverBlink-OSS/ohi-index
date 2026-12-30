@@ -1,0 +1,34 @@
+namespace: weso
+name: computex
+version: "0.2"
+language: owl
+syntax: rdfxml
+roots: [computex.rdf]
+licensing:
+  - name: PDDL-1.0
+    file: pddl-10.txt
+dependencies: []
+title: "Core Computational Index ontology"
+authors:
+  - name: "WESO (Web Semantics Oviedo)"
+    link: "http://www.weso.es"
+  - name: "Jose Emilio Labra Gayo"
+    link: "http://labra.weso.es"
+  - name: "Jose M. Álvarez Rodríguez"
+publishers:
+  - name: "World Wide Web Foundation"
+    link: "https://webfoundation.org/"
+contributors:
+  - name: "Hania Farhan"
+  - name: "Jules Clement"
+description: "Vocabulary for describing index structures and observations."
+keywords: ["Computex", "index computation", "statistical indexes", "observations", "WESO"]
+domains: [mathematics-and-statistics, data-and-metadata]
+originalSources: ["https://github.com/weso/computex"]
+sources:
+  - url: https://raw.githubusercontent.com/weso/computex/be2feff23da522848e45fe5778d253c3749043bb/ontology/computex.rdf
+    sha256: "1d40261281d9cfce9463e9b025553df766721ad4fc2c1617a7b2f0263be73344"
+    size: 18680
+  - url: https://opendatacommons.org/licenses/pddl/pddl-10.txt
+    sha256: "40e19160034659380a29a43311c560b0b24dd529b96399f954fb7fbe2f98d33a"
+    size: 15802

@@ -1,0 +1,28 @@
+namespace: olia
+name: penn
+version: "2008-04-10"
+language: owl
+syntax: rdfxml
+roots: [penn.owl]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
+dependencies: []
+title: "OLiA Annotation Model for the Penn Treebank (penn)"
+authors:
+  - name: "Christian Chiarcos"
+    link: "https://orcid.org/0000-0002-4428-029X"
+publishers:
+  - name: "ACoLi"
+    link: "https://github.com/acoli-repo/olia"
+description: "OLiA Annotation Model for Penn Treebank (PTB) part-of-speech annotation (Santorini 1990) Unless specified otherwise, all comments are taken from Santorini (1990)."
+keywords: ["OLiA", "Penn Treebank", "part-of-speech tags", "linguistic annotation", "corpora"]
+domains: [linguistics-and-language]
+originalSources: ["https://github.com/acoli-repo/olia"]
+sources:
+  - url: https://raw.githubusercontent.com/acoli-repo/olia/0086ac709349b1ac8acb928a924796b208078ca0/owl/stable/penn.owl
+    sha256: "64ec0d01493605491bbf41b9e8890da7495afc30939e72271c59cad2989e15f4"
+    size: 43777
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

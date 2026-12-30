@@ -1,0 +1,29 @@
+namespace: rhizomik
+name: plant-health-threats
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [plant-health-threats.ttl]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Plant Health Threats Ontology"
+authors:
+  - name: "Roberto García"
+    link: "http://rhizomik.net/~roberto/"
+publishers:
+  - name: "Roberto García"
+    link: "http://rhizomik.net/~roberto/"
+description: "Ontology about plant health threats, pests and diseases, including their relationships to symptoms, hosts or vectors."
+keywords: ["plant health", "pests", "plant diseases", "symptoms", "hosts", "vectors"]
+domains: [agriculture-and-food, ecology-and-biodiversity]
+originalSources: ["https://rhizomik.net/"]
+sources:
+  - url: https://rhizomik.net/ontologies/PlantHealthThreats.owl.ttl
+    name: plant-health-threats.ttl
+    sha256: "26b23232c023f5d8b02612f5d2af83b7e46ae6b62a684dfcf91cfe3eb4786729"
+    size: 6489
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

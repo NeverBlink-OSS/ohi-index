@@ -1,0 +1,28 @@
+namespace: oac
+name: oac
+version: "0.2"
+language: owl
+syntax: turtle
+roots: [oac.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "ODRL Profile for Access Control"
+authors:
+  - name: "Beatriz Esteves"
+  - name: "Harshvardhan J. Pandit"
+  - name: "Víctor Rodríguez-Doncel"
+publishers:
+  - name: "Beatriz Esteves"
+description: "The ODRL Profile for Access Control (OAC) extends the WAC access control list mechanism by using the Open Digital Rights Language (ODRL) to define 'sticky policies' that express permissions and / or prohibitions associated with data stored in a decentralised storage environment and utilises the Data Privacy Vocabulary (DPV) as a controlled vocabulary for invoking privacy and data protection-specific terms."
+keywords: ["OAC", "ODRL", "access control", "Solid", "usage policies", "sticky policies"]
+domains: [cybersecurity, data-and-metadata]
+originalSources: ["https://github.com/besteves4/odrl-access-control-profile"]
+sources:
+  - url: https://raw.githubusercontent.com/besteves4/odrl-access-control-profile/0.2/oac.ttl
+    sha256: "df06db1256600f813ffb19c7dbbe43e87732355e0c78d40d40bb47f75fdbd9cb"
+    size: 18384
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

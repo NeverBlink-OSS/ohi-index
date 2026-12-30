@@ -1,0 +1,40 @@
+namespace: spar
+name: fabio
+version: "2.3.3"
+previous: "2.3.1"
+language: owl
+syntax: turtle
+roots: [fabio.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.md
+dependencies: ["spar/frbr@1.1.2"]
+title: "SPAR FaBiO"
+authors:
+  - name: "David Shotton"
+    link: "http://opencitations.net"
+  - name: "Silvio Peroni"
+    link: "https://www.unibo.it/sitoweb/silvio.peroni/en"
+publishers:
+  - name: "OpenCitations"
+    link: "https://opencitations.net/"
+contributors:
+  - name: "Paolo Ciccarese"
+    link: "https://orcid.org/0000-0002-5156-2703"
+  - name: "Sebastian Barzaghi"
+    link: "https://orcid.org/0000-0002-0799-1527"
+  - name: "Tim Clark"
+description: "FRBR-aligned Bibliographic Ontology for publications and other entities that are published or referred to."
+keywords: ["FaBiO", "FRBR-aligned Bibliographic Ontology", "SPAR", "bibliographic data", "publishing", "scholarly publications"]
+domains: [publishing-and-scholarly-communication]
+originalSources: ["https://github.com/SPAROntologies/fabio"]
+publications:
+  - title: "Peroni, S., Shotton, D. (2012). FaBiO and CiTO: ontologies for describing bibliographic resources and citations. In Journal of Web Semantics, 17: 33-43. https://doi.org/10.1016/j.websem.2012.08.001. Open Access at: https://doi.org/10.2139/ssrn.3198992"
+    link: "https://doi.org/10.1016/j.websem.2012.08.001"
+sources:
+  - url: https://raw.githubusercontent.com/SPAROntologies/fabio/v2.3.3/docs/current/fabio.ttl
+    sha256: "bea73da4754f799ae64f534e920946279017684e1b5c58b6944765156267d547"
+    size: 284593
+  - url: https://github.com/SPAROntologies/fabio/blob/v2.3.3/LICENSE.md
+    sha256: "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+    size: 18656

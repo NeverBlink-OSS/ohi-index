@@ -1,0 +1,31 @@
+namespace: ukgovld
+name: reg
+version: "0.4"
+language: owl
+syntax: turtle
+roots: [reg.ttl]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
+copyrightFiles: [NOTICE]
+dependencies: []
+title: "Registry ontology"
+authors:
+  - name: "Dave Reynolds"
+publishers:
+  - name: "Dave Reynolds"
+description: "Core ontology for linked data registry services."
+keywords: ["registry", "registers", "ISO 19135", "linked data registry", "UK Government Linked Data"]
+domains: [data-and-metadata, government-and-public-sector]
+originalSources: ["https://github.com/ukgovld/registry-core"]
+sources:
+  - url: https://raw.githubusercontent.com/ukgovld/registry-core/registry-core-2.2.0/src/main/vocabs/registryVocab.ttl
+    name: reg.ttl
+    sha256: "72c4b4dac9e7e315d7ec947483bac3bbca4219b837f9460b2a29eb63095f857a"
+    size: 23876
+  - url: https://github.com/ukgovld/registry-core/blob/9eea125db412c98cda18e25ed18a125291d7af94/LICENSE
+    sha256: "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    size: 11358
+  - url: https://github.com/ukgovld/registry-core/blob/9eea125db412c98cda18e25ed18a125291d7af94/NOTICE
+    sha256: "c9c8a49505e2bf6a72141d37cfbc0a13e584c53df5c77e7b934c98cf1bc8f5b5"
+    size: 101

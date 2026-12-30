@@ -1,0 +1,29 @@
+namespace: deductions
+name: geoloc
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [geoloc.ttl]
+licensing:
+  - name: AGPL-3.0-only
+    file: LICENSE
+dependencies: []
+title: "Geolocation and Tracking of Mobiles"
+authors:
+  - name: "Jean-Marc Vanel"
+    link: "http://jmvanel.free.fr/"
+publishers:
+  - name: "Jean-Marc Vanel"
+    link: "http://jmvanel.free.fr/"
+description: "Geolocation and tracking of mobiles, such as vehicles and people; \"mobile\" is meant in the mechanical sense, not a mobile phone."
+keywords: ["geolocation", "tracking", "vehicles"]
+domains: [geography-and-places, mobility-and-transport]
+originalSources: ["https://github.com/deductions/deductions.github.io"]
+sources:
+  - url: https://raw.githubusercontent.com/deductions/deductions.github.io/1ec44ffce8323de0af05576916a56be174113924/geoloc.owl.ttl
+    name: geoloc.ttl
+    sha256: "f6b30d99a089368c2b9f18f70ab43b8ed39f48a98129e9506173d65d887ee044"
+    size: 2990
+  - url: https://github.com/deductions/deductions.github.io/blob/1ec44ffce8323de0af05576916a56be174113924/LICENSE
+    sha256: "76a97c878c9c7a8321bb395c2b44d3fe2f8d81314d219b20138ed0e2dddd5182"
+    size: 34520

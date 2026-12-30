@@ -1,0 +1,24 @@
+namespace: beo
+name: beo
+version: "0.1.0"
+language: owl
+syntax: turtle
+roots: [beo.ttl]
+licensing:
+  - name: CC-BY-1.0
+    file: legalcode.txt
+dependencies: []
+title: "Building Element Ontology"
+authors:
+  - name: "Pieter Pauwels"
+publishers:
+  - name: "Pieter Pauwels"
+description: "The Building Element Ontology provides an ontology based on the IfcBuildingElement subtree in the IFC specification, containing a taxonomy of classes that allow to define common building elements."
+keywords: ["BEO", "Building Element Ontology", "building elements", "IFC", "Linked Building Data"]
+domains: [built-environment]
+originalSources: ["https://pi.pauwel.be/voc/buildingelement"]
+sources:
+  - url: https://pi.pauwel.be/voc/buildingelement/ontology.ttl
+    name: beo.ttl
+    sha256: "346eb073432d28b065aeabbc6bf1bcf9a8c6c3b98b5f4b7cf0201781b1c7d2ff"
+    size: 136742

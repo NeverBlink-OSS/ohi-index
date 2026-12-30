@@ -1,0 +1,41 @@
+namespace: ciudadesabiertas
+name: agenda-municipal
+version: "1.0.1"
+language: owl
+syntax: turtle
+roots: [agenda-municipal.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Vocabulario para la representación de datos sobre los eventos que se realizan dentro de la agenda municipal y sus asistentes, convocantes y titulares"
+authors:
+  - name: "Paola Espinoza Arias (Ontology Engineering Group - Universidad Politécnica de Madrid)"
+  - name: "Edna Ruckhaus (Ontology Engineering Group - Universidad Politécnica de Madrid)"
+  - name: "Oscar Corcho (Ontology Engineering Group - Universidad Politécnica de Madrid, Localidata)"
+publishers:
+  - name: "Paola Espinoza Arias (Ontology Engineering Group - Universidad Politécnica de Madrid)"
+  - name: "Edna Ruckhaus (Ontology Engineering Group - Universidad Politécnica de Madrid)"
+  - name: "Oscar Corcho (Ontology Engineering Group - Universidad Politécnica de Madrid, Localidata)"
+contributors:
+  - name: "Honorio Enrique Crespo Díaz-Alejo - Ayuntamiento de Madrid"
+  - name: "María Carmen Ruiz Moreno - Ayuntamiento de Madrid"
+  - name: "María Jesús Fernández Ruiz - Ayuntamiento de Zaragoza"
+  - name: "María Jesús Gallego San Miguel - Ayuntamiento de Madrid"
+  - name: "María del Mar Arribas de Andrés - Ayuntamiento de Madrid"
+  - name: "Red.es"
+  - name: "Servicio de Informática - Ayuntamiento de Santiago de Compostela"
+  - name: "Servicio de Innovación y Desarrollo Tecnológico - Ayuntamiento de A Coruña"
+  - name: "Víctor Morlán Plo - Ayuntamiento de Zaragoza"
+description: "Esta versión ha sido generada dentro del contexto del proyecto \"Plataforma de gobierno abierto, colaborativa e interoperable\" en el que participan los ayuntamientos de Madrid, Zaragoza, Santiago de Compostela y A Coruña."
+keywords: ["municipal agenda", "events", "city council", "Spain", "Ciudades Abiertas"]
+domains: [government-and-public-sector, time-and-events]
+originalSources: ["http://vocab.ciudadesabiertas.es/def/sector-publico/agenda-municipal"]
+sources:
+  - url: https://vocab.ciudadesabiertas.es/def/sector-publico/agenda-municipal/ontology.ttl
+    name: agenda-municipal.ttl
+    sha256: "ef86855b89aef6154f370b53d0d8b282b8e5e6ac52f182f0d497dc18b1fe30e2"
+    size: 89418
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

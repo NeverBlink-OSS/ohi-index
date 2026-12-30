@@ -1,0 +1,27 @@
+namespace: srt
+name: srt
+version: "0.1"
+language: owl
+syntax: turtle
+roots: [srt.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Ontology for Spatial Reasoning in Tunnel Projects"
+authors:
+  - name: "Marcel Stepien, Ruhr University Bochum"
+publishers:
+  - name: "Chair of Computing in Engineering, Ruhr University Bochum"
+description: "A ontology for creating a unified knowledge base as rdf graph containing geometric WKT profile representations of elements from a BIM and GIS ingetrated environment for spatial reasoning."
+keywords: ["SRT", "tunnels", "spatial reasoning", "BIM", "GIS", "WKT"]
+domains: [built-environment, geography-and-places]
+originalSources: ["https://github.com/RUB-Informatik-im-Bauwesen/srt"]
+sources:
+  - url: https://raw.githubusercontent.com/RUB-Informatik-im-Bauwesen/srt/dfe3d80cb00cb3552ae79141fe252f1d23075185/Ontology_for_Spatial_Reasoning_in_Tunnel_Projects_%28srt%29.ttl
+    name: srt.ttl
+    sha256: "f4c5806c5d0343c8838c7c939830aeb54c2ac870fcc10ecb9f00e9145d7bde78"
+    size: 10720
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

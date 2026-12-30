@@ -1,0 +1,30 @@
+namespace: vrank
+name: vrank
+version: "2.0"
+language: owl
+syntax: turtle
+roots: [vrank.ttl]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
+dependencies: []
+title: "Vocabulary for Ranking (vRank)"
+authors:
+  - name: "Andreas Thalhammer"
+  - name: "Antonio J. Roa-Valverde"
+  - name: "Ioan Toma"
+publishers:
+  - name: "Andreas Thalhammer"
+  - name: "Antonio J. Roa-Valverde"
+  - name: "Ioan Toma"
+description: "The Vocabulary for Ranking (vRank) is an RDF Schema vocabulary for materializing ranking computations."
+keywords: ["vRank", "ranking", "rankings", "scores"]
+domains: [knowledge-representation, mathematics-and-statistics]
+originalSources: ["https://github.com/6020peaks/vRank"]
+sources:
+  - url: https://raw.githubusercontent.com/6020peaks/vRank/v2.0/vrank.ttl
+    sha256: "b16aac2afd3987f1e1af2b74a6bbf51b184e7c5f2129beceed0e30907add463f"
+    size: 5162
+  - url: https://github.com/6020peaks/vRank/blob/e6db6468284dd0e94093d0912dcac26dc53251f5/LICENSE
+    sha256: "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1"
+    size: 11357

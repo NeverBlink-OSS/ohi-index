@@ -1,0 +1,59 @@
+namespace: vlaanderen
+name: besluit
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [besluit.ttl]
+licensing:
+  - name: Modellicentie gratis hergebruik 1.0
+    file: LICENSE
+dependencies: []
+title: "Besluit"
+authors:
+  - name: "Dieter De Paepe"
+    contact: "dieter.depaepe@ugent.be"
+  - name: "Katrien De Smet"
+    contact: "katrien.desmet@bz.vlaanderen.be"
+  - name: "Heidi Godderis"
+    contact: "heidi.godderis@bz.vlaanderen.be"
+  - name: "Veronique Volders"
+    contact: "veronique.volders@bz.vlaanderen.be"
+publishers:
+  - name: "Digitaal Vlaanderen"
+    link: "https://www.vlaanderen.be/digitaal-vlaanderen"
+contributors:
+  - name: "Ines Acke"
+  - name: "Daniël Adriaens"
+  - name: "Katrien Behiels"
+  - name: "Reynder Bierens"
+  - name: "Kristel Brusselle"
+  - name: "Renée Cambré"
+  - name: "Tom Cocquyt"
+  - name: "Anja Cosijns"
+  - name: "Wouter De Cock"
+  - name: "Danny Dewelde"
+  - name: "Lynn Lodewyckx"
+  - name: "Niels Manshanden"
+  - name: "Melissa Merckx"
+  - name: "Jef Peeters"
+  - name: "Sophie Podevyn"
+  - name: "Sylvie Roos"
+  - name: "Jonas Tamsyn"
+  - name: "Miranda Van Bockstaele"
+  - name: "Micheline Van Bogaert"
+  - name: "Geert Van Campenhout"
+  - name: "Heidi Van Deynse"
+  - name: "Chris Van Molle"
+  - name: "Johan Van der Waal"
+  - name: "Luc Vanpaemel"
+  - name: "Marian Verbeek"
+  - name: "Eric Vermeiren"
+  - name: "Marijke Versteels"
+description: "Besluit."
+keywords: ["OSLO", "decisions", "local government", "council decisions", "Flanders"]
+domains: [government-and-public-sector, law-and-regulation]
+originalSources: ["https://data.vlaanderen.be/ns/besluit"]
+sources:
+  - url: https://data.vlaanderen.be/ns/besluit.ttl
+    sha256: "6ed373025f9bd5a504d8b90dbaebf60edef5d8d7004c445ae1a90c9eaa3fd7e3"
+    size: 32830

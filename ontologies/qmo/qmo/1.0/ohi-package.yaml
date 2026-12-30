@@ -1,0 +1,26 @@
+namespace: qmo
+name: qmo
+version: "1.0"
+language: owl
+syntax: rdfxml
+roots: [qmo.owl]
+licensing:
+  - name: CC-BY-NC-SA-2.0
+    file: legalcode.txt
+dependencies: []
+title: "Quality Model Ontology"
+authors:
+  - name: "Raúl García-Castro"
+    link: "http://www.garcia-castro.com/foaf#me"
+publishers:
+  - name: "Raúl García-Castro"
+    link: "http://www.garcia-castro.com/foaf#me"
+description: "The Quality Model ontology is an ontology for describing quality models and related resources in any particular domain."
+keywords: ["QMO", "quality models", "quality characteristics", "quality evaluation", "quality measures"]
+domains: [data-and-metadata, science-and-research]
+originalSources: ["http://purl.org/net/QualityModel"]
+sources:
+  - url: https://vocab.linkeddata.es/qmo/QualityModelOntology.owl
+    name: qmo.owl
+    sha256: "64d3641210b612212f44de04a16326bf5e0c8a5dcc63db108dc451c241cee547"
+    size: 19440

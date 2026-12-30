@@ -1,0 +1,36 @@
+namespace: spar
+name: tvc
+version: "1.1.1"
+previous: "1.1.0"
+language: owl
+syntax: turtle
+roots: [tvc.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.md
+dependencies: ["odp/timeindexedsituation@1.0", "w3c/time@2016"]
+title: "SPAR Time-indexed Value in Context"
+authors:
+  - name: "Silvio Peroni"
+    link: "https://www.unibo.it/sitoweb/silvio.peroni/en"
+publishers:
+  - name: "OpenCitations"
+    link: "https://opencitations.net/"
+contributors:
+  - name: "David Shotton"
+    link: "http://opencitations.net"
+  - name: "Fabio Vitali"
+    link: "https://orcid.org/0000-0002-7562-5203"
+  - name: "Sebastian Barzaghi"
+    link: "https://orcid.org/0000-0002-0799-1527"
+description: "Pattern for values that hold within a context and a period of time."
+keywords: ["TVC", "Time-indexed Value in Context", "SPAR", "patterns", "time"]
+domains: [knowledge-representation, time-and-events]
+originalSources: ["https://github.com/SPAROntologies/tvc"]
+sources:
+  - url: https://raw.githubusercontent.com/SPAROntologies/tvc/v1.1.1/docs/current/tvc.ttl
+    sha256: "5fc457acf9ca9469425566f7f62b878cde3f91d799e8f10f38f06b31cf543a94"
+    size: 15119
+  - url: https://github.com/SPAROntologies/tvc/blob/v1.1.1/LICENSE.md
+    sha256: "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+    size: 18656

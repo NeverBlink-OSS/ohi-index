@@ -1,0 +1,28 @@
+namespace: obo
+name: rex
+version: "2026-03-31"
+language: owl
+syntax: rdfxml
+roots: [rex.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE
+dependencies: []
+title: "Physico-chemical Process Ontology (REX)"
+authors:
+  - name: "Kirill Degtyarenko"
+    link: "https://orcid.org/0009-0005-7896-7806"
+publishers:
+  - name: "Kirill Degtyarenko"
+    link: "https://orcid.org/0009-0005-7896-7806"
+description: "An ontology of physico-chemical processes, i.e. physico-chemical changes occurring in course of time."
+keywords: ["REX", "physico-chemical processes", "chemical reactions", "OBO"]
+domains: [chemistry]
+originalSources: ["https://github.com/cmungall/rex"]
+sources:
+  - url: https://raw.githubusercontent.com/cmungall/rex/d7a036a5e640cdeacc32f5f42f52a329092a37b9/rex.owl
+    sha256: "288ad2fafbbf878fd760dc885a92bc966f9da8a86e9b568bebb591299465b63a"
+    size: 511282
+  - url: https://github.com/cmungall/rex/blob/f41afcac97f86a82ad35925f27dc3b88d3b84647/LICENSE
+    sha256: "f5b745ef98087f531e719ee8ca6a96809444573ecc7173c6fa68eaad39b3cc3f"
+    size: 18658

@@ -1,0 +1,29 @@
+namespace: imi
+name: core
+version: "2.4.2"
+language: owl
+syntax: turtle
+roots: [core.ttl]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
+dependencies: []
+title: "共通語彙基盤コア語彙 (IMI Core Vocabulary)"
+authors:
+  - name: "経済産業省"
+  - name: "IPA 独立行政法人情報処理推進機構"
+publishers:
+  - name: "経済産業省"
+  - name: "IPA 独立行政法人情報処理推進機構"
+description: "コア語彙は、共通語彙基盤の基礎をなすもので、氏名、住所、組織等、あらゆる社会活動で使用される中核的な用語の集合です。多くのシステム間で情報交換のための基礎となる語彙で、データ交換、オープンデータの二次利用等の効率化に役立つものです。"
+keywords: ["IMI", "Infrastructure for Multilayer Interoperability", "core vocabulary", "Japan", "public sector", "addresses", "persons", "organizations"]
+domains: [government-and-public-sector, people-and-organizations]
+originalSources: ["http://imi.go.jp/ns/core/rdf"]
+sources:
+  - url: https://imi.go.jp/ns/core/rdf/../rdf.ttl
+    name: core.ttl
+    sha256: "efc99879a4854a86eca3eb66e65f9b4f51bcc56a813c2b1327c3155747da62e4"
+    size: 189328
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

@@ -1,0 +1,33 @@
+namespace: linked-data-gov-au
+name: asgs
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [asgs.ttl]
+licensing:
+  - name: CC0-1.0
+    file: legalcode.txt
+dependencies: ["geosparql/gsp@1.1"]
+title: "ASGS Ontology - ABS Structures and non-ABS structures"
+authors:
+  - name: "Simon J.D. Cox"
+    link: "https://orcid.org/0000-0002-3884-3420"
+  - name: "Laurent Lefort"
+    link: "https://orcid.org/0000-0002-4305-6085"
+publishers:
+  - name: "Australian Bureau of Statistics"
+    link: "https://www.abs.gov.au"
+contributors:
+  - name: "Nicholas J. Car"
+    link: "https://orcid.org/0000-0002-8742-7730"
+description: "Ontology for the Australian Statistical Geography Standard (ASGS), a framework of statistical areas used by the Australian Bureau of Statistics (ABS) and other organisations to enable the publication of statistics that are comparable and spatially integrated."
+keywords: ["ASGS", "Australian Statistical Geography Standard", "statistical areas", "Australian Bureau of Statistics", "Australia"]
+domains: [geography-and-places, government-and-public-sector]
+originalSources: ["http://linked.data.gov.au/def/asgs", "https://github.com/AGLDWG/asgs-ont"]
+sources:
+  - url: https://raw.githubusercontent.com/AGLDWG/asgs-ont/6763d7b0c3abb40baffa4b746c3b1d0eb910ca69/asgs.ttl
+    sha256: "5f1ec212e28816aabf0c5dd97b83404ea02fee5991a894df9326e3f3bc642cd2"
+    size: 89060
+  - url: https://creativecommons.org/publicdomain/zero/1.0/legalcode.txt
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048

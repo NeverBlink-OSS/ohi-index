@@ -1,0 +1,64 @@
+namespace: semanticscience
+name: sio
+version: "1.64"
+previous: "1.62"
+language: owl
+syntax: rdfxml
+roots: [sio.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Semanticscience Integrated Ontology (SIO)"
+authors:
+  - name: "Michel Dumontier"
+    link: "http://dumontierlab.com"
+publishers:
+  - name: "Michel Dumontier"
+    link: "http://dumontierlab.com"
+contributors:
+  - name: "Christopher Baker"
+  - name: "Joachim Baran"
+  - name: "Jerven Bolleman"
+  - name: "Alison Callahan"
+  - name: "Leonid Chepelev"
+  - name: "Kevin Cohen"
+  - name: "Melanie Courtot"
+  - name: "Geraint Duck"
+  - name: "Laura Furlong"
+  - name: "Luke McCarthy"
+  - name: "Jim McCusker"
+  - name: "Jose Miguel Cruz-Toledo"
+  - name: "Robert Hoehndorf"
+  - name: "Simon Jupp"
+  - name: "Jin-Dong Kim"
+  - name: "Dana Klassen"
+  - name: "James Malone"
+  - name: "Christopher J. Mungall"
+  - name: "David Osumi-Sutherland"
+  - name: "Núria Queralt-Rosinach"
+  - name: "Alexandre Riazanov"
+  - name: "Matthias Samwald"
+  - name: "Robert Stevens"
+  - name: "Mark Wilkinson"
+  - name: "Karin Verspoor"
+  - name: "Natalia Villanueva-Rosales"
+  - name: "Sivaram Arabandi"
+  - name: "Elisa Kendall"
+  - name: "Tatsuya Kushida"
+  - name: "Thomas Luetteke"
+  - name: "Tazro Ohta"
+  - name: "Stephen Reed"
+  - name: "Matthew H. Brush"
+description: "The semanticscience integrated ontology (SIO) provides a simple, integrated ontology (types, relations) for objects, processes and their attributes."
+keywords: ["SIO", "Semanticscience Integrated Ontology", "Bio2RDF", "SADI", "Biology"]
+domains: [foundational-ontologies, molecular-and-cell-biology]
+originalSources: ["http://semanticscience.org", "https://github.com/MaastrichtU-IDS/semanticscience"]
+sources:
+  - url: https://raw.githubusercontent.com/MaastrichtU-IDS/semanticscience/36eb02dd700c79c9f39a372a8851c3cec2625fec/ontology/sio/release/sio-release.owl
+    name: sio.owl
+    sha256: "b06eed118ff809099c1e3772f6b83958264d031a496619f62bf0b0b0b9f6ffce"
+    size: 1477440
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

@@ -1,0 +1,31 @@
+namespace: linked-data-gov-au
+name: geofabric
+version: "2.1"
+language: owl
+syntax: turtle
+roots: [geofabric.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE
+dependencies: ["geosparql/gsp@1.1"]
+title: "Geofabric Ontology"
+authors:
+  - name: "Nicholas J. Car"
+    link: "https://orcid.org/0000-0002-8742-7730"
+publishers:
+  - name: "CSIRO"
+    link: "https://www.csiro.au"
+contributors:
+  - name: "Simon J.D. Cox"
+    link: "https://orcid.org/0000-0002-3884-3420"
+description: "A bare-bones ontology for the Australian Hydrological Geospatial Fabric. This small ontology characterises major parts of the Australian Hydrological Geospatial Fabric for their delivery as Linked Data via the Geofabric LDAPI. This ontology accords with the Loc-I Project's requirements for the delivery of spatial Semantic Web objects."
+keywords: ["Geofabric", "hydrology", "catchments", "river regions", "drainage divisions", "Australia"]
+domains: [earth-and-environment, geography-and-places]
+originalSources: ["https://github.com/CSIRO-enviro-informatics/geofabric-ont"]
+sources:
+  - url: https://raw.githubusercontent.com/CSIRO-enviro-informatics/geofabric-ont/fccc44ebb74d867126c78e2da73afb674e5dbb44/geofabric.ttl
+    sha256: "ed0bb48a9585b498d797fc2da1aed6a4b402bf03e6c7bbff0b7653e6119a59b2"
+    size: 10628
+  - url: https://github.com/csiro-enviro-informatics/geofabric-ont/blob/fccc44ebb74d867126c78e2da73afb674e5dbb44/LICENSE
+    sha256: "8e21df5d80816096218cbb70b279dfe8f0fc140eb5fe32bbaa00cbaf92f5ed3e"
+    size: 18616

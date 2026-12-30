@@ -1,0 +1,26 @@
+namespace: w3c
+name: prov-links
+version: "2013-04-30"
+language: owl
+syntax: turtle
+roots: [prov-links.ttl]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
+dependencies: ["w3c/prov-o@2013"]
+title: "Linking Across Provenance Bundles (PROV-Links)"
+authors:
+  - name: "W3C Provenance Working Group"
+    link: "https://www.w3.org/2011/prov/"
+publishers:
+  - name: "World Wide Web Consortium"
+    link: "https://www.w3.org/"
+description: "An extension of PROV-O, the W3C provenance ontology, for linking an entity in one provenance bundle to an entity in another, from the W3C Working Group Note PROV-Links."
+keywords: ["PROV-Links", "PROV", "provenance", "bundles"]
+domains: [data-and-metadata]
+originalSources: ["https://www.w3.org/TR/prov-links/"]
+sources:
+  - url: https://www.w3.org/ns/prov-links
+    name: prov-links.ttl
+    sha256: "3ee56bc57b7c136c043c82b4ae8c3afc862126a57976b4be60a882736aa242b9"
+    size: 2349

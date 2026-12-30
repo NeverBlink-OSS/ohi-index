@@ -1,0 +1,30 @@
+namespace: w3c
+name: its
+version: "2026-12-29"
+language: owl
+syntax: rdfxml
+roots: [its.rdf]
+licensing:
+  - name: W3C
+    file: LICENSE
+dependencies: []
+title: "Internationalization Tag Set 2.0 RDF Ontology (ITS)"
+authors:
+  - name: "W3C MultilingualWeb-LT Working Group"
+    link: "https://www.w3.org/International/multilingualweb/lt/"
+publishers:
+  - name: "World Wide Web Consortium"
+    link: "https://www.w3.org/"
+description: "This is the ITS 2.0 / RDF Ontology version 18 April 2013."
+keywords: ["ITS 2.0", "Internationalization Tag Set", "localization", "translation", "multilingual web"]
+domains: [linguistics-and-language, software-and-computing]
+originalSources: ["https://www.w3.org/TR/its20/"]
+sources:
+  - url: https://www.w3.org/2005/11/its/rdf-content/its-rdf.rdf
+    name: its.rdf
+    sha256: "b1117f932de8596b1d5e19ff71948dfd82cbd417593997e6bf30eac071e7f9f8"
+    size: 13372
+  - url: https://raw.githubusercontent.com/spdx/license-list-data/v3.29.0/text/W3C.txt
+    name: LICENSE
+    sha256: "df7429635bacfb82b3e92c2fff50553949afd97389890d53a67b67cbf9fba68e"
+    size: 2701

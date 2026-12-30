@@ -1,0 +1,29 @@
+namespace: deductions
+name: biological-collections
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [biological-collections.ttl]
+licensing:
+  - name: AGPL-3.0-only
+    file: LICENSE
+dependencies: []
+title: "Ontology for Botanical or Zoological Collections"
+authors:
+  - name: "Jean-Marc Vanel"
+    link: "http://jmvanel.free.fr/"
+publishers:
+  - name: "Jean-Marc Vanel"
+    link: "http://jmvanel.free.fr/"
+description: "Botanical or zoological collections, living (arboreta, zoos) or not (herbaria)."
+keywords: ["collections", "herbaria", "arboreta", "zoos", "botany", "zoology"]
+domains: [ecology-and-biodiversity, science-and-research]
+originalSources: ["https://github.com/deductions/deductions.github.io"]
+sources:
+  - url: https://raw.githubusercontent.com/deductions/deductions.github.io/0a6fd5926fc1db5d6cc511a78b184cb95a7b488a/biological-collections.owl.ttl
+    name: biological-collections.ttl
+    sha256: "f0752e8a2abb4a7f52f6f6e848ae2aedb599f26c541765926cbabe6e15a831f2"
+    size: 3788
+  - url: https://github.com/deductions/deductions.github.io/blob/0a6fd5926fc1db5d6cc511a78b184cb95a7b488a/LICENSE
+    sha256: "76a97c878c9c7a8321bb395c2b44d3fe2f8d81314d219b20138ed0e2dddd5182"
+    size: 34520

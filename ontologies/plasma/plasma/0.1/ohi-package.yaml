@@ -1,0 +1,27 @@
+namespace: plasma
+name: plasma
+version: "0.1"
+language: owl
+syntax: turtle
+roots: [plasma.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Policy Language for Solid's Metadata-based Access Control"
+authors:
+  - name: "Beatriz Esteves"
+  - name: "Harshvardhan J. Pandit"
+publishers:
+  - name: "Beatriz Esteves"
+description: "Currently, the Solid protocol and its specifications lack the terms to express metadata related to the entities, roles, processes or infrastructure necessary to provide transparency to its data handling practices."
+keywords: ["PLASMA", "Solid", "access control", "policies", "transparency", "data protection"]
+domains: [data-and-metadata, law-and-regulation]
+originalSources: ["https://w3id.org/plasma", "https://doi.org/10.5281/zenodo.10259727"]
+sources:
+  - url: https://harshp.com/plasma/plasma.ttl
+    sha256: "234017c3723a76c373c2582b309fb40e724af4f706ac35112d133cdafd670024"
+    size: 55023
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

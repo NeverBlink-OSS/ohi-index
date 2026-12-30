@@ -1,0 +1,26 @@
+namespace: loc
+name: premis
+version: "3.0.0"
+language: owl
+syntax: rdfxml
+roots: [premis.rdf]
+licensing:
+  - name: public domain
+    file: LICENSE
+dependencies: ["w3c/prov-o@2013"]
+title: "PREMIS 3 Ontology (PREMIS)"
+authors:
+  - name: "Library of Congress"
+    link: "https://www.loc.gov/"
+publishers:
+  - name: "Library of Congress"
+    link: "https://www.loc.gov/"
+description: "Ontology for PREMIS 3, the international standard for metadata to support the preservation of digital objects and ensure their long-term usability."
+keywords: ["PREMIS", "preservation metadata", "digital preservation", "Library of Congress"]
+domains: [data-and-metadata, cultural-heritage]
+originalSources: ["http://www.loc.gov/premis/rdf/v3/"]
+sources:
+  - url: https://id.loc.gov/ontologies/premis-3-0-0.rdf
+    name: premis.rdf
+    sha256: "5765230ca8d1497982f7208c5d1a2cb02f93317f2f187e61922bdd23b70186fe"
+    size: 45596

@@ -1,0 +1,29 @@
+namespace: nsai-uio
+name: exekg
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [exekg.ttl]
+licensing:
+  - name: Apache-2.0
+    file: LICENSE
+dependencies: []
+title: "Executable Knowledge Graph Ontology for data science (ExeKG)"
+authors:
+  - name: "XAI Group@UiO"
+    link: "https://github.com/nsai-uio"
+publishers:
+  - name: "XAI Group@UiO"
+    link: "https://github.com/nsai-uio"
+description: "Executable Knowledge Graph Ontology for data science (ExeKG)."
+keywords: ["ExeKG", "executable knowledge graphs", "data science pipelines", "machine learning", "data analytics"]
+domains: [artificial-intelligence, data-and-metadata]
+originalSources: ["https://github.com/nsai-uio/ExeKGOntology"]
+sources:
+  - url: https://raw.githubusercontent.com/nsai-uio/ExeKGOntology/7028c61b9834477f99325268f8816cd869e1b4b3/ds_exeKGOntology.ttl
+    name: exekg.ttl
+    sha256: "e55cc47b403fed6290d1c1e7ef1ba6c8bb331270877c0c8b9f4171bf7acc88f7"
+    size: 3732
+  - url: https://github.com/nsai-uio/ExeKGOntology/blob/c5262437783a20907f099966dceb9bf38bcbda3f/LICENSE
+    sha256: "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+    size: 11357

@@ -1,0 +1,35 @@
+namespace: datosabiertos
+name: callejero
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [callejero.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Vocabulario para la representación de datos de un callejero"
+authors:
+  - name: "Jesús Vera (Ayuntamiento de Pamplona)"
+  - name: "Manuel Tobarra (Ayuntamiento de Albacete)"
+  - name: "María Jesús Fernández (Ayuntamiento de Zaragoza)"
+  - name: "Oscar Corcho (Ontology Engineering Group, Universidad Politécnica de Madrid)"
+  - name: "Víctor Morlán (Ayuntamiento de Zaragoza)"
+publishers:
+  - name: "Jesús Vera (Ayuntamiento de Pamplona)"
+  - name: "Manuel Tobarra (Ayuntamiento de Albacete)"
+  - name: "María Jesús Fernández (Ayuntamiento de Zaragoza)"
+  - name: "Oscar Corcho (Ontology Engineering Group, Universidad Politécnica de Madrid)"
+  - name: "Víctor Morlán (Ayuntamiento de Zaragoza)"
+description: "Este vocabulario se utiliza para la descripción del callejero de una ciudad."
+keywords: ["street directory", "streets", "addresses", "Spain", "municipalities", "public sector"]
+domains: [geography-and-places, government-and-public-sector]
+originalSources: ["http://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero"]
+sources:
+  - url: https://vocab.linkeddata.es/datosabiertos/def/urbanismo-infraestructuras/callejero/ontology.ttl
+    name: callejero.ttl
+    sha256: "1948592c627ad2293e720155140ac9bd9973171874179d1df0aab9fdc1fd706f"
+    size: 19379
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

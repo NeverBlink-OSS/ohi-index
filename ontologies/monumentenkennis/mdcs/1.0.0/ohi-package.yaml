@@ -1,0 +1,26 @@
+namespace: monumentenkennis
+name: mdcs
+version: "1.0.0"
+language: owl
+syntax: turtle
+roots: [mdcs.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "MDCS damage atlas Ontology (MDCS-O)"
+authors:
+  - name: "Mathias Bonduel"
+publishers:
+  - name: "Mathias Bonduel"
+description: "The Monument Diagnosis and Conservation System (MDCS) damage atlas ontology (MDCS-O) is derived from the original MDCS damage atlas web application (https://mdcs.monumentenkennis.nl/damageatlas) hosted by TNO, TU Delft and the Dutch Rijksdienst voor het Cultureel Erfgoed."
+keywords: ["MDCS", "Monument Diagnosis and Conservation System", "damage atlas", "building damage", "monuments", "conservation"]
+domains: [cultural-heritage, built-environment]
+originalSources: ["https://mdcs.monumentenkennis.nl/damageatlas/ontology"]
+sources:
+  - url: https://mdcs.monumentenkennis.nl/damageatlas/ontology/mdcs.ttl
+    sha256: "f5b9ef8e61956dc7ab6315904528ca421312a8be1595d52312edb1de44c6e3ee"
+    size: 846889
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

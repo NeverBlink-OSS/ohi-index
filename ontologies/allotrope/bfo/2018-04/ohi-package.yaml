@@ -1,0 +1,57 @@
+namespace: allotrope
+name: bfo
+version: "2018-04"
+language: owl
+syntax: turtle
+roots: [bfo.ttl]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
+dependencies: []
+title: "Basic Formal Ontology 2.0, Allotrope's edition (BFO)"
+authors:
+  - name: "Allotrope Foundation"
+    link: "https://allotropefoundation.org/"
+publishers:
+  - name: "Allotrope Foundation"
+    link: "https://allotropefoundation.org/"
+contributors:
+  - name: "Alan Ruttenberg"
+  - name: "Albert Goldfain"
+  - name: "Barry Smith"
+  - name: "Bill Duncan"
+  - name: "Bjoern Peters"
+  - name: "Chris Mungall"
+  - name: "David Osumi-Sutherland"
+  - name: "Fabian Neuhaus"
+  - name: "James A. Overton"
+  - name: "Janna Hastings"
+  - name: "Jie Zheng"
+  - name: "Jonathan Bona"
+  - name: "Larry Hunter"
+  - name: "Leonard Jacuzzo"
+  - name: "Ludger Jansen"
+  - name: "Mark Ressler"
+  - name: "Mathias Brochhausen"
+  - name: "Mauricio Almeida"
+  - name: "Melanie Courtot"
+  - name: "Pierre Grenon"
+  - name: "Randall Dipert"
+  - name: "Robert Rovetto"
+  - name: "Ron Rudnicki"
+  - name: "Stefan Schulz"
+  - name: "Thomas Bittner"
+  - name: "Werner Ceusters"
+  - name: "Yongqun \"Oliver\" He"
+description: "The http://purl.obolibary.org/obo/bfo/classes-only.owl variant of BFO (\"bfo_classes_only.owl\") includes only the class hierarchy and annotations from the full OWL version of BFO 2: http://purl.obolibary.org/obo/bfo.owl (\"bfo.owl\")."
+keywords: ["BFO", "Basic Formal Ontology", "BFO 2.0", "Allotrope", "upper", "OBO"]
+domains: [foundational-ontologies]
+originalSources: ["https://allotropefoundation.org/"]
+sources:
+  - url: https://purl.allotrope.org/voc/bfo/REC/2018/04/bfo-2-0
+    name: bfo.ttl
+    sha256: "75857286d3b641bfb40c702b38ac0e4f0dab2dfdca4c0d916df7bbcf8f3578ad"
+    size: 186566
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

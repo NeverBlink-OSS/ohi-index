@@ -1,0 +1,28 @@
+namespace: mifesto
+name: mifesto
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [mifesto.ttl]
+licensing:
+  - name: CC-BY-1.0
+    file: legalcode.txt
+dependencies: []
+title: "Mifesto Vocabulary"
+authors:
+  - name: "Jeroen Werbrouck"
+publishers:
+  - name: "Jeroen Werbrouck"
+contributors:
+  - name: "Erik Mannens"
+  - name: "Jakob Beetz"
+  - name: "Pieter Pauwels"
+description: "Mifesto Vocabulary."
+keywords: ["Mifesto", "micro-frontends", "modules", "web applications", "Solid"]
+domains: [software-and-computing, built-environment]
+originalSources: ["https://github.com/jwerbrouck/mifesto"]
+sources:
+  - url: https://raw.githubusercontent.com/jwerbrouck/mifesto/29d1d82736fb049a9511feb294dc611ca9aea093/ontology.ttl
+    name: mifesto.ttl
+    sha256: "f336c886b4b154a7ebaa13bc1d40e72384c9a7793bb4b1639f97e64ebca9c72f"
+    size: 10240

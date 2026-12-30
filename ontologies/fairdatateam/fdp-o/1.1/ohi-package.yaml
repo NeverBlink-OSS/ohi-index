@@ -1,0 +1,31 @@
+namespace: fairdatateam
+name: fdp-o
+version: "1.1"
+language: owl
+syntax: rdfxml
+roots: [fdp-o.owl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "FAIR Data Point Ontology"
+authors:
+  - name: "Kees Burger"
+  - name: "Luiz Olavo Bonino da Silva Santos"
+  - name: "Rajaram Kaliyaperumal"
+publishers:
+  - name: "Kees Burger"
+  - name: "Luiz Olavo Bonino da Silva Santos"
+  - name: "Rajaram Kaliyaperumal"
+description: "This ontology describes the elements of the FAIR Data Point (FDP) and their relations."
+keywords: ["FDP-O", "FAIR Data Point", "FAIR", "metadata", "DCAT"]
+domains: [data-and-metadata, science-and-research]
+originalSources: ["https://github.com/FAIRDataTeam/FDP-O"]
+sources:
+  - url: https://raw.githubusercontent.com/FAIRDataTeam/FDP-O/v1.1/fdp-ontology.owl
+    name: fdp-o.owl
+    sha256: "a9c8f6707a853e0a4217f2d1c20c23594e34c7af33176948979470e6f1145902"
+    size: 13886
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

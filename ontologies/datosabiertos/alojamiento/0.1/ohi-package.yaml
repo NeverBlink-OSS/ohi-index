@@ -1,0 +1,33 @@
+namespace: datosabiertos
+name: alojamiento
+version: "0.1"
+language: owl
+syntax: turtle
+roots: [alojamiento.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Vocabulario para la representación de datos sobre alojamiento"
+authors:
+  - name: "María Jesús Fernández Ruiz (Ayuntamiento de Zaragoza)"
+  - name: "Miguel Angel García Delgado (Ontology Engineering Group - Universidad Politécnica de Madrid)"
+  - name: "Oscar Corcho (Ontology Engineering Group - Universidad Politécnica de Madrid, LocaliData)"
+  - name: "Víctor Morlán (Ayuntamiento de Zaragoza)"
+publishers:
+  - name: "María Jesús Fernández Ruiz (Ayuntamiento de Zaragoza)"
+  - name: "Miguel Angel García Delgado (Ontology Engineering Group - Universidad Politécnica de Madrid)"
+  - name: "Oscar Corcho (Ontology Engineering Group - Universidad Politécnica de Madrid, LocaliData)"
+  - name: "Víctor Morlán (Ayuntamiento de Zaragoza)"
+description: "Vocabulario para la representación de datos sobre alojamientos en España Este vocabulario ha sido desarrollado en el contexto del grupo sobre Turismo, Cultura y Ocio, y Comercio de AENOR."
+keywords: ["accommodation", "tourism", "hotels", "Spain", "public sector"]
+domains: [sport-leisure-and-tourism, government-and-public-sector]
+originalSources: ["http://vocab.linkeddata.es/datosabiertos/def/turismo/alojamiento"]
+sources:
+  - url: https://vocab.linkeddata.es/datosabiertos/def/turismo/alojamiento/ontology.ttl
+    name: alojamiento.ttl
+    sha256: "56253d1034b39a324b3eb5ef7800b53af6022487b440b2e741a0e13bd2c362cc"
+    size: 13430
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

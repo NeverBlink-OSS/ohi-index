@@ -1,0 +1,32 @@
+namespace: requirement-ontology
+name: requirements
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [requirements.ttl]
+licensing:
+  - name: CC-BY-SA-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Reified Requirements Ontology"
+authors:
+  - name: "Johan Wilhelm Klüwer"
+    link: "https://orcid.org/0000-0002-7167-7321"
+publishers:
+  - name: "DNV"
+    link: "https://www.dnv.com"
+contributors:
+  - name: "Arild Waaler"
+    link: "https://orcid.org/0000-0002-6228-1317"
+description: "The Reified Requirements Ontology provides classes and relations for representing requirements as OWL individuals."
+keywords: ["requirements", "reified requirements", "requirements engineering", "punning"]
+domains: [manufacturing-and-engineering, knowledge-representation]
+originalSources: ["https://w3id.org/requirement-ontology/ontology/core"]
+sources:
+  - url: https://data.dnv.com/ontology/requirement-ontology/core/req-ont.ttl
+    name: requirements.ttl
+    sha256: "4fb60d65b8c9659f44f25a372d9e125b39f706116bf64c3c9cb1f0dbcfd62974"
+    size: 19403
+  - url: https://creativecommons.org/licenses/by-sa/4.0/legalcode.txt
+    sha256: "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5"
+    size: 20138

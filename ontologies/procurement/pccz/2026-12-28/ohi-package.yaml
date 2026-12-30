@@ -1,0 +1,30 @@
+namespace: procurement
+name: pccz
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [pccz.ttl]
+licensing:
+  - name: CC-BY-3.0-CZ
+    file: legalcode.txt
+dependencies: []
+title: "Public Contracts Ontology – Czech Module"
+authors:
+  - name: "Jakub Klímek"
+  - name: "Jindřich Mynarz"
+  - name: "Martin Nečaský"
+  - name: "Josef Petrák"
+publishers:
+  - name: "Jakub Klímek"
+  - name: "Jindřich Mynarz"
+  - name: "Martin Nečaský"
+  - name: "Josef Petrák"
+description: "Ontologie pro veřejné zakázky – modul pro Českou republiku, rozšiřuje základní ontologii pro veřejné zakázky o specifika daná legislativou České republiky."
+keywords: ["public contracts", "public procurement", "Czech Republic", "Contracts"]
+domains: [government-and-public-sector, commerce-and-trade]
+originalSources: ["https://github.com/opendatacz/public-contracts-ontology"]
+sources:
+  - url: https://raw.githubusercontent.com/opendatacz/public-contracts-ontology/40a459796a76bdc78122030f314f9d715f53258e/modules/public-contracts-czech.ttl
+    name: pccz.ttl
+    sha256: "ea51d12a435bf068d911a6fbde9249a3eca3c22f9c18e49c855fe2afcc3d68e9"
+    size: 4223

@@ -1,0 +1,37 @@
+namespace: bpo
+name: bpo
+version: "1.2"
+language: owl
+syntax: turtle
+roots: [bpo.ttl]
+licensing:
+  - name: CC-BY-1.0
+    file: legalcode.txt
+dependencies: []
+title: "Building Product Ontology"
+authors:
+  - name: "Anna Wagner"
+  - name: "Christian Eller"
+  - name: "Christian Leifgen"
+  - name: "Laura Kristina Moeller"
+publishers:
+  - name: "Anna Wagner"
+  - name: "Christian Eller"
+  - name: "Christian Leifgen"
+  - name: "Laura Kristina Moeller"
+contributors:
+  - name: "Christoph Maurer"
+  - name: "Gesa Benndorf"
+  - name: "Johannes Eisenlohr"
+  - name: "Marouane Boudhaim"
+  - name: "Tillmann E. Kuhn"
+  - name: "Tim Rist"
+  - name: "Wendelin Sprenger"
+description: "The Building Product Ontology defines concepts to describe (building) products in a schematic way."
+keywords: ["BPO", "Building Product Ontology", "building products", "assemblies", "product components", "Linked Building Data"]
+domains: [built-environment, manufacturing-and-engineering]
+originalSources: ["https://github.com/annawagner/bpo"]
+sources:
+  - url: https://raw.githubusercontent.com/annawagner/bpo/20d8693f82c9de9c3d1c4df3e8230e52d58e68bb/bpo.ttl
+    sha256: "c2a3696230512c5f9f57dc0cb9b18d7891a1b3610339e6f4f87280f7c6ca9240"
+    size: 25274

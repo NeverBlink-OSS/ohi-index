@@ -1,0 +1,28 @@
+namespace: lbdserver
+name: lbdserver
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [lbdserver.ttl]
+licensing:
+  - name: CC-BY-1.0
+    file: legalcode.txt
+dependencies: []
+title: "LBDserver vocabulary"
+authors:
+  - name: "Jeroen Werbrouck"
+publishers:
+  - name: "Jeroen Werbrouck"
+contributors:
+  - name: "Erik Mannens"
+  - name: "Jakob Beetz"
+  - name: "Pieter Pauwels"
+description: "LBDserver vocabulary."
+keywords: ["LBDserver", "Linked Building Data", "construction projects", "Solid", "federated data"]
+domains: [built-environment, data-and-metadata]
+originalSources: ["https://github.com/lbdserver/vocabulary"]
+sources:
+  - url: https://raw.githubusercontent.com/lbdserver/vocabulary/4b90e27739025bb488a227b1f17b417470eb1964/ontology.ttl
+    name: lbdserver.ttl
+    sha256: "da888d2dd177bdfedc76a9b114df69f7d14e6555caf0e2976bf8aac57a150125"
+    size: 9976

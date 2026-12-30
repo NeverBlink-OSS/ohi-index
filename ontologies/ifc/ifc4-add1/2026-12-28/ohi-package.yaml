@@ -1,0 +1,33 @@
+namespace: ifc
+name: ifc4-add1
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [ifc4-add1.ttl]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
+dependencies: ["express/express@2026-12-28"]
+title: "ifcOWL for IFC4 Addendum 1 (IFC4_ADD1)"
+authors:
+  - name: "Pieter Pauwels (pipauwel.pauwels@ugent.be)"
+  - name: "Walter Terkaj (walter.terkaj@itia.cnr.it)"
+publishers:
+  - name: "Pieter Pauwels (pipauwel.pauwels@ugent.be)"
+  - name: "Walter Terkaj (walter.terkaj@itia.cnr.it)"
+contributors:
+  - name: "Aleksandra Sojic (aleksandra.sojic@itia.cnr.it)"
+  - name: "Jakob Beetz (j.beetz@tue.nl)"
+  - name: "Maria Poveda Villalon (mpoveda@fi.upm.es)"
+description: "OWL ontology for the IFC conceptual data schema and exchange file format for Building Information Model (BIM) data."
+keywords: ["ifcOWL", "IFC", "IFC4", "Industry Foundation Classes", "BIM", "building information modelling", "buildingSMART"]
+domains: [built-environment, manufacturing-and-engineering]
+originalSources: ["https://w3id.org/ifc/IFC4_ADD1"]
+sources:
+  - url: https://pi.pauwel.be/evoc/ifc_W3ID/20151211/IFC4_ADD1.ttl
+    name: ifc4-add1.ttl
+    sha256: "5aecc5c60fa805e0ecc11edbd7d37cc0653dc758b2ed8ecf7c09667f35a2a762"
+    size: 1889090
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

@@ -1,0 +1,26 @@
+namespace: w3c
+name: prov-dictionary
+version: "2013"
+language: owl
+syntax: turtle
+roots: [prov-dictionary.ttl]
+licensing:
+  - name: W3C-20150513
+    file: LICENSE
+dependencies: []
+title: "PROV Dictionary Extension of PROV-O (PROV-Dictionary)"
+authors:
+  - name: "W3C Provenance Working Group"
+    link: "https://www.w3.org/2011/prov/"
+publishers:
+  - name: "World Wide Web Consortium"
+    link: "https://www.w3.org/"
+description: "An extension of PROV-O, the W3C provenance ontology, for dictionaries, collections of key-entity pairs, from the W3C Working Group Note PROV-Dictionary."
+keywords: ["PROV-Dictionary", "PROV", "provenance", "dictionaries", "collections"]
+domains: [data-and-metadata]
+originalSources: ["https://www.w3.org/TR/prov-dictionary/"]
+sources:
+  - url: https://www.w3.org/ns/prov-dictionary
+    name: prov-dictionary.ttl
+    sha256: "d73d95a9255f80b51af824f7ba84381482d87741643f1ca0f14f10793a8cfdb7"
+    size: 12865

@@ -1,0 +1,28 @@
+namespace: list
+name: list
+version: "1.0.0"
+language: owl
+syntax: rdfxml
+roots: [list.rdf]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
+dependencies: []
+title: "OWL List Ontology (LIST)"
+authors:
+  - name: "Walter Terkaj (walter.terkaj@itia.cnr.it)"
+  - name: "Pieter Pauwels (pipauwel.pauwels@ugent.be)"
+publishers:
+  - name: "Walter Terkaj (walter.terkaj@itia.cnr.it)"
+  - name: "Pieter Pauwels (pipauwel.pauwels@ugent.be)"
+description: "OWL ontology for LIST concepts."
+keywords: ["LIST", "OWL list pattern", "lists", "sequences", "ontology design pattern", "ifcOWL"]
+domains: [knowledge-representation]
+originalSources: ["https://w3id.org/list"]
+sources:
+  - url: https://pi.pauwel.be/evoc/list_W3ID/20151211/list.rdf
+    sha256: "fab23759a4f6453f5882b4f41b248f6a1a46d0b9dcefd9d7cd2dbdacffedd263"
+    size: 5736
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

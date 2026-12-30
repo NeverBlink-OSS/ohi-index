@@ -1,0 +1,33 @@
+namespace: rc
+name: rc
+version: "1.0"
+language: owl
+syntax: turtle
+roots: [rc.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Result-Context ODP"
+authors:
+  - name: "Iker Esnaola-Gonzalez"
+    contact: "iker.esnaola@tekniker.es"
+  - name: "Jesús Bermúdez"
+    contact: "jesus.bermudez@ehu.eus"
+publishers:
+  - name: "Iker Esnaola-Gonzalez"
+    contact: "iker.esnaola@tekniker.es"
+  - name: "Jesús Bermúdez"
+    contact: "jesus.bermudez@ehu.eus"
+description: "The Result-Context ODP consists of a class eep:Execution (defined in the EEP ODP) and five properties that represent its context in terms of the result (rc:hasResult and rc:hasSimpleResult), temporal context (rc:hasGenerationTime and cp:hasTemporalContext) and spatial context (rc:hasSpatialContext)."
+keywords: ["Result-Context", "RC", "ontology design pattern", "EEP", "results", "spatial context", "temporal context"]
+domains: [sensors-and-devices, knowledge-representation]
+originalSources: ["https://github.com/iesnaola/RC"]
+sources:
+  - url: https://raw.githubusercontent.com/iesnaola/RC/1bcec36ec75c37205081edb2e4a33adceb706934/ontology/ontology.ttl
+    name: rc.ttl
+    sha256: "81c856426f59f664040c3795c0a436016ed83d44128c7375416529d0df44c252"
+    size: 7933
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

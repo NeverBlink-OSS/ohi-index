@@ -1,0 +1,37 @@
+namespace: spar
+name: doco
+version: "1.4.2"
+previous: "1.4.0"
+language: owl
+syntax: turtle
+roots: [doco.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: LICENSE.md
+dependencies: ["spar/deo@1.2.2", "spar/po@1.4.3"]
+title: "SPAR Document Components Ontology"
+authors:
+  - name: "David Shotton"
+    link: "http://opencitations.net"
+  - name: "Silvio Peroni"
+    link: "https://www.unibo.it/sitoweb/silvio.peroni/en"
+publishers:
+  - name: "OpenCitations"
+    link: "https://opencitations.net/"
+contributors:
+  - name: "Sebastian Barzaghi"
+    link: "https://orcid.org/0000-0002-0799-1527"
+description: "Ontology of the structural and rhetorical components of documents, such as sections, paragraphs and figures."
+keywords: ["DoCO", "Document Components Ontology", "SPAR", "documents", "structure", "scholarly publications"]
+domains: [publishing-and-scholarly-communication]
+originalSources: ["https://github.com/SPAROntologies/doco"]
+publications:
+  - title: "Constantin, A., Peroni, S., Pettifer, S., Shotton, D., Vitali, F. (2016). The Document Components Ontology (DoCO). In Semantic Web, 7 (2): 167-181. DOI: http://doi.org/10.3233/SW-150177"
+    link: "https://doi.org/10.3233/SW-150177"
+sources:
+  - url: https://raw.githubusercontent.com/SPAROntologies/doco/v1.4.2/docs/current/doco.ttl
+    sha256: "cc3c3e0588f830ca0f3ad2dec4b49db0d6865672fb35309d9515127b76cb8ca9"
+    size: 63251
+  - url: https://github.com/SPAROntologies/doco/blob/v1.4.2/LICENSE.md
+    sha256: "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94"
+    size: 18656

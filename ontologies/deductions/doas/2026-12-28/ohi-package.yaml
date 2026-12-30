@@ -1,0 +1,30 @@
+namespace: deductions
+name: doas
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [doas.ttl]
+base: http://deductions.github.io/doas.owl.ttl
+licensing:
+  - name: AGPL-3.0-only
+    file: LICENSE
+dependencies: []
+title: "Description Of A Software (DOAS)"
+authors:
+  - name: "Jean-Marc Vanel"
+    link: "http://jmvanel.free.fr/"
+publishers:
+  - name: "Jean-Marc Vanel"
+    link: "http://jmvanel.free.fr/"
+description: "Description Of A Software, a formal Description of a software focusing on architecture, feature, and input/output, enabling to search a software component according to needs, and leveraging on dbPdedia."
+keywords: ["DOAS", "software", "software architecture", "features"]
+domains: [software-and-computing]
+originalSources: ["https://github.com/deductions/deductions.github.io"]
+sources:
+  - url: https://raw.githubusercontent.com/deductions/deductions.github.io/8a104c650aedc6b5c56ae74a634b4c0d2b7d31f7/doas.owl.ttl
+    name: doas.ttl
+    sha256: "e99f6524719bfa0eb6c58c137a4a78906737b28cb619c4f4dd9a4e839d38d45a"
+    size: 5486
+  - url: https://github.com/deductions/deductions.github.io/blob/8a104c650aedc6b5c56ae74a634b4c0d2b7d31f7/LICENSE
+    sha256: "76a97c878c9c7a8321bb395c2b44d3fe2f8d81314d219b20138ed0e2dddd5182"
+    size: 34520

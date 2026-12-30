@@ -1,0 +1,38 @@
+namespace: eepsa
+name: p4eepsa
+version: "1.1"
+language: owl
+syntax: rdfxml
+roots: [p4eepsa.owl]
+licensing:
+  - name: CC-BY-NC-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Procedure ontology module for the EEPSA Ontology"
+authors:
+  - name: "Iker Esnaola-Gonzalez"
+    contact: "iker.esnaola@tekniker.es"
+  - name: "Jesús Bermúdez"
+    contact: "jesus.bermudez@ehu.eus"
+publishers:
+  - name: "Iker Esnaola-Gonzalez"
+    contact: "iker.esnaola@tekniker.es"
+  - name: "Jesús Bermúdez"
+    contact: "jesus.bermudez@ehu.eus"
+contributors:
+  - name: "Izaskun Fernandez"
+    contact: "izaskun.fernandez@tekniker.es"
+  - name: "Aitor Arnaiz"
+    contact: "aitor.arnaiz@tekniker.es"
+description: "This ontology module describes the Procedure terminology under the eep:Procedure class for the EEPSA Ontology."
+keywords: ["EEPSA", "energy efficiency", "buildings", "procedures", "EEP"]
+domains: [energy, built-environment]
+originalSources: ["https://github.com/iesnaola/eepsa"]
+sources:
+  - url: https://raw.githubusercontent.com/iesnaola/eepsa/94222e11dcdf0851b6051d475f6135841eb9b593/P4EEPSA/ontology/ontology.owl
+    name: p4eepsa.owl
+    sha256: "0c6e493363133cc6e97a3d7ded7462d79754d21556618a607a14f156527203f0"
+    size: 7554
+  - url: https://creativecommons.org/licenses/by-nc/4.0/legalcode.txt
+    sha256: "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0"
+    size: 19347

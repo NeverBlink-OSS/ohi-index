@@ -1,0 +1,43 @@
+namespace: ciudadesabiertas
+name: autobus
+version: "1.0.0"
+language: owl
+syntax: turtle
+roots: [autobus.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Vocabulario para la representación de datos sobre el transporte público urbano de autobuses."
+authors:
+  - name: "Adolfo Antón Bravo (Ontology Engineering Group - Universidad Politécnica de Madrid)"
+  - name: "Edna Ruckhaus (Ontology Engineering Group - Universidad Politécnica de Madrid)"
+  - name: "Oscar Corcho (Ontology Engineering Group - Universidad Politécnica de Madrid, Localidata)"
+  - name: "Paola Espinoza Arias (Ontology Engineering Group - Universidad Politécnica de Madrid)"
+publishers:
+  - name: "Ontology Engineering Group, Universidad Politécnica de Madrid"
+contributors:
+  - name: "Andrés Iglesias Pardo - Empresa Municipal de Transportes de Madrid"
+  - name: "Andrés Recio Martín - Empresa Municipal de Transportes de Madrid"
+  - name: "Honorio Enrique Crespo Díaz-Alejo - Ayuntamiento de Madrid"
+  - name: "José Antonio Chanca Cáceres - Ayuntamiento de Zaragoza"
+  - name: "María Carmen Ruiz Moreno - Ayuntamiento de Madrid"
+  - name: "María Jesús Fernández Ruiz - Ayuntamiento de Zaragoza"
+  - name: "María Jesús Gallego San Miguel - Ayuntamiento de Madrid"
+  - name: "María del Mar Arribas de Andrés - Ayuntamiento de Madrid"
+  - name: "Red.es"
+  - name: "Servicio de Informática - Ayuntamiento de Santiago de Compostela"
+  - name: "Servicio de Innovación y Desarrollo Tecnológico - Ayuntamiento de A Coruña"
+  - name: "Víctor Morlán Pío - Ayuntamiento de Zaragoza"
+description: "Este vocabulario ha sido desarrollado en el contexto de la actuación sobre datos abiertos del proyecto \"Plataforma de Gobierno Abierto, Colaborativa e Interoperable\" de la \"II Convocatoria de Ciudades Inteligentes\" del Ministerio de Economía y Empresa lanzada a través de la Entidad Pública Empresarial Red.es adscrita a la Secretaría de estado de Avance Digital de dicho ministerio."
+keywords: ["urban buses", "public transport", "bus stops", "Spain", "smart cities", "Ciudades Abiertas"]
+domains: [mobility-and-transport, government-and-public-sector]
+originalSources: ["http://vocab.ciudadesabiertas.es/def/transporte/autobus"]
+sources:
+  - url: https://vocab.ciudadesabiertas.es/def/transporte/autobus/ontology.ttl
+    name: autobus.ttl
+    sha256: "196d232c69007e5b7b581514969707363a057fe2c2e337cea0d83195f67e016e"
+    size: 129310
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

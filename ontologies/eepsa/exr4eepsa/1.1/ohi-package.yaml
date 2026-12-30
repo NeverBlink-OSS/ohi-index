@@ -1,0 +1,38 @@
+namespace: eepsa
+name: exr4eepsa
+version: "1.1"
+language: owl
+syntax: rdfxml
+roots: [exr4eepsa.owl]
+licensing:
+  - name: CC-BY-NC-4.0
+    file: legalcode.txt
+dependencies: []
+title: "Executor ontology module for the EEPSA Ontology"
+authors:
+  - name: "Iker Esnaola-Gonzalez"
+    contact: "iker.esnaola@tekniker.es"
+  - name: "Jesús Bermúdez"
+    contact: "jesus.bermudez@ehu.eus"
+publishers:
+  - name: "Iker Esnaola-Gonzalez"
+    contact: "iker.esnaola@tekniker.es"
+  - name: "Jesús Bermúdez"
+    contact: "jesus.bermudez@ehu.eus"
+contributors:
+  - name: "Izaskun Fernandez"
+    contact: "izaskun.fernandez@tekniker.es"
+  - name: "Aitor Arnaiz"
+    contact: "aitor.arnaiz@tekniker.es"
+description: "This ontology module describes the Executor terminology under the eep:Executor class for the EEPSA Ontology."
+keywords: ["EEPSA", "energy efficiency", "buildings", "executors", "sensors", "EEP"]
+domains: [energy, built-environment]
+originalSources: ["https://github.com/iesnaola/eepsa"]
+sources:
+  - url: https://raw.githubusercontent.com/iesnaola/eepsa/671f1f3ad73f71e7297bc08b8865780f939d130d/EXR4EEPSA/ontology/ontology.owl
+    name: exr4eepsa.owl
+    sha256: "38b249767cfb22137fd254b409d9837989fbc5b8a70d617180c35a38065f1157"
+    size: 24955
+  - url: https://creativecommons.org/licenses/by-nc/4.0/legalcode.txt
+    sha256: "41003d4a74749c0220e33dd415042164b5a1093ed401f36277234f772d22d3d0"
+    size: 19347

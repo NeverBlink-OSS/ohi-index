@@ -1,0 +1,30 @@
+namespace: allotrope
+name: afo-curation
+version: "2022-12"
+previous: "2022-09"
+language: owl
+syntax: turtle
+roots: [afo-curation.ttl]
+licensing:
+  - name: CC-BY-4.0
+    file: legalcode.txt
+dependencies: []
+title: "AFO Curation Ontology (REC/2022/12)"
+authors:
+  - name: "Allotrope Foundation"
+    link: "https://allotropefoundation.org/"
+publishers:
+  - name: "Allotrope Foundation"
+    link: "https://allotropefoundation.org/"
+description: "Allotrope Foundation Ontology for curation."
+keywords: ["AFO", "Allotrope Foundation Ontologies", "Allotrope", "curation", "annotation properties", "laboratory data"]
+domains: [data-and-metadata, chemistry]
+originalSources: ["https://allotropefoundation.org/"]
+sources:
+  - url: https://purl.allotrope.org/voc/afo/REC/2022/12/curation
+    name: afo-curation.ttl
+    sha256: "b826bbf04125abe8612091dc1c0f1c5d493457d5cfd8ef951c11faef5daccebc"
+    size: 37690
+  - url: https://creativecommons.org/licenses/by/4.0/legalcode.txt
+    sha256: "9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411"
+    size: 18657

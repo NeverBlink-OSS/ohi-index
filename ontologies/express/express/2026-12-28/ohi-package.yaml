@@ -1,0 +1,28 @@
+namespace: express
+name: express
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [express.ttl]
+licensing:
+  - name: CC-BY-3.0
+    file: legalcode.txt
+dependencies: ["list/list@1.0.0"]
+title: "EXPRESS"
+authors:
+  - name: "Walter Terkaj (walter.terkaj@itia.cnr.it)"
+  - name: "Pieter Pauwels (pipauwel.pauwels@ugent.be)"
+publishers:
+  - name: "Walter Terkaj (walter.terkaj@itia.cnr.it)"
+  - name: "Pieter Pauwels (pipauwel.pauwels@ugent.be)"
+description: "OWL ontology for EXPRESS concepts."
+keywords: ["EXPRESS", "ISO 10303-11", "STEP", "data modelling", "ifcOWL"]
+domains: [manufacturing-and-engineering, built-environment]
+originalSources: ["https://w3id.org/express"]
+sources:
+  - url: https://pi.pauwel.be/evoc/express_W3ID/20151211/express.ttl
+    sha256: "338d7ff34f4f35cb6317f55a3fc6ca96832ae8c3f9b33c71998a7d4b800236ab"
+    size: 17956
+  - url: https://creativecommons.org/licenses/by/3.0/legalcode.txt
+    sha256: "e6bc9e9c474700b708f568bac9e5a8a9bcb2b1dad53442f5ba449fcb848b8e76"
+    size: 19467

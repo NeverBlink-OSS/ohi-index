@@ -1,0 +1,28 @@
+namespace: pbac
+name: pbac
+version: "2026-12-28"
+language: owl
+syntax: turtle
+roots: [pbac.ttl]
+licensing:
+  - name: CC-BY-1.0
+    file: legalcode.txt
+dependencies: []
+title: "Pattern-Based Access Control Vocabulary (PBAC)"
+authors:
+  - name: "Jeroen Werbrouck"
+publishers:
+  - name: "Jeroen Werbrouck"
+contributors:
+  - name: "Erik Mannens"
+  - name: "Jakob Beetz"
+  - name: "Pieter Pauwels"
+description: "Pattern-Based Access Control Vocabulary (PBAC)."
+keywords: ["PBAC", "access control", "data catalogues", "rules", "Solid"]
+domains: [cybersecurity, data-and-metadata]
+originalSources: ["https://github.com/consolidproject/pbac"]
+sources:
+  - url: https://raw.githubusercontent.com/consolidproject/pbac/7a112a3fa317d0b65cd5a56ab4f4b5920ce82cc3/ontology.ttl
+    name: pbac.ttl
+    sha256: "c0d5c69911b4d2d53358810d62a50178cc133bd2ff7f8fd8f9eefc25082812a4"
+    size: 5684

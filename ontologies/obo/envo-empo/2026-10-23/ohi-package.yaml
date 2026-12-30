@@ -1,0 +1,35 @@
+namespace: obo
+name: envo-empo
+version: "2026-10-23"
+language: owl
+syntax: rdfxml
+roots: [envo-empo.owl]
+licensing:
+  - name: CC0-1.0
+    file: LICENSE
+dependencies: []
+title: "Environment Ontology subset for the Earth Microbiome Project Ontology (ENVO EMPO subset)"
+authors:
+  - name: "Pier Luigi Buttigieg"
+    link: "https://orcid.org/0000-0002-4366-3088"
+  - name: "Christopher J. Mungall"
+    link: "https://mungall.dev"
+  - name: "Suzanna Lewis"
+    link: "https://orcid.org/0000-0002-8343-612X"
+  - name: "Norman Morrison"
+    link: "https://orcid.org/0000-0003-1604-1512"
+publishers:
+  - name: "The Environment Ontology"
+    link: "http://www.environmentontology.org"
+description: "Environment Ontology subset for the Earth Microbiome Project Ontology (ENVO EMPO subset)."
+keywords: ["ENVO", "EMPO", "Earth Microbiome Project", "environments", "microbiome samples", "OBO"]
+domains: [earth-and-environment]
+originalSources: ["https://github.com/EnvironmentOntology/envo"]
+sources:
+  - url: https://raw.githubusercontent.com/EnvironmentOntology/envo/v2026-10-23/src/envo/subsets/envoEmpo.owl
+    name: envo-empo.owl
+    sha256: "53a639deedf4495665a9e2b7116ec54916c5310fa2ae9d8c8b3b77350544af81"
+    size: 192337
+  - url: https://github.com/EnvironmentOntology/envo/blob/6a6707391416c73ea6f2edd98f54ad05594d2e6f/LICENSE
+    sha256: "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    size: 7048
